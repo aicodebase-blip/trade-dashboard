@@ -67,7 +67,7 @@ table { width: 100%; border-collapse: collapse; font-size: 12px; font-variant-nu
 th { text-align: left; color: var(--text-secondary); font-weight: 500; padding: 6px 8px; border-bottom: 1px solid var(--border); }
 td { padding: 6px 8px; border-bottom: 1px solid var(--grid); }
 td.num, th.num { text-align: right; }
-.scroll { max-height: 330px; overflow: auto; }
+.scroll { max-height: 420px; overflow: auto; }
 details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px; margin-top: 8px; }
 .empty { color: var(--text-secondary); padding: 24px 0; text-align: center; }
 </style>
@@ -95,7 +95,7 @@ details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px
 
   <div class="card">
     <h2>Meme watchlist</h2>
-    <div class="sub">Scanned every 3 min · <b>watching</b> after +10% in 1 hour · <b>buy</b> when the move reaches +15% from where it started · exits: −8% stop, half at +25%, 10% trailing stop</div>
+    <div class="sub">Scanned every 3 min · <b>watching</b> after +10% in 1 hour · <b>buy</b> at +15% from where the move started, only if volume ≥ 3× normal, buyers ≥ 55%, price above VWAP and the order book is deep enough to sell into · exits: −8% stop, sustained selling, half at +25%, 10% trailing stop (5% after a volume warning)</div>
     <div class="scroll" id="watch" style="margin-top:8px"></div>
   </div>
 
@@ -316,23 +316,43 @@ function renderWatch() {
   if (!run || !run.wl || !run.wl.length) { box.innerHTML = '<div class="empty">Waiting for the first scan…</div>'; return; }
   const active = run.wl.filter(w => w.status !== "scanning");
   const top = run.wl.filter(w => w.status === "scanning").slice(0, Math.max(5, 10 - active.length));
-  const ENTRY = 15;
+  const ENTRY = 15, MIN_RVOL = 3, MIN_BUY = 55;
+  const has = (v) => v !== "" && v != null;
+  const pct = (v) => has(v) ? fmtPct(+v) : "—";
+  const ok = (good) => good ? "color:var(--text-primary)" : "color:var(--text-secondary)";
   const pill = (st) => {
     const c = { holding: "var(--series-3)", watching: "var(--text-primary)", cooldown: "var(--text-secondary)", scanning: "var(--text-secondary)" }[st];
     const icon = { holding: "●", watching: "◎", cooldown: "◌", scanning: "·" }[st];
-    return `<span style="color:${c};font-weight:${st === "holding" || st === "watching" ? 600 : 400}">${icon} ${st[0].toUpperCase() + st.slice(1)}</span>`;
+    return `<span style="color:${c};font-weight:${st === "holding" || st === "watching" ? 600 : 400};white-space:nowrap">${icon} ${st[0].toUpperCase() + st.slice(1)}</span>`;
   };
-  const pct = (v) => v === "" || v == null ? "—" : fmtPct(+v);
   const bar = (v) => {
-    if (v === "" || v == null) return "";
+    if (!has(v)) return "—";
     const f = Math.max(0, Math.min(1, +v / ENTRY));
-    return `<span style="display:inline-block;width:64px;height:6px;border-radius:3px;background:var(--grid);vertical-align:middle;margin-left:8px;overflow:hidden"><span style="display:block;height:100%;width:${f * 100}%;background:var(--series-3);border-radius:3px"></span></span>`;
+    return `<span style="white-space:nowrap">${pct(v)}<span style="display:inline-block;width:52px;height:6px;border-radius:3px;background:var(--grid);vertical-align:middle;margin-left:6px;overflow:hidden"><span style="display:block;height:100%;width:${f * 100}%;background:var(--series-3);border-radius:3px"></span></span></span>`;
   };
-  const vol = (v) => "$" + (+v >= 1e6 ? (+v / 1e6).toFixed(1) + "M" : (+v / 1e3).toFixed(0) + "K");
-  box.innerHTML = `<table><tr><th>Coin</th><th>Status</th><th class="num">1h change</th><th>Move toward +15% buy</th><th class="num">Position P&amp;L</th><th class="num">24h volume</th></tr>` +
+  const money = (v) => !has(v) ? "—" : "$" + (+v >= 1e6 ? (+v / 1e6).toFixed(1) + "M" : +v >= 1e3 ? (+v / 1e3).toFixed(1) + "K" : (+v).toFixed(0));
+  const rvol = (w) => {
+    if (!has(w.rvol)) return "—";
+    const a = has(w.accel) ? (+w.accel >= 1.2 ? " ↑" : +w.accel <= 0.5 ? " ↓" : " →") : "";
+    return `<span style="${ok(+w.rvol >= MIN_RVOL)};${+w.rvol >= MIN_RVOL ? "font-weight:600" : ""}" title="Last-hour volume vs normal hour. Arrow: last 15 min speeding up / steady / slowing">${(+w.rvol).toFixed(1)}×${a}</span>`;
+  };
+  const vwap = (w) => !has(w.vwap_dist) ? "—" : `<span style="${ok(+w.vwap_dist > 0)};white-space:nowrap">${+w.vwap_dist > 0 ? "Above" : "Below"} ${Math.abs(+w.vwap_dist).toFixed(1)}%</span>`;
+  const buyers = (w) => !has(w.buy_ratio) ? "—" : `<span style="${ok(+w.buy_ratio * 100 >= MIN_BUY)}" title="${w.trades} trades in 15 min, avg ${money(w.avg_trade)}">${(+w.buy_ratio * 100).toFixed(0)}% <span class="sub">· ${w.trades}</span></span>`;
+  const liq = (w) => !has(w.spread) ? "—" : `<span title="Spread / bids within 2% / est. slippage selling one position">${(+w.spread).toFixed(2)}% · ${money(w.depth)} · ${(+w.slippage).toFixed(1)}%</span>`;
+  const note = (w) => {
+    if (w.warning) return `<span style="color:var(--critical)">⚠ ${w.warning}</span>`;
+    if (w.check === "passed") return `<span style="color:var(--good)">✓ all checks passed</span>`;
+    if (w.check) return `<span class="sub">✕ ${w.check}</span>`;
+    return "";
+  };
+  box.innerHTML = `<table style="min-width:980px"><tr><th>Coin</th><th>Status</th><th class="num">1h</th><th>To +15% buy</th>
+      <th class="num" title="Volume vs normal (need 3×)">Volume</th><th>VWAP</th><th class="num" title="Buyer share of last 15 min (need 55%)">Buyers</th>
+      <th class="num" title="Spread · depth · slippage">Liquidity</th><th class="num">P&amp;L</th><th>Checks · warnings</th></tr>` +
     [...active, ...top].map(w => `<tr><td><b>${w.coin}</b></td><td>${pill(w.status)}</td><td class="num">${pct(w.gain_1h)}</td>
-      <td>${w.move_from_base === "" ? "—" : pct(w.move_from_base) + bar(w.move_from_base)}</td><td class="num">${pct(w.pnl)}</td><td class="num">${vol(w.vol_24h)}</td></tr>`).join("") +
-    `</table><div class="sub" style="margin-top:6px">${active.filter(w => w.status === "holding").length} held · ${active.filter(w => w.status === "watching").length} watching · showing top ${top.length} of ${run.wl.length - active.length} other scanned coins by 1h change</div>`;
+      <td>${bar(w.move_from_base)}</td><td class="num">${rvol(w)}</td><td>${vwap(w)}</td><td class="num">${buyers(w)}</td>
+      <td class="num" style="white-space:nowrap">${liq(w)}</td><td class="num">${pct(w.pnl)}</td><td>${note(w)}</td></tr>`).join("") +
+    `</table><div class="sub" style="margin-top:6px">${active.filter(w => w.status === "holding").length} held · ${active.filter(w => w.status === "watching").length} watching · top ${top.length} of ${run.wl.length - active.length} other coins by 1h change.
+     Buyers and liquidity are fetched only for watched and held coins. Volume arrow: ↑ speeding up, → steady, ↓ slowing.</div>`;
 }
 
 function renderTrades() {
