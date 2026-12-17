@@ -18,6 +18,7 @@
   --series-2: #f47230;   /* core + momentum */
   --series-3: #00b894;   /* meme only */
   --series-4: #f2a600;   /* gold */
+  --series-5: #ee7fac;   /* USD/ZAR */
   --pos: #257de0;
   --neg: #ec4647;
   --good: #0aac23;
@@ -28,7 +29,7 @@
     color-scheme: dark;
     --page: #111111; --surface-1: #191919; --text-primary: #efefef; --text-secondary: #9c9c9c;
     --grid: #2a2a2a; --axis: #444444; --border: #2c2c2c;
-    --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --series-4: #d28e05; --pos: #338ced; --neg: #eb6263;
+    --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --series-4: #d28e05; --series-5: #e24d8b; --pos: #338ced; --neg: #eb6263;
   }
 }
 * { box-sizing: border-box; }
@@ -38,7 +39,7 @@ body { margin: 0; }
 .wrap { max-width: 1440px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
 .layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px; align-items: start; }
 .main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; min-width: 0; }
-aside { position: sticky; top: 16px; display: grid; gap: 16px; }
+aside { display: grid; gap: 16px; }
 .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; margin: 12px 0 6px; }
 .seg button { font: inherit; font-size: 12px; background: none; border: 0; padding: 3px 10px; color: var(--text-secondary); cursor: pointer; }
 .seg button + button { border-left: 1px solid var(--border); }
@@ -125,19 +126,7 @@ details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px
   </div>
   </div>
   <aside>
-    <div class="card" id="goldCard">
-      <div class="tile-head"><span class="swatch" style="background:var(--series-4)"></span><h2 style="margin:0">Gold</h2><span class="badge" id="goldAge">—</span></div>
-      <div class="sub">USD per troy ounce · PAXG on Kraken</div>
-      <div style="margin-top:8px"><span class="hero" id="goldPrice">—</span></div>
-      <div id="goldDelta" style="margin-top:2px"></div>
-      <div class="seg" role="group" aria-label="Gold chart range">
-        <button data-r="24" aria-pressed="false">24h</button><button data-r="168" aria-pressed="true">7d</button><button data-r="720" aria-pressed="false">30d</button>
-      </div>
-      <div class="chart" id="goldChart"></div>
-      <div class="kv" id="goldStats"></div>
-      <details><summary>Show data table</summary><div class="scroll" id="goldTable" style="max-height:260px"></div></details>
-      <div class="sub" style="margin-top:10px">PAXG and XAUT are tokens each backed by one ounce of physical gold. They trade 24/7, so they keep moving when the gold market is closed and can differ from spot by a few dollars. Updated every 15 min.</div>
-    </div>
+    <div id="markets" style="display:grid;gap:16px"></div>
   </aside>
   </div>
   <div class="sub" style="text-align:center">Paper trading: simulated money at live prices. Not financial advice.</div>
@@ -179,7 +168,16 @@ function niceTicks(min, max, n = 5) {
   return out;
 }
 
-let DATA = [], GOLD = [], GOLD_RANGE = 168;
+let DATA = [];
+const MARKETS = [
+  { id: "gold", file: "gold_market.csv", name: "Gold", color: "var(--series-4)", sub: "USD per troy ounce · PAXG on Kraken",
+    fmt: v => fmt$(v), tick: v => "$" + v.toLocaleString(), checkLabel: "XAUT check",
+    note: "PAXG and XAUT are tokens each backed by one ounce of physical gold. They trade 24/7, so they keep moving when the gold market is closed and can differ from spot by a few dollars. Updated every 15 min." },
+  { id: "zar", file: "zar_market.csv", name: "USD / ZAR", color: "var(--series-5)", sub: "Rand per US dollar", invert: true,
+    fmt: v => "R" + v.toFixed(4), tick: v => "R" + v.toFixed(2), checkLabel: "Luno USDT",
+    extra: c => ["R100 buys", fmt$(100 / c)],
+    note: "Up on the chart means the dollar costs more rands (rand weaker). Luno USDT is the rand price of a dollar stablecoin on Luno, usually a little above the bank rate. Forex closes on weekends. Updated every 15 min." },
+].map(m => ({ ...m, range: 168, rows: [] }));
 
 async function refresh() {
   DATA = await Promise.all(RUNS.map(async r => {
@@ -188,59 +186,87 @@ async function refresh() {
     const wl = r.watchlist ? await load(`${r.id}_watchlist.csv`) : null;
     return { ...r, eq, tr, wl };
   }));
-  GOLD = (await load("gold_market.csv")).map(g => ({ t: new Date(g.time), o: +g.open, h: +g.high, l: +g.low, c: +g.close, xaut: g.xaut ? +g.xaut : null }));
+  for (const M of MARKETS) {
+    const raw = await load(M.file);
+    M.rows = raw.map(g => ({ t: new Date(g.time), o: +g.open, h: +g.high, l: +g.low, c: +g.close, check: (g.xaut || g.check) ? +(g.xaut || g.check) : null }));
+    M.source = raw.length ? raw[raw.length - 1].source : "";
+  }
   render();
   $("updated").textContent = "Updated " + new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit", second: "2-digit" }) + " · auto-refresh every " + REFRESH + "s";
 }
 
-function render() { renderTiles(); renderEquity(); renderWatch(); renderCoins(); renderTrades(); renderGold(); }
+function render() { renderTiles(); renderEquity(); renderWatch(); renderCoins(); renderTrades(); MARKETS.forEach(renderMarket); }
 
-function renderGold() {
-  const host = $("goldChart"); host.innerHTML = "";
-  if (!GOLD.length) { host.innerHTML = '<div class="empty">No gold data yet</div>'; return; }
-  const last = GOLD[GOLD.length - 1], tEnd = +last.t;
-  const since = (h) => GOLD.filter(g => +g.t >= tEnd - h * 3600e3);
+function marketCard(M) {
+  let c = $(M.id + "Card");
+  if (c) return c;
+  c = document.createElement("div"); c.className = "card"; c.id = M.id + "Card";
+  c.innerHTML = `
+    <div class="tile-head"><span class="swatch" style="background:${M.color}"></span><h2 style="margin:0">${M.name}</h2><span class="badge" id="${M.id}Age">—</span></div>
+    <div class="sub">${M.sub}</div>
+    <div style="margin-top:8px"><span class="hero" id="${M.id}Price">—</span></div>
+    <div id="${M.id}Delta" style="margin-top:2px"></div>
+    <div class="seg" role="group" aria-label="${M.name} chart range">
+      <button data-r="24">24h</button><button data-r="168">7d</button><button data-r="720">30d</button>
+    </div>
+    <div class="chart" id="${M.id}Chart"></div>
+    <div class="kv" id="${M.id}Stats"></div>
+    <details><summary>Show data table</summary><div class="scroll" id="${M.id}Table" style="max-height:260px"></div></details>
+    <div class="sub" style="margin-top:10px" id="${M.id}Note">${M.note}</div>`;
+  $("markets").appendChild(c);
+  c.querySelectorAll(".seg button").forEach(b => b.onclick = () => { M.range = +b.dataset.r; renderMarket(M); });
+  return c;
+}
+
+function renderMarket(M) {
+  const card = marketCard(M), host = $(M.id + "Chart"); host.innerHTML = "";
+  const R = M.rows;
+  if (!R.length) { host.innerHTML = '<div class="empty">No data yet</div>'; return; }
+  const last = R[R.length - 1], tEnd = +last.t;
+  const since = (h) => R.filter(g => +g.t >= tEnd - h * 3600e3);
   const chg = (h) => { const s = since(h); return s.length > 1 ? (last.c / s[0].o - 1) * 100 : null; };
-  const signed = (v) => v == null ? "—" : `<span style="color:${v >= 0 ? "var(--good)" : "var(--critical)"}">${v >= 0 ? "▲" : "▼"} ${fmtPct(v)}</span>`;
-  $("goldPrice").textContent = fmt$(last.c);
-  const d24 = since(24), abs24 = d24.length ? last.c - d24[0].o : 0;
-  $("goldDelta").innerHTML = `<span class="delta" style="margin:0;color:${abs24 >= 0 ? "var(--good)" : "var(--critical)"}">${abs24 >= 0 ? "▲" : "▼"} ${fmt$(Math.abs(abs24))} (${fmtPct(chg(24) ?? 0)})</span> <span class="sub">24h</span>`;
-  const age = (Date.now() - tEnd) / 60000;
-  $("goldAge").innerHTML = `<span class="dot" style="background:${age < 120 ? "var(--good)" : "var(--text-secondary)"}"></span>${age < 120 ? "Live" : "Stale"}`;
+  // colour: for USD/ZAR a rise means the rand weakened, so it is shown as the bad direction
+  const good = (v) => M.invert ? v <= 0 : v >= 0;
+  const signed = (v) => v == null ? "—" : `<span style="color:${good(v) ? "var(--good)" : "var(--critical)"}">${v >= 0 ? "▲" : "▼"} ${fmtPct(v)}</span>`;
+  $(M.id + "Price").textContent = M.fmt(last.c);
+  const d24 = since(24), abs24 = d24.length ? last.c - d24[0].o : 0, p24 = chg(24) ?? 0;
+  const words = M.invert ? ` <span class="sub">· rand ${p24 <= 0 ? "stronger" : "weaker"}</span>` : "";
+  $(M.id + "Delta").innerHTML = `<span class="delta" style="margin:0;color:${good(abs24) ? "var(--good)" : "var(--critical)"}">${abs24 >= 0 ? "▲" : "▼"} ${M.fmt(Math.abs(abs24))} (${fmtPct(p24)})</span> <span class="sub">24h</span>${words}`;
+  const age = (Date.now() - tEnd) / 60000, live = age < 120;
+  $(M.id + "Age").innerHTML = `<span class="dot" style="background:${live ? "var(--good)" : "var(--text-secondary)"}"></span>${live ? "Live" : "Last " + tfmt(last.t)}`;
   const hi24 = Math.max(...d24.map(g => g.h)), lo24 = Math.min(...d24.map(g => g.l));
-  $("goldStats").innerHTML = [
-    ["24h high", fmt$(hi24)], ["24h low", fmt$(lo24)],
+  const stats = [
+    ["24h high", M.fmt(hi24)], ["24h low", M.fmt(lo24)],
     ["7 days", signed(chg(168))], ["30 days", signed(chg(720))],
-    ["XAUT check", last.xaut ? fmt$(last.xaut) : "—"], ["Gap", last.xaut ? fmtPct((last.xaut / last.c - 1) * 100) : "—"],
-  ].map(([k, v]) => `<div class="stat"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+    [M.checkLabel, last.check ? M.fmt(last.check) : "—"], ["Gap", last.check ? fmtPct((last.check / last.c - 1) * 100) : "—"],
+  ];
+  if (M.extra) stats.push(M.extra(last.c), ["Source", `<span style="font-weight:400">${M.source || "—"}</span>`]);
+  $(M.id + "Stats").innerHTML = stats.map(([k, v]) => `<div class="stat"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
 
-  document.querySelectorAll(".seg button").forEach(b => {
-    b.setAttribute("aria-pressed", +b.dataset.r === GOLD_RANGE);
-    b.onclick = () => { GOLD_RANGE = +b.dataset.r; renderGold(); };
-  });
-  const pts = since(GOLD_RANGE);
-  const W = host.clientWidth, H = 150, m = { l: 46, r: 6, t: 8, b: 20 };
+  card.querySelectorAll(".seg button").forEach(b => b.setAttribute("aria-pressed", +b.dataset.r === M.range));
+  let pts = since(M.range); if (pts.length < 2) pts = R.slice(-2);
+  const W = host.clientWidth, H = 150, m = { l: 50, r: 6, t: 8, b: 20 };
   const tMin = +pts[0].t, tMax = tEnd;
   let yMin = Math.min(...pts.map(p => p.l)), yMax = Math.max(...pts.map(p => p.h));
-  const pad = (yMax - yMin) * 0.1 || 5; yMin -= pad; yMax += pad;
+  const pad = (yMax - yMin) * 0.1 || last.c * 0.002; yMin -= pad; yMax += pad;
   const x = t => m.l + (t - tMin) / (tMax - tMin || 1) * (W - m.l - m.r);
   const y = v => m.t + (1 - (v - yMin) / (yMax - yMin)) * (H - m.t - m.b);
-  const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, height: H, role: "img", "aria-label": "Gold price chart" }, host);
+  const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, height: H, role: "img", "aria-label": M.name + " price chart" }, host);
   for (const v of niceTicks(yMin, yMax, 3)) {
     el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: "var(--grid)" }, svg);
-    el("text", { x: m.l - 6, y: y(v) + 4, "text-anchor": "end" }, svg).textContent = "$" + v.toLocaleString();
+    el("text", { x: m.l - 6, y: y(v) + 4, "text-anchor": "end" }, svg).textContent = M.tick(v);
   }
   el("line", { x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, stroke: "var(--axis)" }, svg);
-  const xl = (t) => GOLD_RANGE <= 24 ? new Date(t).toLocaleTimeString([], { hour: "numeric" }) : new Date(t).toLocaleDateString([], { month: "short", day: "numeric" });
+  const xl = (t) => M.range <= 24 ? new Date(t).toLocaleTimeString([], { hour: "numeric" }) : new Date(t).toLocaleDateString([], { month: "short", day: "numeric" });
   [tMin, (tMin + tMax) / 2, tMax].forEach((t, i) => el("text", { x: x(t), y: H - 5, "text-anchor": ["start", "middle", "end"][i] }, svg).textContent = xl(t));
   const d = pts.map((p, i) => (i ? "L" : "M") + x(+p.t).toFixed(1) + "," + y(p.c).toFixed(1)).join("");
-  el("path", { d: d + `L${x(tMax)},${H - m.b}L${x(tMin)},${H - m.b}Z`, fill: "var(--series-4)", opacity: 0.12 }, svg);
-  el("path", { d, fill: "none", stroke: "var(--series-4)", "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }, svg);
-  el("circle", { cx: x(tMax), cy: y(last.c), r: 4, fill: "var(--series-4)", stroke: "var(--surface-1)", "stroke-width": 2 }, svg);
+  el("path", { d: d + `L${x(tMax)},${H - m.b}L${x(tMin)},${H - m.b}Z`, fill: M.color, opacity: 0.12 }, svg);
+  el("path", { d, fill: "none", stroke: M.color, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }, svg);
+  el("circle", { cx: x(tMax), cy: y(last.c), r: 4, fill: M.color, stroke: "var(--surface-1)", "stroke-width": 2 }, svg);
 
   const tip = document.createElement("div"); tip.className = "tip"; tip.style.minWidth = "150px"; host.appendChild(tip);
   const cross = el("line", { y1: m.t, y2: H - m.b, stroke: "var(--axis)", visibility: "hidden" }, svg);
-  const dot = el("circle", { r: 4, fill: "var(--series-4)", stroke: "var(--surface-1)", "stroke-width": 2, visibility: "hidden" }, svg);
+  const dot = el("circle", { r: 4, fill: M.color, stroke: "var(--surface-1)", "stroke-width": 2, visibility: "hidden" }, svg);
   const hit = el("rect", { x: m.l, y: 0, width: W - m.l - m.r, height: H, fill: "transparent" }, svg);
   hit.addEventListener("mousemove", (ev) => {
     const rect = svg.getBoundingClientRect(), px = (ev.clientX - rect.left) * (W / rect.width);
@@ -248,15 +274,15 @@ function renderGold() {
     const p = pts.reduce((a, b) => Math.abs(b.t - tt) < Math.abs(a.t - tt) ? b : a);
     cross.setAttribute("x1", x(+p.t)); cross.setAttribute("x2", x(+p.t)); cross.setAttribute("visibility", "visible");
     dot.setAttribute("cx", x(+p.t)); dot.setAttribute("cy", y(p.c)); dot.setAttribute("visibility", "visible");
-    tip.innerHTML = `<div class="sub" style="margin-bottom:4px">${tfmt(p.t)}</div><div class="row"><span>Gold</span><b>${fmt$(p.c)}</b></div><div class="row"><span>High · low</span><b>${fmt$(p.h)} · ${fmt$(p.l)}</b></div>`;
+    tip.innerHTML = `<div class="sub" style="margin-bottom:4px">${tfmt(p.t)}</div><div class="row"><span>${M.name}</span><b>${M.fmt(p.c)}</b></div><div class="row"><span>High · low</span><b>${M.fmt(p.h)} · ${M.fmt(p.l)}</b></div>`;
     tip.style.display = "block";
     const left = (x(+p.t) / W) * rect.width;
     tip.style.left = (left > rect.width / 2 ? left - tip.offsetWidth - 12 : left + 12) + "px"; tip.style.top = "4px";
   });
   hit.addEventListener("mouseleave", () => { tip.style.display = "none"; cross.setAttribute("visibility", "hidden"); dot.setAttribute("visibility", "hidden"); });
 
-  $("goldTable").innerHTML = `<table><tr><th>Hour</th><th class="num">Close</th><th class="num">High</th><th class="num">Low</th></tr>` +
-    [...pts].reverse().map(p => `<tr><td>${tfmt(p.t)}</td><td class="num">${fmt$(p.c)}</td><td class="num">${fmt$(p.h)}</td><td class="num">${fmt$(p.l)}</td></tr>`).join("") + `</table>`;
+  $(M.id + "Table").innerHTML = `<table><tr><th>Hour</th><th class="num">Close</th><th class="num">High</th><th class="num">Low</th></tr>` +
+    [...pts].reverse().map(p => `<tr><td>${tfmt(p.t)}</td><td class="num">${M.fmt(p.c)}</td><td class="num">${M.fmt(p.h)}</td><td class="num">${M.fmt(p.l)}</td></tr>`).join("") + `</table>`;
 }
 
 function renderTiles() {
