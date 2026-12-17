@@ -16,6 +16,7 @@
   --border: #e4e4e0;
   --series-1: #257de0;   /* core + meme  */
   --series-2: #f47230;   /* core + momentum */
+  --series-3: #00b894;   /* meme only */
   --pos: #257de0;
   --neg: #ec4647;
   --good: #0aac23;
@@ -26,7 +27,7 @@
     color-scheme: dark;
     --page: #111111; --surface-1: #191919; --text-primary: #efefef; --text-secondary: #9c9c9c;
     --grid: #2a2a2a; --axis: #444444; --border: #2c2c2c;
-    --series-1: #338ced; --series-2: #e76624; --pos: #338ced; --neg: #eb6263;
+    --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --pos: #338ced; --neg: #eb6263;
   }
 }
 * { box-sizing: border-box; }
@@ -39,7 +40,7 @@ h1 { font-size: 20px; margin: 0; font-weight: 650; }
 h2 { font-size: 14px; margin: 0 0 4px; font-weight: 600; }
 .sub { color: var(--text-secondary); font-size: 12px; }
 .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
-.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
 .tile-head { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
 .swatch { width: 10px; height: 10px; border-radius: 3px; flex: none; }
 .hero { font-size: 30px; font-weight: 650; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
@@ -112,6 +113,7 @@ details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px
 const RUNS = [
   { id: "sim",      name: "Core + meme",     color: "var(--series-1)", desc: "XLM/XRP/HBAR + DOGE/SHIB/PEPE/BONK, rebalanced" },
   { id: "momentum", name: "Core + momentum", color: "var(--series-2)", desc: "XLM/XRP/HBAR + screener picks, +50% target, 20% trailing" },
+  { id: "meme",     name: "Meme only",       color: "var(--series-3)", desc: "All $1,000 in DOGE/SHIB/PEPE/BONK ($250 each), rebalanced" },
 ];
 const START = 1000, REFRESH = 60;
 const $ = (id) => document.getElementById(id);
