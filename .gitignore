@@ -1,0 +1,8 @@
+# Whitelist: only the dashboard and run logs are ever published
+*
+!.gitignore
+!.nojekyll
+!CNAME
+!index.html
+!*_equity.csv
+!*_trades.csv
