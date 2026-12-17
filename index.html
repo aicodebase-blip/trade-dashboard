@@ -80,6 +80,8 @@ td { padding: 6px 8px; border-bottom: 1px solid var(--grid); }
 td.num, th.num { text-align: right; }
 .scroll { max-height: 420px; overflow: auto; }
 details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px; margin-top: 8px; }
+.soltab td:not(:nth-child(2)) .sub { white-space: nowrap; }
+.soltab td:nth-child(2) { min-width: 150px; }
 .empty { color: var(--text-secondary); padding: 24px 0; text-align: center; }
 </style>
 </head>
@@ -115,7 +117,7 @@ details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px
   <div class="card">
     <h2>Solana watchlist <span class="sub" style="font-weight:400">· watch only, no trades</span></h2>
     <div class="sub">Tokens not on Kraken, read from their deepest Solana pool every 15 min (DexScreener, GeckoTerminal) · <b>watching</b> after +10% in 1 hour · <b>signal</b> at +15% if liquidity ≥ $50K, buyers ≥ 55% of trades and volume ≥ 3× normal. A signal is not a buy: tiny, new tokens can drop to near zero in minutes.</div>
-    <div class="scroll" id="sol" style="margin-top:8px"></div>
+    <div id="sol" style="margin-top:8px;overflow-x:auto"></div>
   </div>
 
   <div class="two">
@@ -497,7 +499,7 @@ function renderSol() {
   const spark = (coin) => {
     const pts = SOLC.filter(c => c.coin === coin);
     if (pts.length < 2) return "—";
-    const W = 110, H = 28, lo = Math.min(...pts.map(p => p.c)), hi = Math.max(...pts.map(p => p.c));
+    const W = 80, H = 26, lo = Math.min(...pts.map(p => p.c)), hi = Math.max(...pts.map(p => p.c));
     const x = i => 2 + i / (pts.length - 1) * (W - 6), y = v => 3 + (1 - (v - lo) / (hi - lo || 1)) * (H - 6);
     const up = pts[pts.length - 1].c >= pts[0].c, col = up ? "var(--pos)" : "var(--neg)";
     const d = pts.map((p, i) => (i ? "L" : "M") + x(i).toFixed(1) + "," + y(p.c).toFixed(1)).join("");
@@ -507,20 +509,20 @@ function renderSol() {
       <path d="${d}" fill="none" stroke="${col}" stroke-width="1.5" stroke-linejoin="round"/>
       <circle cx="${x(pts.length - 1)}" cy="${y(pts[pts.length - 1].c)}" r="2.5" fill="${col}"/></svg> <span class="sub">${fmtPct(chg)}</span>`;
   };
-  const note = (w) => w.check === "passed" ? `<span style="color:var(--good)">✓ all checks passed</span>` : `<span class="sub">✕ ${w.check}</span>`;
-  box.innerHTML = `<table class="soltab" style="min-width:960px"><tr><th>Token</th><th>Status</th><th class="num">Price</th><th>7 days</th>
+  const note = (w) => w.check === "passed" ? `<span class="sub" style="color:var(--good)">✓ all checks passed</span>` : `<span class="sub">✕ ${w.check}</span>`;
+  box.innerHTML = `<table class="soltab" style="min-width:960px"><tr><th>Token</th><th>Status · checks</th><th class="num">Price</th><th>7 days</th>
       <th class="num">1h</th><th class="num">24h</th>
-      <th class="num" title="Last hour's volume vs normal hour (need 3×)">Volume</th><th class="num" title="Share of buy trades in the last hour (need 55%)">Buyers 1h</th>
-      <th class="num">Liquidity</th><th class="num">Mkt cap</th><th class="num">Age</th><th>Checks</th></tr>` +
+      <th class="num" title="Last hour's volume vs normal hour (need 3×)">Volume</th><th class="num" title="Share of buy trades in the last hour (need 55%); below: buys / sells">Buyers</th>
+      <th class="num">Liquidity</th><th class="num">Mkt cap</th><th class="num">Age</th></tr>` +
     SOL.map(w => `<tr>
       <td><a href="https://dexscreener.com/solana/${w.pool}" target="_blank" rel="noopener" style="color:inherit"><b>${w.coin}</b></a>
-        <div class="sub" title="Mint address: check this matches before buying anywhere">${w.name} · ${w.mint.slice(0, 4)}…${w.mint.slice(-5)}</div></td>
-      <td>${pill(w.status)}</td><td class="num">$${(+w.price).toPrecision(4)}</td><td style="white-space:nowrap">${spark(w.coin)}</td>
-      <td class="num"><b>${pct(w.h1)}</b><div class="sub">5m ${has(w.m5) ? fmtPct(+w.m5) : "—"} · 6h ${has(w.h6) ? fmtPct(+w.h6) : "—"}</div></td><td class="num">${pct(w.h24)}</td>
-      <td class="num"><span style="${ok(+w.rvol >= 3)}">${(+w.rvol).toFixed(1)}×</span><div class="sub">${money(w.vol_24h)} 24h</div></td>
-      <td class="num"><span style="${ok(+w.buy_ratio >= 0.55)}">${(+w.buy_ratio * 100).toFixed(0)}%</span><div class="sub">${w.buys_1h} buys · ${w.sells_1h} sells</div></td>
-      <td class="num"><span style="${ok(+w.liquidity >= 50000)}">${money(w.liquidity)}</span><div class="sub">${w.dex} · vs ${w.quote}</div></td>
-      <td class="num">${money(w.mcap)}</td><td class="num">${has(w.age_days) ? (+w.age_days).toFixed(0) + "d" : "—"}</td><td>${note(w)}</td></tr>`).join("") +
+        <div class="sub" title="${w.name} · mint ${w.mint} (check this matches before buying anywhere)">${w.mint.slice(0, 4)}…${w.mint.slice(-5)}</div></td>
+      <td>${pill(w.status)}<div>${note(w)}</div></td><td class="num">$${(+w.price).toPrecision(4)}</td><td style="white-space:nowrap">${spark(w.coin)}</td>
+      <td class="num"><b>${pct(w.h1)}</b><div class="sub">5m ${has(w.m5) ? fmtPct(+w.m5) : "—"}<br>6h ${has(w.h6) ? fmtPct(+w.h6) : "—"}</div></td><td class="num">${pct(w.h24)}</td>
+      <td class="num"><span style="${ok(+w.rvol >= 3)}">${(+w.rvol).toFixed(1)}×</span><div class="sub">${money(w.vol_24h)}/24h</div></td>
+      <td class="num"><span style="${ok(+w.buy_ratio >= 0.55)}">${(+w.buy_ratio * 100).toFixed(0)}%</span><div class="sub" title="${w.buys_1h} buys, ${w.sells_1h} sells">${w.buys_1h} / ${w.sells_1h}</div></td>
+      <td class="num"><span style="${ok(+w.liquidity >= 50000)}">${money(w.liquidity)}</span><div class="sub" title="Pool: ${w.dex}, paired with ${w.quote}">${w.dex}</div></td>
+      <td class="num">${money(w.mcap)}</td><td class="num">${has(w.age_days) ? (+w.age_days).toFixed(0) + "d" : "—"}</td></tr>`).join("") +
     `</table><div class="sub" style="margin-top:6px">${SOL.length} token${SOL.length === 1 ? "" : "s"} · updated ${tfmt(new Date(SOL[0].updated))} · click a token to open its chart on DexScreener. Add tokens by mint address in solana_watch.yaml.</div>`;
 }
 
