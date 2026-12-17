@@ -78,7 +78,7 @@ details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px
   <header>
     <div>
       <h1>Paper trading monitor</h1>
-      <div class="sub">Live Kraken prices · simulated $1,000 per run · checks every 15 min</div>
+      <div class="sub">Live Kraken prices · simulated $1,000 per run · checks every 15 min (meme rotation every 3 min)</div>
     </div>
     <div class="sub" id="updated">Loading…</div>
   </header>
@@ -93,10 +93,16 @@ details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px
     <details><summary>Show data table</summary><div class="scroll" id="equityTable"></div></details>
   </div>
 
+  <div class="card">
+    <h2>Meme watchlist</h2>
+    <div class="sub">Scanned every 3 min · <b>watching</b> after +10% in 1 hour · <b>buy</b> when the move reaches +15% from where it started · exits: −8% stop, half at +25%, 10% trailing stop</div>
+    <div class="scroll" id="watch" style="margin-top:8px"></div>
+  </div>
+
   <div class="two">
     <div class="card">
       <h2>Coin moves since start</h2>
-      <div class="sub">Price change from each run's first check</div>
+      <div class="sub">Core + meme and momentum coins, from each run's first check</div>
       <div class="chart" id="coins"></div>
     </div>
     <div class="card">
@@ -113,7 +119,7 @@ details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px
 const RUNS = [
   { id: "sim",      name: "Core + meme",     color: "var(--series-1)", desc: "XLM/XRP/HBAR + DOGE/SHIB/PEPE/BONK, rebalanced" },
   { id: "momentum", name: "Core + momentum", color: "var(--series-2)", desc: "XLM/XRP/HBAR + screener picks, +50% target, 20% trailing" },
-  { id: "meme",     name: "Meme only",       color: "var(--series-3)", desc: "All $1,000 in DOGE/SHIB/PEPE/BONK ($250 each), rebalanced" },
+  { id: "meme",     name: "Meme rotation",   color: "var(--series-3)", desc: "All $1,000 across up to 10 meme coins: watch at +10%/1h, buy at +15%", watchlist: true },
 ];
 const START = 1000, REFRESH = 60;
 const $ = (id) => document.getElementById(id);
@@ -150,13 +156,14 @@ async function refresh() {
   DATA = await Promise.all(RUNS.map(async r => {
     const eq = (await load(`${r.id}_equity.csv`)).map(x => ({ ...x, t: new Date(x.time), equity: +x.equity, bh: +x.buy_hold, cash: +x.cash }));
     const tr = await load(`${r.id}_trades.csv`);
-    return { ...r, eq, tr };
+    const wl = r.watchlist ? await load(`${r.id}_watchlist.csv`) : null;
+    return { ...r, eq, tr, wl };
   }));
   render();
   $("updated").textContent = "Updated " + new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit", second: "2-digit" }) + " · auto-refresh every " + REFRESH + "s";
 }
 
-function render() { renderTiles(); renderEquity(); renderCoins(); renderTrades(); }
+function render() { renderTiles(); renderEquity(); renderWatch(); renderCoins(); renderTrades(); }
 
 function renderTiles() {
   const box = $("tiles"); box.innerHTML = "";
@@ -167,7 +174,7 @@ function renderTiles() {
     let peak = -Infinity, dd = 0; for (const p of r.eq) { peak = Math.max(peak, p.equity); dd = Math.max(dd, (peak - p.equity) / peak); }
     const pnl = last.equity - START, vsBH = last.equity - last.bh;
     const fees = r.tr.reduce((s, t) => s + +t.fee, 0);
-    const exits = r.tr.filter(t => t.reason !== "rebalance").length;
+    const exits = r.tr.filter(t => t.side === "sell" && t.reason !== "rebalance").length;
     const ageMin = (Date.now() - last.t) / 60000;
     const hours = ((last.t - first.t) / 3600000);
     const live = ageMin < 45;  // allows for 15-min sync + Pages cache
@@ -270,7 +277,7 @@ function renderCoins() {
   const host = $("coins"); host.innerHTML = "";
   const seen = new Map();
   for (const r of DATA) {
-    if (r.eq.length < 1) continue;
+    if (r.eq.length < 1 || r.watchlist) continue;
     const f = r.eq[0], l = r.eq[r.eq.length - 1];
     const skip = new Set(["time", "equity", "cash", "buy_hold", "t", "bh"]);
     for (const k of Object.keys(f)) if (!skip.has(k) && !seen.has(k) && +f[k] > 0) seen.set(k, { coin: k, pct: (+l[k] / +f[k] - 1) * 100, price: +l[k] });
@@ -304,6 +311,30 @@ function renderCoins() {
   });
 }
 
+function renderWatch() {
+  const run = DATA.find(r => r.watchlist), box = $("watch");
+  if (!run || !run.wl || !run.wl.length) { box.innerHTML = '<div class="empty">Waiting for the first scan…</div>'; return; }
+  const active = run.wl.filter(w => w.status !== "scanning");
+  const top = run.wl.filter(w => w.status === "scanning").slice(0, Math.max(5, 10 - active.length));
+  const ENTRY = 15;
+  const pill = (st) => {
+    const c = { holding: "var(--series-3)", watching: "var(--text-primary)", cooldown: "var(--text-secondary)", scanning: "var(--text-secondary)" }[st];
+    const icon = { holding: "●", watching: "◎", cooldown: "◌", scanning: "·" }[st];
+    return `<span style="color:${c};font-weight:${st === "holding" || st === "watching" ? 600 : 400}">${icon} ${st[0].toUpperCase() + st.slice(1)}</span>`;
+  };
+  const pct = (v) => v === "" || v == null ? "—" : fmtPct(+v);
+  const bar = (v) => {
+    if (v === "" || v == null) return "";
+    const f = Math.max(0, Math.min(1, +v / ENTRY));
+    return `<span style="display:inline-block;width:64px;height:6px;border-radius:3px;background:var(--grid);vertical-align:middle;margin-left:8px;overflow:hidden"><span style="display:block;height:100%;width:${f * 100}%;background:var(--series-3);border-radius:3px"></span></span>`;
+  };
+  const vol = (v) => "$" + (+v >= 1e6 ? (+v / 1e6).toFixed(1) + "M" : (+v / 1e3).toFixed(0) + "K");
+  box.innerHTML = `<table><tr><th>Coin</th><th>Status</th><th class="num">1h change</th><th>Move toward +15% buy</th><th class="num">Position P&amp;L</th><th class="num">24h volume</th></tr>` +
+    [...active, ...top].map(w => `<tr><td><b>${w.coin}</b></td><td>${pill(w.status)}</td><td class="num">${pct(w.gain_1h)}</td>
+      <td>${w.move_from_base === "" ? "—" : pct(w.move_from_base) + bar(w.move_from_base)}</td><td class="num">${pct(w.pnl)}</td><td class="num">${vol(w.vol_24h)}</td></tr>`).join("") +
+    `</table><div class="sub" style="margin-top:6px">${active.filter(w => w.status === "holding").length} held · ${active.filter(w => w.status === "watching").length} watching · showing top ${top.length} of ${run.wl.length - active.length} other scanned coins by 1h change</div>`;
+}
+
 function renderTrades() {
   const all = [];
   for (const r of DATA) for (const t of r.tr) all.push({ ...t, run: r });
@@ -313,7 +344,7 @@ function renderTrades() {
   $("trades").innerHTML = `<table><tr><th>Time</th><th>Run</th><th>Action</th><th class="num">USD</th><th>Why</th></tr>` +
     all.map(t => {
       const why = label[t.reason] || t.reason.replace(/_/g, " ").replace(/^\w/, c => c.toUpperCase());
-      const exit = t.reason !== "rebalance";
+      const exit = t.side === "sell" && t.reason !== "rebalance";
       return `<tr><td>${tfmt(new Date(t.time))}</td><td><span class="swatch" style="display:inline-block;background:${t.run.color}"></span> ${t.run.name}</td>
         <td>${t.side === "buy" ? "Buy" : "Sell"} ${t.coin}</td><td class="num">${fmt$(+t.usd)}</td><td style="${exit ? "font-weight:600" : ""}">${why}</td></tr>`;
     }).join("") + `</table>`;
