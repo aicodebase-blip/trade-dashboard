@@ -19,6 +19,8 @@
   --series-3: #00b894;   /* meme only */
   --series-4: #f2a600;   /* gold */
   --series-5: #ee7fac;   /* USD/ZAR */
+  --series-6: #6b7b8c;   /* Solana signal only */
+  --series-7: #7c5cdb;   /* Solana 7 gates */
   --pos: #257de0;
   --neg: #ec4647;
   --good: #0aac23;
@@ -29,7 +31,7 @@
     color-scheme: dark;
     --page: #111111; --surface-1: #191919; --text-primary: #efefef; --text-secondary: #9c9c9c;
     --grid: #2a2a2a; --axis: #444444; --border: #2c2c2c;
-    --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --series-4: #d28e05; --series-5: #e24d8b; --pos: #338ced; --neg: #eb6263;
+    --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --series-4: #d28e05; --series-5: #e24d8b; --series-6: #8796a6; --series-7: #9a82ef; --pos: #338ced; --neg: #eb6263;
   }
 }
 * { box-sizing: border-box; }
@@ -91,7 +93,7 @@ details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px
   <header>
     <div>
       <h1>Paper trading monitor</h1>
-      <div class="sub">Live Kraken prices · simulated $1,000 per run · checks every 15 min (meme rotation every 3 min)</div>
+      <div class="sub">Live Kraken and Solana prices · simulated $1,000 per run · checks every 15 min (meme rotation and Solana test every 3 min)</div>
     </div>
     <div class="sub" id="updated">Loading…</div>
   </header>
@@ -102,7 +104,7 @@ details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px
 
   <div class="card">
     <h2>Portfolio value</h2>
-    <div class="sub">Bot (solid) vs. buying the same coins and never touching them (dashed). $1,000 start shown as reference.</div>
+    <div class="sub">Bot (solid) vs. buying the same coins and never touching them (dashed; not shown for the Solana test, whose coins change). $1,000 start shown as reference.</div>
     <div class="legend" id="legend1"></div>
     <div class="chart" id="equity"></div>
     <details><summary>Show data table</summary><div class="scroll" id="equityTable"></div></details>
@@ -118,6 +120,15 @@ details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px
     <h2>Solana watchlist <span class="sub" style="font-weight:400">· watch only, no trades</span></h2>
     <div class="sub">Tokens not on Kraken, read from their deepest Solana pool every 15 min (DexScreener, GeckoTerminal) · <b>watching</b> after +10% in 1 hour · <b>signal</b> at +15% if liquidity ≥ $50K, buyers ≥ 55% of trades and volume ≥ 3× normal. A signal is not a buy: tiny, new tokens can drop to near zero in minutes.</div>
     <div id="sol" style="margin-top:8px;overflow-x:auto"></div>
+  </div>
+
+  <div class="card">
+    <h2>Solana 7-gate test <span class="sub" style="font-weight:400">· paper only, 24h</span></h2>
+    <div class="sub">Two $1,000 bots get the same Solana signals (+15% move, liquidity ≥ $50K, buyers ≥ 55%, volume ≥ 3×). <b>Signal only</b> buys every one. <b>7 gates</b> buys only if every check passes, and any failure or error blocks the order:
+      1 mint &amp; freeze authority revoked · 2 buy-then-sell quote works, loses &lt; 10%, no changeable tax · 3 pool LP ≥ 90% burned/locked, order ≤ 2% of pool · 4 real top-10 holders &lt; 30% (pools removed, linked wallets as one) · 5 creator has no rug history (unknown history = half size) · 6 final quote ≤ 15% above signal, impact ≤ 3% · 7 every answer under 10 s old.
+      Fills use live Jupiter quotes. Each check is logged below with what the token did afterwards.</div>
+    <div class="kv" id="gateSum" style="margin-top:10px"></div>
+    <div id="gates" style="margin-top:8px;overflow-x:auto"></div>
   </div>
 
   <div class="two">
@@ -146,6 +157,8 @@ const RUNS = [
   { id: "sim",      name: "Core + meme",     color: "var(--series-1)", desc: "XLM/XRP/HBAR + DOGE/SHIB/PEPE/BONK, rebalanced" },
   { id: "momentum", name: "Core + momentum", color: "var(--series-2)", desc: "XLM/XRP/HBAR + screener picks, +50% target, 20% trailing" },
   { id: "meme",     name: "Meme rotation",   color: "var(--series-3)", desc: "All $1,000 across up to 10 meme coins: watch at +10%/1h, buy at +15%", watchlist: true },
+  { id: "solsig",   name: "Solana · signal only", color: "var(--series-6)", desc: "Solana tokens: buys every +15% signal, no safety checks", noBH: true },
+  { id: "solgate",  name: "Solana · 7 gates",     color: "var(--series-7)", desc: "Same signals, buys only if all 7 pre-flight gates pass", noBH: true },
 ];
 const START = 1000, REFRESH = 60;
 const $ = (id) => document.getElementById(id);
@@ -176,7 +189,7 @@ function niceTicks(min, max, n = 5) {
   return out;
 }
 
-let DATA = [], SOL = [], SOLC = [];
+let DATA = [], SOL = [], SOLC = [], GATES = [];
 const MARKETS = [
   { id: "gold", file: "gold_market.csv", name: "Gold", color: "var(--series-4)", sub: "USD per troy ounce · PAXG on Kraken",
     fmt: v => fmt$(v), tick: v => "$" + v.toLocaleString(), checkLabel: "XAUT check",
@@ -195,6 +208,7 @@ async function refresh() {
     return { ...r, eq, tr, wl };
   }));
   SOL = await load("sol_watchlist.csv");
+  GATES = await load("solgate_checks.csv");
   SOLC = (await load("sol_market.csv")).map(c => ({ coin: c.coin, t: new Date(c.time), c: +c.close }));
   for (const M of MARKETS) {
     const raw = await load(M.file);
@@ -205,7 +219,7 @@ async function refresh() {
   $("updated").textContent = "Updated " + new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit", second: "2-digit" }) + " · auto-refresh every " + REFRESH + "s";
 }
 
-function render() { renderTiles(); renderEquity(); renderWatch(); renderCoins(); renderTrades(); renderSol(); MARKETS.forEach(renderMarket); }
+function render() { renderTiles(); renderEquity(); renderWatch(); renderCoins(); renderTrades(); renderSol(); renderGates(); MARKETS.forEach(renderMarket); }
 
 function marketCard(M) {
   let c = $(M.id + "Card");
@@ -314,7 +328,8 @@ function renderTiles() {
       <div class="sub">${r.desc}</div>
       <div style="margin-top:8px"><span class="hero">${fmt$(last.equity)}</span><span class="delta" style="color:${pnl >= 0 ? "var(--good)" : "var(--critical)"}">${pnl >= 0 ? "▲" : "▼"} ${fmt$(Math.abs(pnl))} (${fmtPct(pnl / START * 100)})</span></div>
       <div class="stats">
-        <div class="stat"><div class="k">vs buy &amp; hold</div><div class="v">${vsBH >= 0 ? "+" : "−"}${fmt$(Math.abs(vsBH))}</div></div>
+        ${r.noBH ? `<div class="stat"><div class="k">Coins held</div><div class="v">${last.holding ?? "—"} / 10</div></div>`
+                 : `<div class="stat"><div class="k">vs buy &amp; hold</div><div class="v">${vsBH >= 0 ? "+" : "−"}${fmt$(Math.abs(vsBH))}</div></div>`}
         <div class="stat"><div class="k">Max drawdown</div><div class="v">${(dd * 100).toFixed(2)}%</div></div>
         <div class="stat"><div class="k">Trades · fees</div><div class="v">${r.tr.length} · ${fmt$(fees)}</div></div>
         <div class="stat"><div class="k">Exits (stop / TP)</div><div class="v">${exits}</div></div>
@@ -328,7 +343,7 @@ function renderEquity() {
   const series = [];
   for (const r of DATA) if (r.eq.length) {
     series.push({ name: r.name, color: r.color, dash: false, pts: r.eq.map(p => [p.t, p.equity]) });
-    series.push({ name: r.name + " · buy & hold", color: r.color, dash: true, pts: r.eq.map(p => [p.t, p.bh]) });
+    if (!r.noBH) series.push({ name: r.name + " · buy & hold", color: r.color, dash: true, pts: r.eq.map(p => [p.t, p.bh]) });
   }
   $("legend1").innerHTML = series.map(s => `<span><i class="${s.dash ? "dash" : ""}" style="border-color:${s.color}"></i>${s.name}</span>`).join("");
   if (!series.length) { host.innerHTML = '<div class="empty">Waiting for the first check…</div>'; return; }
@@ -524,6 +539,44 @@ function renderSol() {
       <td class="num"><span style="${ok(+w.liquidity >= 50000)}">${money(w.liquidity)}</span><div class="sub" title="Pool: ${w.dex}, paired with ${w.quote}">${w.dex}</div></td>
       <td class="num">${money(w.mcap)}</td><td class="num">${has(w.age_days) ? (+w.age_days).toFixed(0) + "d" : "—"}</td></tr>`).join("") +
     `</table><div class="sub" style="margin-top:6px">${SOL.length} token${SOL.length === 1 ? "" : "s"} · updated ${tfmt(new Date(SOL[0].updated))} · click a token to open its chart on DexScreener. Add tokens by mint address in solana_watch.yaml.</div>`;
+}
+
+const GATE_NAMES = ["Authority", "Sell test", "Liquidity", "Holders", "Creator", "Chase", "Freshness"];
+function renderGates() {
+  const box = $("gates"), sum = $("gateSum");
+  if (!GATES.length) {
+    sum.innerHTML = "";
+    box.innerHTML = '<div class="empty">No signals checked yet. Signals that meet the rules above are rare; most hours have none.</div>';
+    return;
+  }
+  const keys = Object.keys(GATES[0]).filter(k => /^g\d_/.test(k));
+  const bought = GATES.filter(g => g.verdict === "bought"), rej = GATES.filter(g => g.verdict === "rejected");
+  const ran = rej.filter(g => +g.max_after_pct >= 25), leaked = bought.filter(g => +g.now_pct <= -8);
+  const by = {}; rej.forEach(g => by[g.blocked_by] = (by[g.blocked_by] || 0) + 1);
+  const top = Object.entries(by).sort((a, b) => b[1] - a[1])[0];
+  const gname = (k) => GATE_NAMES[keys.findIndex(x => x.endsWith("_" + k))] || k;
+  sum.innerHTML = [
+    ["Signals checked", GATES.length], ["Passed · bought", bought.length], ["Rejected", rej.length],
+    ["Most common block", top ? `${gname(top[0])} (${top[1]})` : "—"],
+    ["Rejected, then ran +25%", ran.length], ["Passed, now −8% or worse", leaked.length],
+  ].map(([k, v]) => `<div class="stat"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+  const pct = (v) => v === "" || v == null ? "—" : `<span style="color:${+v >= 0 ? "var(--good)" : "var(--critical)"}">${fmtPct(+v)}</span>`;
+  const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+  const mark = (txt) => {
+    const pass = txt.startsWith("PASS"), note = esc(txt.replace(/^(PASS|FAIL): /, ""));
+    return `<span title="${note}" style="display:inline-block;width:18px;text-align:center;font-weight:700;color:${pass ? "var(--good)" : "var(--critical)"}">${pass ? "✓" : "✕"}</span>`;
+  };
+  box.innerHTML = `<table class="soltab" style="min-width:820px"><tr><th>Time</th><th>Token</th><th>7 gates</th><th>${GATE_NAMES.map((n, i) => `<span title="${n}" style="display:inline-block;width:18px;text-align:center">${i + 1}</span>`).join("")}</th><th>Why</th><th>Signal only</th><th class="num">Best after</th><th class="num">Now</th></tr>` +
+    GATES.map(g => {
+      const fails = keys.filter(k => g[k].startsWith("FAIL")).map(k => `<b>${GATE_NAMES[keys.indexOf(k)]}</b>: ${esc(g[k].slice(6))}`);
+      const v = g.verdict === "bought" ? `<span style="color:var(--good);font-weight:600">✓ Bought</span>` : `<span style="color:var(--critical);font-weight:600">✕ Rejected</span>`;
+      const note = fails.length ? fails.join("<br>") : (g[keys[4]] || "").includes("halved") ? "All passed · half size (no creator history)" : "All passed";
+      return `<tr><td style="white-space:nowrap">${tfmt(new Date(g.time))}</td>
+        <td><a href="https://dexscreener.com/solana/${g.mint}" target="_blank" rel="noopener" title="${g.mint}">${esc(g.coin)}</a><div class="sub">$${(+g.signal_price).toPrecision(4)}</div></td>
+        <td style="white-space:nowrap">${v}</td><td style="white-space:nowrap">${keys.map(k => mark(g[k])).join("")}</td>
+        <td class="sub" style="min-width:220px">${note}</td><td>${g.botA === "bought" ? "Bought" : g.botA === "holding" ? "Already held" : esc(g.botA)}</td>
+        <td class="num">${pct(g.max_after_pct)}</td><td class="num">${pct(g.now_pct)}</td></tr>`;
+    }).join("") + `</table><div class="sub" style="margin-top:6px">Hover a ✓ or ✕ for that gate's reading. "Best after" and "Now" are the token's price change since the signal.</div>`;
 }
 
 function renderTrades() {
