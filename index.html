@@ -173,10 +173,21 @@ function el(tag, attrs = {}, parent) {
   return e;
 }
 function parseCSV(text) {
-  const lines = text.trim().split(/\r?\n/);
-  if (lines.length < 2) return [];
-  const h = lines[0].split(",");
-  return lines.slice(1).map(l => { const v = l.split(","); const o = {}; h.forEach((k, i) => o[k] = v[i]); return o; });
+  // RFC 4180: fields may be "quoted", contain commas, and "" for a literal quote
+  const rows = []; let row = [], f = "", q = false;
+  text = text.trim();
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+    else if (c === '"') q = true;
+    else if (c === ",") { row.push(f); f = ""; }
+    else if (c === "\n" || c === "\r") { if (c === "\r" && text[i + 1] === "\n") i++; row.push(f); rows.push(row); row = []; f = ""; }
+    else f += c;
+  }
+  row.push(f); rows.push(row);
+  if (rows.length < 2) return [];
+  const h = rows[0];
+  return rows.slice(1).map(v => { const o = {}; h.forEach((k, i) => o[k] = v[i]); return o; });
 }
 async function load(path) {
   try { const r = await fetch(path + "?t=" + Date.now()); return r.ok ? parseCSV(await r.text()) : []; }
@@ -422,7 +433,7 @@ function renderCoins() {
   const host = $("coins"); host.innerHTML = "";
   const seen = new Map();
   for (const r of DATA) {
-    if (r.eq.length < 1 || r.watchlist) continue;
+    if (r.eq.length < 1 || r.watchlist || r.noBH) continue;
     const f = r.eq[0], l = r.eq[r.eq.length - 1];
     const skip = new Set(["time", "equity", "cash", "buy_hold", "t", "bh"]);
     for (const k of Object.keys(f)) if (!skip.has(k) && !seen.has(k) && +f[k] > 0) seen.set(k, { coin: k, pct: (+l[k] / +f[k] - 1) * 100, price: +l[k] });
