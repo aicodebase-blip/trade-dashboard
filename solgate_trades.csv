@@ -10,3 +10,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-19T10:38:41+00:00,paper,donk,buy,1509227.121339,1.656476991e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-19T11:05:37+00:00,paper,BAEK,buy,2445118.659932,1.022445267e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-19T12:29:36+00:00,paper,SIDE,buy,3791977.358640,6.592866369e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
+2026-12-19T12:44:36+00:00,paper,DAEMON,buy,2843520.474860,8.791918406e-06,25.00,2.0044,"7/7 gates, half size: no creator history"
+2026-12-19T12:44:39+00:00,paper,MEMESZN,buy,1611797.301689,1.551063522e-05,25.00,0.1461,"7/7 gates, half size: no creator history"
