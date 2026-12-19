@@ -1,2 +1,4 @@
 time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-19T08:18:33+00:00,paper,Horse,buy,887604.351581,2.816570238e-05,25.00,1.3010,"7/7 gates, half size: no creator history"
+2026-12-19T08:30:20+00:00,paper,XMASBALL,buy,2035300.105573,1.228320086e-05,25.00,0.0269,"7/7 gates, half size: no creator history"
+2026-12-19T08:33:19+00:00,paper,coal,buy,722820.883477,3.458671515e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
