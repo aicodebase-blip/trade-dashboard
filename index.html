@@ -123,10 +123,10 @@ details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px
   </div>
 
   <div class="card">
-    <h2>Solana 7-gate test <span class="sub" style="font-weight:400">· paper only, 24h</span></h2>
-    <div class="sub">Two $1,000 bots get the same Solana signals (+15% move, liquidity ≥ $50K, buyers ≥ 55%, volume ≥ 3×). <b>Signal only</b> buys every one. <b>7 gates</b> buys only if every check passes, and any failure or error blocks the order:
-      1 mint &amp; freeze authority revoked · 2 buy-then-sell quote works, loses &lt; 10%, no changeable tax · 3 pool LP ≥ 90% burned/locked, order ≤ 2% of pool · 4 real top-10 holders &lt; 30% (pools removed, linked wallets as one) · 5 creator has no rug history (unknown history = half size) · 6 final quote ≤ 15% above signal, impact ≤ 3% · 7 every answer under 10 s old.
-      Fills use live Jupiter quotes. Each check is logged below with what the token did afterwards.</div>
+    <h2>Solana launch test: score vs 7 gates <span class="sub" style="font-weight:400">· paper only, 24h · rules from Corki's "Grok Bot Pre-Flight" post, none from our other bots</span></h2>
+    <div class="sub">Every new Solana launch (first pool ≤ 6h old, from DexScreener's new-token feeds) goes to two $1,000 bots at the same moment, $50 per buy. <b>Score ≥ 70</b> buys if the safety score (100 − RugCheck risk score) is 70 or more. <b>7 gates</b> buys only if every gate passes; any failure, error or stale answer kills the order:
+      1 mint &amp; freeze authority revoked · 2 buy-then-sell quote works, loses &lt; 10%, tax can't be changed · 3 pool LP ≥ 90% burned/locked for 30+ days, order ≤ 2% of pool · 4 real top-10 holders &lt; 30% (pools removed, linked wallets as one) · 5 under 2 rugs in the creator's last 10 launches (no history = half size) · 6 final quote ≤ 15% above the launch price seen, impact ≤ 3% · 7 every answer under 10 s old.
+      The post gives no exit rules, so nothing is sold until the end: positions are valued at what a Jupiter sell quote would pay right now (a coin that can't be sold counts as $0).</div>
     <div class="kv" id="gateSum" style="margin-top:10px"></div>
     <div id="gates" style="margin-top:8px;overflow-x:auto"></div>
   </div>
@@ -157,8 +157,8 @@ const RUNS = [
   { id: "sim",      name: "Core + meme",     color: "var(--series-1)", desc: "XLM/XRP/HBAR + DOGE/SHIB/PEPE/BONK, rebalanced" },
   { id: "momentum", name: "Core + momentum", color: "var(--series-2)", desc: "XLM/XRP/HBAR + screener picks, +50% target, 20% trailing" },
   { id: "meme",     name: "Meme rotation",   color: "var(--series-3)", desc: "All $1,000 across up to 10 meme coins: watch at +10%/1h, buy at +15%", watchlist: true },
-  { id: "solsig",   name: "Solana · signal only", color: "var(--series-6)", desc: "Solana tokens: buys every +15% signal, no safety checks", noBH: true },
-  { id: "solgate",  name: "Solana · 7 gates",     color: "var(--series-7)", desc: "Same signals, buys only if all 7 pre-flight gates pass", noBH: true },
+  { id: "solsig",   name: "Solana · score ≥ 70", color: "var(--series-6)", desc: "New Solana launches: buys if safety score ≥ 70 · $50 each · held to end", noBH: true },
+  { id: "solgate",  name: "Solana · 7 gates",     color: "var(--series-7)", desc: "Same launches: buys only if all 7 pre-flight gates pass · held to end", noBH: true },
 ];
 const START = 1000, REFRESH = 60;
 const $ = (id) => document.getElementById(id);
@@ -339,7 +339,7 @@ function renderTiles() {
       <div class="sub">${r.desc}</div>
       <div style="margin-top:8px"><span class="hero">${fmt$(last.equity)}</span><span class="delta" style="color:${pnl >= 0 ? "var(--good)" : "var(--critical)"}">${pnl >= 0 ? "▲" : "▼"} ${fmt$(Math.abs(pnl))} (${fmtPct(pnl / START * 100)})</span></div>
       <div class="stats">
-        ${r.noBH ? `<div class="stat"><div class="k">Coins held</div><div class="v">${last.holding ?? "—"} / 10</div></div>`
+        ${r.noBH ? `<div class="stat"><div class="k">Coins held</div><div class="v">${last.holding ?? "—"}${+last.unsellable ? ` · ${last.unsellable} can't sell` : ""}</div></div>`
                  : `<div class="stat"><div class="k">vs buy &amp; hold</div><div class="v">${vsBH >= 0 ? "+" : "−"}${fmt$(Math.abs(vsBH))}</div></div>`}
         <div class="stat"><div class="k">Max drawdown</div><div class="v">${(dd * 100).toFixed(2)}%</div></div>
         <div class="stat"><div class="k">Trades · fees</div><div class="v">${r.tr.length} · ${fmt$(fees)}</div></div>
@@ -557,19 +557,20 @@ function renderGates() {
   const box = $("gates"), sum = $("gateSum");
   if (!GATES.length) {
     sum.innerHTML = "";
-    box.innerHTML = '<div class="empty">No signals checked yet. Signals that meet the rules above are rare; most hours have none.</div>';
+    box.innerHTML = '<div class="empty">No new launches judged yet. Tokens already in the feeds when the test started are skipped; only ones that appear after it are judged.</div>';
     return;
   }
   const keys = Object.keys(GATES[0]).filter(k => /^g\d_/.test(k));
   const bought = GATES.filter(g => g.verdict === "bought"), rej = GATES.filter(g => g.verdict === "rejected");
-  const ran = rej.filter(g => +g.max_after_pct >= 25), leaked = bought.filter(g => +g.now_pct <= -8);
+  const aBought = GATES.filter(g => g.botA === "bought");
+  const ran = rej.filter(g => +g.max_after_pct >= 25), leaked = bought.filter(g => +g.now_pct <= -50);
   const by = {}; rej.forEach(g => by[g.blocked_by] = (by[g.blocked_by] || 0) + 1);
   const top = Object.entries(by).sort((a, b) => b[1] - a[1])[0];
   const gname = (k) => GATE_NAMES[keys.findIndex(x => x.endsWith("_" + k))] || k;
   sum.innerHTML = [
-    ["Signals checked", GATES.length], ["Passed · bought", bought.length], ["Rejected", rej.length],
+    ["Launches judged", GATES.length], ["Score ≥ 70 bought", aBought.length], ["7 gates bought", bought.length],
     ["Most common block", top ? `${gname(top[0])} (${top[1]})` : "—"],
-    ["Rejected, then ran +25%", ran.length], ["Passed, now −8% or worse", leaked.length],
+    ["Rejected, then ran +25%", ran.length], ["Passed, then rugged (−50%+)", leaked.length],
   ].map(([k, v]) => `<div class="stat"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
   const pct = (v) => v === "" || v == null ? "—" : `<span style="color:${+v >= 0 ? "var(--good)" : "var(--critical)"}">${fmtPct(+v)}</span>`;
   const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
@@ -577,17 +578,18 @@ function renderGates() {
     const pass = txt.startsWith("PASS"), note = esc(txt.replace(/^(PASS|FAIL): /, ""));
     return `<span title="${note}" style="display:inline-block;width:18px;text-align:center;font-weight:700;color:${pass ? "var(--good)" : "var(--critical)"}">${pass ? "✓" : "✕"}</span>`;
   };
-  box.innerHTML = `<table class="soltab" style="min-width:820px"><tr><th>Time</th><th>Token</th><th>7 gates</th><th>${GATE_NAMES.map((n, i) => `<span title="${n}" style="display:inline-block;width:18px;text-align:center">${i + 1}</span>`).join("")}</th><th>Why</th><th>Signal only</th><th class="num">Best after</th><th class="num">Now</th></tr>` +
+  box.innerHTML = `<table class="soltab" style="min-width:820px"><tr><th>Time</th><th>Token</th><th>Score ≥ 70</th><th>7 gates</th><th>${GATE_NAMES.map((n, i) => `<span title="${n}" style="display:inline-block;width:18px;text-align:center">${i + 1}</span>`).join("")}</th><th>Why</th><th class="num">Best after</th><th class="num">Now</th></tr>` +
     GATES.map(g => {
       const fails = keys.filter(k => g[k].startsWith("FAIL")).map(k => `<b>${GATE_NAMES[keys.indexOf(k)]}</b>: ${esc(g[k].slice(6))}`);
-      const v = g.verdict === "bought" ? `<span style="color:var(--good);font-weight:600">✓ Bought</span>` : `<span style="color:var(--critical);font-weight:600">✕ Rejected</span>`;
+      const v = g.verdict === "bought" ? `<span style="color:var(--good);font-weight:600">✓ Bought</span>` : g.verdict === "rejected" ? `<span style="color:var(--critical);font-weight:600">✕ Rejected</span>` : `<span class="sub">${esc(g.verdict)}</span>`;
       const note = fails.length ? fails.join("<br>") : (g[keys[4]] || "").includes("halved") ? "All passed · half size (no creator history)" : "All passed";
       return `<tr><td style="white-space:nowrap">${tfmt(new Date(g.time))}</td>
-        <td><a href="https://dexscreener.com/solana/${g.mint}" target="_blank" rel="noopener" title="${g.mint}">${esc(g.coin)}</a><div class="sub">$${(+g.signal_price).toPrecision(4)}</div></td>
+        <td><a href="https://dexscreener.com/solana/${g.mint}" target="_blank" rel="noopener" title="${g.mint}">${esc(g.coin)}</a><div class="sub">$${(+g.signal_price).toPrecision(4)} · ${g.age_min} min old</div></td>
+        <td style="white-space:nowrap">${g.botA === "bought" ? `<span style="color:var(--good);font-weight:600">✓ Bought</span>` : `<span class="sub">${esc(g.botA || "")}</span>`}<div class="sub">score ${g.score || "—"}</div></td>
         <td style="white-space:nowrap">${v}</td><td style="white-space:nowrap">${keys.map(k => mark(g[k])).join("")}</td>
-        <td class="sub" style="min-width:220px">${note}</td><td>${g.botA === "bought" ? "Bought" : g.botA === "holding" ? "Already held" : esc(g.botA)}</td>
+        <td class="sub" style="min-width:220px">${note}</td>
         <td class="num">${pct(g.max_after_pct)}</td><td class="num">${pct(g.now_pct)}</td></tr>`;
-    }).join("") + `</table><div class="sub" style="margin-top:6px">Hover a ✓ or ✕ for that gate's reading. "Best after" and "Now" are the token's price change since the signal.</div>`;
+    }).join("") + `</table><div class="sub" style="margin-top:6px">Hover a ✓ or ✕ for that gate's reading. "Best after" and "Now" are the token's price change since it was judged.</div>`;
 }
 
 function renderTrades() {
