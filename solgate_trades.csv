@@ -30,3 +30,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-19T19:04:32+00:00,paper,Bella,buy,5258219.392269,4.754461184e-06,25.00,1.0120,"7/7 gates, half size: no creator history"
 2026-12-19T19:22:36+00:00,paper,CHIPS,buy,3325428.851636,7.517827359e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-19T19:31:33+00:00,paper,DAWAE,buy,4080542.380846,6.126636527e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
+2026-12-19T19:46:32+00:00,paper,MEMECOIN,buy,3439590.433548,7.268307225e-06,25.00,0.2590,"7/7 gates, half size: no creator history"
