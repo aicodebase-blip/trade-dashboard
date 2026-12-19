@@ -17,3 +17,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-19T13:45:35+00:00,paper,PERPO,buy,3213317.031936,7.780122456e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-19T14:18:35+00:00,paper,monke,buy,1520131.388367,1.644594684e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-19T14:54:37+00:00,paper,CLAWTUM,buy,1302321.509730,1.919648859e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
+2026-12-19T15:31:15+00:00,paper,HOLD,buy,3548277.695437,7.045671773e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
