@@ -20,3 +20,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-19T15:31:15+00:00,paper,HOLD,buy,3548277.695437,7.045671773e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-19T15:46:15+00:00,paper,PIKACHU,buy,935200.965572,2.673222219e-05,25.00,2.3027,"7/7 gates, half size: no creator history"
 2026-12-19T15:52:14+00:00,paper,DPAD,buy,3050750.904976,8.194703789e-06,25.00,1.0608,"7/7 gates, half size: no creator history"
+2026-12-19T16:04:15+00:00,paper,HUG,buy,1391504.143941,1.796617e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
+2026-12-19T16:04:19+00:00,paper,ANY,buy,785971.431820,3.180777187e-05,25.00,0.3048,"7/7 gates, half size: no creator history"
