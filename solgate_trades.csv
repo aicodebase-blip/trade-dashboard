@@ -3,3 +3,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-19T08:30:20+00:00,paper,XMASBALL,buy,2035300.105573,1.228320086e-05,25.00,0.0269,"7/7 gates, half size: no creator history"
 2026-12-19T08:33:19+00:00,paper,coal,buy,722820.883477,3.458671515e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-19T09:06:15+00:00,paper,Collective,buy,1200228.150741,2.082937314e-05,25.00,3.0958,"7/7 gates, half size: no creator history"
+2026-12-19T09:24:17+00:00,paper,Reorientation,buy,4065758.290842,6.148914473e-06,25.00,0.1501,"7/7 gates, half size: no creator history"
+2026-12-19T09:27:17+00:00,paper,DARWIN,buy,2104842.369812,1.187737398e-05,25.00,3.0044,"7/7 gates, half size: no creator history"
+2026-12-19T09:27:22+00:00,paper,KANTARO,buy,3870292.800242,6.459459604e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
