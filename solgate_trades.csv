@@ -36,3 +36,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-19T20:13:36+00:00,paper,CANOPY,buy,5323011.820702,9.393178464e-06,50.00,2.1834,7/7 gates
 2026-12-19T20:31:33+00:00,paper,X2,buy,2363240.445212,1.057869505e-05,25.00,0.0914,"7/7 gates, half size: no creator history"
 2026-12-19T20:31:36+00:00,paper,Ape,buy,735940.114864,3.397015531e-05,25.00,0.1694,"7/7 gates, half size: no creator history"
+2026-12-19T20:43:32+00:00,paper,PMO,buy,6970070.696234,3.586764194e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
