@@ -22,3 +22,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-19T15:52:14+00:00,paper,DPAD,buy,3050750.904976,8.194703789e-06,25.00,1.0608,"7/7 gates, half size: no creator history"
 2026-12-19T16:04:15+00:00,paper,HUG,buy,1391504.143941,1.796617e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-19T16:04:19+00:00,paper,ANY,buy,785971.431820,3.180777187e-05,25.00,0.3048,"7/7 gates, half size: no creator history"
+2026-12-19T17:07:32+00:00,paper,catmas,buy,1445693.548540,1.729273816e-05,25.00,0.6256,"7/7 gates, half size: no creator history"
+2026-12-19T17:13:32+00:00,paper,PISTON,buy,1595905.078251,1.566509208e-05,25.00,1.1253,"7/7 gates, half size: no creator history"
