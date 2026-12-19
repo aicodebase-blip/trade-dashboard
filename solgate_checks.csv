@@ -1,1 +1,2 @@
 time,coin,mint,age_min,signal_price,liquidity,score,botA,verdict,blocked_by,g1_authority,g2_sell_test,g3_liquidity,g4_holders,g5_creator,g6_chase,g7_freshness,max_after_pct,now_pct,updated
+2026-12-19T07:48:16+00:00,Q48,3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump,2,3.2e-05,10679,99,bought,rejected,chase,PASS: mint + freeze revoked,"PASS: buy+sell ok, round trip −4.6%","PASS: LP 100% locked, order 0.47% of pool",PASS: real top-10 23%,PASS: no creator history: size halved,FAIL: chase +26.5%,PASS: all answers ≤ 3s old,35.28,35.28,2026-12-19T07:51:11+00:00
