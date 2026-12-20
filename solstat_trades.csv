@@ -5,3 +5,13 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-20T21:29:55+00:00,paper,PEPE,sell,706528.281812,8.584569303e-06,6.07,0.0000,runner: stop -30% (-38%)
 2026-12-20T21:35:59+00:00,paper,ROBINC,buy,2165767.965156,4.617299804e-06,10.00,0.0000,"fresh: 2m old, liq $0, quote -14% vs screen (testing)"
 2026-12-20T21:35:59+00:00,paper,ROBINC,buy,2165767.965156,4.617299804e-06,10.00,0.0000,"runner: 2m old, liq $0, quote -14% vs screen (testing)"
+2026-12-20T21:39:54+00:00,paper,ROBINC,sell,2165767.965156,1.908633827e-06,4.13,0.0000,fresh: stop -30% (-58%)
+2026-12-20T21:39:54+00:00,paper,ROBINC,sell,2165767.965156,1.908618128e-06,4.13,0.0000,runner: stop -30% (-58%)
+2026-12-20T21:44:00+00:00,paper,CTHULHU,buy,854651.163004,1.170068027e-05,10.00,0.4279,"runner: 19m old, liq $0, quote +4% vs screen (testing)"
+2026-12-20T21:44:07+00:00,paper,Hoppy,buy,237281.168858,4.214409449e-05,10.00,0.0650,"deep_pool: 25m old, liq $12,378, quote +1% vs screen (testing)"
+2026-12-20T21:44:08+00:00,paper,Hoppy,buy,240680.854569,4.154879713e-05,10.00,0.0000,"runner: 25m old, liq $12,378, quote +1% vs screen (testing)"
+2026-12-20T21:44:53+00:00,paper,AUTISM,sell,68269.486897,8.465953477e-05,5.78,0.0000,deep_pool: stop -30% (-41%)
+2026-12-20T21:44:53+00:00,paper,AUTISM,sell,68243.918550,8.527606743e-05,5.82,0.0000,runner: stop -30% (-41%)
+2026-12-20T21:46:53+00:00,paper,CTHULHU,sell,854651.163004,4.559531618e-06,3.90,0.0000,runner: stop -30% (-54%)
+2026-12-20T21:47:54+00:00,paper,Hoppy,sell,237281.168858,3.057174758e-05,7.25,0.0000,deep_pool: stop -30% (-31%)
+2026-12-20T21:49:54+00:00,paper,Hoppy,sell,240680.854569,3.138700838e-05,7.55,0.0000,runner: stop -30% (-31%)

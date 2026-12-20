@@ -1,2 +1,5 @@
 time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-20T21:24:56+00:00,paper,PEPE,buy,1605590.200663,1.557059827e-05,25.00,0.7235,"7/7 gates, half size: no creator history"
+2026-12-20T21:36:59+00:00,paper,ROBINC,buy,6134107.355024,4.075572623e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
+2026-12-20T21:45:56+00:00,paper,CTHULHU,buy,4546976.095045,5.498159541e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
+2026-12-20T21:46:00+00:00,paper,Hoppy,buy,528759.512237,4.72804733e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
