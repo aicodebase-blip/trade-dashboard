@@ -1,0 +1,7 @@
+time,mode,coin,side,amount,price,usd,fee,reason
+2026-12-20T21:24:00+00:00,paper,PEPE,buy,706528.281812,1.415371508e-05,10.00,0.0000,"runner: 11m old, liq $8,537, quote -12% vs screen (testing)"
+2026-12-20T21:24:05+00:00,paper,AUTISM,buy,68269.486897,0.0001464783237,10.00,0.3945,"deep_pool: 26m old, liq $24,355, quote +6% vs screen (testing)"
+2026-12-20T21:24:06+00:00,paper,AUTISM,buy,68243.918550,0.0001465332034,10.00,0.3981,"runner: 26m old, liq $24,355, quote +6% vs screen (testing)"
+2026-12-20T21:29:55+00:00,paper,PEPE,sell,706528.281812,8.584569303e-06,6.07,0.0000,runner: stop -30% (-38%)
+2026-12-20T21:35:59+00:00,paper,ROBINC,buy,2165767.965156,4.617299804e-06,10.00,0.0000,"fresh: 2m old, liq $0, quote -14% vs screen (testing)"
+2026-12-20T21:35:59+00:00,paper,ROBINC,buy,2165767.965156,4.617299804e-06,10.00,0.0000,"runner: 2m old, liq $0, quote -14% vs screen (testing)"

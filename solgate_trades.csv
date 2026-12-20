@@ -1,0 +1,2 @@
+time,mode,coin,side,amount,price,usd,fee,reason
+2026-12-20T21:24:56+00:00,paper,PEPE,buy,1605590.200663,1.557059827e-05,25.00,0.7235,"7/7 gates, half size: no creator history"
