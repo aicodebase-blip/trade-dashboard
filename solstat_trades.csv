@@ -43,3 +43,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-20T22:47:53+00:00,paper,LIFE,sell,981210.942526,5.005576056e-06,4.91,0.0000,runner: stop -30% (-50%)
 2026-12-20T22:51:59+00:00,paper,GOOSE,buy,95233.411974,0.0001050051636,10.00,0.2957,"deep_pool: 23m old, liq $19,900, quote +2% vs screen (testing)"
 2026-12-20T23:04:54+00:00,paper,GOOSE,sell,95233.411974,0.0001663608357,15.84,0.0000,deep_pool: target +50% (+57%)
+2026-12-20T23:20:59+00:00,paper,Cheese,buy,274869.792940,3.638086198e-05,10.00,0.1074,"survivor: 315m old, liq $11,326, quote +1% vs screen (testing)"
+2026-12-20T23:21:00+00:00,paper,Cheese,buy,274861.437576,3.63819679e-05,10.00,0.1077,"deep_pool: 315m old, liq $11,326, quote +1% vs screen (testing)"
+2026-12-20T23:21:00+00:00,paper,Cheese,buy,271750.157858,3.679850668e-05,10.00,0.2197,"runner: 315m old, liq $11,326, quote +1% vs screen (paused)"
+2026-12-20T23:23:59+00:00,paper,BANTHROPIC,buy,36026.056437,0.0002775768704,10.00,0.0928,"fresh: 8m old, liq $32,818, quote +1% vs screen (testing)"
+2026-12-20T23:24:00+00:00,paper,BANTHROPIC,buy,36025.071004,0.0002775844633,10.00,0.0931,"deep_pool: 8m old, liq $32,818, quote +1% vs screen (testing)"
+2026-12-20T23:24:54+00:00,paper,Cheese,sell,274869.792940,2.910390376e-05,8.00,0.0000,survivor: stop -10% (-17%)

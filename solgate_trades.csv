@@ -9,3 +9,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-20T22:01:03+00:00,paper,LIFE,buy,2458759.215597,1.016773007e-05,25.00,0.4517,"7/7 gates, half size: no creator history"
 2026-12-20T22:09:56+00:00,paper,ATOMS,buy,2259668.794678,1.106356828e-05,25.00,0.3244,"7/7 gates, half size: no creator history"
 2026-12-20T22:51:57+00:00,paper,GOOSE,buy,239367.786035,0.0001044417898,25.00,0.0100,"7/7 gates, half size: no creator history"
+2026-12-20T23:21:57+00:00,paper,Cheese,buy,782088.707986,3.196568336e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
