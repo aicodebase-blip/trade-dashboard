@@ -1,6 +1,6 @@
 arm,rule,state,signals,trades,win_rate,mean_ret_pct,p_positive,pnl,open,next_stake
-surge,min_quote_premium_pct=15; tp_pct=50; stop_pct=30; max_minutes=15,testing,3,2,0.500,-7.64,0.254,-1.53,1,10.00
+surge,min_quote_premium_pct=15; tp_pct=50; stop_pct=30; max_minutes=15,testing,4,4,0.500,-13.30,0.256,-5.32,0,10.00
 survivor,min_age_min=30; tp_pct=100; stop_pct=10; max_minutes=15,testing,2,2,0.000,-10.87,0.000,-2.17,0,10.00
-fresh,max_age_min=10; tp_pct=100; stop_pct=30; max_minutes=10,testing,7,6,0.167,-36.36,0.006,-21.82,1,10.00
-deep_pool,min_liq_usd=10000; tp_pct=50; stop_pct=30; max_minutes=30,testing,6,3,0.333,-3.74,0.383,-1.12,3,10.00
-runner,tp_pct=100; stop_pct=30; max_minutes=360; tp_frac=0.5; trail_pct=30,paused,18,10,0.100,-40.24,0.000,-40.24,2,10.00
+fresh,max_age_min=10; tp_pct=100; stop_pct=30; max_minutes=10,paused,8,8,0.250,-31.94,0.005,-25.55,0,10.00
+deep_pool,min_liq_usd=10000; tp_pct=50; stop_pct=30; max_minutes=30,testing,6,6,0.500,9.92,0.731,5.95,0,10.00
+runner,tp_pct=100; stop_pct=30; max_minutes=360; tp_frac=0.5; trail_pct=30,paused,19,10,0.100,-40.24,0.000,-40.24,2,10.00
