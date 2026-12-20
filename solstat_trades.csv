@@ -15,3 +15,22 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-20T21:46:53+00:00,paper,CTHULHU,sell,854651.163004,4.559531618e-06,3.90,0.0000,runner: stop -30% (-54%)
 2026-12-20T21:47:54+00:00,paper,Hoppy,sell,237281.168858,3.057174758e-05,7.25,0.0000,deep_pool: stop -30% (-31%)
 2026-12-20T21:49:54+00:00,paper,Hoppy,sell,240680.854569,3.138700838e-05,7.55,0.0000,runner: stop -30% (-31%)
+2026-12-20T21:51:59+00:00,paper,ROBINC,buy,1933894.624259,5.170912559e-06,10.00,0.0000,"fresh: 3m old, liq $0, quote -37% vs screen (testing)"
+2026-12-20T21:52:00+00:00,paper,ROBINC,buy,1933915.576776,5.170856536e-06,10.00,0.0000,"runner: 3m old, liq $0, quote -37% vs screen (testing)"
+2026-12-20T21:52:06+00:00,paper,canvas,buy,744043.175317,1.344008027e-05,10.00,2.3066,"surge: 6m old, liq $0, quote +30% vs screen (testing)"
+2026-12-20T21:52:07+00:00,paper,canvas,buy,735816.241588,1.359034965e-05,10.00,2.3917,"fresh: 6m old, liq $0, quote +30% vs screen (testing)"
+2026-12-20T21:52:10+00:00,paper,canvas,buy,624431.538590,1.601456586e-05,10.00,3.5434,"runner: 6m old, liq $0, quote +30% vs screen (testing)"
+2026-12-20T21:52:21+00:00,paper,BISCOTTI,buy,761089.024014,1.313906742e-05,10.00,0.3342,"survivor: 39m old, liq $0, quote +3% vs screen (testing)"
+2026-12-20T21:52:22+00:00,paper,BISCOTTI,buy,761251.308809,1.313626641e-05,10.00,0.3321,"runner: 39m old, liq $0, quote +3% vs screen (testing)"
+2026-12-20T21:57:59+00:00,paper,ROBINC,sell,1933894.624259,1.850863514e-06,3.58,0.0000,fresh: stop -30% (-60%)
+2026-12-20T21:58:01+00:00,paper,ROBINC,sell,1933915.576776,1.85062008e-06,3.58,0.0000,runner: stop -30% (-60%)
+2026-12-20T21:58:53+00:00,paper,canvas,sell,744043.175317,1.994876305e-05,14.84,0.0000,surge: target +50% (+60%)
+2026-12-20T22:00:01+00:00,paper,NASDANQ,buy,1001315.772319,9.986859567e-06,10.00,0.1110,"fresh: 3m old, liq $0, quote +1% vs screen (testing)"
+2026-12-20T22:00:01+00:00,paper,NASDANQ,buy,1001252.756249,9.987488112e-06,10.00,0.1116,"runner: 3m old, liq $0, quote +1% vs screen (testing)"
+2026-12-20T22:00:09+00:00,paper,LIFE,buy,981210.942526,1.019148846e-05,10.00,0.4862,"runner: 12m old, liq $0, quote +5% vs screen (testing)"
+2026-12-20T22:02:54+00:00,paper,canvas,sell,735816.241588,1.721842939e-05,12.67,0.0000,fresh: time limit 10m (+5%)
+2026-12-20T22:05:53+00:00,paper,NASDANQ,sell,1001315.772319,4.16626015e-06,4.17,0.0000,fresh: stop -30% (-42%)
+2026-12-20T22:05:54+00:00,paper,NASDANQ,sell,1001252.756249,4.022741485e-06,4.03,0.0000,runner: stop -30% (-42%)
+2026-12-20T22:07:53+00:00,paper,canvas,sell,312215.769295,2.79251622e-05,8.72,0.0000,"runner: target +100% (+101%), sold 50%"
+2026-12-20T22:07:54+00:00,paper,BISCOTTI,sell,761089.024014,1.29123134e-05,9.83,0.0000,survivor: time limit 15m (-0%)
+2026-12-20T22:08:00+00:00,paper,ATOMS,buy,898733.774011,1.112676556e-05,10.00,1.1592,"runner: 19m old, liq $0, quote +13% vs screen (testing)"
