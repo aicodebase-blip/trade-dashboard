@@ -42,3 +42,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-20T22:33:54+00:00,paper,GUT,sell,1973840.249764,1.930229156e-06,3.81,0.0000,fresh: stop -30% (-50%)
 2026-12-20T22:47:53+00:00,paper,LIFE,sell,981210.942526,5.005576056e-06,4.91,0.0000,runner: stop -30% (-50%)
 2026-12-20T22:51:59+00:00,paper,GOOSE,buy,95233.411974,0.0001050051636,10.00,0.2957,"deep_pool: 23m old, liq $19,900, quote +2% vs screen (testing)"
+2026-12-20T23:04:54+00:00,paper,GOOSE,sell,95233.411974,0.0001663608357,15.84,0.0000,deep_pool: target +50% (+57%)
