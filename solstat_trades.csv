@@ -49,3 +49,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-20T23:23:59+00:00,paper,BANTHROPIC,buy,36026.056437,0.0002775768704,10.00,0.0928,"fresh: 8m old, liq $32,818, quote +1% vs screen (testing)"
 2026-12-20T23:24:00+00:00,paper,BANTHROPIC,buy,36025.071004,0.0002775844633,10.00,0.0931,"deep_pool: 8m old, liq $32,818, quote +1% vs screen (testing)"
 2026-12-20T23:24:54+00:00,paper,Cheese,sell,274869.792940,2.910390376e-05,8.00,0.0000,survivor: stop -10% (-17%)
+2026-12-20T23:34:54+00:00,paper,BANTHROPIC,sell,36026.056437,0.0002725873984,9.82,0.0000,fresh: time limit 10m (-2%)
+2026-12-20T23:36:01+00:00,paper,MISANTHROPIC,buy,19762.517232,0.0005060084139,10.00,0.0000,"fresh: 8m old, liq $48,406, quote -9% vs screen (testing)"
+2026-12-20T23:36:02+00:00,paper,MISANTHROPIC,buy,19981.732488,0.0005004571053,10.00,0.0000,"deep_pool: 8m old, liq $48,406, quote -9% vs screen (testing)"
+2026-12-20T23:36:59+00:00,paper,calm,buy,1683351.120281,5.940531289e-06,10.00,1.7600,"surge: 16m old, liq $0, quote +21% vs screen (testing)"
