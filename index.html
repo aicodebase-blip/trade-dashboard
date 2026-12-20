@@ -21,6 +21,7 @@
   --series-5: #ee7fac;   /* USD/ZAR */
   --series-6: #6b7b8c;   /* Solana signal only */
   --series-7: #7c5cdb;   /* Solana 7 gates */
+  --series-8: #1f9bb3;   /* Solana adaptive */
   --pos: #257de0;
   --neg: #ec4647;
   --good: #0aac23;
@@ -31,7 +32,7 @@
     color-scheme: dark;
     --page: #111111; --surface-1: #191919; --text-primary: #efefef; --text-secondary: #9c9c9c;
     --grid: #2a2a2a; --axis: #444444; --border: #2c2c2c;
-    --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --series-4: #d28e05; --series-5: #e24d8b; --series-6: #8796a6; --series-7: #9a82ef; --pos: #338ced; --neg: #eb6263;
+    --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --series-4: #d28e05; --series-5: #e24d8b; --series-6: #8796a6; --series-7: #9a82ef; --series-8: #3db4cc; --pos: #338ced; --neg: #eb6263;
   }
 }
 * { box-sizing: border-box; }
@@ -124,11 +125,21 @@ details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px
 
   <div class="card">
     <h2>Solana launch test: score vs 7 gates <span class="sub" style="font-weight:400">· paper only, 24h · rules from Corki's "Grok Bot Pre-Flight" post, none from our other bots</span></h2>
-    <div class="sub">Every new Solana launch (first pool ≤ 6h old, from DexScreener's new-token feeds) goes to two $1,000 bots at the same moment, $50 per buy. <b>Score ≥ 70</b> buys if the safety score (100 − RugCheck risk score) is 70 or more. <b>7 gates</b> buys only if every gate passes; any failure, error or stale answer kills the order:
+    <div class="sub">Every new Solana launch (first pool ≤ 6h old, from DexScreener's new-token feeds) goes to the bots at the same moment (round 2 continues from round 1's end balances: Score ≥ 70 $676.32, 7 gates $793.59), $50 per buy. <b>Score ≥ 70</b> buys if the safety score (100 − RugCheck risk score) is 70 or more. <b>7 gates</b> buys only if every gate passes; any failure, error or stale answer kills the order:
       1 mint &amp; freeze authority revoked · 2 buy-then-sell quote works, loses &lt; 10%, tax can't be changed · 3 pool LP ≥ 90% burned/locked for 30+ days, order ≤ 2% of pool · 4 real top-10 holders &lt; 30% (pools removed, linked wallets as one) · 5 under 2 rugs in the creator's last 10 launches (no history = half size) · 6 final quote ≤ 15% above the launch price seen, impact ≤ 3% · 7 every answer under 10 s old.
       The post gives no exit rules, so nothing is sold until the end: positions are valued at what a Jupiter sell quote would pay right now (a coin that can't be sold counts as $0).</div>
     <div class="kv" id="gateSum" style="margin-top:10px"></div>
     <div id="gates" style="margin-top:8px;overflow-x:auto"></div>
+  </div>
+
+  <div class="card">
+    <h2>Solana · adaptive bot <span class="sub" style="font-weight:400">· paper only, 24h · starts with the $793.59 left from round 1</span></h2>
+    <div class="sub"><b>What round 1 showed</b> (149 launches; backtest on the 115 with clean 5-min price history, buying at the real Jupiter quote, rules chosen on the first half of the day and checked on the second):
+      holding launches lost ~80% a trade; launches peak a median 5 min after we see them (81% within 30 min); fast exits cut the loss to ~5–9% a trade;
+      <b>no entry rule made money on both halves</b>, so none has a proven edge. Creator rug history was the one check that clearly predicted death; safety scores and the other gates did not pick winners.
+      <br><b>So this bot</b> vetoes only what predicted death (live mint/freeze authority, failed sell test, creator rugs), runs five rule sets at once at a $10 test stake each, and lets each rule's own live results set its size:
+      after 8 trades, if a bootstrap says P(average trade &gt; 0) ≥ 70% it bets half-Kelly (max 10% of equity a trade); below 15% it is paused (still samples 1 in 5 at $10). Max 60% of equity in open trades.</div>
+    <div id="arms" style="margin-top:8px;overflow-x:auto"></div>
   </div>
 
   <div class="two">
@@ -158,6 +169,7 @@ const RUNS = [
   { id: "momentum", name: "Core + momentum", color: "var(--series-2)", desc: "XLM/XRP/HBAR + screener picks, +50% target, 20% trailing" },
   { id: "meme",     name: "Meme rotation",   color: "var(--series-3)", desc: "All $1,000 across up to 10 meme coins: watch at +10%/1h, buy at +15%", watchlist: true },
   { id: "solsig",   name: "Solana · score ≥ 70", color: "var(--series-6)", desc: "New Solana launches: buys if safety score ≥ 70 · $50 each · held to end", noBH: true },
+  { id: "solstat",  name: "Solana · adaptive",    color: "var(--series-8)", desc: "Same launches: 5 rule sets with fast exits; each scales up only on live evidence", noBH: true },
   { id: "solgate",  name: "Solana · 7 gates",     color: "var(--series-7)", desc: "Same launches: buys only if all 7 pre-flight gates pass · held to end", noBH: true },
 ];
 const START = 1000, REFRESH = 60;
@@ -200,7 +212,7 @@ function niceTicks(min, max, n = 5) {
   return out;
 }
 
-let DATA = [], SOL = [], SOLC = [], GATES = [];
+let DATA = [], SOL = [], SOLC = [], GATES = [], ARMS = [];
 const MARKETS = [
   { id: "gold", file: "gold_market.csv", name: "Gold", color: "var(--series-4)", sub: "USD per troy ounce · PAXG on Kraken",
     fmt: v => fmt$(v), tick: v => "$" + v.toLocaleString(), checkLabel: "XAUT check",
@@ -220,6 +232,7 @@ async function refresh() {
   }));
   SOL = await load("sol_watchlist.csv");
   GATES = await load("solgate_checks.csv");
+  ARMS = await load("solstat_arms.csv");
   SOLC = (await load("sol_market.csv")).map(c => ({ coin: c.coin, t: new Date(c.time), c: +c.close }));
   for (const M of MARKETS) {
     const raw = await load(M.file);
@@ -230,7 +243,7 @@ async function refresh() {
   $("updated").textContent = "Updated " + new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit", second: "2-digit" }) + " · auto-refresh every " + REFRESH + "s";
 }
 
-function render() { renderTiles(); renderEquity(); renderWatch(); renderCoins(); renderTrades(); renderSol(); renderGates(); MARKETS.forEach(renderMarket); }
+function render() { renderTiles(); renderEquity(); renderWatch(); renderCoins(); renderTrades(); renderSol(); renderGates(); renderArms(); MARKETS.forEach(renderMarket); }
 
 function marketCard(M) {
   let c = $(M.id + "Card");
@@ -327,7 +340,8 @@ function renderTiles() {
     if (!r.eq.length) { c.innerHTML = `<div class="tile-head"><span class="swatch" style="background:${r.color}"></span><h2>${r.name}</h2></div><div class="empty">No data yet</div>`; box.appendChild(c); continue; }
     const last = r.eq[r.eq.length - 1], first = r.eq[0];
     let peak = -Infinity, dd = 0; for (const p of r.eq) { peak = Math.max(peak, p.equity); dd = Math.max(dd, (peak - p.equity) / peak); }
-    const pnl = last.equity - START, vsBH = last.equity - last.bh;
+    const base = r.noBH ? first.equity : START;
+    const pnl = last.equity - base, vsBH = last.equity - last.bh;
     const fees = r.tr.reduce((s, t) => s + +t.fee, 0);
     const exits = r.tr.filter(t => t.side === "sell" && t.reason !== "rebalance").length;
     const ageMin = (Date.now() - last.t) / 60000;
@@ -337,7 +351,7 @@ function renderTiles() {
       <div class="tile-head"><span class="swatch" style="background:${r.color}"></span><h2 style="margin:0">${r.name}</h2>
         <span class="badge"><span class="dot" style="background:${live ? "var(--good)" : "var(--text-secondary)"}"></span>${live ? "Running" : "Stopped"} · ${hours.toFixed(1)}h · ${r.eq.length} checks</span></div>
       <div class="sub">${r.desc}</div>
-      <div style="margin-top:8px"><span class="hero">${fmt$(last.equity)}</span><span class="delta" style="color:${pnl >= 0 ? "var(--good)" : "var(--critical)"}">${pnl >= 0 ? "▲" : "▼"} ${fmt$(Math.abs(pnl))} (${fmtPct(pnl / START * 100)})</span></div>
+      <div style="margin-top:8px"><span class="hero">${fmt$(last.equity)}</span><span class="delta" style="color:${pnl >= 0 ? "var(--good)" : "var(--critical)"}">${pnl >= 0 ? "▲" : "▼"} ${fmt$(Math.abs(pnl))} (${fmtPct(pnl / base * 100)})</span></div>
       <div class="stats">
         ${r.noBH ? `<div class="stat"><div class="k">Coins held</div><div class="v">${last.holding ?? "—"}${+last.unsellable ? ` · ${last.unsellable} can't sell` : ""}</div></div>`
                  : `<div class="stat"><div class="k">vs buy &amp; hold</div><div class="v">${vsBH >= 0 ? "+" : "−"}${fmt$(Math.abs(vsBH))}</div></div>`}
@@ -590,6 +604,29 @@ function renderGates() {
         <td class="sub" style="min-width:220px">${note}</td>
         <td class="num">${pct(g.max_after_pct)}</td><td class="num">${pct(g.now_pct)}</td></tr>`;
     }).join("") + `</table><div class="sub" style="margin-top:6px">Hover a ✓ or ✕ for that gate's reading. "Best after" and "Now" are the token's price change since it was judged.</div>`;
+}
+
+const ARM_INFO = {
+  surge: "Surging at first sight: live quote ≥ 15% above the screen price · sell at +50%, stop −30%, max 15 min",
+  survivor: "Already ≥ 30 min old when found · sell at +100%, stop −10%, max 15 min",
+  fresh: "Found within 10 min of launch · sell at +100%, stop −30%, max 10 min",
+  deep_pool: "Pool ≥ $10K · sell at +50%, stop −30%, max 30 min",
+  runner: "Any launch · sell half at +100%, trail the rest 30% below its peak, stop −30%, max 6 h",
+};
+function renderArms() {
+  const box = $("arms");
+  if (!ARMS.length) { box.innerHTML = '<div class="empty">Waiting for the first new launch…</div>'; return; }
+  const st = { testing: ["var(--text-primary)", "◎ Testing"], scaled: ["var(--good)", "▲ Scaled up"], paused: ["var(--critical)", "⏸ Paused"] };
+  const pct = (v) => v === "" ? "—" : `<span style="color:${+v >= 0 ? "var(--good)" : "var(--critical)"}">${fmtPct(+v)}</span>`;
+  box.innerHTML = `<table class="soltab" style="min-width:820px"><tr><th>Rule set</th><th>State</th><th class="num">Signals</th><th class="num">Closed trades</th><th class="num">Win rate</th><th class="num">Avg trade</th><th class="num">P(edge)</th><th class="num">P&amp;L</th><th class="num">Open</th><th class="num">Next stake</th></tr>` +
+    ARMS.map(a => {
+      const s = st[a.state] || ["var(--text-secondary)", a.state];
+      return `<tr><td><b>${a.arm}</b><div class="sub" style="white-space:normal;max-width:330px">${ARM_INFO[a.arm] || a.rule}</div></td>
+        <td style="white-space:nowrap;color:${s[0]};font-weight:600">${s[1]}</td><td class="num">${a.signals}</td><td class="num">${a.trades}</td>
+        <td class="num">${a.win_rate === "" ? "—" : (a.win_rate * 100).toFixed(0) + "%"}</td><td class="num">${pct(a.mean_ret_pct)}</td>
+        <td class="num">${a.trades > 0 ? (a.p_positive * 100).toFixed(0) + "%" : "—"}</td><td class="num">${pct(+a.pnl / 793.59 * 100).replace(/[+−][\d.]+%/, (+a.pnl >= 0 ? "+" : "−") + fmt$(Math.abs(+a.pnl)))}</td>
+        <td class="num">${a.open}</td><td class="num">${fmt$(+a.next_stake)}</td></tr>`;
+    }).join("") + `</table><div class="sub" style="margin-top:6px">P(edge) = bootstrap probability that the rule's average trade is above zero, from its own closed trades. A rule needs 8 trades before it can scale.</div>`;
 }
 
 function renderTrades() {
