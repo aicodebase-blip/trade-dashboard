@@ -7,3 +7,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-20T21:52:06+00:00,paper,BISCOTTI,buy,1828614.482764,1.36715531e-05,25.00,1.1000,"7/7 gates, half size: no creator history"
 2026-12-20T22:00:59+00:00,paper,NASDANQ,buy,2866591.203528,8.721159811e-06,25.00,0.0291,"7/7 gates, half size: no creator history"
 2026-12-20T22:01:03+00:00,paper,LIFE,buy,2458759.215597,1.016773007e-05,25.00,0.4517,"7/7 gates, half size: no creator history"
+2026-12-20T22:09:56+00:00,paper,ATOMS,buy,2259668.794678,1.106356828e-05,25.00,0.3244,"7/7 gates, half size: no creator history"

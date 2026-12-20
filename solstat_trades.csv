@@ -34,3 +34,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-20T22:07:53+00:00,paper,canvas,sell,312215.769295,2.79251622e-05,8.72,0.0000,"runner: target +100% (+101%), sold 50%"
 2026-12-20T22:07:54+00:00,paper,BISCOTTI,sell,761089.024014,1.29123134e-05,9.83,0.0000,survivor: time limit 15m (-0%)
 2026-12-20T22:08:00+00:00,paper,ATOMS,buy,898733.774011,1.112676556e-05,10.00,1.1592,"runner: 19m old, liq $0, quote +13% vs screen (testing)"
+2026-12-20T22:10:53+00:00,paper,canvas,sell,312215.769295,1.551469681e-05,4.84,0.0000,runner: trail -30% from peak (-6%)
