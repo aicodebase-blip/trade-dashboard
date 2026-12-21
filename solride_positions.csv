@@ -1,9 +1,10 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,FATBIRD,CdedntPei3nWu1kDon5nYM7CcLQKFKF3ZUZ3wpMupump,entry,2026-12-21T18:17:18Z,308,9.11,19.91,2.31,2.97,house money,30,0.1,10,16,39.0,
-open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,325,9.11,8.81,0.98,1.53,waiting for 2x,,0.2,30,38,27.0,
-open,MEMEC,GvdGX1CAWwiyes6cjrb9XP6Q8hM6hTbkAaiCs67QgSqi,entry,2026-12-21T23:08:41Z,17,7.81,9.97,1.29,1.29,first hour,,3.0,51,137,18.0,
-open,StonksC,4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump,entry,2026-12-21T22:41:39Z,44,7.91,5.01,0.63,1.12,first hour,,0.5,7380,2012,4.0,
-open,MEMEC,6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump,entry,2026-12-21T23:04:43Z,21,7.82,6.81,0.86,1.04,first hour,,0.4,3429,1007,17.0,
+open,FATBIRD,CdedntPei3nWu1kDon5nYM7CcLQKFKF3ZUZ3wpMupump,entry,2026-12-21T18:17:18Z,324,9.11,21.49,2.67,2.97,house money,30,0.2,19,16,40.0,
+open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,341,9.11,11.36,1.27,1.53,waiting for 2x,,0.1,30,23,27.0,
+open,MEMEC,6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump,entry,2026-12-21T23:04:43Z,37,7.82,7.12,0.88,1.16,first hour,,0.3,4892,1201,15.0,
+open,StonksC,4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump,entry,2026-12-21T22:41:39Z,60,7.91,4.75,0.59,1.12,first hour,,0.3,7557,1749,2.0,
+open,OBLIT,6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR,entry,2026-12-21T23:35:46Z,6,7.78,5.79,0.69,1.11,first hour,,0.9,7037,6233,15.0,
+closed,MEMEC,,entry,,19,7.81,1.39,0.18,1.29,,,,,,,floor -60% (-83%)
 closed,LOOM,,entry,,63,8.22,5.00,0.61,1.58,,,,,,,stop: 5-min close -30% after first hour (-37%)
 closed,tiger,,entry,,27,7.89,12.40,1.57,2.17,,,,,,,trail -30% on 5-min close from 2.1x peak (plain) (+16%)
 closed,RON,,entry,,100,8.47,5.90,0.70,1.23,,,,,,,stop: 5-min close -30% after first hour (-30%)
@@ -43,4 +44,3 @@ closed,LOOM,,entry,,5,9.03,2.29,0.25,1.00,,,,,,,floor -60% (-73%)
 closed,APE,,entry,,6,9.17,2.98,0.32,1.12,,,,,,,floor -60% (-71%)
 closed,QBIT,,entry,,7,9.18,3.19,0.35,1.00,,,,,,,floor -60% (-65%)
 closed,Sol,,entry,,5,9.24,1.97,0.21,1.00,,,,,,,floor -60% (-75%)
-closed,Agenesis,,entry,,25,19.17,4.73,0.25,1.00,,,,,,,floor -60% (-75%)

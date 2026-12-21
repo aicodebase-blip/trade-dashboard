@@ -14,3 +14,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-21T23:19:18+00:00,GODWHEEL,13Ae1nfBh5HxohiwzcVrqy42RKqr4zpEXEieNwUCpump,1797894545,1.768e-05,0,,skip,pool $0 at first sight
 2026-12-21T23:19:18+00:00,FELT,4CVNR36VdB4SFB29s7rocFbEt9zYGvzYdAazMuQtpump,1797894545,1.233e-05,6083,,skip,"pool $6,083 at first sight"
 2026-12-21T23:22:18+00:00,Poke,8VmwMsaeeb7Dm3vrSQCvXW15DKzDPN1ESDUf3NjPpump,1797894725,6.883e-06,0,,veto,FAIL: error: HTTP Error 400: Bad Request
+2026-12-21T23:31:18+00:00,after,AfterL9UDAJLxsZf343zSQnQsL9B4Ld9reMdqwHDHwvR,1797895266,8.31e-06,0,,skip,pool $0 at first sight
+2026-12-21T23:33:19+00:00,GLAB,ETqr8344WGCjYUXn4Zcu9GwsLJCPgjj4tRywuqU3mfun,1797895386,9.351e-05,29578,0.972,skip,"price 0.97x, needs 1.0x"
+2026-12-21T23:38:19+00:00,FUC,8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump,1797895688,1.745e-05,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-21T23:39:21+00:00,CLANKER,BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump,1797895749,0.0002081,28992,2.089,bought,"$49.77, round trip -2.4%"
