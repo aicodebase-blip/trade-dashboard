@@ -10,3 +10,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T08:54:00+00:00,paper,UP,buy,1311709.705065,7.331798518e-06,9.62,0.0000,"7/7 gates, 4m old, liq $0, top-10 14%, half size: no creator history"
 2026-12-21T09:03:56+00:00,paper,EIM1,sell,532396.926205,5.583281671e-06,2.97,0.0000,floor -60% (-70%)
 2026-12-21T09:27:00+00:00,paper,MCAP,buy,3289977.574818,2.934427188e-06,9.65,0.0000,"7/7 gates, 3m old, liq $0, top-10 29%, half size: no creator history"
+2026-12-21T09:54:59+00:00,paper,UP,sell,1311709.705065,2.178191553e-06,2.86,0.0000,floor -60% (-68%)
+2026-12-21T10:01:16+00:00,paper,MIRIN,sell,48521.799260,0.0002059048542,9.99,0.0000,half at 2x (+116%): rest is house money
