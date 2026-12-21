@@ -45,3 +45,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T16:15:17+00:00,paper,SNARE,buy,1032166.702897,8.749985903e-06,9.03,0.9372,"7/7 gates, 13m old, liq $0, top-10 20%, half size: no creator history"
 2026-12-21T16:26:18+00:00,paper,LOOM,buy,1188205.526296,7.601884375e-06,9.03,0.0000,"7/7 gates, 5m old, liq $0, top-10 19%, half size: no creator history"
 2026-12-21T16:31:17+00:00,paper,LOOM,sell,1188205.526296,1.930334399e-06,2.29,0.0000,floor -60% (-73%)
+2026-12-21T16:45:17+00:00,paper,AXLO,buy,1841395.128074,4.836138881e-06,8.91,0.1605,"7/7 gates, 72m old, liq $0, top-10 22%, half size: no creator history"
+2026-12-21T16:45:22+00:00,paper,Bears,buy,616342.931420,1.444851903e-05,8.91,0.0000,"7/7 gates, 32m old, liq $0, top-10 24%, half size: no creator history"
