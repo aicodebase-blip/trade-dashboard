@@ -104,3 +104,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T22:05:40+00:00,paper,SOLCPAD,sell,764228.787752,6.695844336e-06,5.12,0.0000,stop: 5-min close -30% after first hour (-44%)
 2026-12-21T22:05:43+00:00,paper,NFTC,buy,914062.157652,9.00129173e-06,8.23,0.0000,"7/7 gates, 1m old, liq $0, top-10 16%, half size: no creator history"
 2026-12-21T22:07:50+00:00,paper,LOOM,buy,147553.759687,5.570446193e-05,8.22,0.0000,"7/7 gates, 87m old, liq $16,215, top-10 29%, half size: no creator history"
+2026-12-21T22:10:36+00:00,paper,RENT,sell,291013.028666,1.16822261e-06,0.34,0.0000,stale: never reached 1.5x in 3h (-6%)
+2026-12-21T22:11:36+00:00,paper,CATEMAS,sell,79853.412400,1.140377064e-06,0.09,0.0000,"rug guard: liquidity pulled (42% of pool depth gone in 5 min, now $1,216) (-99%)"
+2026-12-21T22:14:43+00:00,paper,BITTY,buy,117046.520665,7.034840801e-05,8.23,0.0000,"7/7 gates, 3m old, liq $22,311, top-10 15%, half size: no creator history"
+2026-12-21T22:15:40+00:00,paper,SHROUD,sell,2389401.147756,3.07143738e-06,7.34,0.0000,stale: never reached 1.5x in 3h (-18%)
+2026-12-21T22:20:40+00:00,paper,BITTY,sell,117046.520665,2.437820436e-05,2.85,0.0000,floor -60% (-62%)
+2026-12-21T22:21:41+00:00,paper,NFTC,sell,914062.157652,2.174631105e-06,1.99,0.0000,floor -60% (-72%)
