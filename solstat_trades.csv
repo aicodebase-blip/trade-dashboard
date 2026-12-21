@@ -147,3 +147,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T04:54:57+00:00,paper,bro,sell,1468959.499696,3.956985881e-06,5.81,0.0000,surge: stop -30% (-45%)
 2026-12-21T04:54:58+00:00,paper,bro,sell,1290203.612392,3.958376764e-06,5.11,0.0000,runner: stop -30% (-51%)
 2026-12-21T05:00:57+00:00,paper,BEACH,sell,365270.822633,2.012010964e-05,7.35,0.0000,runner: stop -30% (-34%)
+2026-12-21T05:52:03+00:00,paper,BETKOIN,buy,291956.814414,3.425164102e-05,10.00,1.8544,"surge: 3m old, liq $12,819, quote +27% vs screen (testing)"
+2026-12-21T05:52:03+00:00,paper,BETKOIN,buy,291983.673892,3.424849022e-05,10.00,1.8537,"deep_pool: 3m old, liq $12,819, quote +27% vs screen (testing)"
+2026-12-21T06:00:03+00:00,paper,REINDEER,buy,1355957.951516,7.374859957e-06,10.00,0.0000,"fresh: 6m old, liq $0, quote -31% vs screen (paused)"
+2026-12-21T06:01:58+00:00,paper,PRIME,sell,1003151.794060,9.313014297e-06,9.34,0.0000,runner: time limit 360m (-5%)
+2026-12-21T06:03:04+00:00,paper,BETKOIN,sell,291956.814414,2.519261629e-05,7.36,0.0000,surge: stop -30% (-36%)
+2026-12-21T06:03:04+00:00,paper,BETKOIN,sell,291983.673892,2.519333668e-05,7.36,0.0000,deep_pool: stop -30% (-36%)
