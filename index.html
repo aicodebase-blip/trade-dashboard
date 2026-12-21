@@ -142,6 +142,18 @@ details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px
     <div id="arms" style="margin-top:8px;overflow-x:auto"></div>
   </div>
 
+  <div class="card">
+    <h2>Solana · rider v1 <span class="sub" style="font-weight:400">· paper only, 24h from 07:10 UTC 21 Dec · starts with $793.59 · built from the Cheese case</span></h2>
+    <div class="sub"><b>Why:</b> launch trading is decided by the rare 10–25× runner (Cheese: $25 → ~$540). Bots lose it by not holding it (no cash) or by being shaken out early (tight stops, trails hit by single 1-minute wicks).
+      <br><b>Rules:</b> enter only if all 7 gates pass, ~2.5% of equity (half without creator history), always keep 30% cash ·
+      <b>first hour:</b> no price stop, only a −60% floor · <b>rug guards all the time:</b> pool depth pulled 30%+ in 5 min, LP lock lost, real top-10 above 40%, no sell route ·
+      <b>after the first hour:</b> sell if a 5-min close is 30% under entry before 2×, or if it never reached 1.5× in 3 h ·
+      <b>at 2×</b> sell half (the rest is house money) · <b>trail the rest on 5-min closes:</b> 30% for plain climbers; for a <b>runner</b> (2× within 90 min, volume 5× the earlier hours, more buys than sells, holders still clean) 40% from 2×, 45% from 5×, 50% from 10× ·
+      a runner also gets one $10 <b>add-on</b> after the gates are re-run (a test: buying late on price alone lost money on round 1).</div>
+    <div class="kv" id="rideSum" style="margin-top:10px"></div>
+    <div id="ride" style="margin-top:8px;overflow-x:auto"></div>
+  </div>
+
   <div class="two">
     <div class="card">
       <h2>Coin moves since start</h2>
@@ -171,6 +183,7 @@ const RUNS = [
   { id: "solsig",   name: "Solana · score ≥ 70", color: "var(--series-6)", desc: "New Solana launches: buys if safety score ≥ 70 · $50 each · held to end", noBH: true },
   { id: "solstat",  name: "Solana · adaptive",    color: "var(--series-8)", desc: "Same launches: 5 rule sets with fast exits; each scales up only on live evidence", noBH: true },
   { id: "solgate",  name: "Solana · 7 gates",     color: "var(--series-7)", desc: "Same launches: buys only if all 7 pre-flight gates pass · held to end", noBH: true },
+  { id: "solride",  name: "Solana · rider v1",    color: "var(--series-4)", desc: "Same launches, 7 gates to enter · room in the first hour, half off at 2×, rest trailed on 5-min closes", noBH: true },
 ];
 const START = 1000, REFRESH = 60;
 const $ = (id) => document.getElementById(id);
@@ -212,7 +225,7 @@ function niceTicks(min, max, n = 5) {
   return out;
 }
 
-let DATA = [], SOL = [], SOLC = [], GATES = [], ARMS = [];
+let DATA = [], SOL = [], SOLC = [], GATES = [], ARMS = [], RIDE = [];
 const MARKETS = [
   { id: "gold", file: "gold_market.csv", name: "Gold", color: "var(--series-4)", sub: "USD per troy ounce · PAXG on Kraken",
     fmt: v => fmt$(v), tick: v => "$" + v.toLocaleString(), checkLabel: "XAUT check",
@@ -233,6 +246,7 @@ async function refresh() {
   SOL = await load("sol_watchlist.csv");
   GATES = await load("solgate_checks.csv");
   ARMS = await load("solstat_arms.csv");
+  RIDE = await load("solride_positions.csv");
   SOLC = (await load("sol_market.csv")).map(c => ({ coin: c.coin, t: new Date(c.time), c: +c.close }));
   for (const M of MARKETS) {
     const raw = await load(M.file);
@@ -243,7 +257,7 @@ async function refresh() {
   $("updated").textContent = "Updated " + new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit", second: "2-digit" }) + " · auto-refresh every " + REFRESH + "s";
 }
 
-function render() { renderTiles(); renderEquity(); renderWatch(); renderCoins(); renderTrades(); renderSol(); renderGates(); renderArms(); MARKETS.forEach(renderMarket); }
+function render() { renderTiles(); renderEquity(); renderWatch(); renderCoins(); renderTrades(); renderSol(); renderGates(); renderArms(); renderRide(); MARKETS.forEach(renderMarket); }
 
 function marketCard(M) {
   let c = $(M.id + "Card");
@@ -627,6 +641,38 @@ function renderArms() {
         <td class="num">${a.trades > 0 ? (a.p_positive * 100).toFixed(0) + "%" : "—"}</td><td class="num">${pct(+a.pnl / 793.59 * 100).replace(/[+−][\d.]+%/, (+a.pnl >= 0 ? "+" : "−") + fmt$(Math.abs(+a.pnl)))}</td>
         <td class="num">${a.open}</td><td class="num">${fmt$(+a.next_stake)}</td></tr>`;
     }).join("") + `</table><div class="sub" style="margin-top:6px">P(edge) = bootstrap probability that the rule's average trade is above zero, from its own closed trades. A rule needs 8 trades before it can scale.</div>`;
+}
+
+function renderRide() {
+  const box = $("ride"), sum = $("rideSum");
+  const esc = (t) => String(t ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+  if (!RIDE.length) { box.innerHTML = '<div class="empty">Waiting for the first gate-clean launch…</div>'; sum.innerHTML = ""; return; }
+  const open = RIDE.filter(r => r.status === "open"), closed = RIDE.filter(r => r.status === "closed");
+  const count = (st) => open.filter(r => r.stage === st).length;
+  const wins = closed.filter(r => +r.value_or_got > +r.cost).length;
+  const best = RIDE.reduce((a, r) => Math.max(a, +r.peak_mult || 0), 0);
+  sum.innerHTML = [["Open", open.length], ["First hour", count("first hour")], ["Waiting for 2×", count("waiting for 2x")], ["House money", count("house money")],
+    ["Runners", count("runner")], ["Closed (recent)", closed.length ? `${closed.length} · ${wins} won` : "0"], ["Best peak", best ? best.toFixed(1) + "×" : "—"]]
+    .map(([k, v]) => `<div class="stat"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+  const stageTxt = { "first hour": ["var(--text-secondary)", "◷ First hour"], "waiting for 2x": ["var(--text-primary)", "… Waiting for 2×"],
+    "house money": ["var(--good)", "✓ House money"], "runner": ["var(--good)", "▲ Runner"] };
+  const mult = (v) => v === "" ? "—" : `<span style="color:${+v >= 1 ? "var(--good)" : "var(--critical)"}">${(+v).toFixed(2)}×</span>`;
+  const rows = (list, isOpen) => list.map(r => {
+    const st = stageTxt[r.stage] || ["var(--text-secondary)", r.stage || ""];
+    const coin = r.mint ? `<a href="https://dexscreener.com/solana/${r.mint}" target="_blank" rel="noopener">${esc(r.coin)}</a>` : esc(r.coin);
+    return `<tr><td>${coin}${r.kind === "add-on" ? ' <span class="sub">add-on</span>' : ""}</td>
+      <td style="white-space:nowrap;color:${st[0]};font-weight:600">${isOpen ? st[1] : (r.stage === "runner" ? "▲ Was a runner" : "")}</td>
+      <td class="num">${r.minutes} min</td><td class="num">${fmt$(+r.cost)}</td><td class="num">${fmt$(+r.value_or_got)}</td>
+      <td class="num">${mult(r.mult_now)}</td><td class="num">${(+r.peak_mult).toFixed(2)}×</td>
+      <td class="num">${isOpen ? (r.trail_pct ? r.trail_pct + "%" : "—") : ""}</td>
+      <td class="num">${isOpen && r.vol_ratio ? (+r.vol_ratio).toFixed(1) + "×" : ""}</td>
+      <td class="num">${isOpen && r.buys_h1 !== "" ? `${r.buys_h1} / ${r.sells_h1}` : ""}</td>
+      <td class="sub" style="min-width:200px">${isOpen ? (r.top10 ? "top-10 " + (+r.top10).toFixed(0) + "%" : "") : esc(r.why)}</td></tr>`;
+  }).join("");
+  const head = (a) => `<tr><th>Token</th><th>Stage</th><th class="num">Held</th><th class="num">Cost</th><th class="num">${a}</th><th class="num">Now</th><th class="num">Peak</th><th class="num">Trail</th><th class="num">Volume vs before</th><th class="num">Buys / sells 1h</th><th>${a === "Value" ? "Holders" : "Exit"}</th></tr>`;
+  box.innerHTML = (open.length ? `<h3 style="margin:4px 0">Open</h3><table class="soltab" style="min-width:900px">${head("Value")}${rows(open, true)}</table>` : "")
+    + (closed.length ? `<h3 style="margin:14px 0 4px">Closed (latest 40)</h3><table class="soltab" style="min-width:900px">${head("Got back")}${rows(closed, false)}</table>` : "")
+    + `<div class="sub" style="margin-top:6px">Value includes anything already sold (e.g. the half taken at 2×). Peak and Now are multiples of the entry price. Trail is the current trailing-stop width, judged on 5-minute closes.</div>`;
 }
 
 function renderTrades() {
