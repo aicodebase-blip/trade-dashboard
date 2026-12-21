@@ -1,7 +1,7 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,EIM1,Hp56YGabYso9dFNNbUM8sxBTc6kzt1GkJE7FvjPWpump,entry,2026-12-21T08:12:52Z,45,9.65,7.62,0.80,1.30,first hour,,0.3,1225,1093,27.0,
-open,UP,HRAD26M7C5sEmr5Bcd6Dz5WEBiakiPeXPTW2BweWupup,entry,2026-12-21T08:54:00Z,4,9.62,11.05,1.25,1.25,first hour,,0.6,427,230,14.0,
-open,MIRIN,cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump,entry,2026-12-21T08:45:08Z,13,9.61,7.69,0.68,1.07,first hour,,0.7,4016,2990,28.0,
+open,UP,HRAD26M7C5sEmr5Bcd6Dz5WEBiakiPeXPTW2BweWupup,entry,2026-12-21T08:54:00Z,21,9.62,12.49,1.35,1.51,first hour,,0.3,732,386,14.0,
+open,MIRIN,cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump,entry,2026-12-21T08:45:08Z,30,9.61,8.55,0.91,1.07,first hour,,0.5,5485,4100,25.0,
+closed,EIM1,,entry,,51,9.65,2.97,0.31,1.30,,,,,,,floor -60% (-70%)
 closed,UPDOG,,entry,,6,9.80,3.93,0.40,1.00,,,,,,,floor -60% (-61%)
 closed,compute,,entry,,15,9.82,2.18,0.22,1.18,,,,,,,floor -60% (-79%)
 closed,VIBE,,entry,,12,9.92,1.80,0.18,1.79,,,,,,,floor -60% (-80%)
