@@ -91,3 +91,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T02:00:02+00:00,paper,PROBE,buy,83736.464701,0.0001194222856,10.00,0.5294,"survivor: 46m old, liq $28,814, quote +6% vs screen (testing)"
 2026-12-21T02:00:03+00:00,paper,PROBE,buy,84136.469657,0.0001188545234,10.00,0.4842,"deep_pool: 46m old, liq $28,814, quote +6% vs screen (testing)"
 2026-12-21T02:00:03+00:00,paper,PROBE,buy,83939.060032,0.0001191340479,10.00,0.5065,"runner: 46m old, liq $28,814, quote +6% vs screen (testing)"
+2026-12-21T02:06:55+00:00,paper,PROBE,sell,83736.464701,0.000102908548,8.62,0.0000,survivor: stop -10% (-15%)
+2026-12-21T02:13:56+00:00,paper,BEACH,sell,365244.242439,3.983974094e-05,14.55,0.0000,survivor: time limit 15m (+41%)
