@@ -60,3 +60,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T18:00:18+00:00,paper,RATCOL,buy,1014862.170297,8.976584238e-06,9.11,0.0000,"7/7 gates, 6m old, liq $0, top-10 18%, half size: no creator history"
 2026-12-21T18:04:18+00:00,paper,Jacob,buy,2559830.018356,3.570922038e-06,9.14,1.0263,"7/7 gates, 5m old, liq $0, top-10 23%, half size: no creator history"
 2026-12-21T18:09:15+00:00,paper,Jacob,sell,1279915.009178,7.467553651e-06,9.56,0.0000,half at 2x (+131%): rest is house money
+2026-12-21T18:12:19+00:00,paper,Yin,buy,1443519.252804,1.257769379e-05,18.16,1.7000,"7/7 gates, 57m old, liq $0, top-10 28%"
+2026-12-21T18:15:15+00:00,paper,Jacob,sell,1279915.009178,3.119121951e-06,3.99,0.0000,trail -30% on 5-min close from 2.3x peak (plain) (+32%)
+2026-12-21T18:17:18+00:00,paper,FATBIRD,buy,1993167.930321,4.572669345e-06,9.11,0.9162,"7/7 gates, 80m old, liq $0, top-10 26%, half size: no creator history"
+2026-12-21T18:20:15+00:00,paper,SHIBMAS,sell,639678.417283,1.517975554e-05,9.71,0.0000,stale: never reached 1.5x in 3h (+10%)
