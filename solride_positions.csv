@@ -1,8 +1,8 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Goonman,6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump,entry,2026-12-21T13:21:32Z,32,9.76,12.54,0.82,1.35,first hour,,0.7,2430,1727,27.0,
-open,AUTON,6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn,entry,2026-12-21T13:50:37Z,3,9.62,9.62,1.01,1.10,first hour,,0.9,799,680,24.0,
-open,SUBLET,9wCqK89SEgKQB3dpjPagPSnjY9ggHQMUgQbsexKqpump,entry,2026-12-21T13:36:32Z,17,9.71,5.54,0.59,1.00,first hour,,0.3,594,416,21.0,
-open,DEXTER,HFSBQadWPVyJuQ5M57b3jrad29WNragGb2cGeZFQpump,entry,2026-12-21T13:52:35Z,1,9.65,10.20,0.98,1.00,first hour,,0.8,374,259,13.0,
+open,Goonman,6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump,entry,2026-12-21T13:21:32Z,49,9.76,11.34,1.18,1.75,first hour,,0.7,2173,1550,28.0,
+open,AUTON,6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn,entry,2026-12-21T13:50:37Z,20,9.62,8.27,0.83,1.15,first hour,,0.6,1222,945,25.0,
+closed,DEXTER,,entry,,16,9.65,3.76,0.39,1.13,,,,,,,floor -60% (-60%)
+closed,SUBLET,,entry,,30,9.71,4.04,0.42,1.00,,,,,,,floor -60% (-61%)
 closed,Goonman,,entry,,13,9.78,3.65,0.37,1.03,,,,,,,floor -60% (-61%)
 closed,POPCAT,,entry,,79,9.53,29.56,3.10,4.74,,,,,,,trail -30% on 5-min close from 4.5x peak (plain) (+131%)
 closed,MIRIN,,entry,,160,9.61,17.47,1.82,2.16,,,,,,,trail -30% on 5-min close from 2.1x peak (plain) (+48%)

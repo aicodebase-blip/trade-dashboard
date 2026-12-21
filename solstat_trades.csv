@@ -199,3 +199,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T13:51:02+00:00,paper,AUTON,buy,377689.033497,2.647680794e-05,10.00,1.5889,"deep_pool: 9m old, liq $10,275, quote +20% vs screen (testing)"
 2026-12-21T13:52:54+00:00,paper,DEXTER,buy,2528222.460495,3.955348137e-06,10.00,0.0000,"runner: 2m old, liq $0, quote -36% vs screen (paused)"
 2026-12-21T13:53:49+00:00,paper,SUBLET,sell,1427425.876970,4.660277011e-06,6.65,0.0000,runner: stop -30% (-32%)
+2026-12-21T13:57:49+00:00,paper,DEXTER,sell,2528222.460495,1.889944447e-06,4.78,0.0000,runner: stop -30% (-53%)
+2026-12-21T14:01:49+00:00,paper,AUTON,sell,375101.898409,2.363329548e-05,8.86,0.0000,fresh: time limit 10m (-16%)
+2026-12-21T14:06:49+00:00,paper,AUTON,sell,375243.039038,1.987935877e-05,7.46,0.0000,surge: time limit 15m (-25%)
+2026-12-21T14:09:49+00:00,paper,AUTON,sell,377689.033497,1.842082873e-05,6.96,0.0000,deep_pool: stop -30% (-39%)
