@@ -146,3 +146,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T04:53:04+00:00,paper,bro,buy,1290203.612392,7.750714619e-06,10.00,3.3774,"runner: 2m old, liq $0, quote +33% vs screen (paused)"
 2026-12-21T04:54:57+00:00,paper,bro,sell,1468959.499696,3.956985881e-06,5.81,0.0000,surge: stop -30% (-45%)
 2026-12-21T04:54:58+00:00,paper,bro,sell,1290203.612392,3.958376764e-06,5.11,0.0000,runner: stop -30% (-51%)
+2026-12-21T05:00:57+00:00,paper,BEACH,sell,365270.822633,2.012010964e-05,7.35,0.0000,runner: stop -30% (-34%)
