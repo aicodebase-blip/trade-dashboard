@@ -247,3 +247,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T19:45:59+00:00,paper,YOBRO,buy,573296.782736,1.744297247e-05,10.00,0.0000,"runner: 16m old, liq $0, quote -2% vs screen (paused)"
 2026-12-21T19:48:49+00:00,paper,PUMPC,sell,62389.725791,3.495046616e-06,0.22,0.0000,deep_pool: stop -30% (-98%)
 2026-12-21T19:58:46+00:00,paper,YOBRO,sell,573296.782736,8.673924483e-06,4.97,0.0000,runner: stop -30% (-60%)
+2026-12-21T20:06:55+00:00,paper,DEGENSANTA,buy,162880.833656,6.139457771e-05,10.00,0.1294,"deep_pool: 6m old, liq $14,739, quote +2% vs screen (testing)"
+2026-12-21T20:07:00+00:00,paper,CC,buy,45055.921692,0.0002219464085,10.00,0.2859,"deep_pool: 13m old, liq $29,282, quote +4% vs screen (testing)"
+2026-12-21T20:10:47+00:00,paper,CC,sell,45055.921692,0.0003584615827,16.15,0.0000,deep_pool: target +50% (+70%)

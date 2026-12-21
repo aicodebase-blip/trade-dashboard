@@ -81,3 +81,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T19:46:03+00:00,paper,YOBRO,buy,503305.961882,1.745747729e-05,8.79,0.3359,"7/7 gates, 16m old, liq $0, top-10 29%, half size: no creator history"
 2026-12-21T19:48:04+00:00,paper,BOARD,sell,1001979.884020,2.701982388e-06,2.71,0.0000,floor -60% (-73%)
 2026-12-21T19:55:58+00:00,paper,SORAMI,sell,586704.957746,9.088938025e-06,5.33,0.0000,trail -30% on 5-min close from 2.7x peak (plain) (+22%)
+2026-12-21T20:00:54+00:00,paper,BUBU,sell,49584.571312,0.0001730318277,8.58,0.0000,stale: never reached 1.5x in 3h (-8%)
+2026-12-21T20:07:01+00:00,paper,CC,buy,39093.365227,0.0002219729626,8.68,0.2882,"7/7 gates, 13m old, liq $29,218, top-10 28%, half size: no creator history"
+2026-12-21T20:12:01+00:00,paper,PVE,buy,882611.381877,9.939416699e-06,8.77,0.0000,"7/7 gates, 3m old, liq $5,637, top-10 27%, half size: no creator history"
+2026-12-21T20:14:02+00:00,paper,YOBRO,sell,503305.961882,5.807076056e-06,2.92,0.0000,floor -60% (-72%)
