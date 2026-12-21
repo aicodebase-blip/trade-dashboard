@@ -80,3 +80,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T00:45:01+00:00,paper,BUTTHOLE,buy,41743.726268,0.0002395569561,10.00,0.0900,"deep_pool: 14m old, liq $53,617, quote +1% vs screen (testing)"
 2026-12-21T00:45:55+00:00,paper,PUMPMAS,sell,75744.923314,0.0001615073257,12.23,0.0000,deep_pool: time limit 30m (+17%)
 2026-12-21T01:15:55+00:00,paper,BUTTHOLE,sell,41743.726268,0.0003729255002,15.57,0.0000,deep_pool: target +50% (+59%)
+2026-12-21T01:20:00+00:00,paper,XEXE,buy,90968.143601,0.0001099285926,10.00,0.6667,"deep_pool: 11m old, liq $19,945, quote +7% vs screen (testing)"
+2026-12-21T01:20:00+00:00,paper,XEXE,buy,90923.791993,0.0001099822146,10.00,0.6712,"runner: 11m old, liq $19,945, quote +7% vs screen (paused)"
