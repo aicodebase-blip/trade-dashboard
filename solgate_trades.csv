@@ -20,3 +20,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T02:27:57+00:00,paper,Electrician,buy,1121234.565716,2.229685096e-05,25.00,0.8038,"7/7 gates, half size: no creator history"
 2026-12-21T02:51:57+00:00,paper,christmas,buy,2236296.485318,1.117919747e-05,25.00,2.1674,"7/7 gates, half size: no creator history"
 2026-12-21T02:55:00+00:00,paper,LAURA,buy,4847761.940042,5.157018911e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
+2026-12-21T03:13:02+00:00,paper,XRAY,buy,4510734.468015,5.542334664e-06,25.00,0.0000,"7/7 gates, half size: no creator history"

@@ -116,3 +116,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T03:00:56+00:00,paper,LITT,sell,518400.719542,1.327478289e-05,6.88,0.0000,runner: stop -30% (-32%)
 2026-12-21T03:02:56+00:00,paper,LAURA,sell,1855492.233222,3.389197156e-06,6.29,0.0000,surge: stop -30% (-36%)
 2026-12-21T03:02:56+00:00,paper,LAURA,sell,1855407.452352,3.389378431e-06,6.29,0.0000,runner: stop -30% (-36%)
+2026-12-21T03:11:02+00:00,paper,XRAY,buy,357352.208376,2.798359648e-05,10.00,0.6195,"runner: 4m old, liq $9,637, quote +7% vs screen (testing)"
+2026-12-21T03:12:02+00:00,paper,MYSANTA,buy,49734.339231,0.0002010683193,10.00,0.2123,"deep_pool: 6m old, liq $27,635, quote +2% vs screen (testing)"
+2026-12-21T03:12:03+00:00,paper,MYSANTA,buy,49734.100383,0.0002010692849,10.00,0.2123,"runner: 6m old, liq $27,635, quote +2% vs screen (testing)"
+2026-12-21T03:12:56+00:00,paper,XRAY,sell,357352.208376,4.652922134e-06,1.66,0.0000,runner: stop -30% (-49%)
