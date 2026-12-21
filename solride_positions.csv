@@ -1,5 +1,5 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,POPCAT,66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH,entry,2026-12-21T11:16:31Z,14,9.53,18.59,1.02,1.32,first hour,,0.7,1055,716,24.0,
+open,POPCAT,66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH,entry,2026-12-21T11:16:31Z,29,9.53,36.08,1.50,1.50,first hour,,0.6,1203,823,27.0,
 closed,MIRIN,,entry,,160,9.61,17.47,1.82,2.16,,,,,,,trail -30% on 5-min close from 2.1x peak (plain) (+48%)
 closed,MCAP,,entry,,63,9.65,5.59,0.58,1.29,,,,,,,stop: 5-min close -30% after first hour (-41%)
 closed,UP,,entry,,61,9.62,2.86,0.30,1.58,,,,,,,floor -60% (-68%)
