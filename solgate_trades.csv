@@ -26,3 +26,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T03:42:57+00:00,paper,Hermes,buy,2476837.481571,1.00935165e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-21T03:58:02+00:00,paper,Inked,buy,1860721.824302,1.343564614e-05,25.00,1.0525,"7/7 gates, half size: no creator history"
 2026-12-21T04:03:57+00:00,paper,AGI,buy,1942442.762980,1.28703921e-05,25.00,0.0979,"7/7 gates, half size: no creator history"
+2026-12-21T04:28:02+00:00,paper,bork,buy,1880881.993940,1.329163663e-05,25.00,0.0000,"7/7 gates, half size: no creator history"

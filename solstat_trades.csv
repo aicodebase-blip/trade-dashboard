@@ -135,3 +135,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T04:03:05+00:00,paper,AGI,buy,742695.421467,1.34644697e-05,10.00,0.7609,"survivor: 45m old, liq $6,195, quote +8% vs screen (testing)"
 2026-12-21T04:03:12+00:00,paper,SPEPE,buy,29963.251195,0.0003337421542,10.00,0.0132,"deep_pool: 23m old, liq $36,156, quote +0% vs screen (testing)"
 2026-12-21T04:04:57+00:00,paper,AGI,sell,742695.421467,1.130131647e-05,8.39,0.0000,survivor: stop -10% (-12%)
+2026-12-21T04:13:57+00:00,paper,TIA,sell,1174608.879787,3.578388579e-06,4.20,0.0000,runner: stop -30% (-57%)
+2026-12-21T04:28:05+00:00,paper,bork,buy,1162091.174694,8.605176786e-06,10.00,0.0000,"fresh: 4m old, liq $8,802, quote -65% vs screen (paused)"
