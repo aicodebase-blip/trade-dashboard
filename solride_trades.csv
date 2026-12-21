@@ -67,3 +67,10 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T18:28:22+00:00,paper,SORAMI,buy,1173409.915491,7.88170666e-06,9.25,0.0000,"7/7 gates, 28m old, liq $0, top-10 25%, half size: no creator history"
 2026-12-21T18:35:15+00:00,paper,Bears,sell,308171.465710,6.238929992e-05,19.23,0.0000,trail -45% on 5-min close from 8.5x peak (runner) (+338%)
 2026-12-21T18:35:15+00:00,paper,Bears,sell,157305.238877,6.245859369e-05,9.83,0.0000,add-on: parent closed (trail -45% on 5-min close from 8.5x peak (runner) (+338%))
+2026-12-21T18:56:15+00:00,paper,Yin,sell,1443519.252804,4.06679162e-06,5.87,0.0000,floor -60% (-63%)
+2026-12-21T18:56:19+00:00,paper,mental,buy,92270.603094,9.706162525e-05,8.96,0.0000,"7/7 gates, 13m old, liq $19,897, top-10 25%, half size: no creator history"
+2026-12-21T18:58:18+00:00,paper,bro,buy,1193680.858195,7.509233921e-06,8.96,0.0000,"7/7 gates, 4m old, liq $0, top-10 25%, half size: no creator history"
+2026-12-21T19:01:16+00:00,paper,bro,sell,1193680.858195,2.339356438e-06,2.79,0.0000,floor -60% (-64%)
+2026-12-21T19:10:19+00:00,paper,RENT,buy,291013.028666,3.057370085e-05,8.90,0.5569,"7/7 gates, 3m old, liq $0, top-10 23%, half size: no creator history"
+2026-12-21T19:11:15+00:00,paper,SORAMI,sell,586704.957745,1.719368972e-05,10.09,0.0000,half at 2x (+133%): rest is house money
+2026-12-21T19:11:19+00:00,paper,SHROUD,buy,2389401.147756,3.802407796e-06,9.09,0.0000,"7/7 gates, 79m old, liq $0, top-10 29%, half size: no creator history"
