@@ -153,3 +153,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T06:01:58+00:00,paper,PRIME,sell,1003151.794060,9.313014297e-06,9.34,0.0000,runner: time limit 360m (-5%)
 2026-12-21T06:03:04+00:00,paper,BETKOIN,sell,291956.814414,2.519261629e-05,7.36,0.0000,surge: stop -30% (-36%)
 2026-12-21T06:03:04+00:00,paper,BETKOIN,sell,291983.673892,2.519333668e-05,7.36,0.0000,deep_pool: stop -30% (-36%)
+2026-12-21T06:05:59+00:00,paper,REINDEER,sell,1355957.951516,3.847703385e-06,5.22,0.0000,fresh: stop -30% (-45%)
