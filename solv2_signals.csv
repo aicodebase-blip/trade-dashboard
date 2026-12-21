@@ -13,3 +13,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-21T23:39:19+00:00,MEMEC,GvdGX1CAWwiyes6cjrb9XP6Q8hM6hTbkAaiCs67QgSqi,1797894545,1.928e-05,0,0.158,skip,"price 0.16x, needs 1.5x"
 2026-12-21T23:39:19+00:00,GODWHEEL,13Ae1nfBh5HxohiwzcVrqy42RKqr4zpEXEieNwUCpump,1797894545,1.768e-05,0,0.950,skip,"price 0.95x, needs 1.5x"
 2026-12-21T23:39:19+00:00,FELT,4CVNR36VdB4SFB29s7rocFbEt9zYGvzYdAazMuQtpump,1797894545,1.233e-05,6083,0.829,skip,"price 0.83x, needs 1.5x"
+2026-12-21T23:42:19+00:00,Poke,8VmwMsaeeb7Dm3vrSQCvXW15DKzDPN1ESDUf3NjPpump,1797894725,6.883e-06,0,,veto,FAIL: error: HTTP Error 400: Bad Request
+2026-12-21T23:51:19+00:00,after,AfterL9UDAJLxsZf343zSQnQsL9B4Ld9reMdqwHDHwvR,1797895266,8.31e-06,0,0.834,skip,"price 0.83x, needs 1.5x"
+2026-12-21T23:53:19+00:00,GLAB,ETqr8344WGCjYUXn4Zcu9GwsLJCPgjj4tRywuqU3mfun,1797895386,9.351e-05,29578,0.493,skip,"price 0.49x, needs 1.5x"
