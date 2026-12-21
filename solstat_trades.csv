@@ -187,3 +187,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T12:54:49+00:00,paper,AOP,sell,1389780.378413,1.823768014e-06,2.53,0.0000,runner: stop -30% (-71%)
 2026-12-21T12:58:59+00:00,paper,TINCAN,buy,1019064.895800,9.812917746e-06,10.00,1.8495,"runner: 2m old, liq $0, quote +22% vs screen (testing)"
 2026-12-21T13:02:49+00:00,paper,TINCAN,sell,1019064.895800,6.206942292e-06,6.33,0.0000,runner: stop -30% (-35%)
+2026-12-21T13:15:54+00:00,paper,Goonman,buy,1158199.072530,8.634094291e-06,10.00,0.0000,"runner: 43m old, liq $0, quote -0% vs screen (testing)"
+2026-12-21T13:21:53+00:00,paper,Goonman,buy,1843496.695495,3.712635464e-05,68.44,6.7958,"deep_pool: 22m old, liq $10,740, quote +12% vs screen (scaled)"
+2026-12-21T13:21:54+00:00,paper,Goonman,buy,277937.153600,3.597935674e-05,10.00,0.7058,"runner: 22m old, liq $10,740, quote +12% vs screen (testing)"

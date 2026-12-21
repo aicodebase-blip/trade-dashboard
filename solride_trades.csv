@@ -17,3 +17,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T11:25:28+00:00,paper,MIRIN,sell,48521.799261,0.0001541451495,7.48,0.0000,trail -30% on 5-min close from 2.1x peak (plain) (+48%)
 2026-12-21T11:51:28+00:00,paper,POPCAT,sell,187483.925304,0.0001004670932,18.84,0.0000,half at 2x (+103%): rest is house money
 2026-12-21T12:35:28+00:00,paper,POPCAT,sell,187483.925305,5.721034474e-05,10.73,0.0000,trail -30% on 5-min close from 4.5x peak (plain) (+131%)
+2026-12-21T13:15:33+00:00,paper,Goonman,buy,1089077.054986,8.979524974e-06,9.78,0.3469,"7/7 gates, 43m old, liq $0, top-10 27%, half size: no creator history"
+2026-12-21T13:21:32+00:00,paper,Goonman,buy,270483.363824,3.609921547e-05,9.76,0.5651,"7/7 gates, 22m old, liq $10,836, top-10 27%, half size: no creator history"
