@@ -1,0 +1,6 @@
+time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
+2026-12-21T23:04:18+00:00,tiger,G6queH5BKRJYqzdScB4xD4nLFQm7zdQJfSxwMHyxpump,1797892443,5.301e-06,0,0.954,skip,"price 0.95x, needs 1.5x"
+2026-12-21T23:05:18+00:00,SOLLC,5DGb741ZswU4yYHYw6DU68Mu82qksgxgu4UbdcbSoLLC,1797892503,1.851e-05,0,1.013,skip,"price 1.01x, needs 1.5x"
+2026-12-21T23:06:03+00:00,RIFT,Ez94mo15mZ9GAN7H2u1JnG1Xe2PP4SqdTeipYgLjJFh4,1797892562,7.36e-06,0,0.237,skip,"price 0.24x, needs 1.5x"
+2026-12-21T23:07:03+00:00,NANOSAT,FCzY6mAoxPcyXh5e92KBDVRoBzWoQGvoxpWj3tTgpump,1797892622,1.874e-05,7956,0.610,skip,"price 0.61x, needs 1.5x"
+2026-12-21T23:09:18+00:00,vibe,9DykMnBHfZ8LwXqdESVv9knVHV2vGzpmqWHcgUU6pump,1797892744,5.144e-06,0,0.345,skip,"price 0.34x, needs 1.5x"

@@ -116,3 +116,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T22:41:39+00:00,paper,StonksC,buy,52090.434840,0.0001518090606,7.91,0.3443,"7/7 gates, 17m old, liq $23,778, top-10 13%, half size: no creator history"
 2026-12-21T22:47:40+00:00,paper,vibe,sell,1590732.028259,1.94831244e-06,3.10,0.0000,floor -60% (-61%)
 2026-12-21T22:48:40+00:00,paper,tiger,sell,757076.827228,1.028361419e-05,7.79,0.0000,half at 2x (+117%): rest is house money
+2026-12-21T23:00:39+00:00,paper,RON,sell,945212.872134,6.24037312e-06,5.90,0.0000,stop: 5-min close -30% after first hour (-30%)
+2026-12-21T23:00:39+00:00,paper,tiger,sell,757076.827229,6.100988478e-06,4.62,0.0000,trail -30% on 5-min close from 2.1x peak (plain) (+16%)
+2026-12-21T23:04:43+00:00,paper,MEMEC,buy,67034.703353,0.0001165854897,7.82,0.0000,"7/7 gates, 11m old, liq $21,907, top-10 21%, half size: no creator history"
+2026-12-21T23:08:41+00:00,paper,MEMEC,buy,413382.749774,1.890096899e-05,7.81,0.0000,"7/7 gates, 65m old, liq $0, top-10 18%, half size: no creator history"
+2026-12-21T23:10:37+00:00,paper,LOOM,sell,147553.759687,3.385958454e-05,5.00,0.0000,stop: 5-min close -30% after first hour (-37%)
