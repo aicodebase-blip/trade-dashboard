@@ -1,11 +1,13 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Goonman,6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump,entry,2026-12-21T13:21:32Z,207,9.76,8.67,0.89,1.91,waiting for 2x,,0.4,626,427,27.0,
-open,Bears,ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump,entry,2026-12-21T16:45:22Z,3,8.91,13.34,1.27,1.40,first hour,,1.0,1279,1032,24.0,
-open,SHIBMAS,uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump,entry,2026-12-21T15:17:41Z,91,9.25,10.87,1.19,1.36,waiting for 2x,,0.3,239,173,24.0,
-open,marmot,3FKYuieYnY8vg78HYmT5KRPn7gJt3bZTWhcQCpYupump,entry,2026-12-21T15:58:17Z,50,9.18,7.36,0.81,1.18,first hour,,0.1,596,402,21.0,
-open,SNARE,SNAREaDeVWEF91jmwFnXSeALZNxW3vYqmsjFnR9QjAs,entry,2026-12-21T16:15:17Z,33,9.03,8.28,0.94,1.05,first hour,,0.4,706,525,20.0,
-open,ALLOY,2pPVMHcaMrfNfRHxdNK9PCj2NVsr1V8TwmtHCjU7pump,entry,2026-12-21T14:47:32Z,121,9.63,8.50,0.90,1.00,waiting for 2x,,0.0,0,0,1.0,
-open,AXLO,Du1XDGjJYx2dqCG51AMspVHSvzEsMBHvaV4X3fPxpump,entry,2026-12-21T16:45:17Z,3,8.91,7.81,0.89,1.00,first hour,,0.9,101,54,22.0,
+open,Bears,ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump,entry,2026-12-21T16:45:22Z,20,8.91,49.78,6.74,7.28,runner,45,10.8,6188,4638,23.0,
+open,Goonman,6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump,entry,2026-12-21T13:21:32Z,224,9.76,10.29,1.06,1.91,waiting for 2x,,0.2,452,308,28.0,
+open,Bears,ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump,add-on,2026-12-21T16:51:20Z,14,10.00,17.65,1.53,1.65,first hour,,10.8,6188,4638,,
+open,SHIBMAS,uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump,entry,2026-12-21T15:17:41Z,108,9.25,10.52,1.15,1.36,waiting for 2x,,0.4,285,191,23.0,
+open,marmot,3FKYuieYnY8vg78HYmT5KRPn7gJt3bZTWhcQCpYupump,entry,2026-12-21T15:58:17Z,67,9.18,8.88,0.98,1.18,waiting for 2x,,0.0,126,88,22.0,
+open,AXLO,Du1XDGjJYx2dqCG51AMspVHSvzEsMBHvaV4X3fPxpump,entry,2026-12-21T16:45:17Z,20,8.91,9.94,1.13,1.18,first hour,,0.9,93,45,23.0,
+open,SNARE,SNAREaDeVWEF91jmwFnXSeALZNxW3vYqmsjFnR9QjAs,entry,2026-12-21T16:15:17Z,50,9.03,8.39,0.94,1.11,first hour,,0.2,604,496,18.0,
+open,BUBU,8b2hUCx9AtdBxxfWjMqmZU9CDPg5YkXuACm4QVRGhMBc,entry,2026-12-21T16:59:17Z,6,9.44,8.84,0.97,1.00,first hour,,0.9,1108,804,11.0,
+open,ALLOY,2pPVMHcaMrfNfRHxdNK9PCj2NVsr1V8TwmtHCjU7pump,entry,2026-12-21T14:47:32Z,138,9.63,8.48,0.90,1.00,waiting for 2x,,0.0,0,0,1.0,
 closed,LOOM,,entry,,5,9.03,2.29,0.25,1.00,,,,,,,floor -60% (-73%)
 closed,APE,,entry,,6,9.17,2.98,0.32,1.12,,,,,,,floor -60% (-71%)
 closed,QBIT,,entry,,7,9.18,3.19,0.35,1.00,,,,,,,floor -60% (-65%)

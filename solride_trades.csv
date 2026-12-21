@@ -47,3 +47,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T16:31:17+00:00,paper,LOOM,sell,1188205.526296,1.930334399e-06,2.29,0.0000,floor -60% (-73%)
 2026-12-21T16:45:17+00:00,paper,AXLO,buy,1841395.128074,4.836138881e-06,8.91,0.1605,"7/7 gates, 72m old, liq $0, top-10 22%, half size: no creator history"
 2026-12-21T16:45:22+00:00,paper,Bears,buy,616342.931420,1.444851903e-05,8.91,0.0000,"7/7 gates, 32m old, liq $0, top-10 24%, half size: no creator history"
+2026-12-21T16:50:14+00:00,paper,Bears,sell,308171.465710,4.646842941e-05,14.32,0.0000,half at 2x (+149%): rest is house money
+2026-12-21T16:51:20+00:00,paper,Bears,buy,157305.238877,6.357067362e-05,10.00,2.4871,"add-on: runner at 3.3x, gates re-checked"
+2026-12-21T16:59:17+00:00,paper,BUBU,buy,49584.571312,0.0001903777858,9.44,0.0336,"7/7 gates, 29m old, liq $33,389, top-10 11%, half size: no creator history"
