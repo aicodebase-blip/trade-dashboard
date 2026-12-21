@@ -104,6 +104,14 @@ details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px
   <div class="tiles" id="tiles"></div>
 
   <div class="card">
+    <h2>Strategy versions: v2 and v3 <span class="sub" style="font-weight:400">· paper only, from 22 Dec · $1,000 each</span></h2>
+    <div class="sub">New Solana launches, taken from the launch recorder. Both rules were picked from one day of data and are unproven: this is the live test. A version's rules never change once it starts. Improvements run as new versions beside it.</div>
+    <div class="legend" id="versLegend" style="margin-top:8px"></div>
+    <div class="chart" id="versChart"></div>
+    <div id="versTable" style="margin-top:8px;overflow-x:auto"></div>
+  </div>
+
+  <div class="card">
     <h2>Portfolio value</h2>
     <div class="sub">Bot (solid) vs. buying the same coins and never touching them (dashed; not shown for the Solana test, whose coins change). $1,000 start shown as reference.</div>
     <div class="legend" id="legend1"></div>
@@ -225,7 +233,11 @@ function niceTicks(min, max, n = 5) {
   return out;
 }
 
-let DATA = [], SOL = [], SOLC = [], GATES = [], ARMS = [], RIDE = [];
+let DATA = [], SOL = [], SOLC = [], GATES = [], ARMS = [], RIDE = [], VERS = [];
+const VERSIONS = [
+  { id: "solv2", name: "v2 · high win rate", color: "var(--series-1)", rule: "Wait 30 min · buy only if the price is 1.5× first sight or more · sell at +10%, or after 2 h · 10% of the balance per trade", test: "9 of 10 won, +5.4% a trade" },
+  { id: "solv3", name: "v3 · better profit", color: "var(--series-2)", rule: "Wait 10 min · buy only if the price has held and the pool was $10K+ · sell at +50%, or after 6 h · 5% of the balance per trade", test: "12 of 16 won, +13% a trade" },
+];
 const MARKETS = [
   { id: "gold", file: "gold_market.csv", name: "Gold", color: "var(--series-4)", sub: "USD per troy ounce · PAXG on Kraken",
     fmt: v => fmt$(v), tick: v => "$" + v.toLocaleString(), checkLabel: "XAUT check",
@@ -247,6 +259,8 @@ async function refresh() {
   GATES = await load("solgate_checks.csv");
   ARMS = await load("solstat_arms.csv");
   RIDE = await load("solride_positions.csv");
+  VERS = await Promise.all(VERSIONS.map(async v => ({ ...v, tr: await load(v.id + "_trades.csv"), sig: await load(v.id + "_signals.csv"),
+    eq: (await load(v.id + "_equity.csv")).map(x => ({ t: new Date(x.time), equity: +x.equity, holding: +x.holding, unsellable: +x.unsellable })) })));
   SOLC = (await load("sol_market.csv")).map(c => ({ coin: c.coin, t: new Date(c.time), c: +c.close }));
   for (const M of MARKETS) {
     const raw = await load(M.file);
@@ -257,7 +271,7 @@ async function refresh() {
   $("updated").textContent = "Updated " + new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit", second: "2-digit" }) + " · auto-refresh every " + REFRESH + "s";
 }
 
-function render() { renderTiles(); renderEquity(); renderWatch(); renderCoins(); renderTrades(); renderSol(); renderGates(); renderArms(); renderRide(); MARKETS.forEach(renderMarket); }
+function render() { renderTiles(); renderEquity(); renderWatch(); renderCoins(); renderTrades(); renderSol(); renderGates(); renderArms(); renderRide(); renderVersions(); MARKETS.forEach(renderMarket); }
 
 function marketCard(M) {
   let c = $(M.id + "Card");
@@ -641,6 +655,51 @@ function renderArms() {
         <td class="num">${a.trades > 0 ? (a.p_positive * 100).toFixed(0) + "%" : "—"}</td><td class="num">${pct(+a.pnl / 793.59 * 100).replace(/[+−][\d.]+%/, (+a.pnl >= 0 ? "+" : "−") + fmt$(Math.abs(+a.pnl)))}</td>
         <td class="num">${a.open}</td><td class="num">${fmt$(+a.next_stake)}</td></tr>`;
     }).join("") + `</table><div class="sub" style="margin-top:6px">P(edge) = bootstrap probability that the rule's average trade is above zero, from its own closed trades. A rule needs 8 trades before it can scale.</div>`;
+}
+
+function renderVersions() {
+  const host = $("versChart"); host.innerHTML = "";
+  const live = VERS.filter(v => v.eq.length);
+  $("versLegend").innerHTML = VERS.map(v => `<span><i style="border-color:${v.color}"></i>${v.name}</span>`).join("");
+  $("versTable").innerHTML = `<table class="soltab" style="min-width:820px"><tr><th>Version</th><th class="num">Value</th><th class="num">Change</th><th class="num">Closed trades</th><th class="num">Win rate</th><th class="num">Avg trade</th><th class="num">Worst trade</th><th class="num">Open</th><th class="num">Launches judged</th><th>In testing</th></tr>` +
+    VERS.map(v => {
+      const last = v.eq[v.eq.length - 1], ret = v.tr.filter(t => t.side === "sell").map(t => +(t.reason.match(/\(([+-][\d.]+)%\)/) || [])[1]).filter(x => !isNaN(x));
+      const c = (x) => `<span style="color:${x >= 0 ? "var(--good)" : "var(--critical)"}">${fmtPct(x)}</span>`;
+      return `<tr><td><span class="swatch" style="display:inline-block;background:${v.color}"></span> <b>${v.name}</b><div class="sub" style="white-space:normal;max-width:340px">${v.rule}</div></td>
+        <td class="num">${last ? fmt$(last.equity) : "—"}</td><td class="num">${last ? c((last.equity / 1000 - 1) * 100) : "—"}</td><td class="num">${ret.length}</td>
+        <td class="num">${ret.length ? (ret.filter(x => x > 0).length / ret.length * 100).toFixed(0) + "%" : "—"}</td>
+        <td class="num">${ret.length ? c(ret.reduce((a, b) => a + b, 0) / ret.length) : "—"}</td><td class="num">${ret.length ? c(Math.min(...ret)) : "—"}</td>
+        <td class="num">${last ? last.holding + (last.unsellable ? ` (${last.unsellable} can't sell)` : "") : "—"}</td><td class="num">${v.sig.length}</td><td class="sub" style="white-space:normal;min-width:110px">${v.test}</td></tr>`;
+    }).join("") + "</table>";
+  if (!live.some(v => v.eq.length > 1)) { host.innerHTML = '<div class="empty">Waiting for the first checks…</div>'; return; }
+  const W = host.clientWidth, H = 200, m = { l: 56, r: 64, t: 12, b: 24 }, all = live.flatMap(v => v.eq);
+  const t0 = Math.min(...all.map(p => +p.t)), t1 = Math.max(...all.map(p => +p.t), t0 + 6 * 3600e3);
+  let lo = Math.min(1000, ...all.map(p => p.equity)), hi = Math.max(1000, ...all.map(p => p.equity)); const pad = Math.max((hi - lo) * .15, 5); lo -= pad; hi += pad;
+  const x = t => m.l + (t - t0) / (t1 - t0) * (W - m.l - m.r), y = v => m.t + (1 - (v - lo) / (hi - lo)) * (H - m.t - m.b);
+  const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, height: H, role: "img", "aria-label": "Value of v2 and v3 over time" }, host);
+  for (const v of niceTicks(lo, hi, 4)) {
+    el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: "var(--grid)" }, svg);
+    el("text", { x: m.l - 8, y: y(v) + 4, "text-anchor": "end" }, svg).textContent = "$" + v.toLocaleString();
+  }
+  for (let i = 0; i <= 3; i++) el("text", { x: x(t0 + (t1 - t0) * i / 3), y: H - 6, "text-anchor": i === 0 ? "start" : i === 3 ? "end" : "middle" }, svg).textContent = tfmt(new Date(t0 + (t1 - t0) * i / 3));
+  const ends = [];
+  for (const v of live) {
+    el("path", { d: v.eq.map((p, i) => (i ? "L" : "M") + x(+p.t).toFixed(1) + "," + y(p.equity).toFixed(1)).join(""), fill: "none", stroke: v.color, "stroke-width": 2, "stroke-linejoin": "round" }, svg);
+    const l = v.eq[v.eq.length - 1]; ends.push({ x: x(+l.t), y: y(l.equity), n: v.name.split(" ")[0] });
+  }
+  ends.sort((a, b) => a.y - b.y); if (ends[1] && ends[1].y - ends[0].y < 14) ends[1].y = ends[0].y + 14;
+  for (const e of ends) { const t = el("text", { x: e.x + 8, y: e.y + 4 }, svg); t.textContent = e.n; t.style.fill = "var(--text-primary)"; }
+  const tip = document.createElement("div"); tip.className = "tip"; host.appendChild(tip);
+  const cross = el("line", { y1: m.t, y2: H - m.b, stroke: "var(--axis)", visibility: "hidden" }, svg);
+  const hit = el("rect", { x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: "transparent" }, svg);
+  hit.addEventListener("mousemove", (ev) => {
+    const b = svg.getBoundingClientRect(), px = (ev.clientX - b.left) * (W / b.width), tt = t0 + (px - m.l) / (W - m.l - m.r) * (t1 - t0);
+    const near = live.map(v => v.eq.reduce((a, q) => Math.abs(q.t - tt) < Math.abs(a.t - tt) ? q : a)), cx = x(+near[0].t);
+    cross.setAttribute("x1", cx); cross.setAttribute("x2", cx); cross.setAttribute("visibility", "visible");
+    tip.innerHTML = `<div class="sub" style="margin-bottom:4px">${tfmt(near[0].t)}</div>` + live.map((v, i) => `<div class="row"><span><span class="swatch" style="display:inline-block;background:${v.color}"></span> ${v.name}</span><b>${fmt$(near[i].equity)}</b></div>`).join("");
+    tip.style.display = "block"; tip.style.left = Math.min(cx / W * b.width + 14, b.width - tip.offsetWidth - 4) + "px"; tip.style.top = "10px";
+  });
+  hit.addEventListener("mouseleave", () => { tip.style.display = "none"; cross.setAttribute("visibility", "hidden"); });
 }
 
 function renderRide() {

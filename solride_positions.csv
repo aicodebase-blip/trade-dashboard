@@ -1,9 +1,9 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,FATBIRD,CdedntPei3nWu1kDon5nYM7CcLQKFKF3ZUZ3wpMupump,entry,2026-12-21T18:17:18Z,246,9.11,20.84,2.60,2.97,house money,30,0.8,83,61,39.0,
-open,LOOM,9pdsfcNCq2SxGXSam43kxW7DT16VTfenEejdFUetpump,entry,2026-12-21T22:07:50Z,16,8.22,7.39,0.90,1.58,first hour,,1.0,1713,1379,28.0,
-open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,263,9.11,11.34,1.28,1.53,waiting for 2x,,0.5,132,85,26.0,
-open,RON,Hn7xiYugATcBrikktZUg2wZ1FWi1SbPJ5pwSwLFQ4gza,entry,2026-12-21T21:20:45Z,63,8.47,7.54,0.84,1.23,waiting for 2x,,0.1,620,414,22.0,
-open,WIFC,7qkDnrEDuKy5pY3Q2AynwLnAsvWjTfEErqz1CNS8pump,entry,2026-12-21T21:48:43Z,35,8.31,7.93,1.00,1.16,first hour,,0.4,4721,1028,15.0,
+open,FATBIRD,CdedntPei3nWu1kDon5nYM7CcLQKFKF3ZUZ3wpMupump,entry,2026-12-21T18:17:18Z,252,9.11,20.46,2.45,2.97,house money,30,0.8,81,65,39.0,
+open,LOOM,9pdsfcNCq2SxGXSam43kxW7DT16VTfenEejdFUetpump,entry,2026-12-21T22:07:50Z,22,8.22,6.09,0.77,1.58,first hour,,1.0,1748,1410,28.0,
+open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,269,9.11,11.30,1.32,1.53,waiting for 2x,,0.5,122,82,26.0,
+open,RON,Hn7xiYugATcBrikktZUg2wZ1FWi1SbPJ5pwSwLFQ4gza,entry,2026-12-21T21:20:45Z,69,8.47,7.01,0.84,1.23,waiting for 2x,,0.0,355,255,24.0,
+closed,WIFC,,entry,,41,8.31,0.11,0.01,1.16,,,,,,,floor -60% (-96%)
 closed,NFTC,,entry,,16,8.23,1.99,0.24,1.16,,,,,,,floor -60% (-72%)
 closed,BITTY,,entry,,6,8.23,2.85,0.35,1.00,,,,,,,floor -60% (-62%)
 closed,SHROUD,,entry,,184,9.09,7.34,0.81,1.00,,,,,,,stale: never reached 1.5x in 3h (-18%)
@@ -43,4 +43,3 @@ closed,AUTON,,entry,,87,9.62,12.25,1.27,4.01,,,,,,,trail -30% on 5-min close fro
 closed,PUPPET,,entry,,21,9.70,4.51,0.47,1.54,,,,,,,floor -60% (-61%)
 closed,SOLCHY,,entry,,12,9.66,3.93,0.41,1.31,,,,,,,floor -60% (-61%)
 closed,DEXTER,,entry,,16,9.65,3.76,0.39,1.13,,,,,,,floor -60% (-60%)
-closed,SUBLET,,entry,,30,9.71,4.04,0.42,1.00,,,,,,,floor -60% (-61%)
