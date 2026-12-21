@@ -93,3 +93,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T20:51:57+00:00,paper,CATEMAS,buy,79853.412400,0.0001072061389,8.56,0.0000,"7/7 gates, 21m old, liq $20,122, top-10 14%, half size: no creator history"
 2026-12-21T21:04:09+00:00,paper,SOLCPAD,buy,764228.787752,1.11829994e-05,8.55,0.5220,"7/7 gates, 17m old, liq $0, top-10 27%, half size: no creator history"
 2026-12-21T21:05:57+00:00,paper,CC,sell,19546.682614,0.0003814182257,7.46,0.0000,trail -30% on 5-min close from 2.7x peak (plain) (+73%)
+2026-12-21T21:20:45+00:00,paper,RON,buy,945212.872134,8.960669269e-06,8.47,0.1178,"7/7 gates, 4m old, liq $0, top-10 20%, half size: no creator history"
+2026-12-21T21:22:50+00:00,paper,mental,sell,92270.603094,1.302245742e-06,0.12,0.0000,"rug guard: liquidity pulled (36% of pool depth gone in 5 min, now $1,586) (-98%)"
