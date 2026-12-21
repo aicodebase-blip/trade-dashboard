@@ -79,3 +79,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T00:39:55+00:00,paper,SOLC,sell,246156.303609,1.015952045e-05,2.50,0.0000,runner: stop -30% (-36%)
 2026-12-21T00:45:01+00:00,paper,BUTTHOLE,buy,41743.726268,0.0002395569561,10.00,0.0900,"deep_pool: 14m old, liq $53,617, quote +1% vs screen (testing)"
 2026-12-21T00:45:55+00:00,paper,PUMPMAS,sell,75744.923314,0.0001615073257,12.23,0.0000,deep_pool: time limit 30m (+17%)
+2026-12-21T01:15:55+00:00,paper,BUTTHOLE,sell,41743.726268,0.0003729255002,15.57,0.0000,deep_pool: target +50% (+59%)

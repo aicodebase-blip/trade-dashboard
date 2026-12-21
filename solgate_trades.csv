@@ -13,3 +13,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T00:03:57+00:00,paper,Pumpai,buy,624267.035013,4.004696484e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-21T00:15:57+00:00,paper,Monchy,buy,754332.835355,3.314186898e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-21T00:16:00+00:00,paper,PUMPMAS,buy,186153.386899,0.000134297852,25.00,0.9862,"7/7 gates, half size: no creator history"
+2026-12-21T01:12:57+00:00,paper,clog,buy,3227909.434720,7.744950875e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
