@@ -73,3 +73,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T00:26:57+00:00,paper,Monchy,sell,300094.413789,2.55434245e-05,7.67,0.0000,fresh: time limit 10m (-26%)
 2026-12-21T00:30:01+00:00,paper,SOLC,buy,240422.911170,4.159337374e-05,10.00,1.0827,"deep_pool: 1m old, liq $11,563, quote +13% vs screen (testing)"
 2026-12-21T00:30:01+00:00,paper,SOLC,buy,246156.303609,4.062459443e-05,10.00,0.8701,"runner: 1m old, liq $11,563, quote +13% vs screen (paused)"
+2026-12-21T00:30:55+00:00,paper,Monchy,sell,301432.771190,2.091704553e-05,6.31,0.0000,deep_pool: stop -30% (-31%)
+2026-12-21T00:34:58+00:00,paper,Cheese,sell,135875.078929,0.0001089294087,14.80,0.0000,"runner: target +100% (+140%), sold 50%"
+2026-12-21T00:39:55+00:00,paper,SOLC,sell,240422.911170,1.020992545e-05,2.45,0.0000,deep_pool: stop -30% (-37%)
+2026-12-21T00:39:55+00:00,paper,SOLC,sell,246156.303609,1.015952045e-05,2.50,0.0000,runner: stop -30% (-36%)
+2026-12-21T00:45:01+00:00,paper,BUTTHOLE,buy,41743.726268,0.0002395569561,10.00,0.0900,"deep_pool: 14m old, liq $53,617, quote +1% vs screen (testing)"
+2026-12-21T00:45:55+00:00,paper,PUMPMAS,sell,75744.923314,0.0001615073257,12.23,0.0000,deep_pool: time limit 30m (+17%)
