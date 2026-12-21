@@ -104,3 +104,15 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T02:39:02+00:00,paper,OOPS,buy,711764.201310,1.404959674e-05,10.00,0.2844,"survivor: 65m old, liq $0, quote +3% vs screen (testing)"
 2026-12-21T02:39:03+00:00,paper,OOPS,buy,711957.115669,1.404578981e-05,10.00,0.2818,"runner: 65m old, liq $0, quote +3% vs screen (testing)"
 2026-12-21T02:51:03+00:00,paper,christmas,buy,841944.115108,1.187727287e-05,10.00,0.0000,"runner: 17m old, liq $0, quote -3% vs screen (testing)"
+2026-12-21T02:54:02+00:00,paper,LITT,buy,518403.838723,1.928998062e-05,10.00,0.2644,"survivor: 54m old, liq $0, quote +3% vs screen (testing)"
+2026-12-21T02:54:02+00:00,paper,LITT,buy,518400.719542,1.929009668e-05,10.00,0.2644,"runner: 54m old, liq $0, quote +3% vs screen (testing)"
+2026-12-21T02:54:08+00:00,paper,LAURA,buy,1855492.233222,5.389405475e-06,10.00,1.5482,"surge: 261m old, liq $0, quote +18% vs screen (testing)"
+2026-12-21T02:54:08+00:00,paper,LAURA,buy,1855444.912388,5.389542925e-06,10.00,1.5484,"survivor: 261m old, liq $0, quote +18% vs screen (testing)"
+2026-12-21T02:54:09+00:00,paper,LAURA,buy,1855407.452352,5.389651738e-06,10.00,1.5486,"runner: 261m old, liq $0, quote +18% vs screen (testing)"
+2026-12-21T02:54:56+00:00,paper,OOPS,sell,711764.201310,1.592067005e-05,11.33,0.0000,survivor: time limit 15m (+18%)
+2026-12-21T02:55:56+00:00,paper,christmas,sell,841944.115108,7.795615982e-06,6.56,0.0000,runner: stop -30% (-32%)
+2026-12-21T02:57:56+00:00,paper,LITT,sell,518403.838723,1.525598078e-05,7.91,0.0000,survivor: stop -10% (-17%)
+2026-12-21T02:58:56+00:00,paper,LAURA,sell,1855444.912388,4.046749084e-06,7.51,0.0000,survivor: stop -10% (-24%)
+2026-12-21T03:00:56+00:00,paper,LITT,sell,518400.719542,1.327478289e-05,6.88,0.0000,runner: stop -30% (-32%)
+2026-12-21T03:02:56+00:00,paper,LAURA,sell,1855492.233222,3.389197156e-06,6.29,0.0000,surge: stop -30% (-36%)
+2026-12-21T03:02:56+00:00,paper,LAURA,sell,1855407.452352,3.389378431e-06,6.29,0.0000,runner: stop -30% (-36%)
