@@ -120,3 +120,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T03:12:02+00:00,paper,MYSANTA,buy,49734.339231,0.0002010683193,10.00,0.2123,"deep_pool: 6m old, liq $27,635, quote +2% vs screen (testing)"
 2026-12-21T03:12:03+00:00,paper,MYSANTA,buy,49734.100383,0.0002010692849,10.00,0.2123,"runner: 6m old, liq $27,635, quote +2% vs screen (testing)"
 2026-12-21T03:12:56+00:00,paper,XRAY,sell,357352.208376,4.652922134e-06,1.66,0.0000,runner: stop -30% (-49%)
+2026-12-21T03:33:01+00:00,paper,chinamaxxing,buy,625476.472238,1.59878116e-05,10.00,0.1800,"runner: 8m old, liq $0, quote +2% vs screen (testing)"
+2026-12-21T03:34:04+00:00,paper,TIA,buy,1174663.429017,8.513076812e-06,10.00,0.0000,"survivor: 41m old, liq $0, quote -1% vs screen (testing)"
+2026-12-21T03:34:05+00:00,paper,TIA,buy,1174608.879787,8.513472163e-06,10.00,0.0000,"runner: 41m old, liq $0, quote -1% vs screen (testing)"
+2026-12-21T03:36:56+00:00,paper,chinamaxxing,sell,625476.472238,6.170975522e-06,3.86,0.0000,runner: stop -30% (-51%)
+2026-12-21T03:41:02+00:00,paper,Hermes,buy,767441.783559,1.303030434e-05,10.00,0.0000,"runner: 6m old, liq $0, quote -22% vs screen (testing)"
