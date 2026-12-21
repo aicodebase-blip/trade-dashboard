@@ -5,3 +5,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T07:59:52+00:00,paper,UPDOG,buy,355705.626584,2.755104513e-05,9.80,0.0000,"7/7 gates, 7m old, liq $0, top-10 20%, half size: no creator history"
 2026-12-21T08:02:49+00:00,paper,compute,sell,552234.423216,3.940612733e-06,2.18,0.0000,floor -60% (-79%)
 2026-12-21T08:05:50+00:00,paper,UPDOG,sell,355705.626584,1.105288111e-05,3.93,0.0000,floor -60% (-61%)
+2026-12-21T08:12:52+00:00,paper,EIM1,buy,532396.926205,1.812452594e-05,9.65,0.0000,"7/7 gates, 1m old, liq $8,328, top-10 23%, half size: no creator history"
