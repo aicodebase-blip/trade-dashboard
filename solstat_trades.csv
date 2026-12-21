@@ -265,3 +265,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T20:44:47+00:00,paper,RECORD,sell,235033.650171,3.141988815e-05,7.38,0.0000,survivor: stop -10% (-21%)
 2026-12-21T20:45:54+00:00,paper,CONFESSIONS,buy,2658929.318291,3.760912308e-06,10.00,0.0000,"runner: 11m old, liq $0, quote -18% vs screen (paused)"
 2026-12-21T20:46:47+00:00,paper,RECORD,sell,232507.185200,2.838216804e-05,6.60,0.0000,deep_pool: stop -30% (-31%)
+2026-12-21T20:51:52+00:00,paper,CATEMAS,buy,93388.689079,0.0001070793487,10.00,0.0000,"deep_pool: 21m old, liq $20,287, quote -2% vs screen (testing)"

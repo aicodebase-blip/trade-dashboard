@@ -90,3 +90,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T20:25:57+00:00,paper,TED,buy,714229.103411,1.2188675e-05,8.71,0.1205,"7/7 gates, 207m old, liq $0, top-10 24%, half size: no creator history"
 2026-12-21T20:35:54+00:00,paper,igloo,sell,782644.759972,8.264619315e-06,6.47,0.0000,stop: 5-min close -30% after first hour (-24%)
 2026-12-21T20:46:00+00:00,paper,CONFESSIONS,buy,2373198.487978,3.616919515e-06,8.58,0.0000,"7/7 gates, 11m old, liq $0, top-10 19%, half size: no creator history"
+2026-12-21T20:51:57+00:00,paper,CATEMAS,buy,79853.412400,0.0001072061389,8.56,0.0000,"7/7 gates, 21m old, liq $20,122, top-10 14%, half size: no creator history"
+2026-12-21T21:04:09+00:00,paper,SOLCPAD,buy,764228.787752,1.11829994e-05,8.55,0.5220,"7/7 gates, 17m old, liq $0, top-10 27%, half size: no creator history"
