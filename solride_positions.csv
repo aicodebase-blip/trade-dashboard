@@ -1,5 +1,5 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,MIRIN,cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump,entry,2026-12-21T08:45:08Z,132,9.61,18.93,1.92,2.16,house money,30,0.5,2855,2224,24.0,
+open,MIRIN,cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump,entry,2026-12-21T08:45:08Z,149,9.61,17.05,1.63,2.16,house money,30,0.3,1854,1316,25.0,
 closed,MCAP,,entry,,63,9.65,5.59,0.58,1.29,,,,,,,stop: 5-min close -30% after first hour (-41%)
 closed,UP,,entry,,61,9.62,2.86,0.30,1.58,,,,,,,floor -60% (-68%)
 closed,EIM1,,entry,,51,9.65,2.97,0.31,1.30,,,,,,,floor -60% (-70%)
