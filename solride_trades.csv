@@ -76,3 +76,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T19:11:19+00:00,paper,SHROUD,buy,2389401.147756,3.802407796e-06,9.09,0.0000,"7/7 gates, 79m old, liq $0, top-10 29%, half size: no creator history"
 2026-12-21T19:20:22+00:00,paper,igloo,buy,782644.759972,1.131448616e-05,8.86,0.0000,"7/7 gates, 208m old, liq $0, top-10 26%, half size: no creator history"
 2026-12-21T19:43:31+00:00,paper,AGENTBAY,buy,468320.447907,1.882641201e-05,8.82,0.0000,"7/7 gates, 5m old, liq $8,373, top-10 23%, half size: no creator history"
+2026-12-21T19:44:11+00:00,paper,BOARD,buy,1001979.884020,8.811316124e-06,8.83,0.0000,"7/7 gates, 3m old, liq $0, top-10 18%, half size: no creator history"
+2026-12-21T19:45:57+00:00,paper,AGENTBAY,sell,468320.447907,7.912812726e-06,3.71,0.0000,floor -60% (-61%)
+2026-12-21T19:46:03+00:00,paper,YOBRO,buy,503305.961882,1.745747729e-05,8.79,0.3359,"7/7 gates, 16m old, liq $0, top-10 29%, half size: no creator history"
+2026-12-21T19:48:04+00:00,paper,BOARD,sell,1001979.884020,2.701982388e-06,2.71,0.0000,floor -60% (-73%)
+2026-12-21T19:55:58+00:00,paper,SORAMI,sell,586704.957746,9.088938025e-06,5.33,0.0000,trail -30% on 5-min close from 2.7x peak (plain) (+22%)
