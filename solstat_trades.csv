@@ -227,3 +227,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T18:10:36+00:00,paper,RATCOL,sell,1095100.853397,7.924261015e-06,8.68,0.0000,fresh: time limit 10m (-17%)
 2026-12-21T18:22:41+00:00,paper,SI,buy,1989275.188160,5.026956582e-06,10.00,0.0000,"runner: 14m old, liq $0, quote -2% vs screen (paused)"
 2026-12-21T18:34:37+00:00,paper,SI,sell,994637.594080,1.027603025e-05,10.22,0.0000,"runner: target +100% (+101%), sold 50%"
+2026-12-21T18:42:42+00:00,paper,CATMAS,buy,53390.595749,0.0001872989027,10.00,0.0587,"deep_pool: 11m old, liq $26,641, quote +1% vs screen (testing)"
+2026-12-21T18:46:37+00:00,paper,SI,sell,994637.594080,1.281858747e-05,12.75,0.0000,runner: trail -30% from peak (+119%)
+2026-12-21T18:46:37+00:00,paper,CATMAS,sell,53390.595749,0.0001155975488,6.17,0.0000,deep_pool: stop -30% (-33%)
+2026-12-21T18:48:41+00:00,paper,perc,buy,215286.883359,4.644964823e-05,10.00,0.0000,"survivor: 65m old, liq $17,246, quote -2% vs screen (paused)"
+2026-12-21T18:48:42+00:00,paper,perc,buy,200286.190468,4.992855462e-05,10.00,0.5024,"deep_pool: 65m old, liq $17,246, quote -2% vs screen (testing)"
+2026-12-21T18:51:36+00:00,paper,perc,sell,215286.883359,4.162778456e-05,8.96,0.0000,survivor: stop -10% (-18%)
