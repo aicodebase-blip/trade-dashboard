@@ -50,3 +50,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T16:50:14+00:00,paper,Bears,sell,308171.465710,4.646842941e-05,14.32,0.0000,half at 2x (+149%): rest is house money
 2026-12-21T16:51:20+00:00,paper,Bears,buy,157305.238877,6.357067362e-05,10.00,2.4871,"add-on: runner at 3.3x, gates re-checked"
 2026-12-21T16:59:17+00:00,paper,BUBU,buy,49584.571312,0.0001903777858,9.44,0.0336,"7/7 gates, 29m old, liq $33,389, top-10 11%, half size: no creator history"
+2026-12-21T17:30:14+00:00,paper,marmot,sell,1236580.446357,4.392037749e-06,5.43,0.0000,stop: 5-min close -30% after first hour (-42%)
+2026-12-21T17:30:15+00:00,paper,SNARE,sell,1032166.702897,5.758788753e-06,5.94,0.0000,stop: 5-min close -30% after first hour (-33%)
+2026-12-21T17:35:14+00:00,paper,Goonman,sell,270483.363824,1.906366782e-05,5.16,0.0000,stop: 5-min close -30% after first hour (-46%)
