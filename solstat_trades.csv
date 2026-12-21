@@ -101,3 +101,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T02:31:56+00:00,paper,Electrician,sell,397416.481405,3.264157529e-06,1.30,0.0000,fresh: stop -30% (-77%)
 2026-12-21T02:31:57+00:00,paper,Electrician,sell,397414.766570,3.327070636e-06,1.32,0.0000,runner: stop -30% (-77%)
 2026-12-21T02:37:00+00:00,paper,XEXE,sell,90923.791993,7.404630683e-05,6.73,0.0000,runner: stop -30% (-32%)
+2026-12-21T02:39:02+00:00,paper,OOPS,buy,711764.201310,1.404959674e-05,10.00,0.2844,"survivor: 65m old, liq $0, quote +3% vs screen (testing)"
+2026-12-21T02:39:03+00:00,paper,OOPS,buy,711957.115669,1.404578981e-05,10.00,0.2818,"runner: 65m old, liq $0, quote +3% vs screen (testing)"
+2026-12-21T02:51:03+00:00,paper,christmas,buy,841944.115108,1.187727287e-05,10.00,0.0000,"runner: 17m old, liq $0, quote -3% vs screen (testing)"
