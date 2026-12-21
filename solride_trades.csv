@@ -21,3 +21,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T13:21:32+00:00,paper,Goonman,buy,270483.363824,3.609921547e-05,9.76,0.5651,"7/7 gates, 22m old, liq $10,836, top-10 27%, half size: no creator history"
 2026-12-21T13:28:28+00:00,paper,Goonman,sell,1089077.054986,3.352373446e-06,3.65,0.0000,floor -60% (-61%)
 2026-12-21T13:36:32+00:00,paper,SUBLET,buy,1187629.605695,8.177843049e-06,9.71,1.2183,"7/7 gates, 2m old, liq $0, top-10 18%, half size: no creator history"
+2026-12-21T13:50:37+00:00,paper,AUTON,buy,420440.088284,2.288578894e-05,9.62,0.0319,"7/7 gates, 9m old, liq $10,382, top-10 24%, half size: no creator history"
+2026-12-21T13:52:35+00:00,paper,DEXTER,buy,2330217.538310,4.141297427e-06,9.65,0.0000,"7/7 gates, 2m old, liq $0, top-10 13%, half size: no creator history"

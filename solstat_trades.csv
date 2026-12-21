@@ -192,3 +192,10 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T13:21:54+00:00,paper,Goonman,buy,277937.153600,3.597935674e-05,10.00,0.7058,"runner: 22m old, liq $10,740, quote +12% vs screen (testing)"
 2026-12-21T13:26:49+00:00,paper,Goonman,sell,1158199.072530,3.574938971e-06,4.14,0.0000,runner: stop -30% (-54%)
 2026-12-21T13:36:54+00:00,paper,SUBLET,buy,1427425.876970,7.005617708e-06,10.00,0.0000,"runner: 2m old, liq $0, quote -2% vs screen (testing)"
+2026-12-21T13:44:49+00:00,paper,Goonman,sell,1843496.695495,1.754264061e-05,32.34,0.0000,deep_pool: stop -30% (-51%)
+2026-12-21T13:44:49+00:00,paper,Goonman,sell,277937.153600,1.765699884e-05,4.91,0.0000,runner: stop -30% (-49%)
+2026-12-21T13:51:01+00:00,paper,AUTON,buy,375243.039038,2.664939508e-05,10.00,1.6433,"surge: 9m old, liq $10,275, quote +20% vs screen (paused)"
+2026-12-21T13:51:01+00:00,paper,AUTON,buy,375101.898409,2.665942253e-05,10.00,1.6465,"fresh: 9m old, liq $10,275, quote +20% vs screen (paused)"
+2026-12-21T13:51:02+00:00,paper,AUTON,buy,377689.033497,2.647680794e-05,10.00,1.5889,"deep_pool: 9m old, liq $10,275, quote +20% vs screen (testing)"
+2026-12-21T13:52:54+00:00,paper,DEXTER,buy,2528222.460495,3.955348137e-06,10.00,0.0000,"runner: 2m old, liq $0, quote -36% vs screen (paused)"
+2026-12-21T13:53:49+00:00,paper,SUBLET,sell,1427425.876970,4.660277011e-06,6.65,0.0000,runner: stop -30% (-32%)
