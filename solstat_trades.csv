@@ -226,3 +226,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T17:59:41+00:00,paper,RATCOL,buy,1095100.853397,9.13157904e-06,10.00,2.2281,"fresh: 6m old, liq $0, quote +29% vs screen (paused)"
 2026-12-21T18:10:36+00:00,paper,RATCOL,sell,1095100.853397,7.924261015e-06,8.68,0.0000,fresh: time limit 10m (-17%)
 2026-12-21T18:22:41+00:00,paper,SI,buy,1989275.188160,5.026956582e-06,10.00,0.0000,"runner: 14m old, liq $0, quote -2% vs screen (paused)"
+2026-12-21T18:34:37+00:00,paper,SI,sell,994637.594080,1.027603025e-05,10.22,0.0000,"runner: target +100% (+101%), sold 50%"

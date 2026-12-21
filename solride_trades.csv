@@ -64,3 +64,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T18:15:15+00:00,paper,Jacob,sell,1279915.009178,3.119121951e-06,3.99,0.0000,trail -30% on 5-min close from 2.3x peak (plain) (+32%)
 2026-12-21T18:17:18+00:00,paper,FATBIRD,buy,1993167.930321,4.572669345e-06,9.11,0.9162,"7/7 gates, 80m old, liq $0, top-10 26%, half size: no creator history"
 2026-12-21T18:20:15+00:00,paper,SHIBMAS,sell,639678.417283,1.517975554e-05,9.71,0.0000,stale: never reached 1.5x in 3h (+10%)
+2026-12-21T18:28:22+00:00,paper,SORAMI,buy,1173409.915491,7.88170666e-06,9.25,0.0000,"7/7 gates, 28m old, liq $0, top-10 25%, half size: no creator history"
+2026-12-21T18:35:15+00:00,paper,Bears,sell,308171.465710,6.238929992e-05,19.23,0.0000,trail -45% on 5-min close from 8.5x peak (runner) (+338%)
+2026-12-21T18:35:15+00:00,paper,Bears,sell,157305.238877,6.245859369e-05,9.83,0.0000,add-on: parent closed (trail -45% on 5-min close from 8.5x peak (runner) (+338%))

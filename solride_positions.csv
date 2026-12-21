@@ -1,10 +1,11 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Bears,ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump,entry,2026-12-21T16:45:22Z,99,8.91,37.46,5.31,9.54,runner,45,1.3,2805,2331,18.0,
-open,Bears,ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump,add-on,2026-12-21T16:51:20Z,93,10.00,11.83,1.21,2.17,first hour,,1.3,2805,2331,,
-open,Yin,Bc54gP5Q7689XAn2oESTcdRUGwk89agm8reJnR6jpump,entry,2026-12-21T18:12:19Z,12,18.16,24.51,1.50,1.50,first hour,,0.8,2039,1086,28.0,
-open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,24,9.11,11.94,1.37,1.37,first hour,,0.4,710,427,20.0,
-open,FATBIRD,CdedntPei3nWu1kDon5nYM7CcLQKFKF3ZUZ3wpMupump,entry,2026-12-21T18:17:18Z,7,9.11,11.23,1.18,1.18,first hour,,1.0,60,41,26.0,
-open,BUBU,8b2hUCx9AtdBxxfWjMqmZU9CDPg5YkXuACm4QVRGhMBc,entry,2026-12-21T16:59:17Z,85,9.44,8.96,0.95,1.01,waiting for 2x,,0.0,318,199,10.0,
+open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,39,9.11,8.90,1.03,1.53,first hour,,0.3,829,517,23.0,
+open,Yin,Bc54gP5Q7689XAn2oESTcdRUGwk89agm8reJnR6jpump,entry,2026-12-21T18:12:19Z,27,18.16,14.10,0.80,1.50,first hour,,0.4,1182,591,29.0,
+open,FATBIRD,CdedntPei3nWu1kDon5nYM7CcLQKFKF3ZUZ3wpMupump,entry,2026-12-21T18:17:18Z,22,9.11,11.80,1.34,1.40,first hour,,1.7,97,70,29.0,
+open,SORAMI,v5MH52uQyNucWw5XATBfBJ3MEbFRcpDHa3eJHZnpump,entry,2026-12-21T18:28:22Z,11,9.25,6.84,0.82,1.14,first hour,,0.9,912,727,25.0,
+open,BUBU,8b2hUCx9AtdBxxfWjMqmZU9CDPg5YkXuACm4QVRGhMBc,entry,2026-12-21T16:59:17Z,100,9.44,9.00,0.97,1.01,waiting for 2x,,0.1,299,189,10.0,
+closed,Bears,,add-on,,104,10.00,9.83,0.98,2.17,,,,,,,add-on: parent closed (trail -45% on 5-min close from 8.5x peak (runner) (+338%))
+closed,Bears,,entry,,110,8.91,33.55,3.77,9.54,runner,,,,,,trail -45% on 5-min close from 8.5x peak (runner) (+338%)
 closed,SHIBMAS,,entry,,183,9.25,9.71,1.05,1.38,,,,,,,stale: never reached 1.5x in 3h (+10%)
 closed,Jacob,,entry,,11,9.14,13.55,1.48,2.31,,,,,,,trail -30% on 5-min close from 2.3x peak (plain) (+32%)
 closed,AXLO,,entry,,65,8.91,4.74,0.53,1.18,,,,,,,stop: 5-min close -30% after first hour (-46%)
