@@ -62,3 +62,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-20T23:52:54+00:00,paper,MISANTHROPIC,sell,19981.732488,0.0007821873809,15.63,0.0000,deep_pool: target +50% (+61%)
 2026-12-20T23:52:55+00:00,paper,calm,sell,1683351.120281,6.188310849e-06,10.42,0.0000,surge: time limit 15m (+7%)
 2026-12-20T23:54:54+00:00,paper,BANTHROPIC,sell,36025.071004,0.0002740319929,9.87,0.0000,deep_pool: time limit 30m (-1%)
+2026-12-21T00:01:02+00:00,paper,PRIME,buy,1003187.161268,9.968229645e-06,10.00,0.1196,"survivor: 30m old, liq $0, quote +1% vs screen (testing)"
+2026-12-21T00:01:03+00:00,paper,PRIME,buy,1003151.794060,9.968581085e-06,10.00,0.1200,"runner: 30m old, liq $0, quote +1% vs screen (paused)"
+2026-12-21T00:03:03+00:00,paper,Pumpai,buy,216025.247038,4.629088561e-05,10.00,0.1968,"deep_pool: 5m old, liq $13,316, quote +7% vs screen (testing)"
+2026-12-21T00:06:54+00:00,paper,Pumpai,sell,216025.247038,2.337065259e-05,5.05,0.0000,deep_pool: stop -30% (-50%)
+2026-12-21T00:15:02+00:00,paper,PUMPMAS,buy,75744.923314,0.0001320220493,10.00,0.3046,"deep_pool: 13m old, liq $22,513, quote +1% vs screen (testing)"
