@@ -243,3 +243,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T19:14:37+00:00,paper,PUMPILLIONS,sell,91948.588981,0.0001628688615,14.98,0.0000,deep_pool: target +50% (+53%)
 2026-12-21T19:19:37+00:00,paper,perc,sell,200286.190468,5.587016246e-05,11.19,0.0000,deep_pool: time limit 30m (+19%)
 2026-12-21T19:19:43+00:00,paper,igloo,buy,846071.501156,1.181933204e-05,10.00,0.0000,"runner: 208m old, liq $0, quote -7% vs screen (paused)"
+2026-12-21T19:33:43+00:00,paper,PUMPC,buy,62389.725791,0.0001602828009,10.00,0.9972,"deep_pool: 25m old, liq $42,376, quote +11% vs screen (testing)"

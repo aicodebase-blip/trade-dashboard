@@ -75,3 +75,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T19:11:15+00:00,paper,SORAMI,sell,586704.957745,1.719368972e-05,10.09,0.0000,half at 2x (+133%): rest is house money
 2026-12-21T19:11:19+00:00,paper,SHROUD,buy,2389401.147756,3.802407796e-06,9.09,0.0000,"7/7 gates, 79m old, liq $0, top-10 29%, half size: no creator history"
 2026-12-21T19:20:22+00:00,paper,igloo,buy,782644.759972,1.131448616e-05,8.86,0.0000,"7/7 gates, 208m old, liq $0, top-10 26%, half size: no creator history"
+2026-12-21T19:43:31+00:00,paper,AGENTBAY,buy,468320.447907,1.882641201e-05,8.82,0.0000,"7/7 gates, 5m old, liq $8,373, top-10 23%, half size: no creator history"
