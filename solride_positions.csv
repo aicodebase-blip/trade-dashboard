@@ -1,8 +1,10 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,AUTON,6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn,entry,2026-12-21T13:50:37Z,66,9.62,27.16,3.64,4.01,house money,30,0.5,2287,1363,26.0,
-open,Goonman,6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump,entry,2026-12-21T13:21:32Z,95,9.76,9.26,0.98,1.91,waiting for 2x,,0.4,1339,950,27.0,
-open,ALLOY,2pPVMHcaMrfNfRHxdNK9PCj2NVsr1V8TwmtHCjU7pump,entry,2026-12-21T14:47:32Z,9,9.63,8.62,0.91,1.00,first hour,,0.4,279,302,7.0,
-open,Agenesis,pQP2EfTpe1yok3wLCHF81FSNUu9C27wwEHnXsHGpump,entry,2026-12-21T14:52:38Z,4,19.17,15.61,0.84,1.00,first hour,,0.6,389,279,17.0,
+open,Goonman,6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump,entry,2026-12-21T13:21:32Z,144,9.76,10.55,1.13,1.91,waiting for 2x,,0.3,614,416,26.0,
+open,SHIBMAS,uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump,entry,2026-12-21T15:17:41Z,28,9.25,9.56,1.05,1.11,first hour,,0.6,495,353,25.0,
+open,ALLOY,2pPVMHcaMrfNfRHxdNK9PCj2NVsr1V8TwmtHCjU7pump,entry,2026-12-21T14:47:32Z,58,9.63,8.48,0.90,1.00,first hour,,0.0,82,116,1.0,
+closed,Sol,,entry,,5,9.24,1.97,0.21,1.00,,,,,,,floor -60% (-75%)
+closed,Agenesis,,entry,,25,19.17,4.73,0.25,1.00,,,,,,,floor -60% (-75%)
+closed,AUTON,,entry,,87,9.62,12.25,1.27,4.01,,,,,,,trail -30% on 5-min close from 4.0x peak (plain) (-50%)
 closed,PUPPET,,entry,,21,9.70,4.51,0.47,1.54,,,,,,,floor -60% (-61%)
 closed,SOLCHY,,entry,,12,9.66,3.93,0.41,1.31,,,,,,,floor -60% (-61%)
 closed,DEXTER,,entry,,16,9.65,3.76,0.39,1.13,,,,,,,floor -60% (-60%)

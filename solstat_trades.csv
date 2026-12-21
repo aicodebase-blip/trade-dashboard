@@ -205,3 +205,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T14:09:49+00:00,paper,AUTON,sell,377689.033497,1.842082873e-05,6.96,0.0000,deep_pool: stop -30% (-39%)
 2026-12-21T14:47:56+00:00,paper,ALLOY,buy,5387233.495003,1.856240315e-06,10.00,0.0000,"fresh: 5m old, liq $0, quote -54% vs screen (paused)"
 2026-12-21T14:52:58+00:00,paper,TGPT,buy,1106444.143317,9.037961889e-06,10.00,0.0000,"runner: 4m old, liq $0, quote -16% vs screen (paused)"
+2026-12-21T14:58:50+00:00,paper,ALLOY,sell,5387233.495003,1.624911935e-06,8.75,0.0000,fresh: time limit 10m (-11%)
+2026-12-21T15:17:37+00:00,paper,TGPT,sell,1106444.143317,1.742817305e-06,1.93,0.0000,runner: stop -30% (-81%)
+2026-12-21T15:17:47+00:00,paper,SHIBMAS,buy,691803.013425,1.445498185e-05,10.00,0.0000,"survivor: 42m old, liq $0, quote -3% vs screen (paused)"
+2026-12-21T15:34:35+00:00,paper,SHIBMAS,sell,691803.013425,1.479856231e-05,10.24,0.0000,survivor: time limit 15m (+4%)

@@ -32,3 +32,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T14:47:32+00:00,paper,ALLOY,buy,5263002.337173,1.828996367e-06,9.63,0.0000,"7/7 gates, 4m old, liq $0, top-10 7%, half size: no creator history"
 2026-12-21T14:48:29+00:00,paper,PUPPET,sell,1255349.174144,3.589650667e-06,4.51,0.0000,floor -60% (-61%)
 2026-12-21T14:52:38+00:00,paper,Agenesis,buy,2763665.523881,6.936470546e-06,19.17,1.9138,"7/7 gates, 5m old, liq $0, top-10 17%"
+2026-12-21T15:17:27+00:00,paper,AUTON,sell,210220.044142,9.984975546e-06,2.10,0.0000,trail -30% on 5-min close from 4.0x peak (plain) (-50%)
+2026-12-21T15:17:34+00:00,paper,Agenesis,sell,2763665.523881,1.711705689e-06,4.73,0.0000,floor -60% (-75%)
+2026-12-21T15:17:41+00:00,paper,SHIBMAS,buy,639678.417283,1.445286457e-05,9.25,0.0000,"7/7 gates, 42m old, liq $0, top-10 24%, half size: no creator history"
+2026-12-21T15:34:32+00:00,paper,Sol,buy,557310.710631,1.657675425e-05,9.24,0.0000,"7/7 gates, 13m old, liq $0, top-10 22%, half size: no creator history"
+2026-12-21T15:39:14+00:00,paper,Sol,sell,557310.710631,3.531762377e-06,1.97,0.0000,floor -60% (-75%)
