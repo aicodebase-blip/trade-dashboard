@@ -221,3 +221,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T16:28:35+00:00,paper,LOOM,sell,1252611.885449,4.298736953e-06,5.38,0.0000,runner: stop -30% (-36%)
 2026-12-21T16:58:41+00:00,paper,BUBU,buy,52007.612442,0.0001922795439,10.00,0.0000,"deep_pool: 28m old, liq $34,356, quote -6% vs screen (testing)"
 2026-12-21T17:29:36+00:00,paper,BUBU,sell,52007.612442,0.0001767217638,9.19,0.0000,deep_pool: time limit 30m (-5%)
+2026-12-21T17:40:41+00:00,paper,bart,buy,402579.977162,2.483978481e-05,10.00,1.1151,"runner: 4m old, liq $8,629, quote +13% vs screen (paused)"
+2026-12-21T17:43:36+00:00,paper,bart,sell,402579.977162,1.693245911e-05,6.82,0.0000,runner: stop -30% (-35%)

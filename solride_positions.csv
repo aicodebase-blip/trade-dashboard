@@ -1,10 +1,11 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Bears,ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump,entry,2026-12-21T16:45:22Z,51,8.91,48.01,7.69,9.54,runner,45,5.9,9713,7374,16.0,
-open,Bears,ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump,add-on,2026-12-21T16:51:20Z,45,10.00,17.22,1.75,2.17,first hour,,5.9,9713,7374,,
-open,SHIBMAS,uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump,entry,2026-12-21T15:17:41Z,139,9.25,10.49,1.15,1.36,waiting for 2x,,0.3,219,122,25.0,
-open,AXLO,Du1XDGjJYx2dqCG51AMspVHSvzEsMBHvaV4X3fPxpump,entry,2026-12-21T16:45:17Z,51,8.91,5.43,0.62,1.18,first hour,,0.7,103,96,24.0,
-open,BUBU,8b2hUCx9AtdBxxfWjMqmZU9CDPg5YkXuACm4QVRGhMBc,entry,2026-12-21T16:59:17Z,37,9.44,8.94,0.96,1.01,first hour,,0.2,553,380,11.0,
-open,ALLOY,2pPVMHcaMrfNfRHxdNK9PCj2NVsr1V8TwmtHCjU7pump,entry,2026-12-21T14:47:32Z,169,9.63,8.43,0.90,1.00,waiting for 2x,,0.0,0,0,1.0,
+open,Bears,ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump,entry,2026-12-21T16:45:22Z,66,8.91,38.90,5.59,9.54,runner,45,4.3,9398,7071,18.0,
+open,Bears,ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump,add-on,2026-12-21T16:51:20Z,60,10.00,12.74,1.27,2.17,first hour,,4.3,9398,7071,,
+open,SHIBMAS,uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump,entry,2026-12-21T15:17:41Z,154,9.25,11.35,1.24,1.36,waiting for 2x,,0.3,190,103,25.0,
+open,BUBU,8b2hUCx9AtdBxxfWjMqmZU9CDPg5YkXuACm4QVRGhMBc,entry,2026-12-21T16:59:17Z,52,9.44,8.65,0.93,1.01,first hour,,0.1,433,265,10.0,
+closed,AXLO,,entry,,65,8.91,4.74,0.53,1.18,,,,,,,stop: 5-min close -30% after first hour (-46%)
+closed,ALLOY,,entry,,183,9.63,8.44,0.88,1.00,,,,,,,stale: never reached 1.5x in 3h (-10%)
+closed,bart,,entry,,7,9.29,3.44,0.37,1.12,,,,,,,floor -60% (-63%)
 closed,Goonman,,entry,,254,9.76,5.16,0.53,1.91,,,,,,,stop: 5-min close -30% after first hour (-46%)
 closed,SNARE,,entry,,75,9.03,5.94,0.66,1.11,,,,,,,stop: 5-min close -30% after first hour (-33%)
 closed,marmot,,entry,,92,9.18,5.43,0.59,1.18,,,,,,,stop: 5-min close -30% after first hour (-42%)
