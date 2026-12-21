@@ -256,3 +256,12 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T20:26:46+00:00,paper,AMNESIA,sell,1074468.200217,6.111980791e-06,6.57,0.0000,runner: stop -30% (-34%)
 2026-12-21T20:30:53+00:00,paper,NORMIES,buy,2274944.741020,4.395711166e-06,10.00,0.0000,"fresh: 4m old, liq $5,190, quote -53% vs screen (paused)"
 2026-12-21T20:31:46+00:00,paper,PUMPC,sell,76017.555412,1.10541571e-06,0.08,0.0000,deep_pool: stop -30% (-99%)
+2026-12-21T20:32:46+00:00,paper,igloo,sell,846071.501156,6.134154138e-06,5.19,0.0000,runner: stop -30% (-48%)
+2026-12-21T20:34:47+00:00,paper,MAS,sell,68207.982890,9.740119438e-05,6.64,0.0000,deep_pool: stop -30% (-32%)
+2026-12-21T20:34:47+00:00,paper,NORMIES,sell,2274944.741020,2.596987036e-06,5.91,0.0000,fresh: stop -30% (-35%)
+2026-12-21T20:37:47+00:00,paper,DEGENSANTA,sell,162880.833656,8.037471141e-05,13.09,0.0000,deep_pool: time limit 30m (+31%)
+2026-12-21T20:38:53+00:00,paper,RECORD,buy,235033.650171,4.254709908e-05,10.00,0.0000,"survivor: 35m old, liq $13,594, quote -15% vs screen (paused)"
+2026-12-21T20:38:54+00:00,paper,RECORD,buy,232507.185200,4.300942352e-05,10.00,0.0000,"deep_pool: 35m old, liq $13,594, quote -15% vs screen (testing)"
+2026-12-21T20:44:47+00:00,paper,RECORD,sell,235033.650171,3.141988815e-05,7.38,0.0000,survivor: stop -10% (-21%)
+2026-12-21T20:45:54+00:00,paper,CONFESSIONS,buy,2658929.318291,3.760912308e-06,10.00,0.0000,"runner: 11m old, liq $0, quote -18% vs screen (paused)"
+2026-12-21T20:46:47+00:00,paper,RECORD,sell,232507.185200,2.838216804e-05,6.60,0.0000,deep_pool: stop -30% (-31%)
