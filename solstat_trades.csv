@@ -266,3 +266,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T20:45:54+00:00,paper,CONFESSIONS,buy,2658929.318291,3.760912308e-06,10.00,0.0000,"runner: 11m old, liq $0, quote -18% vs screen (paused)"
 2026-12-21T20:46:47+00:00,paper,RECORD,sell,232507.185200,2.838216804e-05,6.60,0.0000,deep_pool: stop -30% (-31%)
 2026-12-21T20:51:52+00:00,paper,CATEMAS,buy,93388.689079,0.0001070793487,10.00,0.0000,"deep_pool: 21m old, liq $20,287, quote -2% vs screen (testing)"
+2026-12-21T21:10:20+00:00,paper,CONFESSIONS,sell,2658929.318291,2.009026326e-06,5.34,0.0000,runner: stop -30% (-44%)
+2026-12-21T21:15:37+00:00,paper,CATEMAS,sell,93388.689079,8.748008009e-05,8.17,0.0000,deep_pool: end of test
