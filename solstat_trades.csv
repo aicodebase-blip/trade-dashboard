@@ -129,3 +129,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T03:43:57+00:00,paper,Hermes,sell,767441.783559,9.758248978e-06,7.49,0.0000,runner: stop -30% (-32%)
 2026-12-21T03:44:57+00:00,paper,TIA,sell,1174663.429017,7.382061777e-06,8.67,0.0000,survivor: stop -10% (-11%)
 2026-12-21T03:53:17+00:00,paper,BISCOTTI,sell,761251.308809,1.270055485e-05,9.67,0.0000,runner: time limit 360m (no price)
+2026-12-21T03:58:05+00:00,paper,Inked,buy,746431.743168,1.339707226e-05,10.00,0.3860,"survivor: 120m old, liq $0, quote +4% vs screen (testing)"
+2026-12-21T03:58:05+00:00,paper,Inked,buy,746431.743168,1.339707226e-05,10.00,0.3860,"runner: 120m old, liq $0, quote +4% vs screen (paused)"
+2026-12-21T04:02:58+00:00,paper,Inked,sell,746431.743168,1.056020738e-05,7.88,0.0000,survivor: stop -10% (-19%)
+2026-12-21T04:03:05+00:00,paper,AGI,buy,742695.421467,1.34644697e-05,10.00,0.7609,"survivor: 45m old, liq $6,195, quote +8% vs screen (testing)"
+2026-12-21T04:03:12+00:00,paper,SPEPE,buy,29963.251195,0.0003337421542,10.00,0.0132,"deep_pool: 23m old, liq $36,156, quote +0% vs screen (testing)"
+2026-12-21T04:04:57+00:00,paper,AGI,sell,742695.421467,1.130131647e-05,8.39,0.0000,survivor: stop -10% (-12%)
