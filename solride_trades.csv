@@ -1,2 +1,3 @@
 time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T07:10:56+00:00,paper,VIBE,buy,718247.842556,1.381121448e-05,9.92,0.8628,"7/7 gates, 4m old, liq $0, top-10 20%, half size: no creator history"
+2026-12-21T07:22:50+00:00,paper,VIBE,sell,718247.842556,2.500390386e-06,1.80,0.0000,floor -60% (-80%)
