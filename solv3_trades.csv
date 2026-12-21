@@ -1,0 +1,2 @@
+time,mode,coin,side,amount,price,usd,fee,reason
+2026-12-21T22:52:21+00:00,paper,StonksC,buy,346647.120475,0.0001442389019,50.00,0.0000,"1.08x after 10 min, sell at +50%"
