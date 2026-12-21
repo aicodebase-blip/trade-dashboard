@@ -214,3 +214,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T15:58:39+00:00,paper,marmot,buy,1351023.715055,7.401794571e-06,10.00,0.0000,"fresh: 5m old, liq $0, quote -9% vs screen (paused)"
 2026-12-21T16:01:35+00:00,paper,QBIT,sell,129162.037740,3.031553286e-05,3.92,0.0000,deep_pool: stop -30% (-35%)
 2026-12-21T16:01:35+00:00,paper,QBIT,sell,129177.082643,3.155321297e-05,4.08,0.0000,runner: stop -30% (-35%)
+2026-12-21T16:09:36+00:00,paper,marmot,sell,1351023.715055,7.547498898e-06,10.20,0.0000,fresh: time limit 10m (+4%)
+2026-12-21T16:09:43+00:00,paper,Library,buy,251740.634286,3.972342418e-05,10.00,0.1922,"deep_pool: 2m old, liq $11,870, quote +1% vs screen (testing)"

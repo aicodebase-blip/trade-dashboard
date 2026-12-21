@@ -1,10 +1,11 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Goonman,6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump,entry,2026-12-21T13:21:32Z,161,9.76,10.23,1.06,1.91,waiting for 2x,,0.3,562,381,28.0,
-open,APE,295fJRn1xSCcUciyRLjUk3rJX4tmEzpoVkkDKzHnpump,entry,2026-12-21T16:00:17Z,2,9.17,8.51,0.87,1.12,first hour,,0.8,1013,714,22.0,
-open,SHIBMAS,uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump,entry,2026-12-21T15:17:41Z,45,9.25,9.45,1.04,1.11,first hour,,0.2,352,196,25.0,
-open,ALLOY,2pPVMHcaMrfNfRHxdNK9PCj2NVsr1V8TwmtHCjU7pump,entry,2026-12-21T14:47:32Z,75,9.63,8.48,0.90,1.00,waiting for 2x,,0.0,0,2,1.0,
-open,QBIT,Eu44uSXA3FFqFgZubefbHUP9qqesEz2cY4tiTZ5Qpump,entry,2026-12-21T15:56:17Z,6,9.18,2.28,0.42,1.00,first hour,,0.8,2969,2214,15.0,
-open,marmot,3FKYuieYnY8vg78HYmT5KRPn7gJt3bZTWhcQCpYupump,entry,2026-12-21T15:58:17Z,4,9.18,8.98,0.93,1.00,first hour,,0.6,449,293,20.0,
+open,Goonman,6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump,entry,2026-12-21T13:21:32Z,176,9.76,8.39,0.88,1.91,waiting for 2x,,0.3,595,428,26.0,
+open,marmot,3FKYuieYnY8vg78HYmT5KRPn7gJt3bZTWhcQCpYupump,entry,2026-12-21T15:58:17Z,19,9.18,8.91,0.98,1.18,first hour,,0.3,565,367,21.0,
+open,SHIBMAS,uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump,entry,2026-12-21T15:17:41Z,60,9.25,10.29,1.13,1.15,first hour,,0.2,290,178,25.0,
+open,SNARE,SNAREaDeVWEF91jmwFnXSeALZNxW3vYqmsjFnR9QjAs,entry,2026-12-21T16:15:17Z,2,9.03,9.05,1.03,1.03,first hour,,0.9,449,311,20.0,
+open,ALLOY,2pPVMHcaMrfNfRHxdNK9PCj2NVsr1V8TwmtHCjU7pump,entry,2026-12-21T14:47:32Z,90,9.63,8.51,0.90,1.00,waiting for 2x,,0.0,0,1,1.0,
+closed,APE,,entry,,6,9.17,2.98,0.32,1.12,,,,,,,floor -60% (-71%)
+closed,QBIT,,entry,,7,9.18,3.19,0.35,1.00,,,,,,,floor -60% (-65%)
 closed,Sol,,entry,,5,9.24,1.97,0.21,1.00,,,,,,,floor -60% (-75%)
 closed,Agenesis,,entry,,25,19.17,4.73,0.25,1.00,,,,,,,floor -60% (-75%)
 closed,AUTON,,entry,,87,9.62,12.25,1.27,4.01,,,,,,,trail -30% on 5-min close from 4.0x peak (plain) (-50%)
