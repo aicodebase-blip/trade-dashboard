@@ -173,3 +173,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T08:47:48+00:00,paper,MIRIN,sell,100002.287492,7.260463917e-05,7.26,0.0000,runner: stop -30% (-36%)
 2026-12-21T08:53:53+00:00,paper,UP,buy,1452554.013514,6.884425575e-06,10.00,0.0000,"runner: 4m old, liq $0, quote -5% vs screen (testing)"
 2026-12-21T09:12:47+00:00,paper,MYSANTA,sell,49734.100383,0.0001859301752,9.25,0.0000,runner: time limit 360m (-7%)
+2026-12-21T09:34:54+00:00,paper,MIRIN,buy,312350.040277,3.201536325e-05,10.00,1.9258,"surge: 9m old, liq $9,350, quote +26% vs screen (paused)"
+2026-12-21T09:40:49+00:00,paper,MIRIN,sell,312350.040277,2.100559678e-05,6.56,0.0000,surge: stop -30% (-39%)
