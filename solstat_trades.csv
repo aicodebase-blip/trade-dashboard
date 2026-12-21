@@ -157,3 +157,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T06:26:06+00:00,paper,PRETRAIN,buy,1359081.300715,7.35791155e-06,10.00,0.7012,"runner: 5m old, liq $0, quote +8% vs screen (paused)"
 2026-12-21T07:16:59+00:00,paper,BUTTHOLE,sell,47963.374582,0.0002459822125,11.80,0.0000,"runner: target +100% (+136%), sold 50%"
 2026-12-21T07:35:00+00:00,paper,PRETRAIN,sell,1359081.300715,5.088017911e-06,6.92,0.0000,runner: stop -30% (-30%)
+2026-12-21T07:47:08+00:00,paper,compute,buy,550107.416267,1.817826792e-05,10.00,0.0000,"runner: 21m old, liq $0, quote -3% vs screen (paused)"
