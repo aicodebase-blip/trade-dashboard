@@ -9,3 +9,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T08:45:08+00:00,paper,MIRIN,buy,97043.598521,9.905612976e-05,9.61,0.8245,"7/7 gates, 5m old, liq $19,395, top-10 28%, half size: no creator history"
 2026-12-21T08:54:00+00:00,paper,UP,buy,1311709.705065,7.331798518e-06,9.62,0.0000,"7/7 gates, 4m old, liq $0, top-10 14%, half size: no creator history"
 2026-12-21T09:03:56+00:00,paper,EIM1,sell,532396.926205,5.583281671e-06,2.97,0.0000,floor -60% (-70%)
+2026-12-21T09:27:00+00:00,paper,MCAP,buy,3289977.574818,2.934427188e-06,9.65,0.0000,"7/7 gates, 3m old, liq $0, top-10 29%, half size: no creator history"
