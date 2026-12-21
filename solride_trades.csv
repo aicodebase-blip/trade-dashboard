@@ -100,3 +100,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T21:42:50+00:00,paper,PAY,buy,570938.976365,1.478776712e-05,8.44,0.5640,"7/7 gates, 4m old, liq $0, top-10 18%, half size: no creator history"
 2026-12-21T21:48:43+00:00,paper,WIFC,buy,97692.754795,8.502502651e-05,8.31,0.1744,"7/7 gates, 13m old, liq $17,638, top-10 28%, half size: no creator history"
 2026-12-21T21:50:36+00:00,paper,CONFESSIONS,sell,2373198.487978,1.647099903e-06,3.91,0.0000,stop: 5-min close -30% after first hour (-54%)
+2026-12-21T21:53:02+00:00,paper,PAY,sell,570938.976365,3.080127777e-06,1.76,0.0000,floor -60% (-75%)
+2026-12-21T22:05:40+00:00,paper,SOLCPAD,sell,764228.787752,6.695844336e-06,5.12,0.0000,stop: 5-min close -30% after first hour (-44%)
+2026-12-21T22:05:43+00:00,paper,NFTC,buy,914062.157652,9.00129173e-06,8.23,0.0000,"7/7 gates, 1m old, liq $0, top-10 16%, half size: no creator history"
+2026-12-21T22:07:50+00:00,paper,LOOM,buy,147553.759687,5.570446193e-05,8.22,0.0000,"7/7 gates, 87m old, liq $16,215, top-10 29%, half size: no creator history"

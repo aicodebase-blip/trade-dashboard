@@ -1,13 +1,15 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,FATBIRD,CdedntPei3nWu1kDon5nYM7CcLQKFKF3ZUZ3wpMupump,entry,2026-12-21T18:17:18Z,214,9.11,18.10,1.91,2.11,house money,30,0.3,47,29,39.0,
-open,SOLCPAD,BFns8ai1wxohWY37UpaAeogu5XM1uMw7CYJkMJJ7MLH,entry,2026-12-21T21:04:09Z,47,8.55,8.00,1.00,1.90,first hour,,0.9,853,637,21.0,
-open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,231,9.11,9.62,1.08,1.53,waiting for 2x,,0.4,109,77,24.0,
-open,CATEMAS,FZL3AouZkYyf8NpaiCSx8YzxXvVEzCv6KD8zkUXPpump,entry,2026-12-21T20:51:57Z,59,8.56,7.87,0.88,1.26,first hour,,0.2,8426,1779,6.0,
-open,RON,Hn7xiYugATcBrikktZUg2wZ1FWi1SbPJ5pwSwLFQ4gza,entry,2026-12-21T21:20:45Z,30,8.47,6.00,0.72,1.23,first hour,,0.2,1284,825,20.0,
-open,PAY,ENLsstgecri4uu4WqfFnbQ8UPSiCMVabj5QWdP8Xpump,entry,2026-12-21T21:42:50Z,8,8.44,3.12,0.51,1.09,first hour,,0.7,1512,966,18.0,
-open,RENT,RENTB9sgnbxgtnK3V27jYcQej8ao9N6AZiSHsTbQfKm,entry,2026-12-21T19:10:19Z,161,8.90,0.34,0.94,1.00,waiting for 2x,,0.0,0,0,3.0,
-open,SHROUD,ACTP91Zp8jw2rpA9SPnPSdQfpHd6oTZo4pCf5T8Kpump,entry,2026-12-21T19:11:19Z,160,9.09,6.98,0.78,1.00,waiting for 2x,,0.0,0,6,27.0,
-open,WIFC,7qkDnrEDuKy5pY3Q2AynwLnAsvWjTfEErqz1CNS8pump,entry,2026-12-21T21:48:43Z,2,8.31,6.44,0.82,1.00,first hour,,0.9,739,364,28.0,
+open,FATBIRD,CdedntPei3nWu1kDon5nYM7CcLQKFKF3ZUZ3wpMupump,entry,2026-12-21T18:17:18Z,231,9.11,19.62,2.24,2.73,house money,30,0.5,52,43,40.0,
+open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,248,9.11,7.66,0.85,1.53,waiting for 2x,,0.4,114,81,25.0,
+open,CATEMAS,FZL3AouZkYyf8NpaiCSx8YzxXvVEzCv6KD8zkUXPpump,entry,2026-12-21T20:51:57Z,76,8.56,6.43,0.67,1.31,waiting for 2x,,0.2,5965,2320,4.0,
+open,RON,Hn7xiYugATcBrikktZUg2wZ1FWi1SbPJ5pwSwLFQ4gza,entry,2026-12-21T21:20:45Z,47,8.47,6.05,0.82,1.23,first hour,,0.2,1359,864,23.0,
+open,WIFC,7qkDnrEDuKy5pY3Q2AynwLnAsvWjTfEErqz1CNS8pump,entry,2026-12-21T21:48:43Z,19,8.31,9.02,1.16,1.16,first hour,,0.5,3339,786,19.0,
+open,NFTC,5B7LCF5GxNMKBSgmAto1BemrHapzgAszZp7bUD7Upump,entry,2026-12-21T22:05:43Z,2,8.23,8.41,1.01,1.01,first hour,,0.6,670,355,16.0,
+open,RENT,RENTB9sgnbxgtnK3V27jYcQej8ao9N6AZiSHsTbQfKm,entry,2026-12-21T19:10:19Z,178,8.90,0.34,0.94,1.00,waiting for 2x,,0.0,0,0,3.0,
+open,SHROUD,ACTP91Zp8jw2rpA9SPnPSdQfpHd6oTZo4pCf5T8Kpump,entry,2026-12-21T19:11:19Z,177,9.09,7.01,0.78,1.00,waiting for 2x,,0.0,0,6,27.0,
+open,LOOM,9pdsfcNCq2SxGXSam43kxW7DT16VTfenEejdFUetpump,entry,2026-12-21T22:07:50Z,0,8.22,8.53,1.17,1.00,first hour,,,1718,1421,29.0,
+closed,SOLCPAD,,entry,,62,8.55,5.12,0.60,1.90,,,,,,,stop: 5-min close -30% after first hour (-44%)
+closed,PAY,,entry,,10,8.44,1.76,0.21,1.09,,,,,,,floor -60% (-75%)
 closed,CONFESSIONS,,entry,,65,8.58,3.91,0.46,1.29,,,,,,,stop: 5-min close -30% after first hour (-54%)
 closed,TED,,entry,,70,8.71,4.49,0.52,1.00,,,,,,,stop: 5-min close -30% after first hour (-48%)
 closed,mental,,entry,,147,8.96,0.12,0.01,1.56,,,,,,,"rug guard: liquidity pulled (36% of pool depth gone in 5 min, now $1,586) (-98%)"
@@ -46,5 +48,3 @@ closed,POPCAT,,entry,,79,9.53,29.56,3.10,4.74,,,,,,,trail -30% on 5-min close fr
 closed,MIRIN,,entry,,160,9.61,17.47,1.82,2.16,,,,,,,trail -30% on 5-min close from 2.1x peak (plain) (+48%)
 closed,MCAP,,entry,,63,9.65,5.59,0.58,1.29,,,,,,,stop: 5-min close -30% after first hour (-41%)
 closed,UP,,entry,,61,9.62,2.86,0.30,1.58,,,,,,,floor -60% (-68%)
-closed,EIM1,,entry,,51,9.65,2.97,0.31,1.30,,,,,,,floor -60% (-70%)
-closed,UPDOG,,entry,,6,9.80,3.93,0.40,1.00,,,,,,,floor -60% (-61%)
