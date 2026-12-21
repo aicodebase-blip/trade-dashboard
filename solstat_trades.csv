@@ -183,3 +183,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T11:46:48+00:00,paper,POPCAT,sell,384299.392550,9.889641966e-05,38.01,0.0000,deep_pool: target +50% (+69%)
 2026-12-21T11:50:50+00:00,paper,POPCAT,sell,192140.930564,0.0001007437611,19.36,0.0000,"runner: target +100% (+107%), sold 50%"
 2026-12-21T12:30:48+00:00,paper,POPCAT,sell,192140.930565,6.552950463e-05,12.59,0.0000,runner: trail -30% from peak (+194%)
+2026-12-21T12:52:53+00:00,paper,AOP,buy,1389780.378413,7.195381483e-06,10.00,0.8955,"runner: 2m old, liq $0, quote +9% vs screen (testing)"
+2026-12-21T12:54:49+00:00,paper,AOP,sell,1389780.378413,1.823768014e-06,2.53,0.0000,runner: stop -30% (-71%)
+2026-12-21T12:58:59+00:00,paper,TINCAN,buy,1019064.895800,9.812917746e-06,10.00,1.8495,"runner: 2m old, liq $0, quote +22% vs screen (testing)"
+2026-12-21T13:02:49+00:00,paper,TINCAN,sell,1019064.895800,6.206942292e-06,6.33,0.0000,runner: stop -30% (-35%)
