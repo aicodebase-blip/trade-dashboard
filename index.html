@@ -235,8 +235,8 @@ function niceTicks(min, max, n = 5) {
 
 let DATA = [], SOL = [], SOLC = [], GATES = [], ARMS = [], RIDE = [], VERS = [];
 const VERSIONS = [
-  { id: "solv2", name: "v2 · high win rate", color: "var(--series-1)", rule: "Wait 30 min · buy only if the price is 1.5× first sight or more · sell at +10%, or after 2 h · 10% of the balance per trade", test: "9 of 10 won, +5.4% a trade" },
-  { id: "solv3", name: "v3 · better profit", color: "var(--series-2)", rule: "Wait 10 min · buy only if the price has held and the pool was $10K+ · sell at +50%, or after 6 h · 5% of the balance per trade", test: "12 of 16 won, +13% a trade" },
+  { id: "solv2", name: "v2 · high win rate", color: "var(--series-1)", rule: "Wait 30 min · buy only if the price is 1.5× first sight or more · sell at +10%, or after 2 h · 10% of the balance per trade", test: "Day 1: 9 of 10 won, +5.4% a trade. Day 2: 6 of 9 won, −24.3% a trade" },
+  { id: "solv3", name: "v3 · better profit", color: "var(--series-2)", rule: "Wait 10 min · buy only if the price has held and the pool was $10K+ · sell at +50%, or after 6 h · 5% of the balance per trade", test: "Day 1: 12 of 16 won, +13.2% a trade. Day 2: 5 of 9 won, −10.8% a trade" },
 ];
 const MARKETS = [
   { id: "gold", file: "gold_market.csv", name: "Gold", color: "var(--series-4)", sub: "USD per troy ounce · PAXG on Kraken",
