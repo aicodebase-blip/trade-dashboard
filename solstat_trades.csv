@@ -158,3 +158,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T07:16:59+00:00,paper,BUTTHOLE,sell,47963.374582,0.0002459822125,11.80,0.0000,"runner: target +100% (+136%), sold 50%"
 2026-12-21T07:35:00+00:00,paper,PRETRAIN,sell,1359081.300715,5.088017911e-06,6.92,0.0000,runner: stop -30% (-30%)
 2026-12-21T07:47:08+00:00,paper,compute,buy,550107.416267,1.817826792e-05,10.00,0.0000,"runner: 21m old, liq $0, quote -3% vs screen (paused)"
+2026-12-21T07:56:59+00:00,paper,BUTTHOLE,sell,47963.374583,0.0006269899118,30.07,0.0000,runner: time limit 360m (+514%)
+2026-12-21T08:00:04+00:00,paper,UPDOG,buy,390438.491467,2.561222886e-05,10.00,0.0000,"runner: 7m old, liq $0, quote -1% vs screen (testing)"
+2026-12-21T08:01:59+00:00,paper,compute,sell,550107.416267,1.007036414e-05,5.54,0.0000,runner: stop -30% (-42%)
+2026-12-21T08:02:59+00:00,paper,UPDOG,sell,390438.491467,1.807977993e-05,7.06,0.0000,runner: stop -30% (-33%)
