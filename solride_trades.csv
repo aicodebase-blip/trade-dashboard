@@ -95,3 +95,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T21:05:57+00:00,paper,CC,sell,19546.682614,0.0003814182257,7.46,0.0000,trail -30% on 5-min close from 2.7x peak (plain) (+73%)
 2026-12-21T21:20:45+00:00,paper,RON,buy,945212.872134,8.960669269e-06,8.47,0.1178,"7/7 gates, 4m old, liq $0, top-10 20%, half size: no creator history"
 2026-12-21T21:22:50+00:00,paper,mental,sell,92270.603094,1.302245742e-06,0.12,0.0000,"rug guard: liquidity pulled (36% of pool depth gone in 5 min, now $1,586) (-98%)"
+2026-12-21T21:35:41+00:00,paper,TED,sell,714229.103411,6.280336349e-06,4.49,0.0000,stop: 5-min close -30% after first hour (-48%)
+2026-12-21T21:42:43+00:00,paper,FATBIRD,sell,996583.965160,9.548788996e-06,9.52,0.0000,half at 2x (+111%): rest is house money
+2026-12-21T21:42:50+00:00,paper,PAY,buy,570938.976365,1.478776712e-05,8.44,0.5640,"7/7 gates, 4m old, liq $0, top-10 18%, half size: no creator history"
+2026-12-21T21:48:43+00:00,paper,WIFC,buy,97692.754795,8.502502651e-05,8.31,0.1744,"7/7 gates, 13m old, liq $17,638, top-10 28%, half size: no creator history"
+2026-12-21T21:50:36+00:00,paper,CONFESSIONS,sell,2373198.487978,1.647099903e-06,3.91,0.0000,stop: 5-min close -30% after first hour (-54%)
