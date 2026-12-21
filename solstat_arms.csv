@@ -2,5 +2,5 @@ arm,rule,state,signals,trades,win_rate,mean_ret_pct,p_positive,pnl,open,next_sta
 surge,min_quote_premium_pct=15; tp_pct=50; stop_pct=30; max_minutes=15,paused,13,9,0.222,-26.56,0.011,-23.90,0,10.00
 survivor,min_age_min=30; tp_pct=100; stop_pct=10; max_minutes=15,paused,13,11,0.182,-7.07,0.129,-7.78,0,10.00
 fresh,max_age_min=10; tp_pct=100; stop_pct=30; max_minutes=10,paused,35,14,0.214,-29.05,0.015,-40.66,0,10.00
-deep_pool,min_liq_usd=10000; tp_pct=50; stop_pct=30; max_minutes=30,scaled,19,19,0.368,11.43,0.754,21.71,0,69.74
-runner,tp_pct=100; stop_pct=30; max_minutes=360; tp_frac=0.5; trail_pct=30,paused,72,36,0.083,-18.99,0.124,-68.36,1,10.00
+deep_pool,min_liq_usd=10000; tp_pct=50; stop_pct=30; max_minutes=30,scaled,19,19,0.368,11.43,0.754,21.71,0,69.65
+runner,tp_pct=100; stop_pct=30; max_minutes=360; tp_frac=0.5; trail_pct=30,testing,72,37,0.108,-12.54,0.220,-46.42,0,10.00

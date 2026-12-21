@@ -182,3 +182,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T11:18:49+00:00,paper,ORBITAS,sell,1074018.048096,7.865022394e-06,8.45,0.0000,fresh: stop -30% (-76%)
 2026-12-21T11:46:48+00:00,paper,POPCAT,sell,384299.392550,9.889641966e-05,38.01,0.0000,deep_pool: target +50% (+69%)
 2026-12-21T11:50:50+00:00,paper,POPCAT,sell,192140.930564,0.0001007437611,19.36,0.0000,"runner: target +100% (+107%), sold 50%"
+2026-12-21T12:30:48+00:00,paper,POPCAT,sell,192140.930565,6.552950463e-05,12.59,0.0000,runner: trail -30% from peak (+194%)
