@@ -250,3 +250,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T20:06:55+00:00,paper,DEGENSANTA,buy,162880.833656,6.139457771e-05,10.00,0.1294,"deep_pool: 6m old, liq $14,739, quote +2% vs screen (testing)"
 2026-12-21T20:07:00+00:00,paper,CC,buy,45055.921692,0.0002219464085,10.00,0.2859,"deep_pool: 13m old, liq $29,282, quote +4% vs screen (testing)"
 2026-12-21T20:10:47+00:00,paper,CC,sell,45055.921692,0.0003584615827,16.15,0.0000,deep_pool: target +50% (+70%)
+2026-12-21T20:19:55+00:00,paper,PUMPC,buy,76017.555412,0.0001315485607,10.00,0.4522,"deep_pool: 17m old, liq $39,297, quote +4% vs screen (testing)"
+2026-12-21T20:24:53+00:00,paper,AMNESIA,buy,1074468.200217,9.306929696e-06,10.00,1.0701,"runner: 15m old, liq $0, quote +10% vs screen (paused)"
+2026-12-21T20:24:59+00:00,paper,MAS,buy,68207.982890,0.0001466104051,10.00,0.0000,"deep_pool: 15m old, liq $24,565, quote -8% vs screen (testing)"
+2026-12-21T20:26:46+00:00,paper,AMNESIA,sell,1074468.200217,6.111980791e-06,6.57,0.0000,runner: stop -30% (-34%)
+2026-12-21T20:30:53+00:00,paper,NORMIES,buy,2274944.741020,4.395711166e-06,10.00,0.0000,"fresh: 4m old, liq $5,190, quote -53% vs screen (paused)"
+2026-12-21T20:31:46+00:00,paper,PUMPC,sell,76017.555412,1.10541571e-06,0.08,0.0000,deep_pool: stop -30% (-99%)
