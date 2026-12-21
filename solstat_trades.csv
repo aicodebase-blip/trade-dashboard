@@ -93,3 +93,11 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T02:00:03+00:00,paper,PROBE,buy,83939.060032,0.0001191340479,10.00,0.5065,"runner: 46m old, liq $28,814, quote +6% vs screen (testing)"
 2026-12-21T02:06:55+00:00,paper,PROBE,sell,83736.464701,0.000102908548,8.62,0.0000,survivor: stop -10% (-15%)
 2026-12-21T02:13:56+00:00,paper,BEACH,sell,365244.242439,3.983974094e-05,14.55,0.0000,survivor: time limit 15m (+41%)
+2026-12-21T02:22:56+00:00,paper,PROBE,sell,84136.469657,7.945411814e-05,6.68,0.0000,deep_pool: stop -30% (-31%)
+2026-12-21T02:22:57+00:00,paper,PROBE,sell,83939.060032,7.945383231e-05,6.67,0.0000,runner: stop -30% (-31%)
+2026-12-21T02:26:56+00:00,paper,BUTTHOLE,sell,95934.687681,0.0001011893532,9.71,0.0000,deep_pool: time limit 30m (-3%)
+2026-12-21T02:27:03+00:00,paper,Electrician,buy,397416.481405,2.516251959e-05,10.00,0.0487,"fresh: 3m old, liq $9,274, quote +0% vs screen (paused)"
+2026-12-21T02:27:04+00:00,paper,Electrician,buy,397414.766570,2.516262817e-05,10.00,0.0487,"runner: 3m old, liq $9,274, quote +0% vs screen (testing)"
+2026-12-21T02:31:56+00:00,paper,Electrician,sell,397416.481405,3.264157529e-06,1.30,0.0000,fresh: stop -30% (-77%)
+2026-12-21T02:31:57+00:00,paper,Electrician,sell,397414.766570,3.327070636e-06,1.32,0.0000,runner: stop -30% (-77%)
+2026-12-21T02:37:00+00:00,paper,XEXE,sell,90923.791993,7.404630683e-05,6.73,0.0000,runner: stop -30% (-32%)
