@@ -111,3 +111,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T22:20:40+00:00,paper,BITTY,sell,117046.520665,2.437820436e-05,2.85,0.0000,floor -60% (-62%)
 2026-12-21T22:21:41+00:00,paper,NFTC,sell,914062.157652,2.174631105e-06,1.99,0.0000,floor -60% (-72%)
 2026-12-21T22:29:38+00:00,paper,WIFC,sell,97692.754795,1.164999393e-06,0.11,0.0000,floor -60% (-96%)
+2026-12-21T22:33:39+00:00,paper,tiger,buy,1514153.654457,5.209580737e-06,7.89,0.1886,"7/7 gates, 7m old, liq $0, top-10 21%, half size: no creator history"
+2026-12-21T22:38:40+00:00,paper,vibe,buy,1590732.028259,5.017936238e-06,7.98,0.8684,"7/7 gates, 2m old, liq $0, top-10 26%, half size: no creator history"
