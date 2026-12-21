@@ -37,3 +37,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T15:17:41+00:00,paper,SHIBMAS,buy,639678.417283,1.445286457e-05,9.25,0.0000,"7/7 gates, 42m old, liq $0, top-10 24%, half size: no creator history"
 2026-12-21T15:34:32+00:00,paper,Sol,buy,557310.710631,1.657675425e-05,9.24,0.0000,"7/7 gates, 13m old, liq $0, top-10 22%, half size: no creator history"
 2026-12-21T15:39:14+00:00,paper,Sol,sell,557310.710631,3.531762377e-06,1.97,0.0000,floor -60% (-75%)
+2026-12-21T15:56:17+00:00,paper,QBIT,buy,119159.340241,7.708049585e-05,9.18,0.0000,"7/7 gates, 10m old, liq $23,227, top-10 15%, half size: no creator history"
+2026-12-21T15:58:17+00:00,paper,marmot,buy,1236580.446357,7.424670031e-06,9.18,0.0000,"7/7 gates, 4m old, liq $0, top-10 20%, half size: no creator history"
+2026-12-21T16:00:17+00:00,paper,APE,buy,801244.417580,1.144781227e-05,9.17,0.0000,"7/7 gates, 6m old, liq $0, top-10 22%, half size: no creator history"

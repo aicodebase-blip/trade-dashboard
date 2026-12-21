@@ -209,3 +209,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T15:17:37+00:00,paper,TGPT,sell,1106444.143317,1.742817305e-06,1.93,0.0000,runner: stop -30% (-81%)
 2026-12-21T15:17:47+00:00,paper,SHIBMAS,buy,691803.013425,1.445498185e-05,10.00,0.0000,"survivor: 42m old, liq $0, quote -3% vs screen (paused)"
 2026-12-21T15:34:35+00:00,paper,SHIBMAS,sell,691803.013425,1.479856231e-05,10.24,0.0000,survivor: time limit 15m (+4%)
+2026-12-21T15:56:41+00:00,paper,QBIT,buy,129162.037740,7.74221294e-05,10.00,0.0000,"deep_pool: 10m old, liq $22,973, quote -1% vs screen (testing)"
+2026-12-21T15:56:42+00:00,paper,QBIT,buy,129177.082643,7.741311226e-05,10.00,0.0000,"runner: 10m old, liq $22,973, quote -1% vs screen (paused)"
+2026-12-21T15:58:39+00:00,paper,marmot,buy,1351023.715055,7.401794571e-06,10.00,0.0000,"fresh: 5m old, liq $0, quote -9% vs screen (paused)"
+2026-12-21T16:01:35+00:00,paper,QBIT,sell,129162.037740,3.031553286e-05,3.92,0.0000,deep_pool: stop -30% (-35%)
+2026-12-21T16:01:35+00:00,paper,QBIT,sell,129177.082643,3.155321297e-05,4.08,0.0000,runner: stop -30% (-35%)
