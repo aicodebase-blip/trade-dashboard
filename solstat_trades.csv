@@ -125,3 +125,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T03:34:05+00:00,paper,TIA,buy,1174608.879787,8.513472163e-06,10.00,0.0000,"runner: 41m old, liq $0, quote -1% vs screen (testing)"
 2026-12-21T03:36:56+00:00,paper,chinamaxxing,sell,625476.472238,6.170975522e-06,3.86,0.0000,runner: stop -30% (-51%)
 2026-12-21T03:41:02+00:00,paper,Hermes,buy,767441.783559,1.303030434e-05,10.00,0.0000,"runner: 6m old, liq $0, quote -22% vs screen (testing)"
+2026-12-21T03:42:56+00:00,paper,MYSANTA,sell,49734.339231,0.0001952734298,9.71,0.0000,deep_pool: time limit 30m (-2%)
+2026-12-21T03:43:57+00:00,paper,Hermes,sell,767441.783559,9.758248978e-06,7.49,0.0000,runner: stop -30% (-32%)
+2026-12-21T03:44:57+00:00,paper,TIA,sell,1174663.429017,7.382061777e-06,8.67,0.0000,survivor: stop -10% (-11%)
+2026-12-21T03:53:17+00:00,paper,BISCOTTI,sell,761251.308809,1.270055485e-05,9.67,0.0000,runner: time limit 360m (no price)
