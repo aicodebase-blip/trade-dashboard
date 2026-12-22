@@ -173,3 +173,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T20:27:42+00:00,botbook,e1mM9uB2TRLzbtaBgPwA5TFjDLnNABsKg3infXnpump,1797970646,9.252e-05,19870,1.071,skip,"too costly to trade: impact 3.2%, round trip -1.6%"
 2026-12-22T20:47:27+00:00,FARTA,5aAPLAgcVeYE2hhnGGEfvHVL6XAWPGT8pCoWADrApump,1797971847,3.46e-06,0,,skip,pool $0 at first sight
 2026-12-22T20:47:27+00:00,Grumpy,6cgw9gkCXVmbh81sxdijQw9XgNdJqrAC28b7grcipump,1797971847,0.0002163,29671,0.927,skip,"price 0.93x, needs 1.0x"
+2026-12-22T21:02:31+00:00,TRENCHMAS,CPdJQAfpkkwsfubnWjvGHAXhrqfBYMqSyzQimA9ppump,1797972748,0.0001596,25237,0.910,skip,"price 0.91x, needs 1.0x"
+2026-12-22T21:03:34+00:00,Zetch,A5Maz7in6b23icxV5BRz2wiF3yZtgNyUQG2kVhVVpump,1797972809,2.655e-05,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-22T21:06:47+00:00,grokbook,28Jrkofy6b7gfbiYA23Ko8rAVWnpwsYXjPzju9AZpump,1797972993,7.19e-06,0,,skip,pool $0 at first sight
+2026-12-22T21:06:47+00:00,MEMEOS,3tBHmQBxaMDGbq3TEBu3JM39UJ8tX82Na3g3YMmemeos,1797972993,0.0002549,29416,0.843,skip,"price 0.84x, needs 1.0x"
+2026-12-22T21:12:33+00:00,LUMA,296n6MtRBnEyupBr6Q3XLk9peN6GQtEWJXkSkrAQpump,1797973349,7.73e-06,0,,veto,FAIL: Creator history of rugged tokens
