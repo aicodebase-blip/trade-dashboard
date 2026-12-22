@@ -167,3 +167,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-22T05:23:43+00:00,paper,SOLT,sell,234123.005028,3.131722147e-05,7.33,0.0000,half at 2x (+110%): rest is house money
 2026-12-22T05:43:44+00:00,paper,Loom,sell,72258.059905,3.635907196e-05,2.63,0.0000,floor -60% (-61%)
 2026-12-22T05:48:46+00:00,paper,CHEESUS,buy,2260370.748928,3.1750521e-06,7.18,0.0000,"7/7 gates, 31m old, liq $0, top-10 23%, half size: no creator history"
+2026-12-22T06:05:40+00:00,paper,SOLT,sell,234123.005028,3.51555585e-05,8.23,0.0000,trail -30% on 5-min close from 4.3x peak (plain) (+129%)
+2026-12-22T06:05:44+00:00,paper,TRIMMY,buy,409412.150791,1.731139328e-05,7.09,0.0000,"7/7 gates, 24m old, liq $0, top-10 23%, half size: no creator history"
+2026-12-22T06:15:48+00:00,paper,FIESTA,buy,81065.158040,8.732845335e-05,7.08,0.2293,"7/7 gates, 21m old, liq $17,448, top-10 24%, half size: no creator history"
