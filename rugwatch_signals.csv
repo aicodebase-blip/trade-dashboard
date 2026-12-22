@@ -36,3 +36,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T20:21:35+00:00,Assthropic,27nLfGABFMut3wPXQqJoBcqRRvaP2jqzorWfuZxzpump,1797970290,0.0001756,26414,0.761,skip,"price 0.76x, needs 1.0x"
 2026-12-22T20:21:35+00:00,BTCC,3xAsNqB8rqa5DLL2RM56nyk7zXoxgzWunPc8JgGgpump,1797970290,0.0001594,25072,0.838,skip,"price 0.84x, needs 1.0x"
 2026-12-22T20:27:37+00:00,botbook,e1mM9uB2TRLzbtaBgPwA5TFjDLnNABsKg3infXnpump,1797970646,9.252e-05,19870,,veto,not a rug creator
+2026-12-22T20:47:41+00:00,FARTA,5aAPLAgcVeYE2hhnGGEfvHVL6XAWPGT8pCoWADrApump,1797971847,3.46e-06,0,,veto,not a rug creator
+2026-12-22T20:47:41+00:00,Grumpy,6cgw9gkCXVmbh81sxdijQw9XgNdJqrAC28b7grcipump,1797971847,0.0002163,29671,,veto,not a rug creator
