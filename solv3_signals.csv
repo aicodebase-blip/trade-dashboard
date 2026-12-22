@@ -155,3 +155,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T19:09:15+00:00,Rato,HLUCS9aoq2LxaHn14aetXZwhTitcafAm9rUdVdYvpump,1797965948,1.017e-05,0,,skip,pool $0 at first sight
 2026-12-22T19:30:50+00:00,c/c,HVMAfzVtqoFB2z95w1wJnmmx7k8NBSwgXVD3AQkrpump,1797967248,1.086e-05,0,,skip,pool $0 at first sight
 2026-12-22T19:30:50+00:00,Fartmas,BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump,1797967248,1.342e-05,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-22T19:38:37+00:00,엉숭이,DdakYDUfF7xsjgHBCEqpmf3c2BB9ejdvB8JHDS5Ypump,1797967704,2.386e-05,8867,,skip,"pool $8,867 at first sight"
+2026-12-22T19:42:39+00:00,BTCC,H5HtJxikFexiRqyHnaJVKyKxAYXLPsh2BidAT8Wnpump,1797967943,0.0001373,23087,,veto,FAIL: Creator history of rugged tokens
+2026-12-22T19:44:39+00:00,XSEED,8iQFm3VwVUy2Go5HF15m7tzQ7C8ANxap1J24NtcyETCH,1797968067,3.757e-05,0,,skip,pool $0 at first sight
