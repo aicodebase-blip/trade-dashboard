@@ -1,8 +1,9 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,437,9.11,8.57,0.96,1.53,waiting for 2x,,0.2,32,27,25.0,
-open,Burp,CkMdk3zPfM6fN5mmUDMdxtNS74KLDz9EpeFbatsppump,entry,2026-12-22T00:52:42Z,25,7.41,7.80,1.17,1.18,first hour,,0.5,565,407,21.0,
-open,Fifo,DGCZYJf8hnqCA8vZGQJSPfpL5ZvZksP11be8b9XZzfRd,entry,2026-12-21T23:57:45Z,80,7.59,6.59,0.88,1.03,waiting for 2x,,0.0,2,10,21.0,
-open,SOLCOVE,GU9EvorPXLJ1qRpKQ5NH94oDepvF78YCwTe3QU5Xpump,entry,2026-12-22T01:02:47Z,15,7.46,3.41,0.47,1.00,first hour,,0.4,498,381,21.0,
+open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,452,9.11,10.00,1.12,1.53,waiting for 2x,,0.2,34,21,25.0,
+open,Burp,CkMdk3zPfM6fN5mmUDMdxtNS74KLDz9EpeFbatsppump,entry,2026-12-22T00:52:42Z,40,7.41,5.47,0.75,1.19,first hour,,0.4,644,481,23.0,
+open,Fifo,DGCZYJf8hnqCA8vZGQJSPfpL5ZvZksP11be8b9XZzfRd,entry,2026-12-21T23:57:45Z,95,7.59,6.44,0.87,1.03,waiting for 2x,,0.0,2,10,21.0,
+open,SOLCOVE,GU9EvorPXLJ1qRpKQ5NH94oDepvF78YCwTe3QU5Xpump,entry,2026-12-22T01:02:47Z,30,7.46,3.34,0.46,1.00,first hour,,0.3,523,406,16.0,
+closed,RATTLED,,entry,,7,7.32,2.63,0.36,1.04,,,,,,,floor -60% (-67%)
 closed,AFK47,,entry,,62,7.57,4.45,0.59,1.01,,,,,,,stop: 5-min close -30% after first hour (-40%)
 closed,BUILD,,entry,,68,7.59,9.59,1.26,2.96,,,,,,,trail -30% on 5-min close from 3.0x peak (plain) (-60%)
 closed,MEMEC,,entry,,113,7.82,0.07,0.01,1.30,,,,,,,"rug guard: liquidity pulled (43% of pool depth gone in 5 min, now $1,188) (-99%)"
@@ -42,4 +43,3 @@ closed,AGENTBAY,,entry,,2,8.82,3.71,0.42,1.00,,,,,,,floor -60% (-61%)
 closed,bro,,entry,,3,8.96,2.79,0.31,1.00,,,,,,,floor -60% (-64%)
 closed,Yin,,entry,,44,18.16,5.87,0.32,1.50,,,,,,,floor -60% (-63%)
 closed,Bears,,add-on,,104,10.00,9.83,0.98,2.17,,,,,,,add-on: parent closed (trail -45% on 5-min close from 8.5x peak (runner) (+338%))
-closed,Bears,,entry,,110,8.91,33.55,3.77,9.54,runner,,,,,,trail -45% on 5-min close from 8.5x peak (runner) (+338%)

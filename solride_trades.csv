@@ -148,3 +148,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-22T01:02:47+00:00,paper,SOLCOVE,buy,1309867.611044,5.698389522e-06,7.46,0.7091,"7/7 gates, 8m old, liq $0, top-10 21%, half size: no creator history"
 2026-12-22T01:05:37+00:00,paper,BUILD,sell,562927.992856,2.699940346e-06,1.52,0.0000,trail -30% on 5-min close from 3.0x peak (plain) (-60%)
 2026-12-22T01:10:37+00:00,paper,AFK47,sell,206941.924864,2.148805276e-05,4.45,0.0000,stop: 5-min close -30% after first hour (-40%)
+2026-12-22T01:23:42+00:00,paper,RATTLED,buy,534560.363327,1.369793848e-05,7.32,0.0000,"7/7 gates, 10m old, liq $0, top-10 25%, half size: no creator history"
+2026-12-22T01:30:38+00:00,paper,RATTLED,sell,534560.363327,4.914015666e-06,2.63,0.0000,floor -60% (-67%)
