@@ -134,3 +134,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T16:17:55+00:00,WICK,7n6ZLMw5reZoFkhsjxVd5pjEw3d23EYpsZ7DTxCApump,1797955674,6.2e-06,0,,skip,pool $0 at first sight
 2026-12-22T16:36:00+00:00,TOP10,9sYjVwpBof5PVxwDrRo4GEuNWs22bRDxTAqo4GbRpump,1797956756,0.000134,22650,0.009,skip,"price 0.01x, needs 1.0x"
 2026-12-22T16:40:03+00:00,GRINCH,6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump,1797956997,9.942e-05,20689,0.799,skip,"price 0.80x, needs 1.0x"
+2026-12-22T17:01:05+00:00,cheddar,DM2uMTjVbHiu6UGeaq4eR3msA3XxG4rfa48quYP2pump,1797958257,3.912e-05,10805,0.878,skip,"price 0.88x, needs 1.0x"
+2026-12-22T17:11:11+00:00,choomah,296ajhUjvmSc3Qq7P4uk9w8jgDsDo8rFywijqeDYpump,1797958860,5.187e-06,0,,skip,pool $0 at first sight

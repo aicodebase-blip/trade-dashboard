@@ -132,3 +132,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T16:12:53+00:00,BLOCKS,6kVrop5wSFYxjvjY1c4HXS8D3onPi3PDEQ9x51JzXBqj,1797954172,7.341e-06,0,1.275,skip,"price 1.28x, needs 1.5x"
 2026-12-22T16:27:58+00:00,SGRINCH,49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump,1797955073,0.0001305,22553,1.251,skip,"price 1.25x, needs 1.5x"
 2026-12-22T16:38:00+00:00,WICK,7n6ZLMw5reZoFkhsjxVd5pjEw3d23EYpsZ7DTxCApump,1797955674,6.2e-06,0,1.212,skip,"price 1.21x, needs 1.5x"
+2026-12-22T16:56:04+00:00,TOP10,9sYjVwpBof5PVxwDrRo4GEuNWs22bRDxTAqo4GbRpump,1797956756,0.000134,22650,0.008,skip,"price 0.01x, needs 1.5x"
+2026-12-22T17:00:07+00:00,GRINCH,6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump,1797956997,9.942e-05,20689,0.485,skip,"price 0.48x, needs 1.5x"
