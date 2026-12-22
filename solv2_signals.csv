@@ -123,3 +123,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T15:17:01+00:00,Trilly,DAUu3ykk1yS821dwd8oqeykyVPNhkh5Po2e4pUoopump,1797950810,0.0001237,21937,1.089,skip,"price 1.09x, needs 1.5x"
 2026-12-22T15:23:06+00:00,QRM,7V97mtgrdBbbU22zY2msogjCH7UZ9e2iKhzPSZuzwQRM,1797951180,1.158e-05,0,1.908,skip,"too costly to trade: impact 5.3%, round trip -9.9%"
 2026-12-22T15:28:05+00:00,PI,9naAQe3TinKMzhTJCC7TrPeHzTc2SLRqn7qGP7wZ3rXq,1797951476,2.585e-05,9402,0.158,skip,"price 0.16x, needs 1.5x"
+2026-12-22T15:36:53+00:00,L2E,D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E,1797952011,5.183e-05,16494,2.871,bought,"$107.49, round trip -6.2%"
+2026-12-22T15:47:53+00:00,CAUCUS,BFdNMFJ7kKy9WefX16LwcEoHyJ8e9eHdVuab3bGBHB5Y,1797952672,6.047e-06,0,0.319,skip,"price 0.32x, needs 1.5x"
+2026-12-22T15:47:53+00:00,PS2,GBrU4f9iydPyQ4R6MhoTH9pwaSqSUyG2VeD1p9e3pump,1797952672,3.709e-05,11410,1.125,skip,"price 1.12x, needs 1.5x"

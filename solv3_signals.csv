@@ -127,3 +127,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T15:28:05+00:00,CAUCUS,BFdNMFJ7kKy9WefX16LwcEoHyJ8e9eHdVuab3bGBHB5Y,1797952672,6.047e-06,0,,skip,pool $0 at first sight
 2026-12-22T15:28:05+00:00,PS2,GBrU4f9iydPyQ4R6MhoTH9pwaSqSUyG2VeD1p9e3pump,1797952672,3.709e-05,11410,0.707,skip,"price 0.71x, needs 1.0x"
 2026-12-22T15:32:05+00:00,SI,44StBWpYgGZJB2KNQa7x2iNH3ykg8uQSYuGPMpf1pump,1797952915,2.07e-05,7670,,skip,"pool $7,670 at first sight"
+2026-12-22T15:39:06+00:00,MRBEAST,3MNBmS7AoQRddFGKGbLf61UNK726Cf2H6BAS5n7Apump,1797953335,3.455e-05,11531,,veto,FAIL: round trip loses 37.1%
+2026-12-22T15:45:53+00:00,SEPCOIN,CibNdvsjUKzofNQnTDWLoFRDLhq3duLdZYhbn4iBpump,1797953752,3.627e-06,0,,veto,FAIL: Creator history of rugged tokens
