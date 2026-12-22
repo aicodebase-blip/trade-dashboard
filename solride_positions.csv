@@ -1,10 +1,12 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,404,9.11,8.30,0.93,1.53,waiting for 2x,,0.3,41,36,24.0,
-open,MEMEC,6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump,entry,2026-12-21T23:04:43Z,100,7.82,4.69,0.71,1.30,waiting for 2x,,0.1,5876,888,8.0,
-open,BUILD,HSMzVDQ2F8rd3o9yJeuGFhej4T5pq6P735bzjeAntaW1,entry,2026-12-21T23:57:41Z,47,7.59,9.12,1.18,1.22,first hour,,0.2,836,573,18.0,
-open,Fifo,DGCZYJf8hnqCA8vZGQJSPfpL5ZvZksP11be8b9XZzfRd,entry,2026-12-21T23:57:45Z,47,7.59,6.65,0.87,1.03,first hour,,0.1,463,676,21.0,
-open,AFK47,7Bjd39uST68Kb7Wxquh9qxzoEHdVNzNPSHRxQcbej1fU,entry,2026-12-22T00:08:47Z,36,7.57,4.06,0.54,1.01,first hour,,0.6,310,193,24.0,
-open,AgentCommons,CpSYTM7JKS3DbwxdeRWJiEW5oTTBkQCoJN1xKzFMpump,entry,2026-12-22T00:41:41Z,3,7.54,3.92,0.70,1.00,first hour,,0.8,673,561,27.0,
+open,BUILD,HSMzVDQ2F8rd3o9yJeuGFhej4T5pq6P735bzjeAntaW1,entry,2026-12-21T23:57:41Z,64,7.59,16.56,2.16,2.96,house money,30,0.4,93,89,19.0,
+open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,422,9.11,9.35,1.04,1.53,waiting for 2x,,0.3,44,34,25.0,
+open,Burp,CkMdk3zPfM6fN5mmUDMdxtNS74KLDz9EpeFbatsppump,entry,2026-12-22T00:52:42Z,9,7.41,7.89,1.08,1.08,first hour,,0.7,483,359,18.0,
+open,Fifo,DGCZYJf8hnqCA8vZGQJSPfpL5ZvZksP11be8b9XZzfRd,entry,2026-12-21T23:57:45Z,64,7.59,6.61,0.89,1.03,waiting for 2x,,0.0,24,44,21.0,
+open,AFK47,7Bjd39uST68Kb7Wxquh9qxzoEHdVNzNPSHRxQcbej1fU,entry,2026-12-22T00:08:47Z,53,7.57,5.29,0.75,1.01,first hour,,0.3,178,145,24.0,
+closed,MEMEC,,entry,,113,7.82,0.07,0.01,1.30,,,,,,,"rug guard: liquidity pulled (43% of pool depth gone in 5 min, now $1,188) (-99%)"
+closed,ALLCHY,,entry,,5,7.48,1.29,0.17,1.00,,,,,,,floor -60% (-82%)
+closed,AgentCommons,,entry,,6,7.54,3.20,0.42,1.00,,,,,,,floor -60% (-60%)
 closed,Pilly,,entry,,19,7.50,18.08,2.41,3.67,,,,,,,trail -30% on 5-min close from 3.6x peak (plain) (+167%)
 closed,FATBIRD,,entry,,378,9.11,18.12,1.99,2.97,,,,,,,trail -30% on 5-min close from 2.9x peak (plain) (+92%)
 closed,Pilly,,entry,,3,7.49,3.31,0.44,1.00,,,,,,,floor -60% (-62%)
@@ -42,6 +44,3 @@ closed,Bears,,add-on,,104,10.00,9.83,0.98,2.17,,,,,,,add-on: parent closed (trai
 closed,Bears,,entry,,110,8.91,33.55,3.77,9.54,runner,,,,,,trail -45% on 5-min close from 8.5x peak (runner) (+338%)
 closed,SHIBMAS,,entry,,183,9.25,9.71,1.05,1.38,,,,,,,stale: never reached 1.5x in 3h (+10%)
 closed,Jacob,,entry,,11,9.14,13.55,1.48,2.31,,,,,,,trail -30% on 5-min close from 2.3x peak (plain) (+32%)
-closed,AXLO,,entry,,65,8.91,4.74,0.53,1.18,,,,,,,stop: 5-min close -30% after first hour (-46%)
-closed,ALLOY,,entry,,183,9.63,8.44,0.88,1.00,,,,,,,stale: never reached 1.5x in 3h (-10%)
-closed,bart,,entry,,7,9.29,3.44,0.37,1.12,,,,,,,floor -60% (-63%)

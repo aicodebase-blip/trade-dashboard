@@ -139,3 +139,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-22T00:35:37+00:00,paper,FATBIRD,sell,996583.965161,8.633212354e-06,8.60,0.0000,trail -30% on 5-min close from 2.9x peak (plain) (+92%)
 2026-12-22T00:35:38+00:00,paper,Pilly,sell,27787.080912,0.000368319617,10.23,0.0000,trail -30% on 5-min close from 3.6x peak (plain) (+167%)
 2026-12-22T00:41:41+00:00,paper,AgentCommons,buy,1026448.680549,7.345651357e-06,7.54,0.0000,"7/7 gates, 8m old, liq $0, top-10 27%, half size: no creator history"
+2026-12-22T00:46:45+00:00,paper,ALLCHY,buy,601872.064589,1.242233179e-05,7.48,0.0000,"7/7 gates, 4m old, liq $0, top-10 16%, half size: no creator history"
+2026-12-22T00:47:37+00:00,paper,AgentCommons,sell,1026448.680549,3.116497747e-06,3.20,0.0000,floor -60% (-60%)
+2026-12-22T00:51:37+00:00,paper,ALLCHY,sell,601872.064589,2.137741682e-06,1.29,0.0000,floor -60% (-82%)
+2026-12-22T00:52:42+00:00,paper,Burp,buy,1176725.084185,6.297871374e-06,7.41,0.0000,"7/7 gates, 18m old, liq $0, top-10 18%, half size: no creator history"
+2026-12-22T00:54:38+00:00,paper,BUILD,sell,562927.992855,1.433058598e-05,8.07,0.0000,half at 2x (+104%): rest is house money
+2026-12-22T00:57:38+00:00,paper,MEMEC,sell,67034.703353,1.115914538e-06,0.07,0.0000,"rug guard: liquidity pulled (43% of pool depth gone in 5 min, now $1,188) (-99%)"
