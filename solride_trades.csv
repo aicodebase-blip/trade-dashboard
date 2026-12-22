@@ -154,3 +154,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-22T01:44:38+00:00,paper,Burp,sell,1176725.084185,2.192160288e-06,2.58,0.0000,floor -60% (-65%)
 2026-12-22T02:01:41+00:00,paper,SANTAPILL,buy,74737.325576,9.640173322e-05,7.20,0.5390,"7/7 gates, 15m old, liq $18,325, top-10 16%, half size: no creator history"
 2026-12-22T02:12:41+00:00,paper,PRINTER,buy,240069.547948,2.989305443e-05,7.18,0.0319,"7/7 gates, 9m old, liq $10,153, top-10 23%, half size: no creator history"
+2026-12-22T02:36:38+00:00,paper,PRINTER,sell,240069.547948,9.082613845e-06,2.18,0.0000,floor -60% (-65%)

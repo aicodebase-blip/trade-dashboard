@@ -47,3 +47,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T02:11:38+00:00,SANTAPILL,GUtW8xWkcDwh4bS8GM6chs6UsPhhFMWDtPkGfmdUpump,1797904885,9.062e-05,18471,0.747,skip,"price 0.75x, needs 1.0x"
 2026-12-22T02:20:39+00:00,CCAT,AzqTF59Hi2TsCFaqAbSNqefkzboEeqNrXBFKzFfLpump,1797905426,3.127e-06,0,,veto,FAIL: error: HTTP Error 400: Bad Request
 2026-12-22T02:21:41+00:00,stan,2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump,1797905486,3.927e-05,11797,1.007,skip,"too costly to trade: impact 3.0%, round trip -3.8%"
+2026-12-22T02:22:38+00:00,PRINTER,2fTWjWvpNTK5L81VLFcPEh9oZkyZFT5dtrciomBbpump,1797905546,3.11e-05,10396,0.815,skip,"price 0.81x, needs 1.0x"
+2026-12-22T02:28:38+00:00,PumpYear,6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump,1797905907,1.268e-05,0,,veto,FAIL: Creator history of rugged tokens
