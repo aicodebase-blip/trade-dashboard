@@ -60,3 +60,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T04:15:41+00:00,Ligma,5CTF7xd88DUjr3CTeUUjYSFTsM9zzCK6JD3B4Rdspump,1797911139,2.431e-05,9074,0.542,skip,"price 0.54x, needs 1.5x"
 2026-12-22T04:19:42+00:00,InferX,4UcGieZuAxdsYGMATu3kGmq6tBxFcfgRiq2fhQSLpump,1797911380,1.466e-05,0,1.229,skip,"price 1.23x, needs 1.5x"
 2026-12-22T04:19:42+00:00,POSTY,2Mi82XwREuPGai2duH5T8rxUr3yxfxoBHpXoRVTppump,1797911380,9.848e-06,5414,0.239,skip,"price 0.24x, needs 1.5x"
+2026-12-22T04:29:42+00:00,PUMPFOLIO,7ThpuSGX32NiXaWfPqTA7Tjjx6SC5qA7cft2TNHupump,1797911979,1.031e-05,0,0.186,skip,"price 0.19x, needs 1.5x"
