@@ -173,3 +173,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T20:47:27+00:00,botbook,e1mM9uB2TRLzbtaBgPwA5TFjDLnNABsKg3infXnpump,1797970646,9.252e-05,19870,1.372,skip,"price 1.37x, needs 1.5x"
 2026-12-22T21:07:32+00:00,FARTA,5aAPLAgcVeYE2hhnGGEfvHVL6XAWPGT8pCoWADrApump,1797971847,3.46e-06,0,0.763,skip,"price 0.76x, needs 1.5x"
 2026-12-22T21:07:32+00:00,Grumpy,6cgw9gkCXVmbh81sxdijQw9XgNdJqrAC28b7grcipump,1797971847,0.0002163,29671,0.801,skip,"price 0.80x, needs 1.5x"
+2026-12-22T21:22:35+00:00,TRENCHMAS,CPdJQAfpkkwsfubnWjvGHAXhrqfBYMqSyzQimA9ppump,1797972748,0.0001596,25237,1.147,skip,"price 1.15x, needs 1.5x"
+2026-12-22T21:23:36+00:00,Zetch,A5Maz7in6b23icxV5BRz2wiF3yZtgNyUQG2kVhVVpump,1797972809,2.655e-05,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-22T21:26:37+00:00,grokbook,28Jrkofy6b7gfbiYA23Ko8rAVWnpwsYXjPzju9AZpump,1797972993,7.19e-06,0,0.515,skip,"price 0.52x, needs 1.5x"
+2026-12-22T21:26:37+00:00,MEMEOS,3tBHmQBxaMDGbq3TEBu3JM39UJ8tX82Na3g3YMmemeos,1797972993,0.0002549,29416,0.687,skip,"price 0.69x, needs 1.5x"

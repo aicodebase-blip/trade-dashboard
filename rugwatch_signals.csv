@@ -43,3 +43,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T21:06:47+00:00,grokbook,28Jrkofy6b7gfbiYA23Ko8rAVWnpwsYXjPzju9AZpump,1797972993,7.19e-06,0,,veto,not a rug creator
 2026-12-22T21:06:47+00:00,MEMEOS,3tBHmQBxaMDGbq3TEBu3JM39UJ8tX82Na3g3YMmemeos,1797972993,0.0002549,29416,,veto,not a rug creator
 2026-12-22T21:12:33+00:00,LUMA,296n6MtRBnEyupBr6Q3XLk9peN6GQtEWJXkSkrAQpump,1797973349,7.73e-06,0,0.270,skip,"price 0.27x, needs 1.0x"
+2026-12-22T21:18:34+00:00,zANT,C7pN2cWNzcTYWZmbrq6fytfyaATwhvLCTBeYvhHzcash,1797973709,2.842e-05,11046,,veto,not a rug creator
+2026-12-22T21:22:35+00:00,zANT,s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash,1797973949,1.182e-05,7217,,veto,FAIL: transfer tax can be changed
+2026-12-22T21:22:35+00:00,LUG,2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump,1797973949,1.536e-05,0,,veto,not a rug creator
