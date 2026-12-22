@@ -203,3 +203,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T23:17:06+00:00,KISHU,DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW,1797979610,6.07e-05,17326,2.712,bought,"$89.27, round trip -3.9%"
 2026-12-22T23:25:02+00:00,ZINU,3zH8zYYakfdYh7muotDEjkUVY2bBT21f2aLu4YoSPHCE,1797980090,4.4e-05,13985,0.488,skip,"price 0.49x, needs 1.5x"
 2026-12-22T23:32:51+00:00,botbook,CpqHszEMZ28YwqNeeiDw8TRi9s1uMfYFmj1KvAqbpump,1797980569,4.953e-05,13985,0.525,skip,"price 0.53x, needs 1.5x"
+2026-12-22T23:47:12+00:00,Gavel,37wAQdPiotA5AnBxMRHeG2JxWXPRz8KYz9Y5E52Ypump,1797981428,1.05e-05,0,0.163,skip,"price 0.16x, needs 1.5x"
