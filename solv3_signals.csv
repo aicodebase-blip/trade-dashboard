@@ -39,3 +39,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T01:12:21+00:00,SOLCOVE,GU9EvorPXLJ1qRpKQ5NH94oDepvF78YCwTe3QU5Xpump,1797901339,5.614e-06,0,,skip,pool $0 at first sight
 2026-12-22T01:18:22+00:00,PSTR,CGwFCNxZ8Kzmm7FnZf9k3dFsYCDGRK7sP6NkKWWrpump,1797901700,1.581e-05,0,,skip,pool $0 at first sight
 2026-12-22T01:33:22+00:00,RATTLED,8T3THtrGULm3kJRqMa4c7sfUpBKnfqMUw3w9o2k4drat,1797902601,1.413e-05,0,,skip,pool $0 at first sight
+2026-12-22T01:38:22+00:00,DCTY,3nAB7pzJKWFbCdftayLFhyQK5ibb6CVG6cLzxgD5SixM,1797902901,1.699e-05,6431,,skip,"pool $6,431 at first sight"
+2026-12-22T01:46:22+00:00,FIRST,3Cg1xXq2uKLBJnn1PQBGAFApirrnkVViTSdc13hq1jfY,1797903382,1.791e-05,0,,skip,pool $0 at first sight
+2026-12-22T01:47:37+00:00,fomo,7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump,1797903443,6.845e-05,15729,0.532,skip,"price 0.53x, needs 1.0x"
