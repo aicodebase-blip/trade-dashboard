@@ -114,3 +114,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T13:40:37+00:00,Pingu,EtPoLHbkmoFEXv967c2jCc5cccR7aYdJCoqH3dPWc6gQ,1797946233,1.812e-05,7538,,skip,"pool $7,538 at first sight"
 2026-12-22T13:48:37+00:00,BREED,CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump,1797946716,1.639e-05,0,,skip,pool $0 at first sight
 2026-12-22T14:14:50+00:00,1SHARE,FxC1SNVEnvtioj9YHoaaMSdkbTW7A56VUrdPrhTfpump,1797948275,1.56e-05,0,,skip,pool $0 at first sight
+2026-12-22T14:25:03+00:00,RFIVE,7bEb8AZ2rxuBhf73jMXPvAQz39jk4WzLb3HDnizJpump,1797948894,7.89e-06,0,,veto,FAIL: round trip loses 17.7%
+2026-12-22T14:28:06+00:00,PURRLO,eJYXFmo74VD7icP9zepGnVuk8r3NchGt19GEq9kpump,1797949072,0.0001159,20940,1.202,bought,"$56.25, round trip -3.2%"
+2026-12-22T14:29:49+00:00,PUMPC,gn8cX9SbTv3EsHm5UJpL7uqHZPiYMY3TpH2NMXNjMZS,1797949188,2.685e-05,0,,skip,pool $0 at first sight
+2026-12-22T14:31:52+00:00,Classics,A5fxZCnZ6zxNLcyts8naZUpe6CYKL7vtdVPkejEupump,1797949309,1.42e-05,0,,skip,pool $0 at first sight

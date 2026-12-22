@@ -17,3 +17,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-22T12:21:37+00:00,paper,GENESIS,buy,1104581.757291,4.930223015e-05,54.46,2.4215,"1.15x after 10 min, sell at +50%"
 2026-12-22T12:56:38+00:00,paper,Grinch,buy,407455.465918,0.0001350317326,55.02,0.0000,"1.01x after 10 min, sell at +50%"
 2026-12-22T13:44:38+00:00,paper,Grinch,sell,407455.465918,0.0002307719613,94.03,0.0000,target (+70.9%)
+2026-12-22T14:28:06+00:00,paper,PURRLO,buy,392231.165894,0.0001433998779,56.25,1.6081,"1.20x after 10 min, sell at +50%"
