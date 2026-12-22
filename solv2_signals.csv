@@ -139,3 +139,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T17:41:06+00:00,AI,2pudBzDPamjabJXd2sKmjZdPSDDtHQcPHNgFJjbRpump,1797959460,2.443e-05,8535,2.344,skip,"too costly to trade: impact 3.4%, round trip -4.6%"
 2026-12-22T17:51:12+00:00,aeyong,CJ9CNJqif313HWreXHAomuB4uASrcYEYuZsQCY98pump,1797960059,1.096e-05,0,0.337,skip,"price 0.34x, needs 1.5x"
 2026-12-22T17:53:12+00:00,USERZERO,5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump,1797960180,0.0001267,22527,1.053,skip,"price 1.05x, needs 1.5x"
+2026-12-22T18:10:19+00:00,KIN,EYtgo8sT6jXmMjJYMQvBmcA45zJ9KjT97h66f5r5pump,1797961205,3.261e-05,10747,0.631,skip,"price 0.63x, needs 1.5x"
+2026-12-22T18:10:19+00:00,OCTC,9DZaFugZRobkCi7CjUErsEQvtJGi2aDAEmT8EYtooctc,1797961205,4.291e-06,0,0.544,skip,"price 0.54x, needs 1.5x"
