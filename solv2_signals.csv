@@ -116,3 +116,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T14:34:38+00:00,1SHARE,FxC1SNVEnvtioj9YHoaaMSdkbTW7A56VUrdPrhTfpump,1797948275,1.56e-05,0,0.368,skip,"price 0.37x, needs 1.5x"
 2026-12-22T14:44:55+00:00,RFIVE,7bEb8AZ2rxuBhf73jMXPvAQz39jk4WzLb3HDnizJpump,1797948894,7.89e-06,0,,veto,FAIL: round trip loses 17.7%
 2026-12-22T14:47:56+00:00,PURRLO,eJYXFmo74VD7icP9zepGnVuk8r3NchGt19GEq9kpump,1797949072,0.0001159,20940,1.109,skip,"price 1.11x, needs 1.5x"
+2026-12-22T14:49:56+00:00,PUMPC,gn8cX9SbTv3EsHm5UJpL7uqHZPiYMY3TpH2NMXNjMZS,1797949188,2.685e-05,0,0.246,skip,"price 0.25x, needs 1.5x"
+2026-12-22T14:52:00+00:00,Classics,A5fxZCnZ6zxNLcyts8naZUpe6CYKL7vtdVPkejEupump,1797949309,1.42e-05,0,1.037,skip,"price 1.04x, needs 1.5x"
+2026-12-22T15:05:03+00:00,KESTREL,G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump,1797950089,0.0001738,25699,0.897,skip,"price 0.90x, needs 1.5x"
