@@ -1,7 +1,8 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,532,9.11,11.48,1.28,1.53,waiting for 2x,,0.2,12,15,26.0,
-open,Fifo,DGCZYJf8hnqCA8vZGQJSPfpL5ZvZksP11be8b9XZzfRd,entry,2026-12-21T23:57:45Z,175,7.59,6.47,0.86,1.03,waiting for 2x,,0.0,0,1,20.0,
-open,SANTAPILL,GUtW8xWkcDwh4bS8GM6chs6UsPhhFMWDtPkGfmdUpump,entry,2026-12-22T02:01:41Z,51,7.20,5.01,0.70,1.00,first hour,,0.2,571,293,14.0,
+open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,549,9.11,10.50,1.17,1.53,waiting for 2x,,0.3,11,15,25.0,
+open,WoW,5zSFVru9WPMmPWpeH929PHzCqXHH5fAkPYYuKJMdpump,entry,2026-12-22T03:08:42Z,1,7.11,7.02,0.99,1.00,first hour,,1.0,364,290,25.0,
+closed,SANTAPILL,,entry,,64,7.20,5.00,0.69,1.00,,,,,,,stop: 5-min close -30% after first hour (-30%)
+closed,Fifo,,entry,,183,7.59,6.47,0.85,1.03,,,,,,,stale: never reached 1.5x in 3h (-14%)
 closed,PRINTER,,entry,,24,7.18,2.18,0.30,1.07,,,,,,,floor -60% (-65%)
 closed,Burp,,entry,,52,7.41,2.58,0.35,1.19,,,,,,,floor -60% (-65%)
 closed,SOLCOVE,,entry,,35,7.46,2.85,0.38,1.00,,,,,,,floor -60% (-61%)
@@ -40,5 +41,3 @@ closed,PVE,,entry,,5,8.77,2.10,0.24,1.00,,,,,,,floor -60% (-78%)
 closed,YOBRO,,entry,,28,8.79,2.92,0.33,1.57,,,,,,,floor -60% (-72%)
 closed,BUBU,,entry,,182,9.44,8.58,0.91,1.01,,,,,,,stale: never reached 1.5x in 3h (-8%)
 closed,SORAMI,,entry,,88,9.25,15.42,1.67,3.33,,,,,,,trail -30% on 5-min close from 2.7x peak (plain) (+22%)
-closed,BOARD,,entry,,4,8.83,2.71,0.31,1.00,,,,,,,floor -60% (-73%)
-closed,AGENTBAY,,entry,,2,8.82,3.71,0.42,1.00,,,,,,,floor -60% (-61%)

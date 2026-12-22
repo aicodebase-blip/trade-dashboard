@@ -155,3 +155,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-22T02:01:41+00:00,paper,SANTAPILL,buy,74737.325576,9.640173322e-05,7.20,0.5390,"7/7 gates, 15m old, liq $18,325, top-10 16%, half size: no creator history"
 2026-12-22T02:12:41+00:00,paper,PRINTER,buy,240069.547948,2.989305443e-05,7.18,0.0319,"7/7 gates, 9m old, liq $10,153, top-10 23%, half size: no creator history"
 2026-12-22T02:36:38+00:00,paper,PRINTER,sell,240069.547948,9.082613845e-06,2.18,0.0000,floor -60% (-65%)
+2026-12-22T03:00:38+00:00,paper,Fifo,sell,3853170.340505,1.678893075e-06,6.47,0.0000,stale: never reached 1.5x in 3h (-14%)
+2026-12-22T03:05:43+00:00,paper,SANTAPILL,sell,74737.325576,6.68630562e-05,5.00,0.0000,stop: 5-min close -30% after first hour (-30%)
+2026-12-22T03:08:42+00:00,paper,WoW,buy,1057902.202688,6.718468323e-06,7.11,0.3390,"7/7 gates, 33m old, liq $0, top-10 25%, half size: no creator history"
