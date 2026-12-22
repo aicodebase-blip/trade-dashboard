@@ -61,3 +61,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T04:19:42+00:00,InferX,4UcGieZuAxdsYGMATu3kGmq6tBxFcfgRiq2fhQSLpump,1797911380,1.466e-05,0,1.229,skip,"price 1.23x, needs 1.5x"
 2026-12-22T04:19:42+00:00,POSTY,2Mi82XwREuPGai2duH5T8rxUr3yxfxoBHpXoRVTppump,1797911380,9.848e-06,5414,0.239,skip,"price 0.24x, needs 1.5x"
 2026-12-22T04:29:42+00:00,PUMPFOLIO,7ThpuSGX32NiXaWfPqTA7Tjjx6SC5qA7cft2TNHupump,1797911979,1.031e-05,0,0.186,skip,"price 0.19x, needs 1.5x"
+2026-12-22T04:48:43+00:00,そうくん,Evvap7jJmS6Hjhjdg9NQDPF8eZ6d8cHCgWHAiA3rpump,1797913122,3.022e-05,10222,0.411,skip,"price 0.41x, needs 1.5x"
+2026-12-22T04:48:43+00:00,SONA,AYpfK5pVFnKSio3gsSiLJ3u3MScXnFNEgLbtSq26QVWB,1797913122,7.542e-06,4550,1.119,skip,"price 1.12x, needs 1.5x"
+2026-12-22T04:50:58+00:00,Greg,3K3LMuVrgZEsu3cXerbP42nzCmAsAQgowYqatYHXpump,1797913243,1.338e-05,0,0.124,skip,"price 0.12x, needs 1.5x"
+2026-12-22T04:53:43+00:00,fyh,mUcRq6ChhtuKRb7Qi8GKGQuuvgfn2HMuP5EdP5Jpump,1797913422,1.975e-05,0,0.190,skip,"price 0.19x, needs 1.5x"
