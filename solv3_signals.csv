@@ -201,3 +201,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T22:56:51+00:00,ZECPAD,7B3xKjBMLuMmkuVtNCmia4nwgof37v4XSEdTefdMmZEC,1797979610,1.203e-05,0,,veto,FAIL: Creator history of rugged tokens
 2026-12-22T22:56:51+00:00,ZETCHY,FZhbGPASBsajbJbwUqpamGVnYv8rpwHxR13Vmic5pump,1797979610,9.571e-06,0,,skip,pool $0 at first sight
 2026-12-22T22:56:55+00:00,KISHU,DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW,1797979610,6.07e-05,17326,1.593,bought,"$46.53, round trip --14.2%"
+2026-12-22T23:04:58+00:00,ZINU,3zH8zYYakfdYh7muotDEjkUVY2bBT21f2aLu4YoSPHCE,1797980090,4.4e-05,13985,1.668,bought,"$48.30, round trip -5.7%"
+2026-12-22T23:12:57+00:00,botbook,CpqHszEMZ28YwqNeeiDw8TRi9s1uMfYFmj1KvAqbpump,1797980569,4.953e-05,13985,0.972,skip,"price 0.97x, needs 1.0x"

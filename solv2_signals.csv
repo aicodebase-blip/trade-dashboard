@@ -195,3 +195,9 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T22:40:44+00:00,PILLMAS,GZ5nxj37MmMob2NBaSEMH23qekij3K3LTET7Nma9pump,1797977435,0.0001531,25098,0.765,skip,"price 0.76x, needs 1.5x"
 2026-12-22T22:42:45+00:00,ZSHIB,2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv,1797977555,0.0001091,22563,1.319,skip,"price 1.32x, needs 1.5x"
 2026-12-22T22:48:47+00:00,CAT,HzQuef6ZCbZbyTCUk184LUi7ZeqhwYnws5UAnJnvpump,1797977916,0.0001508,24563,,veto,FAIL: Creator history of rugged tokens
+2026-12-22T23:09:56+00:00,ToldYou,RX2ZSaswUtev3ShgMLMKvuzRqp6yVughriUwHiFpump,1797979188,1.694e-05,7423,0.508,skip,"price 0.51x, needs 1.5x"
+2026-12-22T23:10:56+00:00,QPM,8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump,1797979246,0.0001214,22187,0.864,skip,"price 0.86x, needs 1.5x"
+2026-12-22T23:14:58+00:00,ZETCH,3bdmrWR32cKAWzpikbPJ5RxM6KHgDfxXgexCe3NbDZEC,1797979488,1.543e-05,4,0.396,skip,"price 0.40x, needs 1.5x"
+2026-12-22T23:17:03+00:00,ZECPAD,7B3xKjBMLuMmkuVtNCmia4nwgof37v4XSEdTefdMmZEC,1797979610,1.203e-05,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-22T23:17:03+00:00,ZETCHY,FZhbGPASBsajbJbwUqpamGVnYv8rpwHxR13Vmic5pump,1797979610,9.571e-06,0,0.233,skip,"price 0.23x, needs 1.5x"
+2026-12-22T23:17:06+00:00,KISHU,DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW,1797979610,6.07e-05,17326,2.712,bought,"$89.27, round trip -3.9%"
