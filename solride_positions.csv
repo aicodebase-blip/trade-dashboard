@@ -1,11 +1,13 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,CHEESUS,FWvjcgdgZQ2obSfEC4vRKAhjhREh3DCt1LPGuzyTpump,entry,2026-12-22T05:48:46Z,47,7.18,26.45,3.40,3.70,house money,30,1.2,149,94,20.0,
-open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,755,9.11,13.42,1.48,1.79,waiting for 2x,,0.7,14,23,27.0,
-open,WoW,5zSFVru9WPMmPWpeH929PHzCqXHH5fAkPYYuKJMdpump,entry,2026-12-22T03:08:42Z,207,7.11,5.96,0.87,1.51,waiting for 2x,,0.3,81,63,26.0,
-open,SONA,AYpfK5pVFnKSio3gsSiLJ3u3MScXnFNEgLbtSq26QVWB,entry,2026-12-22T04:18:45Z,137,7.09,6.06,0.86,1.22,waiting for 2x,,0.3,52,19,30.0,
-open,Ligma,5CTF7xd88DUjr3CTeUUjYSFTsM9zzCK6JD3B4Rdspump,entry,2026-12-22T03:45:44Z,170,7.11,6.35,0.90,1.21,waiting for 2x,,0.1,23,40,21.0,
-open,TRIMMY,7yQ9X5YRur49ZB6Hq4iPxdGt1qXqRdnwrReRj93Bpump,entry,2026-12-22T06:05:44Z,30,7.09,5.20,0.76,1.03,first hour,,0.6,1869,1180,24.0,
-open,FIESTA,9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS,entry,2026-12-22T06:15:48Z,20,7.08,6.38,0.97,1.00,first hour,,0.7,3425,2487,23.0,
+open,CHEESUS,FWvjcgdgZQ2obSfEC4vRKAhjhREh3DCt1LPGuzyTpump,entry,2026-12-22T05:48:46Z,62,7.18,28.42,3.97,4.58,house money,30,1.3,147,107,28.0,
+open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,770,9.11,13.80,1.54,1.79,waiting for 2x,,0.9,21,23,27.0,
+open,WoW,5zSFVru9WPMmPWpeH929PHzCqXHH5fAkPYYuKJMdpump,entry,2026-12-22T03:08:42Z,222,7.11,6.10,0.87,1.51,waiting for 2x,,0.4,88,67,27.0,
+open,oli,2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump,entry,2026-12-22T06:43:43Z,7,7.27,9.49,1.37,1.47,first hour,,1.1,2047,1529,24.0,
+open,PQANET,9sZJYfqbSqdEMNNuDqifZK3JCdLwAGjLtqfttqmpump,entry,2026-12-22T06:36:58Z,14,7.23,4.43,0.75,1.39,first hour,,0.8,694,582,24.0,
+open,SONA,AYpfK5pVFnKSio3gsSiLJ3u3MScXnFNEgLbtSq26QVWB,entry,2026-12-22T04:18:45Z,152,7.09,5.40,0.78,1.22,waiting for 2x,,0.2,33,15,30.0,
+open,TRIMMY,7yQ9X5YRur49ZB6Hq4iPxdGt1qXqRdnwrReRj93Bpump,entry,2026-12-22T06:05:44Z,45,7.09,8.10,1.14,1.17,first hour,,0.5,25,24,23.0,
+open,FIESTA,9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS,entry,2026-12-22T06:15:48Z,35,7.08,6.60,0.99,1.00,first hour,,0.6,3998,3151,23.0,
+closed,Ligma,,entry,,185,7.11,6.22,0.87,1.21,,,,,,,stale: never reached 1.5x in 3h (-12%)
 closed,FOODCOIN,,entry,,10,7.07,2.30,0.33,1.16,,,,,,,floor -60% (-66%)
 closed,SOLT,,entry,,58,7.03,15.56,2.21,4.42,,,,,,,trail -30% on 5-min close from 4.3x peak (plain) (+129%)
 closed,Loom,,entry,,37,7.04,2.63,0.37,1.06,,,,,,,floor -60% (-61%)
@@ -45,4 +47,3 @@ closed,CONFESSIONS,,entry,,65,8.58,3.91,0.46,1.29,,,,,,,stop: 5-min close -30% a
 closed,TED,,entry,,70,8.71,4.49,0.52,1.00,,,,,,,stop: 5-min close -30% after first hour (-48%)
 closed,mental,,entry,,147,8.96,0.12,0.01,1.56,,,,,,,"rug guard: liquidity pulled (36% of pool depth gone in 5 min, now $1,586) (-98%)"
 closed,CC,,entry,,59,8.68,15.78,1.82,2.68,,,,,,,trail -30% on 5-min close from 2.7x peak (plain) (+73%)
-closed,igloo,,entry,,76,8.86,6.47,0.73,1.62,,,,,,,stop: 5-min close -30% after first hour (-24%)

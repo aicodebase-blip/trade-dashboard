@@ -173,3 +173,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-22T06:21:49+00:00,paper,FOODCOIN,buy,679481.438636,1.040778297e-05,7.07,0.0000,"7/7 gates, 12m old, liq $0, top-10 28%, half size: no creator history"
 2026-12-22T06:28:43+00:00,paper,CHEESUS,sell,1130185.374464,1.277463974e-05,14.44,0.0000,half at 2x (+245%): rest is house money
 2026-12-22T06:31:49+00:00,paper,FOODCOIN,sell,679481.438636,3.390297172e-06,2.30,0.0000,floor -60% (-66%)
+2026-12-22T06:36:58+00:00,paper,PQANET,buy,1006949.400322,7.181623008e-06,7.23,0.0000,"7/7 gates, 11m old, liq $0, top-10 24%, half size: no creator history"
+2026-12-22T06:43:43+00:00,paper,oli,buy,145703.909795,4.992109884e-05,7.27,0.0000,"7/7 gates, 10m old, liq $14,262, top-10 24%, half size: no creator history"
+2026-12-22T06:50:40+00:00,paper,Ligma,sell,293412.782400,2.12090351e-05,6.22,0.0000,stale: never reached 1.5x in 3h (-12%)
