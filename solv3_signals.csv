@@ -74,3 +74,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T05:57:59+00:00,CHEESUS,FWvjcgdgZQ2obSfEC4vRKAhjhREh3DCt1LPGuzyTpump,1797918475,3.735e-06,0,,skip,pool $0 at first sight
 2026-12-22T06:03:00+00:00,GOAT,7QgmcRM41gT9STiH8GHCq487zGQsbPvCmoQYNmHPpump,1797918773,8.197e-06,0,,veto,FAIL: Creator history of rugged tokens
 2026-12-22T06:15:00+00:00,TRIMMY,7yQ9X5YRur49ZB6Hq4iPxdGt1qXqRdnwrReRj93Bpump,1797919497,1.369e-05,0,,skip,pool $0 at first sight
+2026-12-22T06:25:00+00:00,FIESTA,9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS,1797920096,8.031e-05,16971,0.678,skip,"price 0.68x, needs 1.0x"
+2026-12-22T06:26:00+00:00,METC,NiqcFxWbvm7Ss8WLPxXza4pugCZeCQqve9UWbAdpump,1797920156,1.515e-05,0,,skip,pool $0 at first sight
+2026-12-22T06:31:00+00:00,FOODCOIN,HPQ3nzRhTc5FdiDMDzEJBJTS9CNSdTvnRHq8pFcApump,1797920456,1.002e-05,0,,skip,pool $0 at first sight

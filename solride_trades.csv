@@ -170,3 +170,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-22T06:05:40+00:00,paper,SOLT,sell,234123.005028,3.51555585e-05,8.23,0.0000,trail -30% on 5-min close from 4.3x peak (plain) (+129%)
 2026-12-22T06:05:44+00:00,paper,TRIMMY,buy,409412.150791,1.731139328e-05,7.09,0.0000,"7/7 gates, 24m old, liq $0, top-10 23%, half size: no creator history"
 2026-12-22T06:15:48+00:00,paper,FIESTA,buy,81065.158040,8.732845335e-05,7.08,0.2293,"7/7 gates, 21m old, liq $17,448, top-10 24%, half size: no creator history"
+2026-12-22T06:21:49+00:00,paper,FOODCOIN,buy,679481.438636,1.040778297e-05,7.07,0.0000,"7/7 gates, 12m old, liq $0, top-10 28%, half size: no creator history"
+2026-12-22T06:28:43+00:00,paper,CHEESUS,sell,1130185.374464,1.277463974e-05,14.44,0.0000,half at 2x (+245%): rest is house money
+2026-12-22T06:31:49+00:00,paper,FOODCOIN,sell,679481.438636,3.390297172e-06,2.30,0.0000,floor -60% (-66%)
