@@ -139,3 +139,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T17:21:11+00:00,AI,2pudBzDPamjabJXd2sKmjZdPSDDtHQcPHNgFJjbRpump,1797959460,2.443e-05,8535,,skip,"pool $8,535 at first sight"
 2026-12-22T17:31:14+00:00,aeyong,CJ9CNJqif313HWreXHAomuB4uASrcYEYuZsQCY98pump,1797960059,1.096e-05,0,,skip,pool $0 at first sight
 2026-12-22T17:33:15+00:00,USERZERO,5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump,1797960180,0.0001267,22527,0.910,skip,"price 0.91x, needs 1.0x"
+2026-12-22T17:50:12+00:00,KIN,EYtgo8sT6jXmMjJYMQvBmcA45zJ9KjT97h66f5r5pump,1797961205,3.261e-05,10747,0.758,skip,"price 0.76x, needs 1.0x"
+2026-12-22T17:50:12+00:00,OCTC,9DZaFugZRobkCi7CjUErsEQvtJGi2aDAEmT8EYtooctc,1797961205,4.291e-06,0,,skip,pool $0 at first sight
