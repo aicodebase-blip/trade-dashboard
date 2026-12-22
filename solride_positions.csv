@@ -1,6 +1,7 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,468,9.11,11.92,1.25,1.53,waiting for 2x,,0.3,39,21,26.0,
-open,Fifo,DGCZYJf8hnqCA8vZGQJSPfpL5ZvZksP11be8b9XZzfRd,entry,2026-12-21T23:57:45Z,111,7.59,6.46,0.86,1.03,waiting for 2x,,0.0,0,3,20.0,
+open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,485,9.11,11.30,1.26,1.53,waiting for 2x,,0.3,38,22,26.0,
+open,Fifo,DGCZYJf8hnqCA8vZGQJSPfpL5ZvZksP11be8b9XZzfRd,entry,2026-12-21T23:57:45Z,128,7.59,6.45,0.86,1.03,waiting for 2x,,0.0,0,2,20.0,
+open,SANTAPILL,GUtW8xWkcDwh4bS8GM6chs6UsPhhFMWDtPkGfmdUpump,entry,2026-12-22T02:01:41Z,4,7.20,4.91,0.70,1.00,first hour,,0.9,854,425,16.0,
 closed,Burp,,entry,,52,7.41,2.58,0.35,1.19,,,,,,,floor -60% (-65%)
 closed,SOLCOVE,,entry,,35,7.46,2.85,0.38,1.00,,,,,,,floor -60% (-61%)
 closed,RATTLED,,entry,,7,7.32,2.63,0.36,1.04,,,,,,,floor -60% (-67%)

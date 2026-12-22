@@ -152,3 +152,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-22T01:30:38+00:00,paper,RATTLED,sell,534560.363327,4.914015666e-06,2.63,0.0000,floor -60% (-67%)
 2026-12-22T01:37:38+00:00,paper,SOLCOVE,sell,1309867.611044,2.178815612e-06,2.85,0.0000,floor -60% (-61%)
 2026-12-22T01:44:38+00:00,paper,Burp,sell,1176725.084185,2.192160288e-06,2.58,0.0000,floor -60% (-65%)
+2026-12-22T02:01:41+00:00,paper,SANTAPILL,buy,74737.325576,9.640173322e-05,7.20,0.5390,"7/7 gates, 15m old, liq $18,325, top-10 16%, half size: no creator history"
