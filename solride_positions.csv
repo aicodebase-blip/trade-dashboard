@@ -1,8 +1,10 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,658,9.11,12.08,1.28,1.53,waiting for 2x,,0.8,12,12,26.0,
-open,WoW,5zSFVru9WPMmPWpeH929PHzCqXHH5fAkPYYuKJMdpump,entry,2026-12-22T03:08:42Z,110,7.11,6.13,0.89,1.51,waiting for 2x,,0.3,147,110,24.0,
-open,SONA,AYpfK5pVFnKSio3gsSiLJ3u3MScXnFNEgLbtSq26QVWB,entry,2026-12-22T04:18:45Z,40,7.09,7.44,1.06,1.20,first hour,,2.9,163,150,30.0,
-open,Ligma,5CTF7xd88DUjr3CTeUUjYSFTsM9zzCK6JD3B4Rdspump,entry,2026-12-22T03:45:44Z,73,7.11,7.17,1.01,1.11,waiting for 2x,,0.0,193,158,21.0,
+open,SOLT,CTXQdyjaa7FKPMn31Lacdbk41qxZ73Nc3z2Pz8Gtpump,entry,2026-12-22T05:07:44Z,9,7.03,10.87,1.49,1.65,first hour,,1.9,103,67,24.0,
+open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,677,9.11,12.24,1.36,1.53,waiting for 2x,,0.7,9,11,26.0,
+open,WoW,5zSFVru9WPMmPWpeH929PHzCqXHH5fAkPYYuKJMdpump,entry,2026-12-22T03:08:42Z,128,7.11,6.96,0.99,1.51,waiting for 2x,,0.3,136,105,26.0,
+open,SONA,AYpfK5pVFnKSio3gsSiLJ3u3MScXnFNEgLbtSq26QVWB,entry,2026-12-22T04:18:45Z,58,7.09,8.39,1.22,1.22,first hour,,3.1,134,114,30.0,
+open,Ligma,5CTF7xd88DUjr3CTeUUjYSFTsM9zzCK6JD3B4Rdspump,entry,2026-12-22T03:45:44Z,91,7.11,5.16,0.72,1.11,waiting for 2x,,0.0,172,141,20.0,
+open,Loom,31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT,entry,2026-12-22T05:06:46Z,10,7.04,5.54,0.81,1.06,first hour,,1.0,4211,3156,22.0,
 closed,Greg,,entry,,9,7.10,1.09,0.15,1.00,,,,,,,floor -60% (-84%)
 closed,SANTAPILL,,entry,,64,7.20,5.00,0.69,1.00,,,,,,,stop: 5-min close -30% after first hour (-30%)
 closed,Fifo,,entry,,183,7.59,6.47,0.85,1.03,,,,,,,stale: never reached 1.5x in 3h (-14%)
