@@ -97,3 +97,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T11:33:31+00:00,APEGENT,AwUmVHvDcXcGrY23Y9fNBiQkC5KrckUngAeDYbgxLimJ,1797937400,1.116e-05,5743,0.541,skip,"price 0.54x, needs 1.5x"
 2026-12-22T11:34:31+00:00,peely,5Vzy5286H275GXyU4tgEk25kXztTRi16o3LGA91Rpump,1797937457,6.578e-06,0,0.261,skip,"price 0.26x, needs 1.5x"
 2026-12-22T11:41:33+00:00,BUNK,E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump,1797937878,1.32e-05,0,5.563,skip,"too costly to trade: impact 3.9%, round trip -4.5%"
+2026-12-22T12:02:49+00:00,SSI,DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump,1797939162,2.01e-05,0,0.365,skip,"price 0.37x, needs 1.5x"
