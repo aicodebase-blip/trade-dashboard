@@ -21,3 +21,9 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-21T23:44:19+00:00,LANA,AKVZgv2ydt4Bv2rZC99chooU5ANXdsJuQSVkFTSMWTaG,1797896047,2.067e-05,9025,,skip,"pool $9,025 at first sight"
 2026-12-21T23:45:19+00:00,OBLIT,6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR,1797896107,0.0002236,31390,0.542,skip,"price 0.54x, needs 1.0x"
 2026-12-21T23:52:19+00:00,connectome,FzBbH3vHPJrMJgKNQK9T5dDUBjoex8GHgGsWMFijpump,1797896528,6.61e-06,0,,skip,pool $0 at first sight
+2026-12-22T00:03:19+00:00,choomah,295uiWtE981Kg9aj2FuiH3fu2oVwBu97BsR7mVJtpump,1797897193,6.322e-06,0,,skip,pool $0 at first sight
+2026-12-22T00:07:19+00:00,BUILD,HSMzVDQ2F8rd3o9yJeuGFhej4T5pq6P735bzjeAntaW1,1797897430,8.258e-06,0,,skip,pool $0 at first sight
+2026-12-22T00:07:19+00:00,Fifo,DGCZYJf8hnqCA8vZGQJSPfpL5ZvZksP11be8b9XZzfRd,1797897430,2.596e-06,0,,skip,pool $0 at first sight
+2026-12-22T00:09:19+00:00,SOLP,4yUobDdoNAH5gUhN3ZVAh6wdmcJcg44aLwJqscospump,1797897551,3.64e-05,11940,,veto,FAIL: Creator history of rugged tokens
+2026-12-22T00:10:19+00:00,BLOW,VEfqar7jw1AbNgEuAwPn23RCSUwGmQtDYFicw16bLow,1797897610,0.03086,0,,veto,FAIL: mint authority live
+2026-12-22T00:11:22+00:00,Pilly,5cnyxAuwFdtkJzmMwukoxmBMYasAe8W8Ub8namkupump,1797897671,6.595e-05,15625,1.929,skip,"too costly to trade: impact 6.5%, round trip -10.5%"

@@ -128,3 +128,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T23:50:43+00:00,paper,connectome,sell,1273103.457084,2.074787391e-06,2.64,0.0000,floor -60% (-66%)
 2026-12-21T23:53:42+00:00,paper,choomah,buy,1235280.375495,6.18803131e-06,7.64,0.0000,"7/7 gates, 6m old, liq $0, top-10 25%, half size: no creator history"
 2026-12-21T23:56:38+00:00,paper,choomah,sell,1235280.375495,2.221653525e-06,2.74,0.0000,floor -60% (-63%)
+2026-12-21T23:57:41+00:00,paper,BUILD,buy,1125855.985711,6.741552775e-06,7.59,0.0000,"7/7 gates, 4m old, liq $0, top-10 21%, half size: no creator history"
+2026-12-21T23:57:45+00:00,paper,Fifo,buy,3853170.340505,1.969811058e-06,7.59,0.0417,"7/7 gates, 18m old, liq $0, top-10 23%, half size: no creator history"
+2026-12-22T00:08:47+00:00,paper,AFK47,buy,206941.924864,3.658208027e-05,7.57,0.7144,"7/7 gates, 36m old, liq $13,077, top-10 24%, half size: no creator history"

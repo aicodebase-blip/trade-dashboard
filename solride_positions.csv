@@ -1,8 +1,11 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,FATBIRD,CdedntPei3nWu1kDon5nYM7CcLQKFKF3ZUZ3wpMupump,entry,2026-12-21T18:17:18Z,339,9.11,20.37,2.42,2.97,house money,30,0.2,24,15,39.0,
-open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,356,9.11,10.57,1.18,1.53,waiting for 2x,,0.1,35,17,27.0,
-open,MEMEC,6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump,entry,2026-12-21T23:04:43Z,52,7.82,6.84,0.92,1.30,first hour,,0.2,6225,1212,12.0,
-open,OBLIT,6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR,entry,2026-12-21T23:35:46Z,21,7.78,4.25,0.44,1.11,first hour,,1.1,8202,7132,17.0,
+open,FATBIRD,CdedntPei3nWu1kDon5nYM7CcLQKFKF3ZUZ3wpMupump,entry,2026-12-21T18:17:18Z,357,9.11,19.11,2.39,2.97,house money,30,0.3,22,14,39.0,
+open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,374,9.11,8.65,1.05,1.53,waiting for 2x,,0.2,30,25,27.0,
+open,MEMEC,6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump,entry,2026-12-21T23:04:43Z,69,7.82,8.36,1.08,1.30,waiting for 2x,,0.1,6064,974,12.0,
+open,BUILD,HSMzVDQ2F8rd3o9yJeuGFhej4T5pq6P735bzjeAntaW1,entry,2026-12-21T23:57:41Z,16,7.59,5.79,0.75,1.22,first hour,,0.3,622,481,18.0,
+open,OBLIT,6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR,entry,2026-12-21T23:35:46Z,38,7.78,4.16,0.55,1.11,first hour,,1.0,7464,6375,17.0,
+open,Fifo,DGCZYJf8hnqCA8vZGQJSPfpL5ZvZksP11be8b9XZzfRd,entry,2026-12-21T23:57:45Z,16,7.59,7.39,0.97,1.03,first hour,,0.5,940,1122,24.0,
+open,AFK47,7Bjd39uST68Kb7Wxquh9qxzoEHdVNzNPSHRxQcbej1fU,entry,2026-12-22T00:08:47Z,5,7.57,6.75,0.96,1.01,first hour,,0.9,474,310,24.0,
 closed,choomah,,entry,,3,7.64,2.74,0.36,1.51,,,,,,,floor -60% (-63%)
 closed,connectome,,entry,,8,7.75,2.64,0.34,1.00,,,,,,,floor -60% (-66%)
 closed,StonksC,,entry,,69,7.91,5.70,0.72,1.12,,,,,,,stop: 5-min close -30% after first hour (-27%)
