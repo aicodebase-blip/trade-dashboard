@@ -2,3 +2,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-22T19:30:57+00:00,paper,Fartmas,buy,2754728.052938,1.815061198e-05,50.00,1.2689,"1.32x after 10 min, sell at +30%"
 2026-12-22T19:36:58+00:00,paper,Fartmas,sell,2754728.052938,1.656648247e-05,45.64,0.0000,creator sold 40% of their coins (-8.7%)
 2026-12-22T21:52:36+00:00,paper,ROBO,buy,247556.512490,0.0002010927008,49.78,3.4640,"2.61x after 10 min, sell at +30%"
+2026-12-22T22:02:38+00:00,paper,TROLLMAS,buy,4541994.405231,1.093204531e-05,49.65,0.0000,"1.22x after 10 min, sell at +30%"
+2026-12-22T22:03:53+00:00,paper,TROLLMAS,sell,4541994.405231,8.932012984e-06,40.57,0.0000,creator sold 88% of their coins (-18.3%)
+2026-12-22T22:07:24+00:00,paper,ROBO,sell,247556.512490,0.0002739205376,67.81,0.0000,target (+36.2%)
