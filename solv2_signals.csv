@@ -81,3 +81,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T07:06:07+00:00,PQANET,9sZJYfqbSqdEMNNuDqifZK3JCdLwAGjLtqfttqmpump,1797921357,8.248e-06,0,0.281,skip,"price 0.28x, needs 1.5x"
 2026-12-22T07:13:05+00:00,oli,2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump,1797921778,5.303e-05,13714,0.908,skip,"price 0.91x, needs 1.5x"
 2026-12-22T07:38:06+00:00,m/ext,9waXzGsun9kfJHHnUsohx2kwFUKNrB8syBj8aBjMpump,1797923279,1.206e-05,0,0.165,skip,"price 0.16x, needs 1.5x"
+2026-12-22T07:48:06+00:00,GOKU,9eVfXuNEKT3mdVX7X4EUcZvHWs6G2EjjKKwm2uYvb5Yr,1797923881,6.364e-06,0,0.412,skip,"price 0.41x, needs 1.5x"
