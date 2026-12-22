@@ -50,3 +50,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T02:22:38+00:00,PRINTER,2fTWjWvpNTK5L81VLFcPEh9oZkyZFT5dtrciomBbpump,1797905546,3.11e-05,10396,0.815,skip,"price 0.81x, needs 1.0x"
 2026-12-22T02:28:38+00:00,PumpYear,6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump,1797905907,1.268e-05,0,,veto,FAIL: Creator history of rugged tokens
 2026-12-22T02:59:39+00:00,CANDLES,67fSUJzr6HZw9fYZYJBUSzYZbXYj3agjG4NG94Tpump,1797907772,7.215e-06,0,,skip,pool $0 at first sight
+2026-12-22T03:10:39+00:00,SWEENY,GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump,1797908434,0.0002608,31642,0.862,skip,"price 0.86x, needs 1.0x"
+2026-12-22T03:18:40+00:00,WoW,5zSFVru9WPMmPWpeH929PHzCqXHH5fAkPYYuKJMdpump,1797908913,6.398e-06,0,,skip,pool $0 at first sight
+2026-12-22T03:20:42+00:00,J*B,9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump,1797909032,0.0001324,30877,1.058,bought,"$52.67, round trip -1.8%"
+2026-12-22T03:24:40+00:00,Cascade,C99kscuL2Zj7cWpjkyo1txtKAGEWkMVJUmEJi1Nbpump,1797909274,9.268e-06,0,,skip,pool $0 at first sight
