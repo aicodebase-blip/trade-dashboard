@@ -71,3 +71,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T05:19:58+00:00,Mil,7J8fHG9GdM9ApPNkuHFDFcDjmJbYubRV2epbfSBCpump,1797916189,2.614e-05,9333,,veto,FAIL: Creator history of rugged tokens
 2026-12-22T05:20:58+00:00,LADDER,6JzYqBER9cBhroA4ipVX6oR7JJAgnGdR9Es8YDakRuqS,1797916249,9.108e-06,0,,skip,pool $0 at first sight
 2026-12-22T05:32:59+00:00,FAUSTIAN,HorUCSj2waTxbCegjaXRMfPap6yNrrtGVs7ekM7zpump,1797916971,5.739e-06,0,,skip,pool $0 at first sight
+2026-12-22T05:57:59+00:00,CHEESUS,FWvjcgdgZQ2obSfEC4vRKAhjhREh3DCt1LPGuzyTpump,1797918475,3.735e-06,0,,skip,pool $0 at first sight
+2026-12-22T06:03:00+00:00,GOAT,7QgmcRM41gT9STiH8GHCq487zGQsbPvCmoQYNmHPpump,1797918773,8.197e-06,0,,veto,FAIL: Creator history of rugged tokens
