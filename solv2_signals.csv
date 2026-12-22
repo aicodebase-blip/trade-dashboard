@@ -56,3 +56,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T03:44:41+00:00,Cascade,C99kscuL2Zj7cWpjkyo1txtKAGEWkMVJUmEJi1Nbpump,1797909274,9.268e-06,0,0.218,skip,"price 0.22x, needs 1.5x"
 2026-12-22T03:47:41+00:00,ADA,2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump,1797909454,9.583e-05,18776,0.806,skip,"price 0.81x, needs 1.5x"
 2026-12-22T03:50:41+00:00,SPILLY,47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump,1797909634,0.0003677,37746,0.979,skip,"price 0.98x, needs 1.5x"
+2026-12-22T04:07:43+00:00,SOLCASH,7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump,1797910656,0.000248,30978,1.584,bought,"$104.78, round trip -2.8%"

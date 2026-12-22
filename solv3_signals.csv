@@ -58,3 +58,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T03:30:41+00:00,SPILLY,47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump,1797909634,0.0003677,37746,0.980,skip,"price 0.98x, needs 1.0x"
 2026-12-22T03:47:42+00:00,SOLCASH,7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump,1797910656,0.000248,30978,1.451,bought,"$54.71, round trip -2.5%"
 2026-12-22T03:55:41+00:00,Ligma,5CTF7xd88DUjr3CTeUUjYSFTsM9zzCK6JD3B4Rdspump,1797911139,2.431e-05,9074,,skip,"pool $9,074 at first sight"
+2026-12-22T03:59:41+00:00,InferX,4UcGieZuAxdsYGMATu3kGmq6tBxFcfgRiq2fhQSLpump,1797911380,1.466e-05,0,,skip,pool $0 at first sight
+2026-12-22T03:59:41+00:00,POSTY,2Mi82XwREuPGai2duH5T8rxUr3yxfxoBHpXoRVTppump,1797911380,9.848e-06,5414,,skip,"pool $5,414 at first sight"
+2026-12-22T04:09:42+00:00,PUMPFOLIO,7ThpuSGX32NiXaWfPqTA7Tjjx6SC5qA7cft2TNHupump,1797911979,1.031e-05,0,,skip,pool $0 at first sight
