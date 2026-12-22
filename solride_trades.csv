@@ -159,3 +159,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-22T03:05:43+00:00,paper,SANTAPILL,sell,74737.325576,6.68630562e-05,5.00,0.0000,stop: 5-min close -30% after first hour (-30%)
 2026-12-22T03:08:42+00:00,paper,WoW,buy,1057902.202688,6.718468323e-06,7.11,0.3390,"7/7 gates, 33m old, liq $0, top-10 25%, half size: no creator history"
 2026-12-22T03:45:44+00:00,paper,Ligma,buy,293412.782400,2.423333055e-05,7.11,0.0000,"7/7 gates, 3m old, liq $9,427, top-10 21%, half size: no creator history"
+2026-12-22T04:18:45+00:00,paper,SONA,buy,918321.507255,7.722668792e-06,7.09,0.1659,"7/7 gates, 349m old, liq $4,550, top-10 30%, half size: no creator history"
+2026-12-22T04:20:43+00:00,paper,Greg,buy,596201.403059,1.191664253e-05,7.10,0.0000,"7/7 gates, 7m old, liq $0, top-10 27%, half size: no creator history"
