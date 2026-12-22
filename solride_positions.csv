@@ -1,10 +1,10 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,SOLT,CTXQdyjaa7FKPMn31Lacdbk41qxZ73Nc3z2Pz8Gtpump,entry,2026-12-22T05:07:44Z,24,7.03,17.00,2.18,3.44,house money,30,2.7,840,609,23.0,
-open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,691,9.11,15.71,1.76,1.76,waiting for 2x,,1.9,30,27,27.0,
-open,WoW,5zSFVru9WPMmPWpeH929PHzCqXHH5fAkPYYuKJMdpump,entry,2026-12-22T03:08:42Z,143,7.11,6.29,0.90,1.51,waiting for 2x,,0.3,95,78,26.0,
-open,SONA,AYpfK5pVFnKSio3gsSiLJ3u3MScXnFNEgLbtSq26QVWB,entry,2026-12-22T04:18:45Z,73,7.09,7.30,1.04,1.22,waiting for 2x,,1.8,96,84,31.0,
-open,Ligma,5CTF7xd88DUjr3CTeUUjYSFTsM9zzCK6JD3B4Rdspump,entry,2026-12-22T03:45:44Z,106,7.11,7.86,1.13,1.21,waiting for 2x,,0.1,192,124,20.0,
-open,Loom,31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT,entry,2026-12-22T05:06:46Z,25,7.04,3.96,0.61,1.06,first hour,,0.8,4976,3684,21.0,
+open,SOLT,CTXQdyjaa7FKPMn31Lacdbk41qxZ73Nc3z2Pz8Gtpump,entry,2026-12-22T05:07:44Z,40,7.03,19.80,3.40,3.91,house money,30,2.3,1381,1091,21.0,
+open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,707,9.11,15.34,1.70,1.79,waiting for 2x,,2.2,37,32,27.0,
+open,WoW,5zSFVru9WPMmPWpeH929PHzCqXHH5fAkPYYuKJMdpump,entry,2026-12-22T03:08:42Z,159,7.11,6.43,0.92,1.51,waiting for 2x,,0.1,51,40,26.0,
+open,SONA,AYpfK5pVFnKSio3gsSiLJ3u3MScXnFNEgLbtSq26QVWB,entry,2026-12-22T04:18:45Z,89,7.09,6.29,0.92,1.22,waiting for 2x,,1.0,70,51,30.0,
+open,Ligma,5CTF7xd88DUjr3CTeUUjYSFTsM9zzCK6JD3B4Rdspump,entry,2026-12-22T03:45:44Z,122,7.11,7.05,1.00,1.21,waiting for 2x,,0.1,108,64,20.0,
+closed,Loom,,entry,,37,7.04,2.63,0.37,1.06,,,,,,,floor -60% (-61%)
 closed,Greg,,entry,,9,7.10,1.09,0.15,1.00,,,,,,,floor -60% (-84%)
 closed,SANTAPILL,,entry,,64,7.20,5.00,0.69,1.00,,,,,,,stop: 5-min close -30% after first hour (-30%)
 closed,Fifo,,entry,,183,7.59,6.47,0.85,1.03,,,,,,,stale: never reached 1.5x in 3h (-14%)
@@ -44,4 +44,3 @@ closed,CC,,entry,,59,8.68,15.78,1.82,2.68,,,,,,,trail -30% on 5-min close from 2
 closed,igloo,,entry,,76,8.86,6.47,0.73,1.62,,,,,,,stop: 5-min close -30% after first hour (-24%)
 closed,PVE,,entry,,5,8.77,2.10,0.24,1.00,,,,,,,floor -60% (-78%)
 closed,YOBRO,,entry,,28,8.79,2.92,0.33,1.57,,,,,,,floor -60% (-72%)
-closed,BUBU,,entry,,182,9.44,8.58,0.91,1.01,,,,,,,stale: never reached 1.5x in 3h (-8%)
