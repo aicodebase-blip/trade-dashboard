@@ -98,3 +98,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T11:34:31+00:00,peely,5Vzy5286H275GXyU4tgEk25kXztTRi16o3LGA91Rpump,1797937457,6.578e-06,0,0.261,skip,"price 0.26x, needs 1.5x"
 2026-12-22T11:41:33+00:00,BUNK,E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump,1797937878,1.32e-05,0,5.563,skip,"too costly to trade: impact 3.9%, round trip -4.5%"
 2026-12-22T12:02:49+00:00,SSI,DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump,1797939162,2.01e-05,0,0.365,skip,"price 0.37x, needs 1.5x"
+2026-12-22T12:11:34+00:00,SSI,Cq8X5QziKbvfqQ3da1sFJMv63CSFdzfqqUo9cRNcb4JZ,1797939680,2.743e-05,10602,,veto,FAIL: transfer tax can be changed
+2026-12-22T12:22:35+00:00,SPAWN,DHHjQN9gFrQF9Zw2gzVSXjCFUJXHGRj891Tc5pPZpump,1797940341,5.986e-06,0,1.283,skip,"price 1.28x, needs 1.5x"
