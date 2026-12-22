@@ -88,3 +88,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T08:37:07+00:00,Monkey,5pvF21K1XXQEmUTmzzRSNuyipmPMPEC6wGLQhrG2pump,1797926822,3.579e-06,0,0.477,skip,"price 0.48x, needs 1.5x"
 2026-12-22T08:48:07+00:00,MACAQUE,3CudVPVb417zsU1CTD55p7Kn1AL7eghAJRAikPnLpump,1797927483,8.436e-06,0,0.304,skip,"price 0.30x, needs 1.5x"
 2026-12-22T08:55:07+00:00,Light,C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump,1797927904,0.0002563,32665,0.597,skip,"price 0.60x, needs 1.5x"
+2026-12-22T09:48:24+00:00,IPSUM,AZZVoZqbXYpAmg767Px6FuBDXHs3fGQnumHLntkCpump,1797931089,1.519e-05,0,0.611,skip,"price 0.61x, needs 1.5x"
