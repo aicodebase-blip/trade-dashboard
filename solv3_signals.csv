@@ -163,3 +163,10 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T20:02:29+00:00,botbook,J9VqxuY877Tem53xKYWpBB3k5UyFe9eFPXLiuTFxpump,1797969144,1.642e-05,7840,,skip,"pool $7,840 at first sight"
 2026-12-22T20:07:30+00:00,MONA,2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump,1797969445,4.544e-05,13649,0.621,skip,"price 0.62x, needs 1.0x"
 2026-12-22T20:08:30+00:00,HEAVY,FtinYFjPwHUPEPw5XrKXUiYc773FDhYHyKEa6dGspump,1797969506,1.061e-05,0,,skip,pool $0 at first sight
+2026-12-22T20:14:35+00:00,PQC,HW9nGmaNSjz1RD3Sbi5NKDmRJKUS48t85jsxVFMLbtcf,1797969865,1.838e-05,9307,,skip,"pool $9,307 at first sight"
+2026-12-22T20:14:35+00:00,Gryphain,Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W,1797969865,8.428e-06,0,,skip,pool $0 at first sight
+2026-12-22T20:14:37+00:00,SYRUP,R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp,1797969865,4.171e-05,14351,1.297,bought,"$47.86, round trip --0.1%"
+2026-12-22T20:21:37+00:00,Grumpy,2yne4GCea3EeLb1cGaCog75hJFsSA2xkobt3ZUuRpump,1797970290,0.0001006,19474,,veto,FAIL: round trip loses 14.2%
+2026-12-22T20:21:37+00:00,INFERA,ANupKgxVs8GcWGucm2S8Azj6Kx5iBVtUsbFg6Z1pump,1797970290,1.552e-05,0,,skip,pool $0 at first sight
+2026-12-22T20:21:37+00:00,Assthropic,27nLfGABFMut3wPXQqJoBcqRRvaP2jqzorWfuZxzpump,1797970290,0.0001756,26414,,veto,FAIL: Creator history of rugged tokens
+2026-12-22T20:21:37+00:00,BTCC,3xAsNqB8rqa5DLL2RM56nyk7zXoxgzWunPc8JgGgpump,1797970290,0.0001594,25072,,veto,FAIL: Creator history of rugged tokens

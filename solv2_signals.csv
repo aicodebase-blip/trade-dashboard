@@ -158,3 +158,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T19:58:26+00:00,엉숭이,DdakYDUfF7xsjgHBCEqpmf3c2BB9ejdvB8JHDS5Ypump,1797967704,2.386e-05,8867,0.380,skip,"price 0.38x, needs 1.5x"
 2026-12-22T20:02:29+00:00,BTCC,H5HtJxikFexiRqyHnaJVKyKxAYXLPsh2BidAT8Wnpump,1797967943,0.0001373,23087,,veto,FAIL: Creator history of rugged tokens
 2026-12-22T20:04:29+00:00,XSEED,8iQFm3VwVUy2Go5HF15m7tzQ7C8ANxap1J24NtcyETCH,1797968067,3.757e-05,0,0.556,skip,"price 0.56x, needs 1.5x"
+2026-12-22T20:20:37+00:00,EATCOIN,AsLRivTXabYgPnr7BJ4Qf91ds3cmYP5NfeM21Urmpump,1797969025,2.174e-05,8505,0.081,skip,"price 0.08x, needs 1.5x"
+2026-12-22T20:20:37+00:00,MSPAINT,AFuE9uBUYgfXMbgAvvxydTW485CPDTfjAkZjct9jpump,1797969025,7.822e-06,0,0.212,skip,"price 0.21x, needs 1.5x"
+2026-12-22T20:22:39+00:00,botbook,J9VqxuY877Tem53xKYWpBB3k5UyFe9eFPXLiuTFxpump,1797969144,1.642e-05,7840,0.316,skip,"price 0.32x, needs 1.5x"
