@@ -54,3 +54,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T03:18:40+00:00,WoW,5zSFVru9WPMmPWpeH929PHzCqXHH5fAkPYYuKJMdpump,1797908913,6.398e-06,0,,skip,pool $0 at first sight
 2026-12-22T03:20:42+00:00,J*B,9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump,1797909032,0.0001324,30877,1.058,bought,"$52.67, round trip -1.8%"
 2026-12-22T03:24:40+00:00,Cascade,C99kscuL2Zj7cWpjkyo1txtKAGEWkMVJUmEJi1Nbpump,1797909274,9.268e-06,0,,skip,pool $0 at first sight
+2026-12-22T03:27:40+00:00,ADA,2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump,1797909454,9.583e-05,18776,0.800,skip,"price 0.80x, needs 1.0x"
+2026-12-22T03:30:41+00:00,SPILLY,47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump,1797909634,0.0003677,37746,0.980,skip,"price 0.98x, needs 1.0x"
