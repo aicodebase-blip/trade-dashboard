@@ -1,11 +1,13 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,FATBIRD,CdedntPei3nWu1kDon5nYM7CcLQKFKF3ZUZ3wpMupump,entry,2026-12-21T18:17:18Z,357,9.11,19.11,2.39,2.97,house money,30,0.3,22,14,39.0,
-open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,374,9.11,8.65,1.05,1.53,waiting for 2x,,0.2,30,25,27.0,
-open,MEMEC,6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump,entry,2026-12-21T23:04:43Z,69,7.82,8.36,1.08,1.30,waiting for 2x,,0.1,6064,974,12.0,
-open,BUILD,HSMzVDQ2F8rd3o9yJeuGFhej4T5pq6P735bzjeAntaW1,entry,2026-12-21T23:57:41Z,16,7.59,5.79,0.75,1.22,first hour,,0.3,622,481,18.0,
-open,OBLIT,6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR,entry,2026-12-21T23:35:46Z,38,7.78,4.16,0.55,1.11,first hour,,1.0,7464,6375,17.0,
-open,Fifo,DGCZYJf8hnqCA8vZGQJSPfpL5ZvZksP11be8b9XZzfRd,entry,2026-12-21T23:57:45Z,16,7.59,7.39,0.97,1.03,first hour,,0.5,940,1122,24.0,
-open,AFK47,7Bjd39uST68Kb7Wxquh9qxzoEHdVNzNPSHRxQcbej1fU,entry,2026-12-22T00:08:47Z,5,7.57,6.75,0.96,1.01,first hour,,0.9,474,310,24.0,
+open,Pilly,5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump,entry,2026-12-22T00:16:41Z,13,7.50,18.56,2.85,3.67,house money,30,1.7,13054,10880,22.0,
+open,FATBIRD,CdedntPei3nWu1kDon5nYM7CcLQKFKF3ZUZ3wpMupump,entry,2026-12-21T18:17:18Z,373,9.11,18.81,2.06,2.97,house money,30,0.4,24,17,38.0,
+open,RATCOL,F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump,entry,2026-12-21T18:00:18Z,390,9.11,8.48,0.94,1.53,waiting for 2x,,0.3,56,37,24.0,
+open,MEMEC,6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump,entry,2026-12-21T23:04:43Z,85,7.82,6.18,0.82,1.30,waiting for 2x,,0.1,6190,847,9.0,
+open,BUILD,HSMzVDQ2F8rd3o9yJeuGFhej4T5pq6P735bzjeAntaW1,entry,2026-12-21T23:57:41Z,32,7.59,3.96,0.53,1.22,first hour,,0.2,676,528,18.0,
+open,Fifo,DGCZYJf8hnqCA8vZGQJSPfpL5ZvZksP11be8b9XZzfRd,entry,2026-12-21T23:57:45Z,32,7.59,6.73,0.90,1.03,first hour,,0.4,942,1128,21.0,
+open,AFK47,7Bjd39uST68Kb7Wxquh9qxzoEHdVNzNPSHRxQcbej1fU,entry,2026-12-22T00:08:47Z,21,7.57,7.22,0.90,1.01,first hour,,0.8,528,358,24.0,
+closed,Pilly,,entry,,3,7.49,3.31,0.44,1.00,,,,,,,floor -60% (-62%)
+closed,OBLIT,,entry,,41,7.78,2.38,0.31,1.11,,,,,,,floor -60% (-69%)
 closed,choomah,,entry,,3,7.64,2.74,0.36,1.51,,,,,,,floor -60% (-63%)
 closed,connectome,,entry,,8,7.75,2.64,0.34,1.00,,,,,,,floor -60% (-66%)
 closed,StonksC,,entry,,69,7.91,5.70,0.72,1.12,,,,,,,stop: 5-min close -30% after first hour (-27%)
@@ -44,5 +46,3 @@ closed,ALLOY,,entry,,183,9.63,8.44,0.88,1.00,,,,,,,stale: never reached 1.5x in 
 closed,bart,,entry,,7,9.29,3.44,0.37,1.12,,,,,,,floor -60% (-63%)
 closed,Goonman,,entry,,254,9.76,5.16,0.53,1.91,,,,,,,stop: 5-min close -30% after first hour (-46%)
 closed,SNARE,,entry,,75,9.03,5.94,0.66,1.11,,,,,,,stop: 5-min close -30% after first hour (-33%)
-closed,marmot,,entry,,92,9.18,5.43,0.59,1.18,,,,,,,stop: 5-min close -30% after first hour (-42%)
-closed,LOOM,,entry,,5,9.03,2.29,0.25,1.00,,,,,,,floor -60% (-73%)

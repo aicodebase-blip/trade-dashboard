@@ -1,3 +1,5 @@
 time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T22:52:21+00:00,paper,StonksC,buy,346647.120475,0.0001442389019,50.00,0.0000,"1.08x after 10 min, sell at +50%"
 2026-12-21T23:39:21+00:00,paper,CLANKER,buy,96663.705762,0.0005149138734,49.77,7.7538,"2.09x after 10 min, sell at +50%"
+2026-12-22T00:26:22+00:00,paper,Pilly,buy,122049.851417,0.0004041083657,49.32,5.1515,"3.22x after 10 min, sell at +50%"
+2026-12-22T00:27:22+00:00,paper,Pilly,buy,1584808.056784,3.118401508e-05,49.42,0.0000,"1.02x after 10 min, sell at +50%"
