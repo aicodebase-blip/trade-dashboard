@@ -40,3 +40,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T01:38:22+00:00,PSTR,CGwFCNxZ8Kzmm7FnZf9k3dFsYCDGRK7sP6NkKWWrpump,1797901700,1.581e-05,0,0.120,skip,"price 0.12x, needs 1.5x"
 2026-12-22T01:53:22+00:00,RATTLED,8T3THtrGULm3kJRqMa4c7sfUpBKnfqMUw3w9o2k4drat,1797902601,1.413e-05,0,0.433,skip,"price 0.43x, needs 1.5x"
 2026-12-22T01:58:24+00:00,DCTY,3nAB7pzJKWFbCdftayLFhyQK5ibb6CVG6cLzxgD5SixM,1797902901,1.699e-05,6431,0.043,skip,"price 0.04x, needs 1.5x"
+2026-12-22T02:06:23+00:00,FIRST,3Cg1xXq2uKLBJnn1PQBGAFApirrnkVViTSdc13hq1jfY,1797903382,1.791e-05,0,0.857,skip,"price 0.86x, needs 1.5x"
+2026-12-22T02:07:38+00:00,fomo,7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump,1797903443,6.845e-05,15729,0.523,skip,"price 0.52x, needs 1.5x"
+2026-12-22T02:19:38+00:00,SI,2pe4YWPN51AiARfUNwpriAau9hDjDH5CRbr8Gxzypump,1797904164,1.397e-05,0,,veto,FAIL: Creator history of rugged tokens
