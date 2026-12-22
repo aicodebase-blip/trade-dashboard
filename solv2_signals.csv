@@ -161,3 +161,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T20:20:37+00:00,EATCOIN,AsLRivTXabYgPnr7BJ4Qf91ds3cmYP5NfeM21Urmpump,1797969025,2.174e-05,8505,0.081,skip,"price 0.08x, needs 1.5x"
 2026-12-22T20:20:37+00:00,MSPAINT,AFuE9uBUYgfXMbgAvvxydTW485CPDTfjAkZjct9jpump,1797969025,7.822e-06,0,0.212,skip,"price 0.21x, needs 1.5x"
 2026-12-22T20:22:39+00:00,botbook,J9VqxuY877Tem53xKYWpBB3k5UyFe9eFPXLiuTFxpump,1797969144,1.642e-05,7840,0.316,skip,"price 0.32x, needs 1.5x"
+2026-12-22T20:27:38+00:00,MONA,2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump,1797969445,4.544e-05,13649,0.424,skip,"price 0.42x, needs 1.5x"
+2026-12-22T20:28:38+00:00,HEAVY,FtinYFjPwHUPEPw5XrKXUiYc773FDhYHyKEa6dGspump,1797969506,1.061e-05,0,0.305,skip,"price 0.30x, needs 1.5x"
+2026-12-22T20:34:40+00:00,PQC,HW9nGmaNSjz1RD3Sbi5NKDmRJKUS48t85jsxVFMLbtcf,1797969865,1.838e-05,9307,0.177,skip,"price 0.18x, needs 1.5x"
+2026-12-22T20:34:42+00:00,Gryphain,Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W,1797969865,8.428e-06,0,1.906,skip,"too costly to trade: impact 3.0%, round trip -5.8%"
+2026-12-22T20:34:44+00:00,SYRUP,R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp,1797969865,4.171e-05,14351,2.298,bought,"$96.22, round trip -3.8%"
