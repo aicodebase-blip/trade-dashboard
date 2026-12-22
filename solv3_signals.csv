@@ -34,3 +34,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T00:51:21+00:00,AgentCommons,CpSYTM7JKS3DbwxdeRWJiEW5oTTBkQCoJN1xKzFMpump,1797900077,9.138e-06,0,,skip,pool $0 at first sight
 2026-12-22T00:56:22+00:00,ALLCHY,vhebBzF552u97bfQXFfdvNVN8BPoBSiEsgYJXTrpump,1797900377,1.174e-05,0,,skip,pool $0 at first sight
 2026-12-22T01:02:21+00:00,Burp,CkMdk3zPfM6fN5mmUDMdxtNS74KLDz9EpeFbatsppump,1797900738,6.563e-06,0,,skip,pool $0 at first sight
+2026-12-22T01:03:21+00:00,MINT,6QVswA1PAMgAvNFtSKKmbW4azZDRPuaQvxWASUXZLBfj,1797900798,2.218e-06,0,,veto,FAIL: round trip loses 15.3%
+2026-12-22T01:07:21+00:00,DONKEH,HuqYFEManPUPQYXRmYrdg4pmnBQhXp4KQJCDd6Nkpump,1797901038,9.32e-06,0,,skip,pool $0 at first sight
+2026-12-22T01:12:21+00:00,SOLCOVE,GU9EvorPXLJ1qRpKQ5NH94oDepvF78YCwTe3QU5Xpump,1797901339,5.614e-06,0,,skip,pool $0 at first sight

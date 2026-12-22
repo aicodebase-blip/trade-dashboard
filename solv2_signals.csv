@@ -31,3 +31,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T00:38:20+00:00,KreechuresC,FmFYLhpKERhSHUtajNVgSyPHjCG9gjitkR1jTd26pump,1797898091,1.836e-05,7397,0.100,skip,"price 0.10x, needs 1.5x"
 2026-12-22T00:46:23+00:00,Pilly,5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump,1797898574,0.0001125,29332,5.764,bought,"$103.47, round trip -0.0%"
 2026-12-22T00:47:21+00:00,Pilly,HjMHHEiewoRJSj7VPBJzD8RuHPq64Q4XyT4Nf26BG1ba,1797898633,3.334e-05,10872,0.916,skip,"price 0.92x, needs 1.5x"
+2026-12-22T01:11:21+00:00,AgentCommons,CpSYTM7JKS3DbwxdeRWJiEW5oTTBkQCoJN1xKzFMpump,1797900077,9.138e-06,0,0.240,skip,"price 0.24x, needs 1.5x"
+2026-12-22T01:16:21+00:00,ALLCHY,vhebBzF552u97bfQXFfdvNVN8BPoBSiEsgYJXTrpump,1797900377,1.174e-05,0,0.144,skip,"price 0.14x, needs 1.5x"
