@@ -21,3 +21,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-22T14:44:57+00:00,paper,KESTREL,buy,298239.330639,0.0001868196396,55.72,1.0497,"1.05x after 10 min, sell at +50%"
 2026-12-22T14:50:59+00:00,paper,Grinch,buy,993052.565821,5.493639565e-05,54.55,2.6677,"1.39x after 10 min, sell at +50%"
 2026-12-22T14:56:59+00:00,paper,Trilly,buy,365953.346982,0.0001474937145,53.98,3.5109,"1.11x after 10 min, sell at +50%"
+2026-12-22T15:17:04+00:00,paper,L2E,buy,418547.024661,0.0001276688535,53.44,2.5820,"2.34x after 10 min, sell at +50%"
