@@ -18,3 +18,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T18:52:17+00:00,PUMPC,DvLU8gxn5rcJYMPikG5VwzTBqd5WdW4UKtkffGqcpump,1797964927,0.0001378,22941,0.244,skip,"price 0.24x, needs 1.0x"
 2026-12-22T19:02:19+00:00,CACHE,8xQ4ZwGLdcwjdaZx2AMWY9mPBzA9NDXfJZLmsGLfpump,1797965527,1.089e-05,0,,veto,not a rug creator
 2026-12-22T19:09:21+00:00,Rato,HLUCS9aoq2LxaHn14aetXZwhTitcafAm9rUdVdYvpump,1797965948,1.017e-05,0,,veto,not a rug creator
+2026-12-22T19:30:55+00:00,c/c,HVMAfzVtqoFB2z95w1wJnmmx7k8NBSwgXVD3AQkrpump,1797967248,1.086e-05,0,,veto,not a rug creator
+2026-12-22T19:30:57+00:00,Fartmas,BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump,1797967248,1.342e-05,0,1.318,bought,"$50.00, round trip -4.1%"
