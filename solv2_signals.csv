@@ -77,3 +77,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T06:45:00+00:00,FIESTA,9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS,1797920096,8.031e-05,16971,0.619,skip,"price 0.62x, needs 1.5x"
 2026-12-22T06:46:01+00:00,METC,NiqcFxWbvm7Ss8WLPxXza4pugCZeCQqve9UWbAdpump,1797920156,1.515e-05,0,0.096,skip,"price 0.10x, needs 1.5x"
 2026-12-22T06:51:00+00:00,FOODCOIN,HPQ3nzRhTc5FdiDMDzEJBJTS9CNSdTvnRHq8pFcApump,1797920456,1.002e-05,0,0.238,skip,"price 0.24x, needs 1.5x"
+2026-12-22T06:59:07+00:00,Tide,46pVDLnzU3AjwEEiq4rRHnuLpKGutcrjM4WzxjNypump,1797920939,1.379e-05,0,0.174,skip,"price 0.17x, needs 1.5x"
+2026-12-22T07:06:07+00:00,PQANET,9sZJYfqbSqdEMNNuDqifZK3JCdLwAGjLtqfttqmpump,1797921357,8.248e-06,0,0.281,skip,"price 0.28x, needs 1.5x"

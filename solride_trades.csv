@@ -176,3 +176,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-22T06:36:58+00:00,paper,PQANET,buy,1006949.400322,7.181623008e-06,7.23,0.0000,"7/7 gates, 11m old, liq $0, top-10 24%, half size: no creator history"
 2026-12-22T06:43:43+00:00,paper,oli,buy,145703.909795,4.992109884e-05,7.27,0.0000,"7/7 gates, 10m old, liq $14,262, top-10 24%, half size: no creator history"
 2026-12-22T06:50:40+00:00,paper,Ligma,sell,293412.782400,2.12090351e-05,6.22,0.0000,stale: never reached 1.5x in 3h (-12%)
+2026-12-22T06:59:10+00:00,paper,PQANET,sell,1006949.400322,2.54098766e-06,2.56,0.0000,floor -60% (-64%)
+2026-12-22T07:08:24+00:00,paper,m/ext,buy,564233.887763,1.275686674e-05,7.20,0.3932,"7/7 gates, 8m old, liq $0, top-10 25%, half size: no creator history"
