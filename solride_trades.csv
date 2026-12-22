@@ -136,3 +136,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-22T00:17:40+00:00,paper,Pilly,buy,346902.141044,2.159275763e-05,7.49,0.0000,"7/7 gates, 4m old, liq $10,903, top-10 24%, half size: no creator history"
 2026-12-22T00:20:37+00:00,paper,Pilly,sell,27787.080911,0.0002823324273,7.85,0.0000,half at 2x (+134%): rest is house money
 2026-12-22T00:20:38+00:00,paper,Pilly,sell,346902.141044,9.541235433e-06,3.31,0.0000,floor -60% (-62%)
+2026-12-22T00:35:37+00:00,paper,FATBIRD,sell,996583.965161,8.633212354e-06,8.60,0.0000,trail -30% on 5-min close from 2.9x peak (plain) (+92%)
+2026-12-22T00:35:38+00:00,paper,Pilly,sell,27787.080912,0.000368319617,10.23,0.0000,trail -30% on 5-min close from 3.6x peak (plain) (+167%)
+2026-12-22T00:41:41+00:00,paper,AgentCommons,buy,1026448.680549,7.345651357e-06,7.54,0.0000,"7/7 gates, 8m old, liq $0, top-10 27%, half size: no creator history"
