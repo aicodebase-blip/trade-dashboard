@@ -97,3 +97,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-22T11:13:30+00:00,APEGENT,AwUmVHvDcXcGrY23Y9fNBiQkC5KrckUngAeDYbgxLimJ,1797937400,1.116e-05,5743,,skip,"pool $5,743 at first sight"
 2026-12-22T11:14:40+00:00,peely,5Vzy5286H275GXyU4tgEk25kXztTRi16o3LGA91Rpump,1797937457,6.578e-06,0,,skip,pool $0 at first sight
 2026-12-22T11:21:31+00:00,BUNK,E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump,1797937878,1.32e-05,0,,skip,pool $0 at first sight
+2026-12-22T11:42:46+00:00,SSI,DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump,1797939162,2.01e-05,0,,skip,pool $0 at first sight
+2026-12-22T11:51:33+00:00,SSI,Cq8X5QziKbvfqQ3da1sFJMv63CSFdzfqqUo9cRNcb4JZ,1797939680,2.743e-05,10602,,veto,FAIL: transfer tax can be changed
