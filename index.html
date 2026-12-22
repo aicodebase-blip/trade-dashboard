@@ -104,7 +104,7 @@ details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px
   <div class="tiles" id="tiles"></div>
 
   <div class="card">
-    <h2>Strategy versions: v2 and v3 <span class="sub" style="font-weight:400">· paper only, from 22 Dec · $1,000 each</span></h2>
+    <h2>Strategy versions: v2, v3 and Rugwatch <span class="sub" style="font-weight:400">· paper only, from 22 Dec · $1,000 each</span></h2>
     <div class="sub">New Solana launches, taken from the launch recorder. Both rules were picked from one day of data and are unproven: this is the live test. A version's rules never change once it starts. Improvements run as new versions beside it.</div>
     <div class="legend" id="versLegend" style="margin-top:8px"></div>
     <div class="chart" id="versChart"></div>
@@ -237,6 +237,7 @@ let DATA = [], SOL = [], SOLC = [], GATES = [], ARMS = [], RIDE = [], VERS = [];
 const VERSIONS = [
   { id: "solv2", name: "v2 · high win rate", color: "var(--series-1)", rule: "Wait 30 min · buy only if the price is 1.5× first sight or more · sell at +10%, or after 2 h · 10% of the balance per trade", test: "Day 1: 9 of 10 won, +5.4% a trade. Day 2: 6 of 9 won, −24.3% a trade" },
   { id: "solv3", name: "v3 · better profit", color: "var(--series-2)", rule: "Wait 10 min · buy only if the price has held and the pool was $10K+ · sell at +50%, or after 6 h · 5% of the balance per trade", test: "Day 1: 12 of 16 won, +13.2% a trade. Day 2: 5 of 9 won, −10.8% a trade" },
+  { id: "rugwatch", name: "Rugwatch · rug creators", color: "var(--series-3)", rule: "Only coins whose creator has rugged before · wait 10 min · buy if the price has held (1.0× first sight or more) · sell at +30%, after 2 h, or at once if the creator sells or the pool is pulled · 5% of the balance per trade", test: "Picked on 30 history launches: 5 of 5 won, +26% a trade. Live since: 3 of 3 won. Only 8 trades, and waiting 15 or 20 min instead lost money" },
 ];
 const MARKETS = [
   { id: "gold", file: "gold_market.csv", name: "Gold", color: "var(--series-4)", sub: "USD per troy ounce · PAXG on Kraken",
@@ -676,7 +677,7 @@ function renderVersions() {
   const t0 = Math.min(...all.map(p => +p.t)), t1 = Math.max(...all.map(p => +p.t), t0 + 6 * 3600e3);
   let lo = Math.min(1000, ...all.map(p => p.equity)), hi = Math.max(1000, ...all.map(p => p.equity)); const pad = Math.max((hi - lo) * .15, 5); lo -= pad; hi += pad;
   const x = t => m.l + (t - t0) / (t1 - t0) * (W - m.l - m.r), y = v => m.t + (1 - (v - lo) / (hi - lo)) * (H - m.t - m.b);
-  const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, height: H, role: "img", "aria-label": "Value of v2 and v3 over time" }, host);
+  const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, height: H, role: "img", "aria-label": "Value of v2, v3 and Rugwatch over time" }, host);
   for (const v of niceTicks(lo, hi, 4)) {
     el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: "var(--grid)" }, svg);
     el("text", { x: m.l - 8, y: y(v) + 4, "text-anchor": "end" }, svg).textContent = "$" + v.toLocaleString();
@@ -687,7 +688,7 @@ function renderVersions() {
     el("path", { d: v.eq.map((p, i) => (i ? "L" : "M") + x(+p.t).toFixed(1) + "," + y(p.equity).toFixed(1)).join(""), fill: "none", stroke: v.color, "stroke-width": 2, "stroke-linejoin": "round" }, svg);
     const l = v.eq[v.eq.length - 1]; ends.push({ x: x(+l.t), y: y(l.equity), n: v.name.split(" ")[0] });
   }
-  ends.sort((a, b) => a.y - b.y); if (ends[1] && ends[1].y - ends[0].y < 14) ends[1].y = ends[0].y + 14;
+  ends.sort((a, b) => a.y - b.y); for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 14) ends[i].y = ends[i - 1].y + 14;
   for (const e of ends) { const t = el("text", { x: e.x + 8, y: e.y + 4 }, svg); t.textContent = e.n; t.style.fill = "var(--text-primary)"; }
   const tip = document.createElement("div"); tip.className = "tip"; host.appendChild(tip);
   const cross = el("line", { y1: m.t, y2: H - m.b, stroke: "var(--axis)", visibility: "hidden" }, svg);
