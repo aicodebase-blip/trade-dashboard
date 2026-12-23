@@ -127,3 +127,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T05:59:38+00:00,VLAT,57F7mENpbS6QNCCdt6Vdm698ea4Lr3Xy3yXdBqLspump,1798004977,1.238e-05,0,,veto,not a rug creator
 2026-12-23T06:03:40+00:00,LMEOW,4AHTwzXaRzud9toTh4m7pAwEFdbkY2WfJMT6Db58LGND,1798005216,3.723e-07,14463,,veto,not a rug creator
 2026-12-23T06:10:43+00:00,Loong,7WhkPS3Ag27JFh36h2pmN56f4ESqqhBRujmqwJCQpump,1798005638,1.007e-05,0,,veto,not a rug creator
+2026-12-23T06:20:47+00:00,gib,rbVBUQbAQvTdYAy5PpUAFQ9SKCxCkFCA6c1kjRRpump,1798006239,6.977e-06,0,,veto,not a rug creator
+2026-12-23T06:24:49+00:00,BILLION,7KuMxxbYurUSqP14SuSn37LJhDTgFs5yRJVFxXpwpump,1798006480,2.977e-05,10174,0.216,skip,"price 0.22x, needs 1.0x"
