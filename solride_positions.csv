@@ -1,10 +1,11 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,ROADMAP,3crHoNH1rAG8LemA2rUVTrCw2SZERrHctzeJGagMpump,entry,2026-12-23T22:17:08Z,13,6.62,4.18,0.64,1.04,first hour,,0.5,420,266,24.0,
-open,BLUM,7Y4wofkC9bvdqVBkHizkCA8V4sn98458B3JKBRmCpump,entry,2026-12-23T19:32:30Z,178,6.73,6.41,0.96,1.00,waiting for 2x,,0.0,0,1,2.0,
-open,T2E,GhupDPcWSYhkSdAqv4NVDxSSN2ypAyGZdumKYqsHpump,entry,2026-12-23T20:44:06Z,106,6.59,5.67,0.87,1.00,waiting for 2x,,0.0,0,3,2.0,
-open,MLDSA44,9QnLDoEHLfLGhYnwFGzTzgfAXTFBDyhewM6bieMipump,entry,2026-12-23T20:44:41Z,105,6.59,5.30,0.81,1.00,waiting for 2x,,0.0,1,4,9.0,
-open,VIBED,EpBz95MxEbonJdZom256qMS78qzBnnvxZWre25D9pump,entry,2026-12-23T20:44:44Z,105,6.59,6.29,0.97,1.00,waiting for 2x,,0.0,2,1,11.0,
-open,SINGULARITY,92qcsw2SDMN46NSgojZgNQTh6aySkwWUjZzu6NDkTwYh,entry,2026-12-23T22:29:06Z,1,6.46,5.92,0.96,1.00,first hour,,0.9,3987,4338,22.0,
+open,SINGULARITY,92qcsw2SDMN46NSgojZgNQTh6aySkwWUjZzu6NDkTwYh,entry,2026-12-23T22:29:06Z,17,6.46,6.18,0.97,1.10,first hour,,0.3,5765,6100,21.0,
+open,T2E,GhupDPcWSYhkSdAqv4NVDxSSN2ypAyGZdumKYqsHpump,entry,2026-12-23T20:44:06Z,122,6.59,5.63,0.87,1.00,waiting for 2x,,0.0,0,2,2.0,
+open,MLDSA44,9QnLDoEHLfLGhYnwFGzTzgfAXTFBDyhewM6bieMipump,entry,2026-12-23T20:44:41Z,121,6.59,5.26,0.80,1.00,waiting for 2x,,0.0,1,5,9.0,
+open,VIBED,EpBz95MxEbonJdZom256qMS78qzBnnvxZWre25D9pump,entry,2026-12-23T20:44:44Z,121,6.59,6.21,0.96,1.00,waiting for 2x,,0.0,2,1,11.0,
+closed,YUMORI,,entry,,5,6.44,1.73,0.27,1.00,,,,,,,floor -60% (-69%)
+closed,BLUM,,entry,,183,6.73,6.39,0.95,1.00,,,,,,,stale: never reached 1.5x in 3h (-4%)
+closed,ROADMAP,,entry,,14,6.62,2.41,0.36,1.04,,,,,,,floor -60% (-66%)
 closed,BOOST,,entry,,25,6.43,10.66,1.66,2.19,,,,,,,trail -30% on 5-min close from 2.1x peak (plain) (+9%)
 closed,Assthropic,,entry,,76,6.59,4.43,0.67,1.64,,,,,,,stop: 5-min close -30% after first hour (-34%)
 closed,ALIGN,,entry,,13,6.53,2.39,0.37,1.00,,,,,,,floor -60% (-63%)
@@ -42,6 +43,3 @@ closed,ZADI,,entry,,43,7.18,2.61,0.36,1.19,,,,,,,floor -60% (-63%)
 closed,TIMEGPT,,entry,,4,7.26,1.49,0.21,1.00,,,,,,,floor -60% (-71%)
 closed,Parker,,entry,,31,7.18,2.98,0.42,1.04,,,,,,,floor -60% (-61%)
 closed,PUMPC,,entry,,18,7.18,12.56,1.75,2.48,,,,,,,trail -30% on 5-min close from 2.1x peak (plain) (+59%)
-closed,m/ext,,entry,,1,7.20,8.04,1.12,1.08,,,,,,,end of test
-closed,oli,,entry,,26,7.27,8.48,1.17,1.83,,,,,,,end of test
-closed,FIESTA,,entry,,54,7.08,3.24,0.46,1.18,,,,,,,end of test

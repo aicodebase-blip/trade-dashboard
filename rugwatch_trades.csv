@@ -20,3 +20,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T16:23:48+00:00,paper,SANTARALLY,buy,367360.864708,0.0001337134625,49.12,1.9152,"1.67x after 10 min, sell at +30%"
 2026-12-23T17:35:53+00:00,paper,SANTARALLY,sell,367360.864708,1.245505561e-06,0.46,0.0000,pool depth fell 92% in one check (-99.1%)
 2026-12-23T22:27:28+00:00,paper,QBTC,buy,407504.600017,0.0001145702798,46.69,2.0662,"1.27x after 10 min, sell at +30%"
+2026-12-23T22:36:58+00:00,paper,QBTC,sell,407504.600017,0.0001699173334,69.24,0.0000,target (+48.3%)

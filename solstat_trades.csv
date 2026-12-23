@@ -379,3 +379,10 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T22:11:25+00:00,paper,BOOST,sell,1220609.105445,1.503999021e-05,18.36,0.0000,fresh: time limit 10m (+73%)
 2026-12-23T22:23:25+00:00,paper,BOOST,sell,628791.051219,9.966980268e-06,6.27,0.0000,runner: trail -30% from peak (+25%)
 2026-12-23T22:29:31+00:00,paper,SINGULARITY,buy,23351.061966,0.0004282460478,10.00,0.8090,"deep_pool: 6m old, liq $43,428, quote +9% vs screen (testing)"
+2026-12-23T22:36:32+00:00,paper,SOLANA,buy,702989.517224,1.422496318e-05,10.00,1.0791,"runner: 33m old, liq $6,490, quote +12% vs screen (paused)"
+2026-12-23T22:39:47+00:00,paper,SOLANA,sell,702989.517224,9.890255587e-06,6.95,0.0000,runner: stop -30% (-31%)
+2026-12-23T22:40:07+00:00,paper,YUMORI,buy,112644.196763,8.877510149e-05,10.00,4.4624,"surge: 3m old, liq $14,278, quote +18% vs screen (paused)"
+2026-12-23T22:40:08+00:00,paper,YUMORI,buy,133017.419776,7.517812341e-05,10.00,3.4609,"deep_pool: 3m old, liq $14,278, quote +18% vs screen (testing)"
+2026-12-23T22:42:26+00:00,paper,YUMORI,sell,112644.196763,3.426314103e-05,3.86,0.0000,surge: stop -30% (-52%)
+2026-12-23T22:42:26+00:00,paper,YUMORI,sell,133017.419776,3.402531043e-05,4.53,0.0000,deep_pool: stop -30% (-43%)
+2026-12-23T22:44:34+00:00,paper,PLEDGY,buy,53717.630839,0.0001861586195,10.00,0.0000,"deep_pool: 33m old, liq $36,175, quote -13% vs screen (testing)"
