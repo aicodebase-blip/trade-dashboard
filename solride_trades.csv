@@ -262,3 +262,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T21:38:01+00:00,paper,READ,sell,94801.380512,2.332265615e-06,0.22,0.0000,floor -60% (-97%)
 2026-12-23T21:41:01+00:00,paper,Boost,sell,733951.230275,3.696603927e-06,2.71,0.0000,floor -60% (-63%)
 2026-12-23T21:42:10+00:00,paper,ALIGN,buy,1244804.617641,5.243659478e-06,6.53,0.0000,"7/7 gates, 20m old, liq $0, top-10 23%, half size: no creator history"
+2026-12-23T21:45:02+00:00,paper,Outpost,sell,1202972.959438,3.479335896e-06,4.19,0.0000,stop: 5-min close -30% after first hour (-38%)
+2026-12-23T21:55:01+00:00,paper,ALIGN,sell,1244804.617641,1.919112418e-06,2.39,0.0000,floor -60% (-63%)

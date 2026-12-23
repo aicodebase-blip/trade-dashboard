@@ -368,3 +368,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T21:34:27+00:00,paper,MRBEAST,sell,239061.588221,7.32815344e-05,17.52,0.0000,fresh: target +100% (+150%)
 2026-12-23T21:35:25+00:00,paper,READ,sell,140821.697067,0.0001149956103,16.19,0.0000,deep_pool: target +50% (+66%)
 2026-12-23T21:37:25+00:00,paper,READ,sell,142350.066645,2.480174462e-06,0.35,0.0000,runner: stop -30% (-96%)
+2026-12-23T21:42:32+00:00,paper,ALIGN,buy,1931652.854598,5.176913634e-06,10.00,0.0000,"runner: 20m old, liq $0, quote -16% vs screen (paused)"
+2026-12-23T21:45:25+00:00,paper,ZRC,sell,42.707511,0.1805210313,7.71,0.0000,runner: trail -30% from peak (+56%)
+2026-12-23T21:48:33+00:00,paper,UNZIP,buy,127176.757500,7.863071993e-05,10.00,0.0000,"deep_pool: 9m old, liq $18,391, quote -4% vs screen (testing)"
+2026-12-23T21:54:25+00:00,paper,ALIGN,sell,1931652.854598,1.918348316e-06,3.71,0.0000,runner: stop -30% (-63%)
+2026-12-23T21:54:26+00:00,paper,UNZIP,sell,127176.757500,5.039491591e-05,6.41,0.0000,deep_pool: stop -30% (-41%)
