@@ -239,3 +239,18 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T18:21:10+00:00,paper,TOM,buy,664476.309911,1.009701857e-05,6.71,0.0000,"7/7 gates, 4m old, liq $5,754, top-10 24%, half size: no creator history"
 2026-12-23T18:21:13+00:00,paper,KM,buy,674611.367091,9.945325511e-06,6.71,0.0000,"7/7 gates, 11m old, liq $7,803, top-10 22%, half size: no creator history"
 2026-12-23T18:21:15+00:00,paper,$PASS,buy,423087.222388,1.585779311e-05,6.71,0.0000,"7/7 gates, 22m old, liq $0, top-10 29%, half size: no creator history"
+2026-12-23T19:10:06+00:00,paper,humanso,sell,32161.818298,0.0001984004742,6.38,0.0000,rug guard: no sell route 3 checks in a row
+2026-12-23T19:10:11+00:00,paper,CLAVIS,sell,610530.647747,1.274252657e-05,7.78,0.0000,rug guard: no sell route 3 checks in a row
+2026-12-23T19:10:18+00:00,paper,TOM,sell,664476.309911,4.660295565e-06,3.10,0.0000,rug guard: no sell route 3 checks in a row
+2026-12-23T19:10:23+00:00,paper,KM,sell,674611.367091,6.03515772e-06,4.07,0.0000,rug guard: no sell route 3 checks in a row
+2026-12-23T19:16:18+00:00,paper,$PASS,sell,423087.222388,1.535566109e-05,6.50,0.0000,rug guard: no sell route 4 checks in a row
+2026-12-23T19:16:22+00:00,paper,DREAM,buy,277867.219539,2.44917398e-05,6.81,0.0000,"7/7 gates, 11m old, liq $16,025, top-10 20%, half size: no creator history"
+2026-12-23T19:32:27+00:00,paper,DREAM,sell,277867.219539,3.917536591e-06,1.09,0.0000,floor -60% (-84%)
+2026-12-23T19:32:30+00:00,paper,BLUM,buy,3915277.616552,1.71992668e-06,6.73,0.0000,"7/7 gates, 15m old, liq $0, top-10 3%, half size: no creator history"
+2026-12-23T20:06:06+00:00,paper,BABYELON,buy,1102953.712127,6.102253196e-06,6.73,0.0000,"7/7 gates, 10m old, liq $0, top-10 19%, half size: no creator history"
+2026-12-23T20:44:03+00:00,paper,BABYELON,sell,1102953.712127,1.800891532e-06,1.99,0.0000,floor -60% (-70%)
+2026-12-23T20:44:06+00:00,paper,T2E,buy,3380384.278467,1.949634265e-06,6.59,0.0000,"7/7 gates, 9m old, liq $0, top-10 5%, half size: no creator history"
+2026-12-23T20:44:19+00:00,paper,Outpost,buy,1202972.959438,5.478521329e-06,6.59,0.0776,"7/7 gates, 59m old, liq $0, top-10 25%, half size: no creator history"
+2026-12-23T20:44:27+00:00,paper,Assthropic,buy,42291.209016,0.0001558364769,6.59,0.0000,"7/7 gates, 27m old, liq $26,356, top-10 17%, half size: no creator history"
+2026-12-23T20:44:41+00:00,paper,MLDSA44,buy,3537884.852175,1.862839887e-06,6.59,0.1869,"7/7 gates, 26m old, liq $1,744, top-10 15%, half size: no creator history"
+2026-12-23T20:44:44+00:00,paper,VIBED,buy,3068865.002706,2.14754087e-06,6.59,0.1612,"7/7 gates, 37m old, liq $0, top-10 10%, half size: no creator history"

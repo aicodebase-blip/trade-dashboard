@@ -323,3 +323,35 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T18:21:14+00:00,paper,ZPAD,sell,142528.133991,6.014183137e-05,8.57,0.0000,deep_pool: time limit 30m (-10%)
 2026-12-23T18:21:18+00:00,paper,TOM,buy,936176.347602,1.068174818e-05,10.00,0.2825,"runner: 4m old, liq $5,555, quote +3% vs screen (paused)"
 2026-12-23T18:38:16+00:00,paper,TOM,sell,468088.173801,3.416833173e-05,15.99,0.0000,"runner: target +100% (+251%), sold 50%"
+2026-12-23T19:10:16+00:00,paper,TOM,sell,468088.173801,4.661942177e-06,2.18,0.0000,runner: stop -30% (-55%)
+2026-12-23T19:32:29+00:00,paper,BLUM,buy,5804132.969526,1.722910218e-06,10.00,0.0000,"runner: 15m old, liq $0, quote -3% vs screen (paused)"
+2026-12-23T20:05:58+00:00,paper,BABYELON,buy,1714308.385561,5.833256189e-06,10.00,0.0000,"fresh: 10m old, liq $0, quote -36% vs screen (paused)"
+2026-12-23T20:06:04+00:00,paper,Ollie,buy,61619.159452,0.0001622871861,10.00,0.8064,"deep_pool: 41m old, liq $26,998, quote +8% vs screen (testing)"
+2026-12-23T20:06:11+00:00,paper,Ladder,buy,703044.729548,1.422384605e-05,10.00,0.0000,"deep_pool: 7m old, liq $12,932, quote -66% vs screen (testing)"
+2026-12-23T20:06:22+00:00,paper,ZRC,buy,85.426648,0.1170594916,10.00,0.1503,"survivor: 63m old, liq $24,486, quote +2% vs screen (paused)"
+2026-12-23T20:06:22+00:00,paper,ZRC,buy,85.412225,0.1170792586,10.00,0.1520,"deep_pool: 63m old, liq $24,486, quote +2% vs screen (testing)"
+2026-12-23T20:06:23+00:00,paper,ZRC,buy,85.415023,0.1170754239,10.00,0.1516,"runner: 63m old, liq $24,486, quote +2% vs screen (paused)"
+2026-12-23T20:06:29+00:00,paper,boids,buy,216957.358561,4.609200659e-05,10.00,0.1740,"deep_pool: 58m old, liq $13,447, quote +2% vs screen (testing)"
+2026-12-23T20:43:55+00:00,paper,CNC,sell,473713.928887,2.014338278e-05,9.54,0.0000,runner: time limit 360m (-5%)
+2026-12-23T20:43:56+00:00,paper,Life,sell,5837492.349044,1.61491004e-06,9.43,0.0000,runner: time limit 360m (-5%)
+2026-12-23T20:43:56+00:00,paper,BABYELON,sell,1714308.385561,1.799974862e-06,3.09,0.0000,fresh: stop -30% (-69%)
+2026-12-23T20:43:57+00:00,paper,Ollie,sell,61619.159452,7.423736449e-05,4.57,0.0000,deep_pool: stop -30% (-56%)
+2026-12-23T20:43:57+00:00,paper,Ladder,sell,703044.729548,3.93245477e-05,27.65,0.0000,deep_pool: target +50% (+179%)
+2026-12-23T20:43:58+00:00,paper,ZRC,sell,85.426648,0.1189242962,10.16,0.0000,survivor: time limit 15m (+1%)
+2026-12-23T20:43:59+00:00,paper,ZRC,sell,85.412225,0.1189270503,10.16,0.0000,deep_pool: time limit 30m (+1%)
+2026-12-23T20:43:59+00:00,paper,boids,sell,216957.358561,3.734596076e-05,8.10,0.0000,deep_pool: time limit 30m (-19%)
+2026-12-23T20:44:11+00:00,paper,Monkey,buy,92743.139655,0.0001078246869,10.00,0.2805,"deep_pool: 28m old, liq $20,774, quote +4% vs screen (testing)"
+2026-12-23T20:44:18+00:00,paper,ELONIUS,buy,39870.111990,0.0002508144447,10.00,0.6186,"deep_pool: 28m old, liq $50,673, quote +7% vs screen (testing)"
+2026-12-23T20:44:25+00:00,paper,Outpost,buy,1823754.840508,5.483193123e-06,10.00,0.0000,"runner: 59m old, liq $0, quote -13% vs screen (paused)"
+2026-12-23T20:44:30+00:00,paper,AGI,buy,173368.315544,5.768066655e-05,10.00,3.2612,"deep_pool: 13m old, liq $12,906, quote +47% vs screen (testing)"
+2026-12-23T20:44:36+00:00,paper,Assthropic,buy,62388.407298,0.0001602861883,10.00,0.0000,"deep_pool: 27m old, liq $26,422, quote -7% vs screen (testing)"
+2026-12-23T20:44:42+00:00,paper,VIOLET,buy,200841.624027,4.97904757e-05,10.00,0.0000,"deep_pool: 12m old, liq $16,109, quote -18% vs screen (testing)"
+2026-12-23T20:44:47+00:00,paper,Elephantidae,buy,61302.614698,0.0001631251791,10.00,0.5839,"deep_pool: 32m old, liq $26,579, quote -1% vs screen (testing)"
+2026-12-23T20:44:53+00:00,paper,PUMPAGOTCHI,buy,7858471.227895,1.272512135e-06,10.00,0.2791,"runner: 16m old, liq $1,256, quote +3% vs screen (paused)"
+2026-12-23T20:45:09+00:00,paper,HENTAI,buy,1081344.047051,9.247750545e-06,10.00,0.8789,"survivor: 35m old, liq $4,994, quote +10% vs screen (paused)"
+2026-12-23T20:46:25+00:00,paper,HENTAI,sell,1081344.047051,8.595601951e-06,9.29,0.0000,survivor: stop -10% (-12%)
+2026-12-23T20:47:25+00:00,paper,AGI,sell,173368.315544,3.667512706e-05,6.36,0.0000,deep_pool: stop -30% (-33%)
+2026-12-23T20:47:25+00:00,paper,VIOLET,sell,200841.624027,3.650180104e-05,7.33,0.0000,deep_pool: stop -30% (-31%)
+2026-12-23T20:48:31+00:00,paper,ARC8,buy,240953.678483,4.15017528e-05,10.00,0.0000,"deep_pool: 15m old, liq $13,131, quote -9% vs screen (testing)"
+2026-12-23T20:52:25+00:00,paper,ARC8,sell,240953.678483,2.663033841e-05,6.42,0.0000,deep_pool: stop -30% (-32%)
+2026-12-23T20:54:25+00:00,paper,Monkey,sell,92743.139655,0.0001738435863,16.12,0.0000,deep_pool: target +50% (+50%)

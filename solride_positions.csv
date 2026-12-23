@@ -1,9 +1,17 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,humanso,7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump,entry,2026-12-23T17:36:52Z,77,6.96,0.00,,1.45,first hour,,,,,27.0,
-open,CLAVIS,Af5awS91GUgpnhaGxm9p6V79cotsWtyLYsn3dquDpump,entry,2026-12-23T17:49:41Z,64,6.97,0.00,,1.13,first hour,,,,,25.0,
-open,TOM,CEP3wT3ymK7nyWu7bVCSph2CL8Ezk2NRpGNf3M5Hpump,entry,2026-12-23T18:21:10Z,33,6.71,0.00,,1.00,first hour,,,,,24.0,
-open,KM,24bkuEAwYSRTTetHw1sYP4zpxby3UjjzoZ2JWUympump,entry,2026-12-23T18:21:13Z,33,6.71,0.00,,1.00,first hour,,,,,22.0,
-open,$PASS,8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump,entry,2026-12-23T18:21:15Z,33,6.71,0.00,,1.00,first hour,,,,,29.0,
+open,Outpost,EbtrCxYmmcDQyWqn3ZkHeKWSZWUsYqmkN3FCCRQSpump,entry,2026-12-23T20:44:19Z,10,6.59,9.03,1.32,1.33,first hour,,1.0,750,490,25.0,
+open,Assthropic,6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump,entry,2026-12-23T20:44:27Z,10,6.59,5.50,0.79,1.25,first hour,,0.8,4069,621,17.0,
+open,BLUM,7Y4wofkC9bvdqVBkHizkCA8V4sn98458B3JKBRmCpump,entry,2026-12-23T19:32:30Z,82,6.73,6.42,0.97,1.00,waiting for 2x,,0.0,0,2,2.0,
+open,T2E,GhupDPcWSYhkSdAqv4NVDxSSN2ypAyGZdumKYqsHpump,entry,2026-12-23T20:44:06Z,10,6.59,5.87,0.91,1.00,first hour,,0.5,949,809,5.0,
+open,MLDSA44,9QnLDoEHLfLGhYnwFGzTzgfAXTFBDyhewM6bieMipump,entry,2026-12-23T20:44:41Z,9,6.59,5.98,0.92,1.00,first hour,,0.7,2698,2471,15.0,
+open,VIBED,EpBz95MxEbonJdZom256qMS78qzBnnvxZWre25D9pump,entry,2026-12-23T20:44:44Z,9,6.59,6.12,0.95,1.00,first hour,,0.8,1111,959,10.0,
+closed,BABYELON,,entry,,38,6.73,1.99,0.30,1.00,,,,,,,floor -60% (-70%)
+closed,DREAM,,entry,,16,6.81,1.09,0.16,1.00,,,,,,,floor -60% (-84%)
+closed,$PASS,,entry,,55,6.71,6.50,0.97,1.00,,,,,,,rug guard: no sell route 4 checks in a row
+closed,KM,,entry,,49,6.71,4.07,0.61,1.00,,,,,,,rug guard: no sell route 3 checks in a row
+closed,TOM,,entry,,49,6.71,3.10,0.46,1.00,,,,,,,rug guard: no sell route 3 checks in a row
+closed,CLAVIS,,entry,,81,6.97,7.78,1.12,1.14,,,,,,,rug guard: no sell route 3 checks in a row
+closed,humanso,,entry,,93,6.96,6.38,0.92,1.45,,,,,,,rug guard: no sell route 3 checks in a row
 closed,Pumpmas,,entry,,31,6.97,0.81,0.12,1.18,,,,,,,floor -60% (-88%)
 closed,ZECC,,entry,,25,7.07,6.85,0.97,1.00,,,,,,,rug guard: no sell route 3 checks in a row
 closed,ZMAS,,entry,,40,7.13,6.10,0.86,1.02,,,,,,,rug guard: no sell route 3 checks in a row
@@ -37,10 +45,3 @@ closed,WoW,,entry,,241,7.11,7.03,0.99,1.51,,,,,,,end of test
 closed,RATCOL,,entry,,789,9.11,14.24,1.56,1.79,,,,,,,end of test
 closed,PQANET,,entry,,22,7.23,2.56,0.35,1.39,,,,,,,floor -60% (-64%)
 closed,Ligma,,entry,,185,7.11,6.22,0.87,1.21,,,,,,,stale: never reached 1.5x in 3h (-12%)
-closed,FOODCOIN,,entry,,10,7.07,2.30,0.33,1.16,,,,,,,floor -60% (-66%)
-closed,SOLT,,entry,,58,7.03,15.56,2.21,4.42,,,,,,,trail -30% on 5-min close from 4.3x peak (plain) (+129%)
-closed,Loom,,entry,,37,7.04,2.63,0.37,1.06,,,,,,,floor -60% (-61%)
-closed,Greg,,entry,,9,7.10,1.09,0.15,1.00,,,,,,,floor -60% (-84%)
-closed,SANTAPILL,,entry,,64,7.20,5.00,0.69,1.00,,,,,,,stop: 5-min close -30% after first hour (-30%)
-closed,Fifo,,entry,,183,7.59,6.47,0.85,1.03,,,,,,,stale: never reached 1.5x in 3h (-14%)
-closed,PRINTER,,entry,,24,7.18,2.18,0.30,1.07,,,,,,,floor -60% (-65%)
