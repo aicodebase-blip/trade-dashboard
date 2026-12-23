@@ -222,3 +222,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T01:01:04+00:00,ZOLC,9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump,1797987061,0.0001923,28070,1.419,bought,"$44.78, round trip -2.4%"
 2026-12-23T01:21:06+00:00,ATTIO,4zC194quSZcZWvZaifjngHYGPHa1fSkLk5DAB1ekpump,1797988263,1.572e-05,0,,skip,pool $0 at first sight
 2026-12-23T01:30:07+00:00,ZBALL,F2waa4xVt4djKCX6awfytoakmgXbxMTT5AZTvti3ZEC,1797988805,7.572e-06,0,,skip,pool $0 at first sight
+2026-12-23T01:44:14+00:00,ZOEL,42MPyfK7micdr7ERoey8EXkdhywysHZ5FPEsxWrhpump,1797989646,2.825e-05,12865,0.112,skip,"price 0.11x, needs 1.0x"
+2026-12-23T01:48:16+00:00,LEMMA,86aw9n2H8AfxCuAu3jFpTyZxBCRWsvgYtXXbAoyqLEMM,1797989888,7.807e-06,0,,skip,pool $0 at first sight
+2026-12-23T01:48:16+00:00,SIPPAABBDF,Fx9d55Xk1wAsCxxhLKFkTrQThAnt3rg7fkRqSXHgpump,1797989888,1.096e-05,0,,skip,pool $0 at first sight
+2026-12-23T01:54:21+00:00,YELPE,9i552EbSW4LVx19MMzGYNBNdwpkmV5NiyjACKzcApump,1797990247,3.681e-05,15079,1.297,bought,"$44.75, round trip -2.0%"
