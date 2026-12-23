@@ -12,3 +12,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T03:53:36+00:00,paper,BTCC,buy,416926.732593,0.0001208627273,50.39,0.2346,"1.01x after 10 min, sell at +30%"
 2026-12-23T04:06:27+00:00,paper,NOCLAUDE,buy,485022.756834,0.0001037280651,50.31,0.8867,"1.00x after 10 min, sell at +30%"
 2026-12-23T05:53:37+00:00,paper,BTCC,sell,416926.732593,0.0001195769235,49.85,0.0000,time limit 120 min (-1.1%)
+2026-12-23T06:06:42+00:00,paper,NOCLAUDE,sell,485022.756834,0.0001012414269,49.10,0.0000,time limit 120 min (-2.4%)
