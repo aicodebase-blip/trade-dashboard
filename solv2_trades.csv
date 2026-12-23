@@ -39,3 +39,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T11:47:01+00:00,paper,PEPINA,sell,3165512.070844,2.710436987e-06,8.58,0.0000,time limit 120 min (-91.2%)
 2026-12-23T12:42:57+00:00,paper,VANTA,buy,5761665.158772,1.538535367e-05,88.65,0.0000,"1.69x after 30 min, sell at +10%"
 2026-12-23T12:47:42+00:00,paper,VANTA,sell,5761665.158772,1.597747187e-05,92.06,0.0000,target (+3.8%)
+2026-12-23T13:34:17+00:00,paper,Parker,buy,1301240.315426,6.83858422e-05,88.99,0.0000,"3.16x after 30 min, sell at +10%"
