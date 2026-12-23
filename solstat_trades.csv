@@ -290,3 +290,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T14:58:15+00:00,paper,ICEFROG,sell,140681.370344,2.831127526e-05,3.98,0.0000,deep_pool: stop -30% (-58%)
 2026-12-23T14:58:15+00:00,paper,ICEFROG,sell,140668.123099,2.831434665e-05,3.98,0.0000,runner: stop -30% (-58%)
 2026-12-23T15:09:15+00:00,paper,BWORLD,sell,306720.412593,4.185774886e-05,12.84,0.0000,deep_pool: time limit 30m (+33%)
+2026-12-23T15:26:20+00:00,paper,Pumpscroller,buy,134260.721232,7.448194757e-05,10.00,0.1493,"deep_pool: 18m old, liq $22,490, quote +2% vs screen (testing)"
