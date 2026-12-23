@@ -101,3 +101,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T02:38:16+00:00,POTATO,DxfHYXgSoR35cBVtp6qb7Nb5ND6MqajpQMRrwmHLpump,1797992892,1.109e-05,0,,veto,not a rug creator
 2026-12-23T02:40:16+00:00,ZECVIRUS,7DnUFa9ckcWHqUo4vWs7gtwCUj8qwuPUynT3ZsQSpump,1797993013,9.724e-06,0,0.282,skip,"price 0.28x, needs 1.0x"
 2026-12-23T02:45:19+00:00,BORO,CJgEDRYr7PG9dAaPyt44RmZ6ZHuoP2pniPiS9NrPpump,1797993314,6.816e-06,0,,veto,not a rug creator
+2026-12-23T03:17:18+00:00,BENNY,HJ4kNPYFxJ6tBTKSzNB53HGUFmkbWBWvdycnNgNWpump,1797995236,3.348e-06,0,,veto,not a rug creator
+2026-12-23T03:17:18+00:00,ZECLANA,N7GkjSAT9NmLUXZgNt65goYWDaTodZ6pwPTEMLKpump,1797995236,3.46e-06,2763,,veto,not a rug creator
+2026-12-23T03:18:18+00:00,FEED,CRQoP5frAYWyugNhGYc2m3ASejrDReviXPdejncHpump,1797995296,2.581e-06,2254,,veto,not a rug creator
+2026-12-23T03:28:23+00:00,Pnut,HcS5jSJdz4tTkbVCyUsNrxoeYKYwyFfKDwpqgh4Apump,1797995898,2.107e-05,8413,,veto,not a rug creator
