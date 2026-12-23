@@ -306,3 +306,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T15:21:22+00:00,Zclassic,GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH,1798037477,4.194e-05,13737,0.496,skip,"price 0.50x, needs 1.5x"
 2026-12-23T15:21:22+00:00,Qora,F41SzQ7e5cF2bidUfGKQpP19VWbWSnNf8ATKASg1pump,1798037477,1.116e-05,0,1.042,skip,"price 1.04x, needs 1.5x"
 2026-12-23T15:36:25+00:00,TIMEGPT,5UNVtAhudJmgubijHY6SXbkUzmym9ebTbVAwYhtpump,1798038378,2.156e-05,8467,0.173,skip,"price 0.17x, needs 1.5x"
+2026-12-23T15:56:20+00:00,Pumpscroller,A1LcKsSxCCPhLwgiHt9zWisJLAxnTFCF2h6UPePDpump,1798039579,6.902e-05,21768,0.899,skip,"price 0.90x, needs 1.5x"
+2026-12-23T16:03:22+00:00,67MAS,FrjPFgbjpgJihUWxQAQMgLQk9kEZA4YKDJwqJsaVpump,1798040001,8.404e-05,17847,0.014,skip,"price 0.01x, needs 1.5x"

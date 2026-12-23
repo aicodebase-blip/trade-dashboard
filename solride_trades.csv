@@ -208,3 +208,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T15:34:12+00:00,paper,67MAS,buy,68543.956073,0.0001064145826,7.29,0.0000,"7/7 gates, 9m old, liq $20,290, top-10 21%, half size: no creator history"
 2026-12-23T15:50:45+00:00,paper,FOMOC,sell,3775888.625237,1.675008356e-06,6.32,0.0000,rug guard: no sell route 4 checks in a row
 2026-12-23T15:50:49+00:00,paper,Shari ,sell,1319382.488797,3.540403969e-06,4.67,0.0000,rug guard: no sell route 4 checks in a row
+2026-12-23T15:51:25+00:00,paper,Pillino,buy,715865.718035,9.46944958e-06,6.78,0.0000,"7/7 gates, 12m old, liq $0, top-10 26%, half size: no creator history"
+2026-12-23T15:51:29+00:00,paper,DOOMSCROLLER,buy,317642.936298,2.134111465e-05,6.78,0.0000,"7/7 gates, 44m old, liq $11,626, top-10 27%, half size: no creator history"
+2026-12-23T15:55:44+00:00,paper,VANTA,sell,660405.148694,7.20542535e-06,4.76,0.0000,stop: 5-min close -30% after first hour (-33%)
+2026-12-23T15:58:44+00:00,paper,67MAS,sell,68543.956073,1.228744368e-06,0.08,0.0000,"rug guard: liquidity pulled (41% of pool depth gone in 5 min, now $1,298) (-99%)"
+2026-12-23T15:58:45+00:00,paper,DOOMSCROLLER,sell,317642.936298,7.562214441e-06,2.40,0.0000,floor -60% (-64%)
