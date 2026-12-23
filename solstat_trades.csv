@@ -373,3 +373,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T21:48:33+00:00,paper,UNZIP,buy,127176.757500,7.863071993e-05,10.00,0.0000,"deep_pool: 9m old, liq $18,391, quote -4% vs screen (testing)"
 2026-12-23T21:54:25+00:00,paper,ALIGN,sell,1931652.854598,1.918348316e-06,3.71,0.0000,runner: stop -30% (-63%)
 2026-12-23T21:54:26+00:00,paper,UNZIP,sell,127176.757500,5.039491591e-05,6.41,0.0000,deep_pool: stop -30% (-41%)
+2026-12-23T22:00:37+00:00,paper,BOOST,buy,1220609.105445,8.192631003e-06,10.00,0.0000,"fresh: 5m old, liq $0, quote -16% vs screen (paused)"
+2026-12-23T22:00:38+00:00,paper,BOOST,buy,1257582.102438,7.95176711e-06,10.00,0.0000,"runner: 5m old, liq $0, quote -16% vs screen (paused)"
+2026-12-23T22:09:25+00:00,paper,BOOST,sell,628791.051219,1.551523353e-05,9.76,0.0000,"runner: target +100% (+104%), sold 50%"
+2026-12-23T22:11:25+00:00,paper,BOOST,sell,1220609.105445,1.503999021e-05,18.36,0.0000,fresh: time limit 10m (+73%)

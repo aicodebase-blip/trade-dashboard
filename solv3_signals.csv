@@ -379,3 +379,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T21:52:15+00:00,ALIGN,HHDy5abesYs3oHazXHsdmHBYvmvFH6xontUEjPUtpump,1798062128,6.681e-06,0,,skip,pool $0 at first sight
 2026-12-23T21:55:16+00:00,LILA,9ZSv3N1Z2qQw3xsDfiBWG4cVLRHWRAmh6iauT214pump,1798062311,3.081e-06,2898,,veto,FAIL: round trip loses 16.0%
 2026-12-23T21:56:16+00:00,JENTRI,76c99VyjDUFdYyGHjZF3qb4LJ7BWWAw8awvQGzq5pump,1798062376,2.11e-05,0,,skip,pool $0 at first sight
+2026-12-23T21:58:17+00:00,UNZIP,3NA5LpiR1GVsDtSh2NZHTZhW2iNR41BXsJJ3f4NTpump,1798062494,8.479e-05,18847,0.570,skip,"price 0.57x, needs 1.0x"
+2026-12-23T22:03:19+00:00,Farmer,4G74bu2c6CWQfWtLGm6GW6kV2r4qu6tETWQoCnfcpump,1798062795,9.819e-06,0,,skip,pool $0 at first sight
+2026-12-23T22:10:22+00:00,BITE,5CEToedhxuUdwTpM8DSnhZGNQnjPaeJ1fXp2Xsjjbite,1798063211,1.07e-05,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-23T22:10:22+00:00,BOOST,FtXpRBZfQZysucWhP9mMaLmxyQMce7pxifArEiyqpump,1798063211,9.757e-06,0,,skip,pool $0 at first sight

@@ -1,9 +1,10 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Assthropic,6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump,entry,2026-12-23T20:44:27Z,73,6.59,4.61,0.68,1.64,waiting for 2x,,0.1,2006,458,12.0,
-open,BLUM,7Y4wofkC9bvdqVBkHizkCA8V4sn98458B3JKBRmCpump,entry,2026-12-23T19:32:30Z,145,6.73,6.36,0.96,1.00,waiting for 2x,,0.0,0,2,2.0,
-open,T2E,GhupDPcWSYhkSdAqv4NVDxSSN2ypAyGZdumKYqsHpump,entry,2026-12-23T20:44:06Z,73,6.59,5.62,0.87,1.00,waiting for 2x,,0.0,0,6,2.0,
-open,MLDSA44,9QnLDoEHLfLGhYnwFGzTzgfAXTFBDyhewM6bieMipump,entry,2026-12-23T20:44:41Z,72,6.59,5.44,0.84,1.00,waiting for 2x,,0.0,2,8,10.0,
-open,VIBED,EpBz95MxEbonJdZom256qMS78qzBnnvxZWre25D9pump,entry,2026-12-23T20:44:44Z,72,6.59,6.22,0.96,1.00,waiting for 2x,,0.0,3,11,11.0,
+open,BOOST,FtXpRBZfQZysucWhP9mMaLmxyQMce7pxifArEiyqpump,entry,2026-12-23T22:00:10Z,15,6.43,12.44,1.42,1.90,first hour,,0.4,1340,932,22.0,
+open,BLUM,7Y4wofkC9bvdqVBkHizkCA8V4sn98458B3JKBRmCpump,entry,2026-12-23T19:32:30Z,163,6.73,6.41,0.96,1.00,waiting for 2x,,0.0,0,1,2.0,
+open,T2E,GhupDPcWSYhkSdAqv4NVDxSSN2ypAyGZdumKYqsHpump,entry,2026-12-23T20:44:06Z,91,6.59,5.67,0.87,1.00,waiting for 2x,,0.0,0,3,2.0,
+open,MLDSA44,9QnLDoEHLfLGhYnwFGzTzgfAXTFBDyhewM6bieMipump,entry,2026-12-23T20:44:41Z,90,6.59,5.31,0.82,1.00,waiting for 2x,,0.0,1,4,10.0,
+open,VIBED,EpBz95MxEbonJdZom256qMS78qzBnnvxZWre25D9pump,entry,2026-12-23T20:44:44Z,90,6.59,6.27,0.96,1.00,waiting for 2x,,0.0,2,6,11.0,
+closed,Assthropic,,entry,,76,6.59,4.43,0.67,1.64,,,,,,,stop: 5-min close -30% after first hour (-34%)
 closed,ALIGN,,entry,,13,6.53,2.39,0.37,1.00,,,,,,,floor -60% (-63%)
 closed,Outpost,,entry,,61,6.59,4.19,0.64,1.45,,,,,,,stop: 5-min close -30% after first hour (-38%)
 closed,Boost,,entry,,6,6.70,2.71,0.40,1.06,,,,,,,floor -60% (-63%)
@@ -43,4 +44,3 @@ closed,m/ext,,entry,,1,7.20,8.04,1.12,1.08,,,,,,,end of test
 closed,oli,,entry,,26,7.27,8.48,1.17,1.83,,,,,,,end of test
 closed,FIESTA,,entry,,54,7.08,3.24,0.46,1.18,,,,,,,end of test
 closed,TRIMMY,,entry,,64,7.09,5.57,0.79,1.30,,,,,,,end of test
-closed,CHEESUS,,entry,,81,7.18,26.33,3.67,4.58,,,,,,,end of test
