@@ -371,3 +371,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T20:58:19+00:00,ARC8,Fqk1HUjchkWv3xUNZZLj8yoLS8KkN4LHWhFUoywZpump,1798058886,4.822e-05,13666,0.424,skip,"price 0.42x, needs 1.0x"
 2026-12-23T21:21:08+00:00,READ,7xpXxUbvnxXhWCtRLuJUgS4r5Hr3gkGj7VkNzwwUpump,1798060267,6.959e-05,16350,0.885,skip,"price 0.88x, needs 1.0x"
 2026-12-23T21:25:24+00:00,CUBS,6ZDaKvguvWEURSi6tE8YfgDjgPv8TcHPd9pPqyT2pump,1798060523,3.788e-06,0,,skip,pool $0 at first sight
+2026-12-23T21:27:09+00:00,RESISTANCE,HUgWgN5AtKpCXfb8iD5PJWkmZiQ97iUX6UKBV1Pvpump,1798060627,1.143e-05,0,,skip,pool $0 at first sight
+2026-12-23T21:29:25+00:00,TRUMPIUS,Bb66XoabQz3CgGwdiBY5wazMx9HWwu5YVqqTL6PQpump,1798060757,0.0001912,27574,,veto,FAIL: Creator history of rugged tokens
+2026-12-23T21:40:13+00:00,MRBEAST,FGDs6n2bUhsMibSsbCGv32WK7tK9VsDyu5WrXzbZpump,1798061408,3.514e-05,11212,1.674,bought,"$32.52, round trip -4.0%"

@@ -361,3 +361,10 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T21:11:39+00:00,paper,READ,buy,140821.697067,7.101178446e-05,10.00,0.3833,"deep_pool: 17m old, liq $16,188, quote +4% vs screen (testing)"
 2026-12-23T21:11:39+00:00,paper,READ,buy,142350.066645,7.024935243e-05,10.00,0.2789,"runner: 17m old, liq $16,188, quote +4% vs screen (paused)"
 2026-12-23T21:15:26+00:00,paper,Elephantidae,sell,61302.614698,0.0001755704884,10.76,0.0000,deep_pool: time limit 30m (-4%)
+2026-12-23T21:30:30+00:00,paper,MRBEAST,buy,239061.588221,4.18302249e-05,10.00,1.5229,"fresh: 2m old, liq $11,327, quote +17% vs screen (paused)"
+2026-12-23T21:30:30+00:00,paper,MRBEAST,buy,243074.112172,4.113971624e-05,10.00,1.3806,"deep_pool: 2m old, liq $11,327, quote +17% vs screen (testing)"
+2026-12-23T21:31:25+00:00,paper,ZRC,sell,42.707511,0.2659768653,11.36,0.0000,"runner: target +100% (+136%), sold 50%"
+2026-12-23T21:33:25+00:00,paper,MRBEAST,sell,243074.112172,7.471097122e-05,18.16,0.0000,deep_pool: target +50% (+90%)
+2026-12-23T21:34:27+00:00,paper,MRBEAST,sell,239061.588221,7.32815344e-05,17.52,0.0000,fresh: target +100% (+150%)
+2026-12-23T21:35:25+00:00,paper,READ,sell,140821.697067,0.0001149956103,16.19,0.0000,deep_pool: target +50% (+66%)
+2026-12-23T21:37:25+00:00,paper,READ,sell,142350.066645,2.480174462e-06,0.35,0.0000,runner: stop -30% (-96%)

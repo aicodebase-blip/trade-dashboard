@@ -257,3 +257,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T21:11:04+00:00,paper,READ,buy,94801.380512,6.978998373e-05,6.62,0.0133,"7/7 gates, 17m old, liq $16,358, top-10 17%, half size: no creator history"
 2026-12-23T21:15:07+00:00,paper,CUBS,buy,1653484.294366,3.983125091e-06,6.59,0.6467,"7/7 gates, 3m old, liq $0, top-10 22%, half size: no creator history"
 2026-12-23T21:21:01+00:00,paper,CUBS,sell,826742.147183,9.057959638e-06,7.49,0.0000,half at 2x (+116%): rest is house money
+2026-12-23T21:30:01+00:00,paper,CUBS,sell,826742.147183,1.692486593e-06,1.40,0.0000,trail -30% on 5-min close from 2.7x peak (plain) (-57%)
+2026-12-23T21:35:08+00:00,paper,Boost,buy,733951.230275,9.12586943e-06,6.70,0.0000,"7/7 gates, 5m old, liq $0, top-10 17%, half size: no creator history"
+2026-12-23T21:38:01+00:00,paper,READ,sell,94801.380512,2.332265615e-06,0.22,0.0000,floor -60% (-97%)
+2026-12-23T21:41:01+00:00,paper,Boost,sell,733951.230275,3.696603927e-06,2.71,0.0000,floor -60% (-63%)
+2026-12-23T21:42:10+00:00,paper,ALIGN,buy,1244804.617641,5.243659478e-06,6.53,0.0000,"7/7 gates, 20m old, liq $0, top-10 23%, half size: no creator history"
