@@ -310,3 +310,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T16:03:22+00:00,67MAS,FrjPFgbjpgJihUWxQAQMgLQk9kEZA4YKDJwqJsaVpump,1798040001,8.404e-05,17847,0.014,skip,"price 0.01x, needs 1.5x"
 2026-12-23T16:14:39+00:00,Pillino,BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump,1798040666,1.023e-05,0,,veto,FAIL: error: <urlopen error _ssl.c:1112: The handshake operation timed out>
 2026-12-23T16:14:39+00:00,DOOMSCROLLER,4rkayVpTi9ozEmjwGZhsS8xJEQtCJNAW5VjTgYRqpump,1798040666,4.972e-05,18285,,veto,FAIL: error: <urlopen error _ssl.c:1112: The handshake operation timed out>
+2026-12-23T16:26:44+00:00,Keystore,HGXHTb3fUR6mcuV5CAgHY9iEKTL1dC61mvXEKeySToRE,1798041391,6.74e-06,0,0.580,skip,"price 0.58x, needs 1.5x"
+2026-12-23T16:29:48+00:00,SOLQ,y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump,1798041571,6.07e-05,14840,2.387,bought,"$90.81, round trip -3.7%"
+2026-12-23T16:34:32+00:00,ZOLC,HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump,1798041872,0.0001458,23988,,veto,FAIL: Creator history of rugged tokens
+2026-12-23T16:37:33+00:00,Qzol,5EQAUz6hjMFze3Yq5hFA52yMFaxAGc9nam2RyiKopump,1798042052,0.0002228,29973,,veto,FAIL: Creator history of rugged tokens

@@ -303,3 +303,10 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T16:16:17+00:00,paper,SOLQ,sell,90084.925429,0.0001262596705,11.37,0.0000,surge: time limit 15m (+16%)
 2026-12-23T16:19:17+00:00,paper,JPW,sell,568538.739955,1.200681241e-05,6.83,0.0000,runner: stop -30% (-48%)
 2026-12-23T16:22:32+00:00,paper,Witch,buy,179508.566590,5.570764777e-05,10.00,0.0000,"deep_pool: 21m old, liq $14,629, quote -3% vs screen (testing)"
+2026-12-23T16:24:25+00:00,paper,CHIPS,buy,122186.871992,8.184185287e-05,10.00,0.8555,"deep_pool: 45m old, liq $30,011, quote +9% vs screen (testing)"
+2026-12-23T16:29:24+00:00,paper,BUNO,buy,2416456.622715,4.138290713e-06,10.00,0.0000,"survivor: 69m old, liq $0, quote -4% vs screen (paused)"
+2026-12-23T16:30:24+00:00,paper,NOBU,buy,1128418.106701,8.861963434e-06,10.00,0.0000,"fresh: 7m old, liq $0, quote -14% vs screen (paused)"
+2026-12-23T16:30:25+00:00,paper,NOBU,buy,1139065.402486,8.779127149e-06,10.00,0.0000,"runner: 7m old, liq $0, quote -14% vs screen (paused)"
+2026-12-23T16:31:17+00:00,paper,BUNO,sell,2416456.622715,3.869643226e-06,9.35,0.0000,survivor: stop -10% (-12%)
+2026-12-23T16:36:17+00:00,paper,NOBU,sell,1128418.106701,5.327743293e-06,6.01,0.0000,fresh: stop -30% (-39%)
+2026-12-23T16:36:18+00:00,paper,NOBU,sell,1139065.402486,5.327754655e-06,6.07,0.0000,runner: stop -30% (-38%)
