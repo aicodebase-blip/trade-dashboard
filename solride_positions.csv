@@ -1,8 +1,11 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,SINGULARITY,92qcsw2SDMN46NSgojZgNQTh6aySkwWUjZzu6NDkTwYh,entry,2026-12-23T22:29:06Z,17,6.46,6.18,0.97,1.10,first hour,,0.3,5765,6100,21.0,
-open,T2E,GhupDPcWSYhkSdAqv4NVDxSSN2ypAyGZdumKYqsHpump,entry,2026-12-23T20:44:06Z,122,6.59,5.63,0.87,1.00,waiting for 2x,,0.0,0,2,2.0,
-open,MLDSA44,9QnLDoEHLfLGhYnwFGzTzgfAXTFBDyhewM6bieMipump,entry,2026-12-23T20:44:41Z,121,6.59,5.26,0.80,1.00,waiting for 2x,,0.0,1,5,9.0,
-open,VIBED,EpBz95MxEbonJdZom256qMS78qzBnnvxZWre25D9pump,entry,2026-12-23T20:44:44Z,121,6.59,6.21,0.96,1.00,waiting for 2x,,0.0,2,1,11.0,
+open,HOLDMAS,3MhBg1tsXjjwWgYLhQvYxfNS43QKm4wpfe2wPFxpXMAS,entry,2026-12-23T22:57:04Z,6,6.33,9.73,1.80,1.93,first hour,,1.0,876,493,23.0,
+open,XMAS,8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump,entry,2026-12-23T22:53:04Z,10,6.35,7.75,1.18,1.24,first hour,,0.5,4735,899,26.0,
+open,SINGULARITY,92qcsw2SDMN46NSgojZgNQTh6aySkwWUjZzu6NDkTwYh,entry,2026-12-23T22:29:06Z,34,6.46,5.61,0.88,1.10,first hour,,0.2,6246,6598,21.0,
+open,QCHAIN,FEMiSfLk6gTSS6UYxDapf3G1hB4q2VdFK8jn3NAgpump,entry,2026-12-23T22:52:16Z,11,6.36,5.58,0.83,1.02,first hour,,0.3,559,423,15.0,
+open,T2E,GhupDPcWSYhkSdAqv4NVDxSSN2ypAyGZdumKYqsHpump,entry,2026-12-23T20:44:06Z,139,6.59,5.62,0.87,1.00,waiting for 2x,,0.0,0,2,2.0,
+open,MLDSA44,9QnLDoEHLfLGhYnwFGzTzgfAXTFBDyhewM6bieMipump,entry,2026-12-23T20:44:41Z,138,6.59,5.22,0.80,1.00,waiting for 2x,,0.0,0,6,9.0,
+open,VIBED,EpBz95MxEbonJdZom256qMS78qzBnnvxZWre25D9pump,entry,2026-12-23T20:44:44Z,138,6.59,6.20,0.96,1.00,waiting for 2x,,0.0,1,1,11.0,
 closed,YUMORI,,entry,,5,6.44,1.73,0.27,1.00,,,,,,,floor -60% (-69%)
 closed,BLUM,,entry,,183,6.73,6.39,0.95,1.00,,,,,,,stale: never reached 1.5x in 3h (-4%)
 closed,ROADMAP,,entry,,14,6.62,2.41,0.36,1.04,,,,,,,floor -60% (-66%)

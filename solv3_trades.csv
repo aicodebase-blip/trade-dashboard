@@ -83,3 +83,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T22:31:56+00:00,paper,Witch,sell,469217.981665,1.199186779e-06,0.56,0.0000,time limit 360 min (-98.5%)
 2026-12-23T22:33:58+00:00,paper,CHIPS,sell,365871.242894,3.972916779e-05,14.54,0.0000,time limit 360 min (-60.3%)
 2026-12-23T22:39:14+00:00,paper,SINGULARITY,buy,66438.926955,0.0004593213958,30.52,1.2438,"1.10x after 10 min, sell at +50%"
+2026-12-23T22:54:20+00:00,paper,PLEDGY,buy,143417.875507,0.0002096384776,30.07,0.0000,"1.03x after 10 min, sell at +50%"

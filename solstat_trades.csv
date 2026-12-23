@@ -386,3 +386,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T22:42:26+00:00,paper,YUMORI,sell,112644.196763,3.426314103e-05,3.86,0.0000,surge: stop -30% (-52%)
 2026-12-23T22:42:26+00:00,paper,YUMORI,sell,133017.419776,3.402531043e-05,4.53,0.0000,deep_pool: stop -30% (-43%)
 2026-12-23T22:44:34+00:00,paper,PLEDGY,buy,53717.630839,0.0001861586195,10.00,0.0000,"deep_pool: 33m old, liq $36,175, quote -13% vs screen (testing)"
+2026-12-23T22:53:31+00:00,paper,XMAS,buy,70811.177352,0.000141220643,10.00,0.0000,"fresh: 6m old, liq $24,164, quote +1% vs screen (paused)"
+2026-12-23T22:53:31+00:00,paper,XMAS,buy,68931.031143,0.0001450725433,10.00,0.0000,"deep_pool: 6m old, liq $24,164, quote +1% vs screen (testing)"
+2026-12-23T22:53:32+00:00,paper,XMAS,buy,67954.028865,0.0001471583093,10.00,0.0000,"runner: 6m old, liq $24,164, quote +1% vs screen (paused)"
+2026-12-23T23:00:26+00:00,paper,SINGULARITY,sell,23351.061966,0.0003392716362,7.92,0.0000,deep_pool: time limit 30m (-21%)

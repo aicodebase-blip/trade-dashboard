@@ -255,3 +255,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T22:39:13+00:00,FIREBALL,6SJyTn8pJtNgu3cXQkoWVVnPLYv1GS7eTT3xJ9uLFire,1798064952,1.077e-05,0,,veto,FAIL: round trip loses 20.5%
 2026-12-23T22:41:14+00:00,Farmooor,G6F2YNENxJtPiL5fZC4WHKr4mj4fQGCSJpvcBoKPpump,1798065073,1.417e-05,0,,veto,not a rug creator
 2026-12-23T22:44:29+00:00,Kekius,38FtKxpwW6tezp5GgSZaBFE5bHGLAN4QdfnMrWCEpump,1798065256,9.717e-06,0,0.627,skip,"price 0.63x, needs 1.0x"
+2026-12-23T22:46:15+00:00,SOLANA,DVHrTWJRURXC8Qc5PTHrTdEgfdzntDjx5z66JUytpump,1798065373,1.282e-05,6528,,veto,not a rug creator
+2026-12-23T22:49:18+00:00,YUMORI,KoBpfB6Ptf2y4ryRig3iaCr5RCfpvYBoriH9xpypump,1798065553,4.978e-05,14292,,veto,not a rug creator
+2026-12-23T22:54:18+00:00,PLEDGY,E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ,1798065853,0.0002132,36071,,veto,not a rug creator
+2026-12-23T23:01:21+00:00,MANNY,ApxTDBus4Qz7avZaLnJXJCYyqJMKLiaHsaajgS9MB1yp,1798066274,1.13e-05,6659,,veto,not a rug creator
+2026-12-23T23:02:21+00:00,QCHAIN,FEMiSfLk6gTSS6UYxDapf3G1hB4q2VdFK8jn3NAgpump,1798066335,8.425e-06,0,,veto,not a rug creator

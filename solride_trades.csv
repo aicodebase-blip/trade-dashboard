@@ -274,3 +274,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T22:35:13+00:00,paper,BLUM,sell,3915277.616552,1.631871511e-06,6.39,0.0000,stale: never reached 1.5x in 3h (-4%)
 2026-12-23T22:39:10+00:00,paper,YUMORI,buy,126206.199657,5.098837381e-05,6.44,0.4276,"7/7 gates, 2m old, liq $13,953, top-10 19%, half size: no creator history"
 2026-12-23T22:44:01+00:00,paper,YUMORI,sell,126206.199657,1.371904078e-05,1.73,0.0000,floor -60% (-69%)
+2026-12-23T22:52:16+00:00,paper,QCHAIN,buy,770930.586988,8.243705376e-06,6.36,0.0000,"7/7 gates, 4m old, liq $0, top-10 15%, half size: no creator history"
+2026-12-23T22:53:04+00:00,paper,XMAS,buy,44216.941545,0.0001437027298,6.35,0.7872,"7/7 gates, 5m old, liq $22,250, top-10 26%, half size: no creator history"
+2026-12-23T22:57:04+00:00,paper,HOLDMAS,buy,660783.438642,9.584126688e-06,6.33,0.5261,"7/7 gates, 7m old, liq $0, top-10 23%, half size: no creator history"
