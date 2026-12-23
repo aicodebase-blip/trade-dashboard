@@ -216,3 +216,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T00:50:12+00:00,LEAVEN,4yY9TZCLBxYzFH61sxetJQEeN9ncE7ynbNT1LnEWpump,1797985198,1.238e-05,6346,0.129,skip,"price 0.13x, needs 1.5x"
 2026-12-23T00:57:00+00:00,QTC,DYyD2wTxg79BKvPBiAxvHnbnZCTyE4eEmZEF1dpqXodS,1797985618,4.99e-05,14888,0.389,skip,"price 0.39x, needs 1.5x"
 2026-12-23T00:57:00+00:00,sCAT,8KacjbxvutoKAv6x2rFwsK4nUDWUY1VpeA6KjV4apump,1797985618,1.012e-05,0,0.754,skip,"price 0.75x, needs 1.5x"
+2026-12-23T01:12:09+00:00,santahat,5vdz3Mp9i9ruapUoPmz4Nq7gmHQny4PAZexSZjppump,1797986521,1.851e-05,0,3.286,bought,"$93.62, round trip -4.7%"
+2026-12-23T01:16:04+00:00,ZAT,FyEFjpG9qWW4Nhc2hvycRnFuVt3RgtL4AzHJYboWS2oF,1797986760,2.595e-05,10714,1.958,bought,"$97.07, round trip -5.0%"
+2026-12-23T01:18:17+00:00,KNOTPAD,2KMKKTqXuaM2tQktwvBDiR2CFkAp8PatNVP6qhiBknot,1797986883,1.824e-05,9365,,veto,FAIL: Creator history of rugged tokens
+2026-12-23T01:21:06+00:00,ZOLC,9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump,1797987061,0.0001923,28070,1.502,bought,"$93.96, round trip -3.0%"

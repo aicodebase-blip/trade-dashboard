@@ -220,3 +220,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T00:56:17+00:00,ZAT,FyEFjpG9qWW4Nhc2hvycRnFuVt3RgtL4AzHJYboWS2oF,1797986760,2.595e-05,10714,1.352,skip,"too costly to trade: impact 3.1%, round trip -4.0%"
 2026-12-23T00:58:16+00:00,KNOTPAD,2KMKKTqXuaM2tQktwvBDiR2CFkAp8PatNVP6qhiBknot,1797986883,1.824e-05,9365,,veto,FAIL: Creator history of rugged tokens
 2026-12-23T01:01:04+00:00,ZOLC,9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump,1797987061,0.0001923,28070,1.419,bought,"$44.78, round trip -2.4%"
+2026-12-23T01:21:06+00:00,ATTIO,4zC194quSZcZWvZaifjngHYGPHa1fSkLk5DAB1ekpump,1797988263,1.572e-05,0,,skip,pool $0 at first sight
