@@ -254,3 +254,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T20:44:27+00:00,paper,Assthropic,buy,42291.209016,0.0001558364769,6.59,0.0000,"7/7 gates, 27m old, liq $26,356, top-10 17%, half size: no creator history"
 2026-12-23T20:44:41+00:00,paper,MLDSA44,buy,3537884.852175,1.862839887e-06,6.59,0.1869,"7/7 gates, 26m old, liq $1,744, top-10 15%, half size: no creator history"
 2026-12-23T20:44:44+00:00,paper,VIBED,buy,3068865.002706,2.14754087e-06,6.59,0.1612,"7/7 gates, 37m old, liq $0, top-10 10%, half size: no creator history"
+2026-12-23T21:11:04+00:00,paper,READ,buy,94801.380512,6.978998373e-05,6.62,0.0133,"7/7 gates, 17m old, liq $16,358, top-10 17%, half size: no creator history"

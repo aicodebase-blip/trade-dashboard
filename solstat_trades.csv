@@ -355,3 +355,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T20:48:31+00:00,paper,ARC8,buy,240953.678483,4.15017528e-05,10.00,0.0000,"deep_pool: 15m old, liq $13,131, quote -9% vs screen (testing)"
 2026-12-23T20:52:25+00:00,paper,ARC8,sell,240953.678483,2.663033841e-05,6.42,0.0000,deep_pool: stop -30% (-32%)
 2026-12-23T20:54:25+00:00,paper,Monkey,sell,92743.139655,0.0001738435863,16.12,0.0000,deep_pool: target +50% (+50%)
+2026-12-23T20:58:25+00:00,paper,Assthropic,sell,62388.407298,0.0001007582702,6.29,0.0000,deep_pool: stop -30% (-38%)
+2026-12-23T21:05:26+00:00,paper,Outpost,sell,1823754.840508,3.844984997e-06,7.01,0.0000,runner: stop -30% (-31%)
+2026-12-23T21:09:25+00:00,paper,ELONIUS,sell,39870.111990,0.0004204271612,16.76,0.0000,deep_pool: target +50% (+63%)
