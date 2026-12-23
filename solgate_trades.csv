@@ -72,3 +72,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T15:25:52+00:00,paper,Pumpscroller,buy,346314.511387,7.218871626e-05,25.00,2.2852,"7/7 gates, half size: no creator history"
 2026-12-23T15:34:50+00:00,paper,67MAS,buy,236343.831632,0.0001057780938,25.00,0.3021,"7/7 gates, half size: no creator history"
 2026-12-23T15:52:54+00:00,paper,DOOMSCROLLER,buy,1085923.626292,2.302187686e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
+2026-12-23T16:16:53+00:00,paper,JPW,buy,1339879.659445,1.865839206e-05,25.00,1.7263,"7/7 gates, half size: no creator history"

@@ -15,3 +15,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T06:06:42+00:00,paper,NOCLAUDE,sell,485022.756834,0.0001012414269,49.10,0.0000,time limit 120 min (-2.4%)
 2026-12-23T08:25:59+00:00,paper,Treeman,buy,1465961.089121,3.431454918e-05,50.30,14.7249,"1.27x after 10 min, sell at +30%"
 2026-12-23T10:26:12+00:00,paper,Treeman,sell,1465961.089121,2.167246882e-05,31.77,0.0000,time limit 120 min (-36.8%)
+2026-12-23T16:14:44+00:00,paper,ZOLC,buy,233654.106448,0.0002113258558,49.38,0.0000,"1.73x after 10 min, sell at +30%"
+2026-12-23T16:15:14+00:00,paper,ZOLC,sell,233654.106448,0.0001894079187,44.26,0.0000,creator sold 7% of their coins (-10.4%)
+2026-12-23T16:23:48+00:00,paper,SANTARALLY,buy,367360.864708,0.0001337134625,49.12,1.9152,"1.67x after 10 min, sell at +30%"

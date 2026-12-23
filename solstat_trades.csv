@@ -299,3 +299,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T16:00:23+00:00,paper,SOLQ,buy,90084.925429,0.0001110063637,10.00,4.1850,"surge: 5m old, liq $15,338, quote +65% vs screen (paused)"
 2026-12-23T16:00:23+00:00,paper,SOLQ,buy,99557.641434,0.0001004443241,10.00,3.5736,"deep_pool: 5m old, liq $15,338, quote +65% vs screen (testing)"
 2026-12-23T16:01:17+00:00,paper,SOLQ,sell,99557.641434,0.0001234958143,12.29,0.0000,deep_pool: target +50% (+50%)
+2026-12-23T16:15:32+00:00,paper,JPW,buy,568538.739955,1.758895093e-05,10.00,0.4770,"runner: 12m old, liq $0, quote +6% vs screen (paused)"
+2026-12-23T16:16:17+00:00,paper,SOLQ,sell,90084.925429,0.0001262596705,11.37,0.0000,surge: time limit 15m (+16%)
+2026-12-23T16:19:17+00:00,paper,JPW,sell,568538.739955,1.200681241e-05,6.83,0.0000,runner: stop -30% (-48%)
+2026-12-23T16:22:32+00:00,paper,Witch,buy,179508.566590,5.570764777e-05,10.00,0.0000,"deep_pool: 21m old, liq $14,629, quote -3% vs screen (testing)"

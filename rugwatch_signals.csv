@@ -176,3 +176,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T15:54:38+00:00,Pillino,BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump,1798040666,1.023e-05,0,,veto,FAIL: error: <urlopen error _ssl.c:1112: The handshake operation timed out>
 2026-12-23T15:54:38+00:00,DOOMSCROLLER,4rkayVpTi9ozEmjwGZhsS8xJEQtCJNAW5VjTgYRqpump,1798040666,4.972e-05,18285,,veto,FAIL: error: <urlopen error _ssl.c:1112: The handshake operation timed out>
 2026-12-23T16:06:40+00:00,Keystore,HGXHTb3fUR6mcuV5CAgHY9iEKTL1dC61mvXEKeySToRE,1798041391,6.74e-06,0,,veto,not a rug creator
+2026-12-23T16:09:41+00:00,SOLQ,y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump,1798041571,6.07e-05,14840,,veto,not a rug creator
+2026-12-23T16:14:44+00:00,ZOLC,HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump,1798041872,0.0001458,23988,1.727,bought,"$49.38, round trip -2.2%"
+2026-12-23T16:17:43+00:00,Qzol,5EQAUz6hjMFze3Yq5hFA52yMFaxAGc9nam2RyiKopump,1798042052,0.0002228,29973,0.005,skip,"price 0.01x, needs 1.0x"
+2026-12-23T16:23:48+00:00,SANTARALLY,CziP3ZbhdEpqDzD3WrzrQiMG3bsT8B11kHboxz3jpump,1798042412,7.71e-05,17071,1.667,bought,"$49.12, round trip -3.9%"

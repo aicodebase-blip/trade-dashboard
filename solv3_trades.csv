@@ -65,3 +65,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T14:41:33+00:00,paper,PUMPC,sell,491228.092352,0.0001116968509,54.87,0.0000,target (+46.6%)
 2026-12-23T14:50:23+00:00,paper,Shoggoth,buy,290998.533350,0.0001336573073,38.89,0.3368,"1.32x after 10 min, sell at +50%"
 2026-12-23T15:36:28+00:00,paper,Pumpscroller,buy,544074.449571,7.381468816e-05,40.16,1.8415,"1.02x after 10 min, sell at +50%"
+2026-12-23T16:09:41+00:00,paper,SOLQ,buy,306970.254669,0.0001203961613,36.96,1.1653,"1.92x after 10 min, sell at +50%"
