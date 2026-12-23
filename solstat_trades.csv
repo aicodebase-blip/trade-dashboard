@@ -311,3 +311,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T16:36:17+00:00,paper,NOBU,sell,1128418.106701,5.327743293e-06,6.01,0.0000,fresh: stop -30% (-39%)
 2026-12-23T16:36:18+00:00,paper,NOBU,sell,1139065.402486,5.327754655e-06,6.07,0.0000,runner: stop -30% (-38%)
 2026-12-23T16:53:18+00:00,paper,Witch,sell,179508.566590,5.40849397e-05,9.71,0.0000,deep_pool: time limit 30m (+5%)
+2026-12-23T16:55:33+00:00,paper,CHIPS,sell,122186.871992,8.506473593e-05,10.39,0.0000,deep_pool: time limit 30m (+15%)
+2026-12-23T16:57:25+00:00,paper,ZMAS,buy,101319.749865,9.869744066e-05,10.00,0.0000,"deep_pool: 9m old, liq $19,569, quote -1% vs screen (testing)"
+2026-12-23T17:11:22+00:00,paper,67C,buy,86339.312597,0.0001158220942,10.00,0.0000,"deep_pool: 12m old, liq $22,245, quote -8% vs screen (testing)"
+2026-12-23T17:11:28+00:00,paper,ZECC,buy,8455704.753424,1.182633535e-06,10.00,0.1576,"runner: 27m old, liq $1,204, quote +2% vs screen (paused)"
+2026-12-23T17:14:17+00:00,paper,67C,sell,86339.312597,7.896021864e-05,6.82,0.0000,deep_pool: stop -30% (-30%)

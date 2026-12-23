@@ -320,3 +320,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T16:51:36+00:00,AOG,5HPQQ5eXxpHUBjVjFm2SFf9FySM9o2VUr61MYvinpump,1798042893,1.019e-05,0,0.769,skip,"price 0.77x, needs 1.5x"
 2026-12-23T16:51:36+00:00,Witch,CcuiXwjv1Lm8wDwmwCZaUa3dJRHSGtV1QveasboFpump,1798042893,6.271e-05,15258,0.918,skip,"price 0.92x, needs 1.5x"
 2026-12-23T16:53:36+00:00,CHIPS,CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE,1798043013,7.818e-05,30781,1.125,skip,"price 1.13x, needs 1.5x"
+2026-12-23T16:58:38+00:00,BUNO,mamZzmVrpyXdS9nzpaCUv4F4VDAkmixFW8Fu7z6pump,1798043315,3.31e-06,0,1.465,skip,"price 1.46x, needs 1.5x"
+2026-12-23T16:59:38+00:00,NOBU,EqFwwkh2aBPo6VPYUGQjwpuYXbU7KJpWv3xztjfCpump,1798043374,9.815e-06,0,0.688,skip,"price 0.69x, needs 1.5x"
+2026-12-23T17:02:39+00:00,UP,DBKEyt3BpXbJ5fU1sMTPsewk9ijD3FxiQs61hsZyupup,1798043555,1.652e-05,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-23T17:10:55+00:00,NETCHY,2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv,1798043975,7.1e-05,18271,,veto,FAIL: transfer tax can be changed
+2026-12-23T17:13:44+00:00,BBLX,FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump,1798044215,9.952e-06,0,1.151,skip,"price 1.15x, needs 1.5x"

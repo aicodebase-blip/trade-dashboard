@@ -75,3 +75,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T16:16:53+00:00,paper,JPW,buy,1339879.659445,1.865839206e-05,25.00,1.7263,"7/7 gates, half size: no creator history"
 2026-12-23T16:25:50+00:00,paper,CHIPS,buy,242978.215937,0.0001028898821,25.00,1.4506,"7/7 gates, half size: no creator history"
 2026-12-23T16:43:49+00:00,paper,BBLX,buy,2549334.986876,9.806478995e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
+2026-12-23T16:58:49+00:00,paper,ZMAS,buy,270206.890877,9.252169669e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
+2026-12-23T17:12:49+00:00,paper,67C,buy,268795.881505,9.300737742e-05,25.00,0.0000,"7/7 gates, half size: no creator history"

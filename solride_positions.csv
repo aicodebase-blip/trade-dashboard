@@ -1,10 +1,13 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Pillino,BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump,entry,2026-12-23T15:51:25Z,63,6.78,7.60,1.14,1.95,waiting for 2x,,0.1,479,289,26.0,
-open,CHIPS,CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE,entry,2026-12-23T16:23:48Z,30,7.46,7.64,1.06,1.54,first hour,,0.5,1332,1010,27.0,
-open,BWORLD,9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump,entry,2026-12-23T14:38:36Z,136,7.18,6.62,0.93,1.50,waiting for 2x,,0.1,74,74,21.0,
-open,BBLX,FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump,entry,2026-12-23T16:43:48Z,10,7.14,8.86,1.25,1.42,first hour,,0.9,848,627,22.0,
-open,Life,hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump,entry,2026-12-23T14:38:24Z,136,7.18,6.44,0.90,1.00,waiting for 2x,,0.0,1,3,21.0,
-open,ROKKO,6t91Xmy37L163y6VDopRyR8x4jVFKBNpghmUZfWpump,entry,2026-12-23T14:38:31Z,136,7.18,6.83,0.96,1.00,waiting for 2x,,0.0,0,1,5.0,
+open,CHIPS,CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE,entry,2026-12-23T16:23:48Z,52,7.46,7.47,1.04,1.54,first hour,,0.5,1227,881,26.0,
+open,BWORLD,9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump,entry,2026-12-23T14:38:36Z,157,7.18,6.30,0.89,1.50,waiting for 2x,,0.1,87,61,21.0,
+open,BBLX,FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump,entry,2026-12-23T16:43:48Z,32,7.14,7.69,1.09,1.42,first hour,,0.4,516,429,,
+open,Life,hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump,entry,2026-12-23T14:38:24Z,158,7.18,7.03,1.00,1.05,waiting for 2x,,0.0,4,5,25.0,
+open,ROKKO,6t91Xmy37L163y6VDopRyR8x4jVFKBNpghmUZfWpump,entry,2026-12-23T14:38:31Z,158,7.18,6.80,0.95,1.00,waiting for 2x,,0.0,0,2,4.0,
+open,ZMAS,AV1eAwuWAaParKoJ2Z7HxWsH9vbStdezSyjdnjpmpump,entry,2026-12-23T16:57:06Z,19,7.13,6.83,0.95,1.00,first hour,,0.4,2866,509,19.0,
+open,ZECC,6aSfg3AFCaDtomVsovxgt4WdQ8TxnBRMfwTgLcWvpump,entry,2026-12-23T17:11:21Z,5,7.07,6.84,0.97,1.00,first hour,,0.8,668,897,3.0,
+closed,67C,,entry,,5,7.07,2.79,0.39,1.02,,,,,,,floor -60% (-61%)
+closed,Pillino,,entry,,69,6.78,3.43,0.51,1.95,,,,,,,stop: 5-min close -30% after first hour (-48%)
 closed,PLAY,,entry,,120,7.18,35.75,4.98,1.76,,,,,,,rug guard: LP 60% locked (+76%)
 closed,ZSOL,,entry,,118,7.18,10.56,1.47,2.47,,,,,,,trail -30% on 5-min close from 2.1x peak (plain) (+25%)
 closed,Pumpscroller,,entry,,64,7.37,3.96,0.54,1.29,,,,,,,stop: 5-min close -30% after first hour (-46%)
@@ -43,5 +46,3 @@ closed,BUILD,,entry,,68,7.59,9.59,1.26,2.96,,,,,,,trail -30% on 5-min close from
 closed,MEMEC,,entry,,113,7.82,0.07,0.01,1.30,,,,,,,"rug guard: liquidity pulled (43% of pool depth gone in 5 min, now $1,188) (-99%)"
 closed,ALLCHY,,entry,,5,7.48,1.29,0.17,1.00,,,,,,,floor -60% (-82%)
 closed,AgentCommons,,entry,,6,7.54,3.20,0.42,1.00,,,,,,,floor -60% (-60%)
-closed,Pilly,,entry,,19,7.50,18.08,2.41,3.67,,,,,,,trail -30% on 5-min close from 3.6x peak (plain) (+167%)
-closed,FATBIRD,,entry,,378,9.11,18.12,1.99,2.97,,,,,,,trail -30% on 5-min close from 2.9x peak (plain) (+92%)

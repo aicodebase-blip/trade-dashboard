@@ -220,3 +220,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T16:35:45+00:00,paper,ZSOL,sell,241930.573921,1.80724533e-05,4.37,0.0000,trail -30% on 5-min close from 2.1x peak (plain) (+25%)
 2026-12-23T16:38:53+00:00,paper,PLAY,sell,524143.729497,6.821269623e-05,35.75,0.0000,rug guard: LP 60% locked (+76%)
 2026-12-23T16:43:48+00:00,paper,BBLX,buy,731425.677179,9.765828722e-06,7.14,0.0000,"7/7 gates, 33m old, liq $0, top-10 22%, half size: no creator history"
+2026-12-23T16:57:06+00:00,paper,ZMAS,buy,69756.973293,0.0001021669797,7.13,0.2530,"7/7 gates, 9m old, liq $19,474, top-10 21%, half size: no creator history"
+2026-12-23T17:00:02+00:00,paper,Pillino,sell,715865.718035,4.784665495e-06,3.43,0.0000,stop: 5-min close -30% after first hour (-48%)
+2026-12-23T17:11:17+00:00,paper,67C,buy,61808.221237,0.0001143633032,7.07,0.0000,"7/7 gates, 11m old, liq $23,693, top-10 11%, half size: no creator history"
+2026-12-23T17:11:21+00:00,paper,ZECC,buy,5992412.756469,1.179590364e-06,7.07,0.0934,"7/7 gates, 27m old, liq $1,204, top-10 3%, half size: no creator history"
+2026-12-23T17:16:00+00:00,paper,67C,sell,61808.221237,4.515114566e-05,2.79,0.0000,floor -60% (-61%)
