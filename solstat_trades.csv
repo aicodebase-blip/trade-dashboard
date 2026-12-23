@@ -377,3 +377,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T22:00:38+00:00,paper,BOOST,buy,1257582.102438,7.95176711e-06,10.00,0.0000,"runner: 5m old, liq $0, quote -16% vs screen (paused)"
 2026-12-23T22:09:25+00:00,paper,BOOST,sell,628791.051219,1.551523353e-05,9.76,0.0000,"runner: target +100% (+104%), sold 50%"
 2026-12-23T22:11:25+00:00,paper,BOOST,sell,1220609.105445,1.503999021e-05,18.36,0.0000,fresh: time limit 10m (+73%)
+2026-12-23T22:23:25+00:00,paper,BOOST,sell,628791.051219,9.966980268e-06,6.27,0.0000,runner: trail -30% from peak (+25%)
+2026-12-23T22:29:31+00:00,paper,SINGULARITY,buy,23351.061966,0.0004282460478,10.00,0.8090,"deep_pool: 6m old, liq $43,428, quote +9% vs screen (testing)"

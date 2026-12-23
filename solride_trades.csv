@@ -266,3 +266,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T21:55:01+00:00,paper,ALIGN,sell,1244804.617641,1.919112418e-06,2.39,0.0000,floor -60% (-63%)
 2026-12-23T22:00:01+00:00,paper,Assthropic,sell,42291.209016,0.0001048282398,4.43,0.0000,stop: 5-min close -30% after first hour (-34%)
 2026-12-23T22:00:10+00:00,paper,BOOST,buy,745991.306687,8.618141298e-06,6.43,0.0000,"7/7 gates, 5m old, liq $0, top-10 22%, half size: no creator history"
+2026-12-23T22:17:01+00:00,paper,BOOST,sell,372995.653343,1.911175891e-05,7.13,0.0000,half at 2x (+119%): rest is house money
+2026-12-23T22:17:08+00:00,paper,ROADMAP,buy,361634.932101,1.830881376e-05,6.62,0.2563,"7/7 gates, 28m old, liq $0, top-10 24%, half size: no creator history"
+2026-12-23T22:25:01+00:00,paper,BOOST,sell,372995.653344,9.454313927e-06,3.53,0.0000,trail -30% on 5-min close from 2.1x peak (plain) (+9%)
+2026-12-23T22:29:06+00:00,paper,SINGULARITY,buy,15169.781703,0.0004259847101,6.46,0.0089,"7/7 gates, 5m old, liq $44,991, top-10 22%, half size: no creator history"

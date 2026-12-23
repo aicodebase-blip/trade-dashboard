@@ -248,3 +248,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T22:03:21+00:00,Farmer,4G74bu2c6CWQfWtLGm6GW6kV2r4qu6tETWQoCnfcpump,1798062795,9.819e-06,0,,veto,not a rug creator
 2026-12-23T22:10:23+00:00,BITE,5CEToedhxuUdwTpM8DSnhZGNQnjPaeJ1fXp2Xsjjbite,1798063211,1.07e-05,0,0.173,skip,"price 0.17x, needs 1.0x"
 2026-12-23T22:10:23+00:00,BOOST,FtXpRBZfQZysucWhP9mMaLmxyQMce7pxifArEiyqpump,1798063211,9.757e-06,0,,veto,not a rug creator
+2026-12-23T22:24:25+00:00,SOLANA,2ggEZxifU8Xpb9LHf5qhfPj11ZhfeFqLWUZAMhZGpump,1798064053,3.993e-06,3138,,veto,not a rug creator
+2026-12-23T22:27:28+00:00,QBTC,FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump,1798064233,8.609e-05,18155,1.272,bought,"$46.69, round trip -3.1%"
+2026-12-23T22:27:30+00:00,ROADMAP,3crHoNH1rAG8LemA2rUVTrCw2SZERrHctzeJGagMpump,1798064233,1.76e-05,0,,veto,not a rug creator
