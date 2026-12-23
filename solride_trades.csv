@@ -197,3 +197,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T14:38:27+00:00,paper,PLAY,buy,524143.729497,1.369287e-05,7.18,0.0000,"7/7 gates, 235m old, liq $0, top-10 25%, half size: no creator history"
 2026-12-23T14:38:31+00:00,paper,ROKKO,buy,5484181.993074,1.308678661e-06,7.18,0.1682,"7/7 gates, 230m old, liq $1,331, top-10 6%, half size: no creator history"
 2026-12-23T14:38:36+00:00,paper,BWORLD,buy,220192.596511,3.259433814e-05,7.18,0.0000,"7/7 gates, 229m old, liq $11,374, top-10 21%, half size: no creator history"
+2026-12-23T14:44:51+00:00,paper,PUMPC,sell,48586.588399,0.000137407425,6.68,0.0000,half at 2x (+102%): rest is house money
+2026-12-23T14:55:51+00:00,paper,PUMPC,sell,48586.588399,0.0001211838327,5.89,0.0000,trail -30% on 5-min close from 2.1x peak (plain) (+59%)

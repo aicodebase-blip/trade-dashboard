@@ -298,3 +298,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T14:13:26+00:00,ZADI,FoR9tApvG1jBRLtnHbWsFaGebd46QRgHs6BUgtHXAaxA,1798033392,1.859e-05,8817,1.477,skip,"price 1.48x, needs 1.5x"
 2026-12-23T14:17:27+00:00,QCAT,FqevpLv14RRbRQrfnwjmkoAgbjQiscRwEvUimooQavvi,1798033632,1.836e-05,0,0.695,skip,"price 0.69x, needs 1.5x"
 2026-12-23T14:25:14+00:00,Silbón,9AzueFsKGUH2GofW5DApxq3Vob8TUGYPyjUatR84pump,1798034113,2.154e-05,8397,0.932,skip,"price 0.93x, needs 1.5x"
+2026-12-23T14:47:20+00:00,ZSOL,7AfYZmna8J2CoMWd56ZDiNWZU9V8Q12zePBTbq4YZSoL,1798035434,2.795e-05,10852,0.702,skip,"price 0.70x, needs 1.5x"
+2026-12-23T14:49:21+00:00,Commons,3VPHBqx6UBSpeVzNgVtUe6opgNoRZT4A78xtSaBopump,1798035559,3.765e-05,12422,0.370,skip,"price 0.37x, needs 1.5x"

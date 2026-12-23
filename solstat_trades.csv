@@ -279,3 +279,10 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T14:40:14+00:00,paper,Commons,sell,380750.253670,1.581763359e-05,6.02,0.0000,runner: stop -30% (-42%)
 2026-12-23T14:40:20+00:00,paper,Shoggoth,buy,103486.605012,9.663086347e-05,10.00,0.0000,"deep_pool: 11m old, liq $20,085, quote -3% vs screen (testing)"
 2026-12-23T14:41:14+00:00,paper,PUMPC,sell,129585.542460,0.0001161495311,15.05,0.0000,deep_pool: target +50% (+61%)
+2026-12-23T14:44:14+00:00,paper,Parker,sell,75179.726881,8.278072106e-05,6.22,0.0000,deep_pool: stop -30% (-37%)
+2026-12-23T14:46:19+00:00,paper,ICEFROG,buy,140681.370344,7.108261723e-05,10.00,0.0000,"deep_pool: 24m old, liq $17,379, quote -12% vs screen (testing)"
+2026-12-23T14:46:20+00:00,paper,ICEFROG,buy,140668.123099,7.108931135e-05,10.00,0.0000,"runner: 24m old, liq $17,379, quote -12% vs screen (paused)"
+2026-12-23T14:51:20+00:00,paper,Zclassic,buy,250371.458680,3.994065479e-05,10.00,0.0000,"deep_pool: 3m old, liq $13,737, quote -5% vs screen (testing)"
+2026-12-23T14:54:15+00:00,paper,CNC,sell,473699.602971,2.079860303e-05,9.85,0.0000,survivor: time limit 15m (-1%)
+2026-12-23T14:54:15+00:00,paper,Life,sell,5836068.974980,1.663335208e-06,9.71,0.0000,survivor: time limit 15m (-0%)
+2026-12-23T14:56:15+00:00,paper,Zclassic,sell,250371.458680,6.023929436e-05,15.08,0.0000,deep_pool: target +50% (+58%)
