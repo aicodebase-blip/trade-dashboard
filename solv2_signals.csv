@@ -214,3 +214,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T00:29:02+00:00,ATTUNE,HvbpimyhHKA46izYVZ1f1wHivTsbqW8S5shiWod9pump,1797983935,5.78e-06,0,0.938,skip,"price 0.94x, needs 1.5x"
 2026-12-23T00:40:07+00:00,QTC,Bojm636PprEXB5TCTLTMX15XsWnng1kwNH7Y9jBbaeuu,1797984597,7.852e-06,5864,0.209,skip,"price 0.21x, needs 1.5x"
 2026-12-23T00:50:12+00:00,LEAVEN,4yY9TZCLBxYzFH61sxetJQEeN9ncE7ynbNT1LnEWpump,1797985198,1.238e-05,6346,0.129,skip,"price 0.13x, needs 1.5x"
+2026-12-23T00:57:00+00:00,QTC,DYyD2wTxg79BKvPBiAxvHnbnZCTyE4eEmZEF1dpqXodS,1797985618,4.99e-05,14888,0.389,skip,"price 0.39x, needs 1.5x"
+2026-12-23T00:57:00+00:00,sCAT,8KacjbxvutoKAv6x2rFwsK4nUDWUY1VpeA6KjV4apump,1797985618,1.012e-05,0,0.754,skip,"price 0.75x, needs 1.5x"
