@@ -234,3 +234,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T02:43:14+00:00,zMEMO,HHnvuJNVQgjvumTBbNNwiZQhifHvM1hTmvJ91qmB6JYJ,1797991990,2.251e-05,9567,0.077,skip,"price 0.08x, needs 1.5x"
 2026-12-23T02:47:16+00:00,zANT,GTb3AATcMYLAfipwJewez7TrMmVeYf333rv2Fhwfpump,1797992231,0.0001413,23611,,veto,FAIL: Creator history of rugged tokens
 2026-12-23T02:58:21+00:00,POTATO,DxfHYXgSoR35cBVtp6qb7Nb5ND6MqajpQMRrwmHLpump,1797992892,1.109e-05,0,0.153,skip,"price 0.15x, needs 1.5x"
+2026-12-23T03:00:22+00:00,ZECVIRUS,7DnUFa9ckcWHqUo4vWs7gtwCUj8qwuPUynT3ZsQSpump,1797993013,9.724e-06,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-23T03:05:24+00:00,BORO,CJgEDRYr7PG9dAaPyt44RmZ6ZHuoP2pniPiS9NrPpump,1797993314,6.816e-06,0,1.066,skip,"price 1.07x, needs 1.5x"
