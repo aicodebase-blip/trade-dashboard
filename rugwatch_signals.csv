@@ -269,3 +269,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T23:29:16+00:00,LCATS,3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH,1798067956,3.213e-05,0,,veto,not a rug creator
 2026-12-23T23:29:16+00:00,bobbles,6AoNtiCx5AfaifcYSfLubCrNBeA6FBt2kQbM7hkVpump,1798067956,1.293e-05,0,,veto,not a rug creator
 2026-12-23T23:30:16+00:00,SC,5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump,1798068016,0.0001298,22584,,veto,not a rug creator
+2026-12-23T23:36:18+00:00,FOMOC,4D4Ra7Dijb9vU7xN5xprD4ZNKswPa9rWcGabDHFzpump,1798068378,1.052e-05,0,,veto,not a rug creator
+2026-12-23T23:39:19+00:00,BTCKEK,DN4mWRswgypfbLaZaypvn9q8D15emjaqAvZCn2KKpump,1798068558,0.0001714,26205,0.190,skip,"price 0.19x, needs 1.0x"
+2026-12-23T23:41:21+00:00,fug,G95tVtDYpuaNJtxT7PqT2Lcp36jHFzS68twGUJjnpump,1798068678,2.645e-05,9840,,veto,not a rug creator
+2026-12-23T23:44:22+00:00,GIVEMAS,3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump,1798068859,0.000145,24026,,veto,not a rug creator

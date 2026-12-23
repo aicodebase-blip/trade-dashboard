@@ -297,3 +297,10 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T23:31:04+00:00,paper,fug,buy,230095.422485,2.707149774e-05,6.23,0.0579,"7/7 gates, 3m old, liq $9,897, top-10 26%, half size: no creator history"
 2026-12-23T23:33:06+00:00,paper,fug,sell,230095.422485,8.605056018e-06,1.98,0.0000,floor -60% (-72%)
 2026-12-23T23:34:04+00:00,paper,GIVEMAS,buy,43840.261631,0.0001404726454,6.16,0.0689,"7/7 gates, 9m old, liq $23,496, top-10 12%, half size: no creator history"
+2026-12-23T23:36:01+00:00,paper,bobbles,sell,282082.288571,2.415941119e-05,6.81,0.0000,half at 2x (+111%): rest is house money
+2026-12-23T23:38:01+00:00,paper,rAgency,sell,194702.352023,8.477211409e-06,1.65,0.0000,floor -60% (-83%)
+2026-12-23T23:40:12+00:00,paper,SINGULARITY,sell,15169.781703,0.0002844249235,4.31,0.0000,stop: 5-min close -30% after first hour (-33%)
+2026-12-23T23:45:02+00:00,paper,T2E,sell,3380384.278467,1.67066923e-06,5.65,0.0000,stale: never reached 1.5x in 3h (-13%)
+2026-12-23T23:45:02+00:00,paper,MLDSA44,sell,3537884.852175,1.35490023e-06,4.79,0.0000,stale: never reached 1.5x in 3h (-26%)
+2026-12-23T23:45:03+00:00,paper,VIBED,sell,3068865.002706,2.029480278e-06,6.23,0.0000,stale: never reached 1.5x in 3h (-4%)
+2026-12-23T23:46:06+00:00,paper,Lamiscope,buy,719148.660739,8.469546513e-06,6.09,0.6052,"7/7 gates, 4m old, liq $0, top-10 15%, half size: no creator history"
