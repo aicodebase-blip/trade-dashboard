@@ -68,3 +68,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T14:38:24+00:00,paper,VANTA,buy,2293795.718272,1.089896533e-05,25.00,0.2499,"7/7 gates, half size: no creator history"
 2026-12-23T14:38:31+00:00,paper,PLAY,buy,1817201.445432,1.375741807e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-23T14:38:37+00:00,paper,BWORLD,buy,765037.304093,3.267814506e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
+2026-12-23T15:07:50+00:00,paper,TIMEGPT,buy,1279967.728145,1.953174244e-05,25.00,0.0000,"7/7 gates, half size: no creator history"

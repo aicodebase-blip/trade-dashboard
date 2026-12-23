@@ -286,3 +286,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T14:54:15+00:00,paper,CNC,sell,473699.602971,2.079860303e-05,9.85,0.0000,survivor: time limit 15m (-1%)
 2026-12-23T14:54:15+00:00,paper,Life,sell,5836068.974980,1.663335208e-06,9.71,0.0000,survivor: time limit 15m (-0%)
 2026-12-23T14:56:15+00:00,paper,Zclassic,sell,250371.458680,6.023929436e-05,15.08,0.0000,deep_pool: target +50% (+58%)
+2026-12-23T14:58:14+00:00,paper,Shoggoth,sell,103486.605012,0.0001416920576,14.66,0.0000,deep_pool: target +50% (+55%)
+2026-12-23T14:58:15+00:00,paper,ICEFROG,sell,140681.370344,2.831127526e-05,3.98,0.0000,deep_pool: stop -30% (-58%)
+2026-12-23T14:58:15+00:00,paper,ICEFROG,sell,140668.123099,2.831434665e-05,3.98,0.0000,runner: stop -30% (-58%)
+2026-12-23T15:09:15+00:00,paper,BWORLD,sell,306720.412593,4.185774886e-05,12.84,0.0000,deep_pool: time limit 30m (+33%)
