@@ -53,3 +53,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T04:21:44+00:00,paper,PILLMAS,sell,344567.445950,1.117601226e-06,0.39,0.0000,time limit 360 min (-99.2%)
 2026-12-23T04:50:57+00:00,paper,QPM,sell,276326.019004,1.150481598e-06,0.32,0.0000,time limit 360 min (-99.3%)
 2026-12-23T05:05:03+00:00,paper,ZINU,sell,741919.977692,4.433133086e-06,3.29,0.0000,time limit 360 min (-93.2%)
+2026-12-23T05:18:41+00:00,paper,FOOD,buy,1004346.990621,4.194145471e-05,42.12,0.0000,"1.39x after 10 min, sell at +50%"

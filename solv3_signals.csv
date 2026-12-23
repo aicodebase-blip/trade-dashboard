@@ -258,3 +258,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T04:50:42+00:00,SOLIS,EF6LzZygmgHyQmKe3Fba9LBbvEYL18t1WkdFrQVGpump,1798000828,9.193e-06,5152,,skip,"pool $5,152 at first sight"
 2026-12-23T04:58:30+00:00,SHIELD,H5MuoKi791LFJb8euMZTbXm9MgfvEzYDgMZQptW6pump,1798001309,8.632e-06,0,,skip,pool $0 at first sight
 2026-12-23T05:00:31+00:00,DOUGH,H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ,1798001430,6.013e-05,15201,0.490,skip,"price 0.49x, needs 1.0x"
+2026-12-23T05:18:41+00:00,FOOD,EaQF4c6qWzUZQMPUA9bzhFzzsMkfWazLkqXvJ8mpump,1798002511,3.067e-05,10306,1.392,bought,"$42.12, round trip -4.0%"
