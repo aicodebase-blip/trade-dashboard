@@ -276,3 +276,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T07:55:48+00:00,FEES,4hfji3xhRapYF85qups7seuFC6kXRJuJPVwbrpYjAGdA,1798010745,1.269e-05,0,0.868,skip,"price 0.87x, needs 1.5x"
 2026-12-23T08:04:51+00:00,AMC,HpQ1sE9Z3p9ai2uyV7aYQ1G7h88CWzXMrQs4qMWrpump,1798011287,5.374e-06,0,0.958,skip,"price 0.96x, needs 1.5x"
 2026-12-23T08:12:57+00:00,XORN,HMYwWzsu6GmFEXR3ztBZGFrtYqPwG6csFHDZs48kpump,1798011766,7.733e-06,0,1.715,bought,"$97.01, round trip -5.9%"
+2026-12-23T08:46:02+00:00,Treeman,E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump,1798013749,1.905e-05,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-23T08:50:03+00:00,Nakima,2wUNc8KQc7x2JhPwz7hdcuZ6atXKmgsmJeG2WnJypump,1798013990,2.543e-05,9270,0.162,skip,"price 0.16x, needs 1.5x"
