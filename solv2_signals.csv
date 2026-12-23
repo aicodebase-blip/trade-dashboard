@@ -251,3 +251,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T04:33:36+00:00,zSDOGE,tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump,1797998603,0.0001583,25114,2.104,bought,"$100.53, round trip -1.6%"
 2026-12-23T04:41:37+00:00,GCAT,8U4XNuWgReMshBmEME4QmSdPh5h8scgMv5CwBjqopump,1797999084,5.304e-05,14010,1.299,skip,"price 1.30x, needs 1.5x"
 2026-12-23T04:48:26+00:00,RUSTY,926Vy5JSNgrp7UWugDS2SihY4wLo8DCpjxTh4uDtzJMS,1797999505,8.193e-07,726,,veto,FAIL: round trip loses 23.6%
+2026-12-23T04:55:29+00:00,EVERETT,3FHuors9symJcJVCdEbqvBg8JAmRjLCh3Keg4J1spump,1797999927,6.325e-06,0,0.284,skip,"price 0.28x, needs 1.5x"
+2026-12-23T05:05:35+00:00,REFUTE,DA7V75AWpjKqNqwNJLsxncx7U7asDfWhAhrriQiYpump,1798000529,2.064e-05,0,2.978,skip,"too costly to trade: impact 3.2%, round trip -8.1%"
+2026-12-23T05:08:34+00:00,VERN,DMMRS7QGD9m2jRhNDngWx6H8vaanxKzXv4EdvjTGVERN,1798000707,7.606e-06,0,0.669,skip,"price 0.67x, needs 1.5x"
