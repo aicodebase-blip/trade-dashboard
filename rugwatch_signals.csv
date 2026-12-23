@@ -150,3 +150,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T09:27:04+00:00,PEPINA,HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump,1798017415,9.629e-06,0,,veto,not a rug creator
 2026-12-23T09:58:30+00:00,zLaunch,5MzT9LfgDsWGGVcvoZi12GbwvDyggh2hG1zbnDVwpump,1798019296,1.657e-05,0,,veto,not a rug creator
 2026-12-23T10:35:12+00:00,SNOWCASH,6y2874QbJDsaM63UJzy97TmNZxTqHMUEE9ntVnNFpump,1798021504,2.571e-05,9384,,veto,not a rug creator
+2026-12-23T11:06:06+00:00,WHOOPZEE,68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa,1798023362,2.371e-05,10092,,veto,FAIL: transfer tax can be changed; round trip loses 10.0%
+2026-12-23T11:10:22+00:00,BWORLD,9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump,1798023607,4.016e-05,12132,,veto,not a rug creator
