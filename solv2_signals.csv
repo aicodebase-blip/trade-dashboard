@@ -305,3 +305,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T15:16:20+00:00,ICEFROG,8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump,1798037176,7.922e-05,17282,0.898,skip,"price 0.90x, needs 1.5x"
 2026-12-23T15:21:22+00:00,Zclassic,GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH,1798037477,4.194e-05,13737,0.496,skip,"price 0.50x, needs 1.5x"
 2026-12-23T15:21:22+00:00,Qora,F41SzQ7e5cF2bidUfGKQpP19VWbWSnNf8ATKASg1pump,1798037477,1.116e-05,0,1.042,skip,"price 1.04x, needs 1.5x"
+2026-12-23T15:36:25+00:00,TIMEGPT,5UNVtAhudJmgubijHY6SXbkUzmym9ebTbVAwYhtpump,1798038378,2.156e-05,8467,0.173,skip,"price 0.17x, needs 1.5x"

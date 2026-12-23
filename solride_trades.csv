@@ -205,3 +205,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T15:10:28+00:00,paper,TIMEGPT,sell,325037.071498,4.583123375e-06,1.49,0.0000,floor -60% (-71%)
 2026-12-23T15:21:07+00:00,paper,ZADI,sell,1104369.760404,2.363627739e-06,2.61,0.0000,floor -60% (-63%)
 2026-12-23T15:26:35+00:00,paper,Pumpscroller,buy,100939.631732,7.29995927e-05,7.37,0.2533,"7/7 gates, 18m old, liq $21,998, top-10 19%, half size: no creator history"
+2026-12-23T15:34:12+00:00,paper,67MAS,buy,68543.956073,0.0001064145826,7.29,0.0000,"7/7 gates, 9m old, liq $20,290, top-10 21%, half size: no creator history"
+2026-12-23T15:50:45+00:00,paper,FOMOC,sell,3775888.625237,1.675008356e-06,6.32,0.0000,rug guard: no sell route 4 checks in a row
+2026-12-23T15:50:49+00:00,paper,Shari ,sell,1319382.488797,3.540403969e-06,4.67,0.0000,rug guard: no sell route 4 checks in a row
