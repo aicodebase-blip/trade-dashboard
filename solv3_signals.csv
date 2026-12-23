@@ -399,3 +399,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T23:07:21+00:00,HOLDMAS,3MhBg1tsXjjwWgYLhQvYxfNS43QKm4wpfe2wPFxpXMAS,1798066635,8.788e-06,0,,skip,pool $0 at first sight
 2026-12-23T23:16:23+00:00,Elijah,H4RiX1QqAutg7ioZDtcXPvKm93QKxKsa2awBh3gKpump,1798067176,6.772e-06,0,,skip,pool $0 at first sight
 2026-12-23T23:17:24+00:00,BuyBack,97MfaqMUWF6f2eajryrwrQKrPY4beZfUTTazX29Upump,1798067235,2.156e-05,8593,,skip,"pool $8,593 at first sight"
+2026-12-23T23:20:25+00:00,POST,AJi6FcJzNhQqkhw77ckLufD487nhWoZGAd5XhRr7pump,1798067415,4.431e-06,0,,skip,pool $0 at first sight
+2026-12-23T23:29:30+00:00,rAgency,6EPwAh9r9KqfThzurjHwgeZS5QmFKb3XhuqrzVbvpump,1798067956,3.24e-05,11043,1.372,bought,"$30.87, round trip -5.6%"
+2026-12-23T23:29:30+00:00,LCATS,3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH,1798067956,3.213e-05,0,,skip,pool $0 at first sight
+2026-12-23T23:29:30+00:00,bobbles,6AoNtiCx5AfaifcYSfLubCrNBeA6FBt2kQbM7hkVpump,1798067956,1.293e-05,0,,skip,pool $0 at first sight
+2026-12-23T23:30:28+00:00,SC,5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump,1798068016,0.0001298,22584,0.707,skip,"price 0.71x, needs 1.0x"

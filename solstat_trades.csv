@@ -396,3 +396,13 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T23:12:26+00:00,paper,ZECC,sell,8455704.753424,1.116026431e-06,9.44,0.0000,runner: time limit 360m (-5%)
 2026-12-23T23:14:26+00:00,paper,XMAS,sell,33977.014433,0.0001776802377,6.04,0.0000,runner: trail -30% from peak (+22%)
 2026-12-23T23:15:26+00:00,paper,PLEDGY,sell,53717.630839,0.0001504240018,8.08,0.0000,deep_pool: time limit 30m (-15%)
+2026-12-23T23:19:31+00:00,paper,rAgency,buy,247908.893601,4.033739917e-05,10.00,1.5810,"fresh: 3m old, liq $11,329, quote +18% vs screen (paused)"
+2026-12-23T23:19:32+00:00,paper,rAgency,buy,247908.696711,4.033743121e-05,10.00,1.5810,"deep_pool: 3m old, liq $11,329, quote +18% vs screen (testing)"
+2026-12-23T23:19:32+00:00,paper,rAgency,buy,258231.951078,3.87248749e-05,10.00,1.2304,"runner: 3m old, liq $11,329, quote +18% vs screen (paused)"
+2026-12-23T23:20:26+00:00,paper,rAgency,sell,247908.893601,1.718433711e-05,4.26,0.0000,fresh: stop -30% (-64%)
+2026-12-23T23:20:26+00:00,paper,rAgency,sell,247908.696711,1.727977298e-05,4.28,0.0000,deep_pool: stop -30% (-64%)
+2026-12-23T23:20:27+00:00,paper,rAgency,sell,258231.951078,1.978918944e-05,5.11,0.0000,runner: stop -30% (-62%)
+2026-12-23T23:20:33+00:00,paper,SC,buy,79965.275937,0.0001250542799,10.00,0.0123,"deep_pool: 16m old, liq $22,132, quote +0% vs screen (testing)"
+2026-12-23T23:28:26+00:00,paper,SC,sell,79965.275937,7.650750814e-05,6.12,0.0000,deep_pool: stop -30% (-35%)
+2026-12-23T23:31:31+00:00,paper,fug,buy,364460.028321,2.743785113e-05,10.00,0.8593,"runner: 4m old, liq $9,566, quote +10% vs screen (paused)"
+2026-12-23T23:33:26+00:00,paper,fug,sell,364460.028321,6.709158234e-06,2.45,0.0000,runner: stop -30% (-72%)

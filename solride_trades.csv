@@ -285,3 +285,15 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T23:12:03+00:00,paper,XMAS,sell,22108.470772,0.0003300114275,7.30,0.0000,half at 2x (+123%): rest is house money
 2026-12-23T23:13:05+00:00,paper,Elijah,sell,944785.763287,2.568854331e-06,2.43,0.0000,floor -60% (-60%)
 2026-12-23T23:18:01+00:00,paper,BuyBack,sell,140708.023596,4.557702422e-05,6.41,0.0000,half at 2x (+104%): rest is house money
+2026-12-23T23:19:04+00:00,paper,rAgency,buy,194702.352023,3.305433668e-05,6.44,0.5051,"7/7 gates, 3m old, liq $10,642, top-10 19%, half size: no creator history"
+2026-12-23T23:19:08+00:00,paper,LCATS,buy,195879.477498,3.285569871e-05,6.44,0.1421,"7/7 gates, 90m old, liq $0, top-10 25%, half size: no creator history"
+2026-12-23T23:19:12+00:00,paper,bobbles,buy,564164.577143,1.140758806e-05,6.44,0.0000,"7/7 gates, 15m old, liq $0, top-10 29%, half size: no creator history"
+2026-12-23T23:20:04+00:00,paper,SC,buy,49076.921790,0.0001312270841,6.44,0.2663,"7/7 gates, 16m old, liq $22,213, top-10 23%, half size: no creator history"
+2026-12-23T23:22:01+00:00,paper,BuyBack,sell,140708.023597,5.02149758e-06,0.71,0.0000,floor -60% (-63%)
+2026-12-23T23:25:07+00:00,paper,HOLDMAS,sell,330391.719321,5.298928204e-06,1.75,0.0000,trail -30% on 5-min close from 2.3x peak (plain) (-45%)
+2026-12-23T23:25:08+00:00,paper,POST,sell,1516666.005385,1.67704227e-06,2.54,0.0000,floor -60% (-60%)
+2026-12-23T23:26:06+00:00,paper,FOMOC,buy,658030.098822,9.47498038e-06,6.23,0.0000,"7/7 gates, 1m old, liq $0, top-10 20%, half size: no creator history"
+2026-12-23T23:28:02+00:00,paper,FOMOC,sell,658030.098822,2.240529731e-06,1.47,0.0000,floor -60% (-72%)
+2026-12-23T23:31:04+00:00,paper,fug,buy,230095.422485,2.707149774e-05,6.23,0.0579,"7/7 gates, 3m old, liq $9,897, top-10 26%, half size: no creator history"
+2026-12-23T23:33:06+00:00,paper,fug,sell,230095.422485,8.605056018e-06,1.98,0.0000,floor -60% (-72%)
+2026-12-23T23:34:04+00:00,paper,GIVEMAS,buy,43840.261631,0.0001404726454,6.16,0.0689,"7/7 gates, 9m old, liq $23,496, top-10 12%, half size: no creator history"
