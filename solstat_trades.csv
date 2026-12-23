@@ -268,3 +268,14 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-21T20:51:52+00:00,paper,CATEMAS,buy,93388.689079,0.0001070793487,10.00,0.0000,"deep_pool: 21m old, liq $20,287, quote -2% vs screen (testing)"
 2026-12-21T21:10:20+00:00,paper,CONFESSIONS,sell,2658929.318291,2.009026326e-06,5.34,0.0000,runner: stop -30% (-44%)
 2026-12-21T21:15:37+00:00,paper,CATEMAS,sell,93388.689079,8.748008009e-05,8.17,0.0000,deep_pool: end of test
+2026-12-23T14:37:48+00:00,paper,PUMPC,buy,129585.542460,7.716910243e-05,10.00,0.1061,"deep_pool: 12m old, liq $18,131, quote +1% vs screen (testing)"
+2026-12-23T14:37:54+00:00,paper,Commons,buy,380750.253670,2.626393523e-05,10.00,0.0000,"runner: 35m old, liq $9,774, quote -3% vs screen (paused)"
+2026-12-23T14:38:19+00:00,paper,CNC,buy,473699.602971,2.111042512e-05,10.00,0.2181,"survivor: 74m old, liq $8,207, quote +2% vs screen (paused)"
+2026-12-23T14:38:19+00:00,paper,CNC,buy,473713.928887,2.110978671e-05,10.00,0.2178,"runner: 74m old, liq $8,207, quote +2% vs screen (paused)"
+2026-12-23T14:38:29+00:00,paper,Parker,buy,75179.726881,0.0001330145827,10.00,0.6627,"deep_pool: 116m old, liq $22,527, quote +7% vs screen (testing)"
+2026-12-23T14:38:44+00:00,paper,Life,buy,5836068.974980,1.713482147e-06,10.00,0.2304,"survivor: 160m old, liq $1,612, quote +2% vs screen (paused)"
+2026-12-23T14:38:45+00:00,paper,Life,buy,5837492.349044,1.713064344e-06,10.00,0.2280,"runner: 160m old, liq $1,612, quote +2% vs screen (paused)"
+2026-12-23T14:39:01+00:00,paper,BWORLD,buy,306720.412593,3.26029817e-05,10.00,0.0000,"deep_pool: 229m old, liq $11,374, quote -6% vs screen (testing)"
+2026-12-23T14:40:14+00:00,paper,Commons,sell,380750.253670,1.581763359e-05,6.02,0.0000,runner: stop -30% (-42%)
+2026-12-23T14:40:20+00:00,paper,Shoggoth,buy,103486.605012,9.663086347e-05,10.00,0.0000,"deep_pool: 11m old, liq $20,085, quote -3% vs screen (testing)"
+2026-12-23T14:41:14+00:00,paper,PUMPC,sell,129585.542460,0.0001161495311,15.05,0.0000,deep_pool: target +50% (+61%)
