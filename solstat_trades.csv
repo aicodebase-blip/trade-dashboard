@@ -358,3 +358,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T20:58:25+00:00,paper,Assthropic,sell,62388.407298,0.0001007582702,6.29,0.0000,deep_pool: stop -30% (-38%)
 2026-12-23T21:05:26+00:00,paper,Outpost,sell,1823754.840508,3.844984997e-06,7.01,0.0000,runner: stop -30% (-31%)
 2026-12-23T21:09:25+00:00,paper,ELONIUS,sell,39870.111990,0.0004204271612,16.76,0.0000,deep_pool: target +50% (+63%)
+2026-12-23T21:11:39+00:00,paper,READ,buy,140821.697067,7.101178446e-05,10.00,0.3833,"deep_pool: 17m old, liq $16,188, quote +4% vs screen (testing)"
+2026-12-23T21:11:39+00:00,paper,READ,buy,142350.066645,7.024935243e-05,10.00,0.2789,"runner: 17m old, liq $16,188, quote +4% vs screen (paused)"
+2026-12-23T21:15:26+00:00,paper,Elephantidae,sell,61302.614698,0.0001755704884,10.76,0.0000,deep_pool: time limit 30m (-4%)

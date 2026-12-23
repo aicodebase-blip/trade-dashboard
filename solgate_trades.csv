@@ -93,3 +93,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T20:46:07+00:00,paper,Outpost,buy,4518306.278809,5.533046778e-06,25.00,1.3828,"7/7 gates, half size: no creator history"
 2026-12-23T20:46:10+00:00,paper,AGI,buy,553915.337646,4.513325106e-05,25.00,1.2980,"7/7 gates, half size: no creator history"
 2026-12-23T20:46:14+00:00,paper,Assthropic,buy,155895.590745,0.0001603637401,25.00,1.8963,"7/7 gates, half size: no creator history"
+2026-12-23T21:13:03+00:00,paper,READ,buy,357102.248435,7.000796021e-05,25.00,0.2314,"7/7 gates, half size: no creator history"
+2026-12-23T21:16:04+00:00,paper,CUBS,buy,5728240.441609,4.36434194e-06,25.00,2.4078,"7/7 gates, half size: no creator history"
+2026-12-23T21:19:18+00:00,paper,RESISTANCE,buy,2616233.491943,9.555722024e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
