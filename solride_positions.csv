@@ -1,7 +1,10 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,humanso,7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump,entry,2026-12-23T17:36:52Z,16,6.96,8.74,1.27,1.27,first hour,,0.8,15741,12563,26.0,
-open,CLAVIS,Af5awS91GUgpnhaGxm9p6V79cotsWtyLYsn3dquDpump,entry,2026-12-23T17:49:41Z,3,6.97,7.41,1.09,1.09,first hour,,0.7,326,248,25.0,
-open,Pumpmas,HWjeNZfpthHHHfRJm1XpuvfW73C2QdoS3ZHVDAEipump,entry,2026-12-23T17:49:45Z,3,6.97,7.35,1.04,1.04,first hour,,1.0,2507,12251,19.0,
+open,humanso,7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump,entry,2026-12-23T17:36:52Z,77,6.96,0.00,,1.45,first hour,,,,,27.0,
+open,CLAVIS,Af5awS91GUgpnhaGxm9p6V79cotsWtyLYsn3dquDpump,entry,2026-12-23T17:49:41Z,64,6.97,0.00,,1.13,first hour,,,,,25.0,
+open,TOM,CEP3wT3ymK7nyWu7bVCSph2CL8Ezk2NRpGNf3M5Hpump,entry,2026-12-23T18:21:10Z,33,6.71,0.00,,1.00,first hour,,,,,24.0,
+open,KM,24bkuEAwYSRTTetHw1sYP4zpxby3UjjzoZ2JWUympump,entry,2026-12-23T18:21:13Z,33,6.71,0.00,,1.00,first hour,,,,,22.0,
+open,$PASS,8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump,entry,2026-12-23T18:21:15Z,33,6.71,0.00,,1.00,first hour,,,,,29.0,
+closed,Pumpmas,,entry,,31,6.97,0.81,0.12,1.18,,,,,,,floor -60% (-88%)
 closed,ZECC,,entry,,25,7.07,6.85,0.97,1.00,,,,,,,rug guard: no sell route 3 checks in a row
 closed,ZMAS,,entry,,40,7.13,6.10,0.86,1.02,,,,,,,rug guard: no sell route 3 checks in a row
 closed,BBLX,,entry,,53,7.14,6.36,0.89,1.42,,,,,,,rug guard: no sell route 3 checks in a row
@@ -41,4 +44,3 @@ closed,Greg,,entry,,9,7.10,1.09,0.15,1.00,,,,,,,floor -60% (-84%)
 closed,SANTAPILL,,entry,,64,7.20,5.00,0.69,1.00,,,,,,,stop: 5-min close -30% after first hour (-30%)
 closed,Fifo,,entry,,183,7.59,6.47,0.85,1.03,,,,,,,stale: never reached 1.5x in 3h (-14%)
 closed,PRINTER,,entry,,24,7.18,2.18,0.30,1.07,,,,,,,floor -60% (-65%)
-closed,Burp,,entry,,52,7.41,2.58,0.35,1.19,,,,,,,floor -60% (-65%)

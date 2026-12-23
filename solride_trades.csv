@@ -235,3 +235,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T17:36:52+00:00,paper,humanso,buy,32161.818298,0.0002164123977,6.96,0.0000,"7/7 gates, 22m old, liq $33,160, top-10 24%, half size: no creator history"
 2026-12-23T17:49:41+00:00,paper,CLAVIS,buy,610530.647747,1.140838281e-05,6.97,0.0000,"7/7 gates, 6m old, liq $0, top-10 25%, half size: no creator history"
 2026-12-23T17:49:45+00:00,paper,Pumpmas,buy,390374.218612,1.784228316e-05,6.97,0.2312,"7/7 gates, 85m old, liq $0, top-10 19%, half size: no creator history"
+2026-12-23T18:21:06+00:00,paper,Pumpmas,sell,390374.218612,2.07909478e-06,0.81,0.0000,floor -60% (-88%)
+2026-12-23T18:21:10+00:00,paper,TOM,buy,664476.309911,1.009701857e-05,6.71,0.0000,"7/7 gates, 4m old, liq $5,754, top-10 24%, half size: no creator history"
+2026-12-23T18:21:13+00:00,paper,KM,buy,674611.367091,9.945325511e-06,6.71,0.0000,"7/7 gates, 11m old, liq $7,803, top-10 22%, half size: no creator history"
+2026-12-23T18:21:15+00:00,paper,$PASS,buy,423087.222388,1.585779311e-05,6.71,0.0000,"7/7 gates, 22m old, liq $0, top-10 29%, half size: no creator history"

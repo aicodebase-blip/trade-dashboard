@@ -330,3 +330,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T17:41:54+00:00,67C,9DEMrjfw8BQRCg8PRP5wBuXf1qJPkWXfc8sxvGknpump,1798045899,0.0001202,21674,0.009,skip,"price 0.01x, needs 1.5x"
 2026-12-23T17:41:54+00:00,ZECC,6aSfg3AFCaDtomVsovxgt4WdQ8TxnBRMfwTgLcWvpump,1798045899,1.164e-06,1204,,veto,FAIL: round trip loses 10.4%
 2026-12-23T17:41:54+00:00,ELF,3kxJXFe9bRhvA5L3R6n76S58FMG344VWxYX1AWg5pump,1798045899,7.589e-06,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-23T18:20:50+00:00,humanso,7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump,1798047404,0.0002469,33160,,missed,14 min late
+2026-12-23T18:20:50+00:00,ZPAD,HoYZYZFAvEZrGoKKJKSiCNTBAJu1uYGzBMMdVwd4ZPAD,1798048059,5.942e-05,17374,1.051,skip,"price 1.05x, needs 1.5x"
+2026-12-23T18:20:50+00:00,CLAVIS,Af5awS91GUgpnhaGxm9p6V79cotsWtyLYsn3dquDpump,1798048181,1.312e-05,0,0.821,skip,"price 0.82x, needs 1.5x"
+2026-12-23T18:20:50+00:00,Pumpmas,HWjeNZfpthHHHfRJm1XpuvfW73C2QdoS3ZHVDAEipump,1798048181,1.725e-05,0,0.122,skip,"price 0.12x, needs 1.5x"

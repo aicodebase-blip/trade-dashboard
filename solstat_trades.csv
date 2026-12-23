@@ -320,3 +320,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T17:36:56+00:00,paper,humanso,buy,47346.062302,0.0002112108064,10.00,0.0000,"deep_pool: 23m old, liq $32,822, quote -14% vs screen (testing)"
 2026-12-23T17:38:52+00:00,paper,humanso,sell,47346.062302,0.0001151911845,5.45,0.0000,deep_pool: stop -30% (-39%)
 2026-12-23T17:47:57+00:00,paper,ZPAD,buy,142528.133991,7.016158649e-05,10.00,0.4421,"deep_pool: 333m old, liq $18,478, quote +5% vs screen (testing)"
+2026-12-23T18:21:14+00:00,paper,ZPAD,sell,142528.133991,6.014183137e-05,8.57,0.0000,deep_pool: time limit 30m (-10%)
+2026-12-23T18:21:18+00:00,paper,TOM,buy,936176.347602,1.068174818e-05,10.00,0.2825,"runner: 4m old, liq $5,555, quote +3% vs screen (paused)"
+2026-12-23T18:38:16+00:00,paper,TOM,sell,468088.173801,3.416833173e-05,15.99,0.0000,"runner: target +100% (+251%), sold 50%"
