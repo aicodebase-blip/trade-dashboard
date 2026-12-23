@@ -233,3 +233,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T17:36:49+00:00,paper,ZMAS,sell,69756.973293,8.744460535e-05,6.10,0.0000,rug guard: no sell route 3 checks in a row
 2026-12-23T17:36:49+00:00,paper,ZECC,sell,5992412.756469,1.14235422e-06,6.85,0.0000,rug guard: no sell route 3 checks in a row
 2026-12-23T17:36:52+00:00,paper,humanso,buy,32161.818298,0.0002164123977,6.96,0.0000,"7/7 gates, 22m old, liq $33,160, top-10 24%, half size: no creator history"
+2026-12-23T17:49:41+00:00,paper,CLAVIS,buy,610530.647747,1.140838281e-05,6.97,0.0000,"7/7 gates, 6m old, liq $0, top-10 25%, half size: no creator history"
+2026-12-23T17:49:45+00:00,paper,Pumpmas,buy,390374.218612,1.784228316e-05,6.97,0.2312,"7/7 gates, 85m old, liq $0, top-10 19%, half size: no creator history"

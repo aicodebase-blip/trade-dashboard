@@ -77,3 +77,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T16:43:49+00:00,paper,BBLX,buy,2549334.986876,9.806478995e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-23T16:58:49+00:00,paper,ZMAS,buy,270206.890877,9.252169669e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-23T17:12:49+00:00,paper,67C,buy,268795.881505,9.300737742e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
+2026-12-23T17:48:22+00:00,paper,ZPAD,buy,375224.536431,6.662677297e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
+2026-12-23T17:51:22+00:00,paper,CLAVIS,buy,1920170.786894,1.301967521e-05,25.00,2.1884,"7/7 gates, half size: no creator history"
+2026-12-23T17:51:25+00:00,paper,Pumpmas,buy,1334312.739217,1.873623721e-05,25.00,1.1959,"7/7 gates, half size: no creator history"
