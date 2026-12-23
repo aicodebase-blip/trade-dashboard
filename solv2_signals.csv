@@ -282,3 +282,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T09:04:54+00:00,zChat,BC1oSfHJK96DbHscT1hhV5de4J91jZMFpZx9RzrPpump,1798014893,8.491e-06,0,0.180,skip,"price 0.18x, needs 1.5x"
 2026-12-23T09:13:58+00:00,Zetched,4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump,1798015432,2.205e-05,0,0.757,skip,"price 0.76x, needs 1.5x"
 2026-12-23T09:27:03+00:00,qGLOW,DYNwm3BCiYjDzouoK78CRKaNL74KEZAzJYaZ7T46of5q,1798016212,1.59e-05,0,0.135,skip,"price 0.13x, needs 1.5x"
+2026-12-23T09:46:58+00:00,PEPINA,HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump,1798017415,9.629e-06,0,3.286,bought,"$97.54, round trip -5.8%"
