@@ -295,3 +295,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T13:34:17+00:00,Parker,HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4,1798031049,2.196e-05,8605,3.156,bought,"$88.99, round trip -4.1%"
 2026-12-23T13:53:19+00:00,FOMOC,GYiixv9ASPXpF6ZMH17MC28Zqf9kZ8rsdNZziHNHpump,1798032190,1.349e-05,0,0.154,skip,"price 0.15x, needs 1.5x"
 2026-12-23T14:09:24+00:00,CNC,6yREgUfy9ctdgTEevw26es94uLZoFHvrbz5fLPabpump,1798033157,2.436e-05,9005,0.729,skip,"price 0.73x, needs 1.5x"
+2026-12-23T14:13:26+00:00,ZADI,FoR9tApvG1jBRLtnHbWsFaGebd46QRgHs6BUgtHXAaxA,1798033392,1.859e-05,8817,1.477,skip,"price 1.48x, needs 1.5x"
+2026-12-23T14:17:27+00:00,QCAT,FqevpLv14RRbRQrfnwjmkoAgbjQiscRwEvUimooQavvi,1798033632,1.836e-05,0,0.695,skip,"price 0.69x, needs 1.5x"
+2026-12-23T14:25:14+00:00,Silbón,9AzueFsKGUH2GofW5DApxq3Vob8TUGYPyjUatR84pump,1798034113,2.154e-05,8397,0.932,skip,"price 0.93x, needs 1.5x"
