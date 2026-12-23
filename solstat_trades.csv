@@ -390,3 +390,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T22:53:31+00:00,paper,XMAS,buy,68931.031143,0.0001450725433,10.00,0.0000,"deep_pool: 6m old, liq $24,164, quote +1% vs screen (testing)"
 2026-12-23T22:53:32+00:00,paper,XMAS,buy,67954.028865,0.0001471583093,10.00,0.0000,"runner: 6m old, liq $24,164, quote +1% vs screen (paused)"
 2026-12-23T23:00:26+00:00,paper,SINGULARITY,sell,23351.061966,0.0003392716362,7.92,0.0000,deep_pool: time limit 30m (-21%)
+2026-12-23T23:04:26+00:00,paper,XMAS,sell,70811.177352,0.0001920084443,13.60,0.0000,fresh: time limit 10m (+39%)
+2026-12-23T23:05:26+00:00,paper,XMAS,sell,68931.031143,0.0002188055184,15.08,0.0000,deep_pool: target +50% (+61%)
+2026-12-23T23:09:26+00:00,paper,XMAS,sell,33977.014432,0.0002341555058,7.96,0.0000,"runner: target +100% (+103%), sold 50%"
+2026-12-23T23:12:26+00:00,paper,ZECC,sell,8455704.753424,1.116026431e-06,9.44,0.0000,runner: time limit 360m (-5%)
+2026-12-23T23:14:26+00:00,paper,XMAS,sell,33977.014433,0.0001776802377,6.04,0.0000,runner: trail -30% from peak (+22%)
+2026-12-23T23:15:26+00:00,paper,PLEDGY,sell,53717.630839,0.0001504240018,8.08,0.0000,deep_pool: time limit 30m (-15%)

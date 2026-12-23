@@ -277,3 +277,11 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T22:52:16+00:00,paper,QCHAIN,buy,770930.586988,8.243705376e-06,6.36,0.0000,"7/7 gates, 4m old, liq $0, top-10 15%, half size: no creator history"
 2026-12-23T22:53:04+00:00,paper,XMAS,buy,44216.941545,0.0001437027298,6.35,0.7872,"7/7 gates, 5m old, liq $22,250, top-10 26%, half size: no creator history"
 2026-12-23T22:57:04+00:00,paper,HOLDMAS,buy,660783.438642,9.584126688e-06,6.33,0.5261,"7/7 gates, 7m old, liq $0, top-10 23%, half size: no creator history"
+2026-12-23T23:06:01+00:00,paper,HOLDMAS,sell,330391.719321,2.077987915e-05,6.87,0.0000,half at 2x (+116%): rest is house money
+2026-12-23T23:06:05+00:00,paper,Elijah,buy,944785.763287,6.925972312e-06,6.54,0.2579,"7/7 gates, 6m old, liq $0, top-10 23%, half size: no creator history"
+2026-12-23T23:07:05+00:00,paper,BuyBack,buy,281416.047193,2.305738719e-05,6.49,0.1822,"7/7 gates, 2m old, liq $8,758, top-10 22%, half size: no creator history"
+2026-12-23T23:09:02+00:00,paper,QCHAIN,sell,770930.586988,2.171342048e-06,1.67,0.0000,floor -60% (-73%)
+2026-12-23T23:10:04+00:00,paper,POST,buy,1516666.005385,4.264254905e-06,6.47,0.1885,"7/7 gates, 4m old, liq $0, top-10 26%, half size: no creator history"
+2026-12-23T23:12:03+00:00,paper,XMAS,sell,22108.470772,0.0003300114275,7.30,0.0000,half at 2x (+123%): rest is house money
+2026-12-23T23:13:05+00:00,paper,Elijah,sell,944785.763287,2.568854331e-06,2.43,0.0000,floor -60% (-60%)
+2026-12-23T23:18:01+00:00,paper,BuyBack,sell,140708.023596,4.557702422e-05,6.41,0.0000,half at 2x (+104%): rest is house money
