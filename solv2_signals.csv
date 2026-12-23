@@ -258,3 +258,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T05:10:36+00:00,SOLIS,EF6LzZygmgHyQmKe3Fba9LBbvEYL18t1WkdFrQVGpump,1798000828,9.193e-06,5152,0.879,skip,"price 0.88x, needs 1.5x"
 2026-12-23T05:18:39+00:00,SHIELD,H5MuoKi791LFJb8euMZTbXm9MgfvEzYDgMZQptW6pump,1798001309,8.632e-06,0,0.214,skip,"price 0.21x, needs 1.5x"
 2026-12-23T05:20:40+00:00,DOUGH,H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ,1798001430,6.013e-05,15201,0.450,skip,"price 0.45x, needs 1.5x"
+2026-12-23T05:38:33+00:00,FOOD,EaQF4c6qWzUZQMPUA9bzhFzzsMkfWazLkqXvJ8mpump,1798002511,3.067e-05,10306,1.295,skip,"price 1.29x, needs 1.5x"
