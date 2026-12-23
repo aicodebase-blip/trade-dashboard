@@ -314,3 +314,9 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T16:29:48+00:00,SOLQ,y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump,1798041571,6.07e-05,14840,2.387,bought,"$90.81, round trip -3.7%"
 2026-12-23T16:34:32+00:00,ZOLC,HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump,1798041872,0.0001458,23988,,veto,FAIL: Creator history of rugged tokens
 2026-12-23T16:37:33+00:00,Qzol,5EQAUz6hjMFze3Yq5hFA52yMFaxAGc9nam2RyiKopump,1798042052,0.0002228,29973,,veto,FAIL: Creator history of rugged tokens
+2026-12-23T16:43:34+00:00,SANTARALLY,CziP3ZbhdEpqDzD3WrzrQiMG3bsT8B11kHboxz3jpump,1798042412,7.71e-05,17071,,veto,FAIL: Creator history of rugged tokens
+2026-12-23T16:44:34+00:00,SOLLC,F9LTX7zc9V1Hek9hqEYrMq6BgbQ7PDLVGst2vt1Ppump,1798042473,0.0001662,50409,0.007,skip,"price 0.01x, needs 1.5x"
+2026-12-23T16:44:34+00:00,JPW,7bBye8fmb2DmRQERqdpCJkq1h6TdSxXwcyohE5tppump,1798042473,1.73e-05,0,0.098,skip,"price 0.10x, needs 1.5x"
+2026-12-23T16:51:36+00:00,AOG,5HPQQ5eXxpHUBjVjFm2SFf9FySM9o2VUr61MYvinpump,1798042893,1.019e-05,0,0.769,skip,"price 0.77x, needs 1.5x"
+2026-12-23T16:51:36+00:00,Witch,CcuiXwjv1Lm8wDwmwCZaUa3dJRHSGtV1QveasboFpump,1798042893,6.271e-05,15258,0.918,skip,"price 0.92x, needs 1.5x"
+2026-12-23T16:53:36+00:00,CHIPS,CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE,1798043013,7.818e-05,30781,1.125,skip,"price 1.13x, needs 1.5x"
