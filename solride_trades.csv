@@ -225,3 +225,11 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T17:11:17+00:00,paper,67C,buy,61808.221237,0.0001143633032,7.07,0.0000,"7/7 gates, 11m old, liq $23,693, top-10 11%, half size: no creator history"
 2026-12-23T17:11:21+00:00,paper,ZECC,buy,5992412.756469,1.179590364e-06,7.07,0.0934,"7/7 gates, 27m old, liq $1,204, top-10 3%, half size: no creator history"
 2026-12-23T17:16:00+00:00,paper,67C,sell,61808.221237,4.515114566e-05,2.79,0.0000,floor -60% (-61%)
+2026-12-23T17:36:36+00:00,paper,Life,sell,4198692.709321,1.624523982e-06,6.82,0.0000,rug guard: no sell route 3 checks in a row
+2026-12-23T17:36:37+00:00,paper,ROKKO,sell,5484181.993074,1.240956447e-06,6.81,0.0000,rug guard: no sell route 3 checks in a row
+2026-12-23T17:36:38+00:00,paper,BWORLD,sell,220192.596511,2.301266292e-05,5.07,0.0000,rug guard: no sell route 3 checks in a row
+2026-12-23T17:36:42+00:00,paper,CHIPS,sell,99180.008998,7.417008805e-05,7.36,0.0000,rug guard: no sell route 3 checks in a row
+2026-12-23T17:36:46+00:00,paper,BBLX,sell,731425.677179,8.690385364e-06,6.36,0.0000,rug guard: no sell route 3 checks in a row
+2026-12-23T17:36:49+00:00,paper,ZMAS,sell,69756.973293,8.744460535e-05,6.10,0.0000,rug guard: no sell route 3 checks in a row
+2026-12-23T17:36:49+00:00,paper,ZECC,sell,5992412.756469,1.14235422e-06,6.85,0.0000,rug guard: no sell route 3 checks in a row
+2026-12-23T17:36:52+00:00,paper,humanso,buy,32161.818298,0.0002164123977,6.96,0.0000,"7/7 gates, 22m old, liq $33,160, top-10 24%, half size: no creator history"

@@ -325,3 +325,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T17:02:39+00:00,UP,DBKEyt3BpXbJ5fU1sMTPsewk9ijD3FxiQs61hsZyupup,1798043555,1.652e-05,0,,veto,FAIL: Creator history of rugged tokens
 2026-12-23T17:10:55+00:00,NETCHY,2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv,1798043975,7.1e-05,18271,,veto,FAIL: transfer tax can be changed
 2026-12-23T17:13:44+00:00,BBLX,FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump,1798044215,9.952e-06,0,1.151,skip,"price 1.15x, needs 1.5x"
+2026-12-23T17:23:43+00:00,DINO,YNUvrGpEdXACmWeqLDJ211zHg99JLZMxLxmmGuxpump,1798044816,1.256e-05,0,,veto,FAIL: round trip loses 14.1%
+2026-12-23T17:26:43+00:00,ZMAS,AV1eAwuWAaParKoJ2Z7HxWsH9vbStdezSyjdnjpmpump,1798044995,9.824e-05,19442,1.081,skip,"price 1.08x, needs 1.5x"
