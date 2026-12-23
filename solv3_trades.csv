@@ -59,3 +59,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T07:54:34+00:00,paper,YELPE,sell,969556.926425,2.641939767e-06,2.56,0.0000,time limit 360 min (-94.3%)
 2026-12-23T09:52:42+00:00,paper,ZEPE,sell,133465.921416,1.237079835e-06,0.17,0.0000,time limit 360 min (-99.6%)
 2026-12-23T11:18:54+00:00,paper,FOOD,sell,1004346.990621,1.539154311e-06,1.55,0.0000,time limit 360 min (-96.3%)
+2026-12-23T11:45:18+00:00,paper,ROKKO,buy,237903.121540,0.0001708588476,40.65,1.2035,"1.29x after 10 min, sell at +50%"
