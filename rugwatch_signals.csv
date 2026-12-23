@@ -117,3 +117,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T04:21:32+00:00,GCAT,8U4XNuWgReMshBmEME4QmSdPh5h8scgMv5CwBjqopump,1797999084,5.304e-05,14010,,veto,not a rug creator
 2026-12-23T04:28:36+00:00,RUSTY,926Vy5JSNgrp7UWugDS2SihY4wLo8DCpjxTh4uDtzJMS,1797999505,8.193e-07,726,,veto,FAIL: round trip loses 23.6%
 2026-12-23T04:35:39+00:00,EVERETT,3FHuors9symJcJVCdEbqvBg8JAmRjLCh3Keg4J1spump,1797999927,6.325e-06,0,,veto,not a rug creator
+2026-12-23T04:45:43+00:00,REFUTE,DA7V75AWpjKqNqwNJLsxncx7U7asDfWhAhrriQiYpump,1798000529,2.064e-05,0,,veto,not a rug creator
+2026-12-23T04:48:29+00:00,VERN,DMMRS7QGD9m2jRhNDngWx6H8vaanxKzXv4EdvjTGVERN,1798000707,7.606e-06,0,,veto,not a rug creator
+2026-12-23T04:49:45+00:00,ZOLC,GfVYMJMtHXx9xoFoov7RapdnNGW9sx6iCfX4gix7pump,1798000769,0.0001799,26620,0.006,skip,"price 0.01x, needs 1.0x"
+2026-12-23T04:50:30+00:00,SOLIS,EF6LzZygmgHyQmKe3Fba9LBbvEYL18t1WkdFrQVGpump,1798000828,9.193e-06,5152,,veto,not a rug creator
