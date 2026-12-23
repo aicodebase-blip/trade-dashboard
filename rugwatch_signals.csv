@@ -107,3 +107,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T03:28:23+00:00,Pnut,HcS5jSJdz4tTkbVCyUsNrxoeYKYwyFfKDwpqgh4Apump,1797995898,2.107e-05,8413,,veto,not a rug creator
 2026-12-23T03:37:26+00:00,SKYRELAY,95K8tJtsGANqfdCgvJvt4YE9wgiKQtu7CLKp6uWpump,1797996438,4.108e-06,0,0.852,skip,"price 0.85x, needs 1.0x"
 2026-12-23T03:39:27+00:00,SOLCNS,6YezRDmPfvBE1z3YF9YYah1EjNW57MKeawS4vyoymYa9,1797996560,2.311e-05,8522,,veto,not a rug creator
+2026-12-23T03:52:33+00:00,ZEPE,AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump,1797997340,0.0002317,30721,,veto,not a rug creator
+2026-12-23T03:53:36+00:00,BTCC,7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump,1797997401,0.0001189,21079,1.012,bought,"$50.39, round trip -3.2%"
+2026-12-23T03:55:36+00:00,ETCHES,BAvESwrAXNEYy69L85JwabRCbGdb1EvrgWsccvD7Etch,1797997522,1.319e-05,0,,veto,not a rug creator
+2026-12-23T04:01:23+00:00,SHIBMAS,FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump,1797997882,1.763e-05,7496,0.978,skip,"price 0.98x, needs 1.0x"
