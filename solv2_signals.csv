@@ -273,3 +273,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T07:22:58+00:00,페페,3SwYyMFwziR5Pd6koPrpqDCvDxZhyzfEk5bstwP9pump,1798008763,9.743e-06,0,0.521,skip,"price 0.52x, needs 1.5x"
 2026-12-23T07:41:59+00:00,CHUDPE,A1Lh1pBbTpTJNBGHxFG4vSdHxwAPjdY5Pmce5Bgxpump,1798009906,7.05e-06,0,0.243,skip,"price 0.24x, needs 1.5x"
 2026-12-23T07:45:59+00:00,⏹️,8hbvcSYM53EZTuXJnVCtqvKJejW2aWEKsjoUSowfpump,1798010150,8.123e-06,0,0.239,skip,"price 0.24x, needs 1.5x"
+2026-12-23T07:55:48+00:00,FEES,4hfji3xhRapYF85qups7seuFC6kXRJuJPVwbrpYjAGdA,1798010745,1.269e-05,0,0.868,skip,"price 0.87x, needs 1.5x"
+2026-12-23T08:04:51+00:00,AMC,HpQ1sE9Z3p9ai2uyV7aYQ1G7h88CWzXMrQs4qMWrpump,1798011287,5.374e-06,0,0.958,skip,"price 0.96x, needs 1.5x"
