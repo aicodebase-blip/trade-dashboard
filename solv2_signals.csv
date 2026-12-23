@@ -209,3 +209,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T00:06:09+00:00,FORUM,5zwvT7rX36oPBqoXocZ2UgM3mXqdjXReQEDfjFN7pump,1797982553,4.979e-06,0,3.324,bought,"$91.75, round trip -5.6%"
 2026-12-23T00:11:53+00:00,webdroid,GxtCiXhVE7avLC6CA5c1Y5oSCNNuWjALcP8vmofgpump,1797982913,1.337e-05,0,0.127,skip,"price 0.13x, needs 1.5x"
 2026-12-23T00:15:55+00:00,disastra,wK2cKsPdcZPsWeTpY1U4pjJMPrKCQ7EJPu8P5gmpump,1797983154,4.026e-05,12590,0.728,skip,"price 0.73x, needs 1.5x"
+2026-12-23T00:23:00+00:00,ZLAUDE,FmjGxDHWKnT9oc4TgT2EvZZHSCgWao75vEDDoYYkpump,1797983577,5.439e-06,0,0.874,skip,"price 0.87x, needs 1.5x"
+2026-12-23T00:25:00+00:00,dih,B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU,1797983696,7.933e-05,18761,0.559,skip,"price 0.56x, needs 1.5x"
+2026-12-23T00:29:02+00:00,ATTUNE,HvbpimyhHKA46izYVZ1f1wHivTsbqW8S5shiWod9pump,1797983935,5.78e-06,0,0.938,skip,"price 0.94x, needs 1.5x"

@@ -213,3 +213,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T00:05:06+00:00,dih,B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU,1797983696,7.933e-05,18761,0.780,skip,"price 0.78x, needs 1.0x"
 2026-12-23T00:09:07+00:00,ATTUNE,HvbpimyhHKA46izYVZ1f1wHivTsbqW8S5shiWod9pump,1797983935,5.78e-06,0,,skip,pool $0 at first sight
 2026-12-23T00:19:58+00:00,QTC,Bojm636PprEXB5TCTLTMX15XsWnng1kwNH7Y9jBbaeuu,1797984597,7.852e-06,5864,,skip,"pool $5,864 at first sight"
+2026-12-23T00:30:03+00:00,LEAVEN,4yY9TZCLBxYzFH61sxetJQEeN9ncE7ynbNT1LnEWpump,1797985198,1.238e-05,6346,,skip,"pool $6,346 at first sight"
+2026-12-23T00:37:10+00:00,QTC,DYyD2wTxg79BKvPBiAxvHnbnZCTyE4eEmZEF1dpqXodS,1797985618,4.99e-05,14888,1.117,skip,"too costly to trade: impact 15.4%, round trip -3.7%"
+2026-12-23T00:37:10+00:00,sCAT,8KacjbxvutoKAv6x2rFwsK4nUDWUY1VpeA6KjV4apump,1797985618,1.012e-05,0,,skip,pool $0 at first sight
