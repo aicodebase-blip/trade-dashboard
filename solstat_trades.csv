@@ -477,3 +477,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T08:41:22+00:00,paper,SELFWARE,sell,493372.969961,1.330534991e-05,6.56,0.0000,runner: stop -30% (-33%)
 2026-12-24T08:46:22+00:00,paper,GOAT,sell,102248.833115,6.889137788e-05,7.04,0.0000,deep_pool: stop -30% (-31%)
 2026-12-24T09:10:29+00:00,paper,NICHOLAS,buy,923904.728107,1.082362683e-05,10.00,0.5300,"runner: 32m old, liq $0, quote +6% vs screen (paused)"
+2026-12-24T09:17:27+00:00,paper,ZECT,buy,103348.889191,9.67596273e-05,10.00,0.5870,"deep_pool: 11m old, liq $25,017, quote +5% vs screen (testing)"
+2026-12-24T09:26:23+00:00,paper,ZECT,sell,103348.889191,0.0001342268902,13.87,0.0000,deep_pool: target +50% (+53%)

@@ -377,3 +377,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T09:05:27+00:00,paper,bruh,buy,330898.676435,1.635849267e-05,5.41,0.4462,"7/7 gates, 6m old, liq $0, top-10 27%, half size: no creator history"
 2026-12-24T09:08:24+00:00,paper,bruh,sell,330898.676435,8.34204606e-06,2.76,0.0000,floor -60% (-64%)
 2026-12-24T09:10:29+00:00,paper,NICHOLAS,buy,498508.472968,1.081277415e-05,5.39,0.2805,"7/7 gates, 32m old, liq $0, top-10 22%, half size: no creator history"
+2026-12-24T09:17:26+00:00,paper,ZECT,buy,56293.091969,9.588500818e-05,5.40,0.2705,"7/7 gates, 11m old, liq $25,017, top-10 28%, half size: no creator history"
+2026-12-24T09:21:24+00:00,paper,KIN,sell,269367.531800,7.583697955e-06,2.04,0.0000,floor -60% (-62%)
