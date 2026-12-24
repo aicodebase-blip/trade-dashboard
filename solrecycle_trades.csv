@@ -37,3 +37,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T16:02:11+00:00,paper,SYM,buy,2686106.757044,9.183303238e-06,24.67,1.8354,"7/7 gates, half size: no creator history"
 2026-12-24T16:07:09+00:00,paper,FROSTY,sell,1544512.130643,1.772575719e-05,27.38,0.0000,time limit 60 min (+14%)
 2026-12-24T16:11:12+00:00,paper,XMASMOON,buy,193339.753727,0.0001271558144,24.58,2.4855,"7/7 gates, half size: no creator history"
+2026-12-24T16:20:08+00:00,paper,SYM,sell,2686106.757044,6.57606551e-06,17.66,0.0000,stop (-28%)
+2026-12-24T16:23:11+00:00,paper,Niche,buy,2711914.853785,9.010946823e-06,24.44,0.0000,"7/7 gates, half size: no creator history"
+2026-12-24T16:26:09+00:00,paper,Niche,sell,2711914.853785,3.640715337e-06,9.87,0.0000,stop (-60%)
+2026-12-24T16:27:08+00:00,paper,XMASMOON,sell,193339.753727,0.0001713482218,33.13,0.0000,target (+35%)
+2026-12-24T16:31:11+00:00,paper,VTC,buy,1602661.700940,1.519943898e-05,24.36,2.2909,"7/7 gates, half size: no creator history"
