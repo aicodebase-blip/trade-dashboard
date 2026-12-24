@@ -457,3 +457,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T04:54:02+00:00,BTCC,Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump,1798086235,0.0001109,20862,,veto,FAIL: Creator history of rugged tokens
 2026-12-24T05:12:09+00:00,COINMAS,5ns2K3814GNu8wpGMiiUbTtsiA365wRnmGNzwrWSpump,1798087316,3.003e-05,10253,,veto,FAIL: Creator history of rugged tokens
 2026-12-24T05:14:55+00:00,KEKIUS,9x3x5NuVUZaMdswytUeGfe7uiGpmR6uEA3QCJPNFpump,1798087494,0.0002216,29863,,veto,FAIL: Creator history of rugged tokens
+2026-12-24T05:33:03+00:00,TODOZZY,2PNMik21dre1Z7VMu7WFzbNzFrNwm1XFPecr1cv8pump,1798088576,8.529e-06,0,0.470,skip,"price 0.47x, needs 1.5x"
+2026-12-24T05:33:03+00:00,HIGHER,CFYCTqsdQ5w2YGXTMgx6GCf1pFmfvrpBqVB7nu2759wy,1798088576,9.926e-05,0,1.000,skip,"price 1.00x, needs 1.5x"
