@@ -445,3 +445,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T03:13:36+00:00,paper,LDOGE,buy,87888.565789,0.0001137804436,10.00,0.8508,"deep_pool: 6m old, liq $20,144, quote +8% vs screen (testing)"
 2026-12-24T03:17:28+00:00,paper,LDOGE,sell,87888.565789,7.239845073e-05,6.36,0.0000,deep_pool: stop -30% (-39%)
 2026-12-24T03:43:33+00:00,paper,Botfeed,buy,465347.457535,2.148931908e-05,10.00,0.5302,"runner: 9m old, liq $8,889, quote +5% vs screen (paused)"
+2026-12-24T03:49:29+00:00,paper,Botfeed,sell,465347.457535,1.362252849e-05,6.34,0.0000,runner: stop -30% (-31%)
+2026-12-24T03:51:34+00:00,paper,ECHO,buy,272933.389079,3.66389764e-05,10.00,0.0000,"deep_pool: 7m old, liq $12,168, quote -10% vs screen (testing)"
+2026-12-24T03:52:29+00:00,paper,ECHO,sell,272933.389079,1.832539074e-05,5.00,0.0000,deep_pool: stop -30% (-69%)
+2026-12-24T04:05:35+00:00,paper,TWITCHMAS,buy,666648.157222,1.500041647e-05,10.00,0.0000,"fresh: 3m old, liq $0, quote -13% vs screen (paused)"

@@ -339,3 +339,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T03:18:04+00:00,paper,T800,sell,666025.970550,2.988380466e-06,1.99,0.0000,floor -60% (-65%)
 2026-12-24T03:31:10+00:00,paper,LDOGE,sell,51873.109894,1.339711464e-06,0.07,0.0000,"rug guard: liquidity pulled (33% of pool depth gone in 5 min, now $1,537) (-99%)"
 2026-12-24T03:43:07+00:00,paper,Botfeed,buy,538111.651401,2.025055026e-05,10.90,0.3070,"7/7 gates, 9m old, liq $8,726, top-10 22%"
+2026-12-24T03:50:04+00:00,paper,Botfeed,sell,538111.651401,6.686171895e-06,3.60,0.0000,floor -60% (-63%)
+2026-12-24T03:51:07+00:00,paper,ECHO,buy,131930.612039,4.074074905e-05,5.37,0.1149,"7/7 gates, 6m old, liq $12,155, top-10 21%, half size: no creator history"
+2026-12-24T03:52:04+00:00,paper,ECHO,sell,131930.612039,1.064569457e-05,1.40,0.0000,floor -60% (-65%)
+2026-12-24T03:53:04+00:00,paper,creb,sell,398548.963508,2.151489725e-06,0.86,0.0000,floor -60% (-70%)
+2026-12-24T04:01:12+00:00,paper,SOLGOS,buy,395743.920025,1.347120344e-05,5.33,0.3764,"7/7 gates, 26m old, liq $6,194, top-10 14%, half size: no creator history"
+2026-12-24T04:05:09+00:00,paper,TWITCHMAS,buy,336086.356057,1.582284516e-05,5.32,0.0000,"7/7 gates, 2m old, liq $0, top-10 16%, half size: no creator history"

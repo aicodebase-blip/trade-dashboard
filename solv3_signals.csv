@@ -445,3 +445,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T03:23:54+00:00,LDOGE,8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump,1798082027,0.0001138,21123,1.042,bought,"$26.18, round trip -2.6%"
 2026-12-24T03:38:58+00:00,thitcho,FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump,1798082928,0.0001058,20243,,veto,FAIL: Creator history of rugged tokens
 2026-12-24T03:40:59+00:00,LEAR,8SvRb9mdVjy9RyHmR8MJshzzMsWDNzamY6RWSbCKpump,1798083045,0.0001218,21858,,veto,FAIL: Creator history of rugged tokens
+2026-12-24T03:54:05+00:00,Botfeed,fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump,1798083830,2.115e-05,9080,,skip,"pool $9,080 at first sight"
+2026-12-24T04:01:53+00:00,ECHO,6onVeT29XvQQjsyv9XAAYv8C2MZho2T6BqA8W6SzEcho,1798084307,3.787e-05,11713,,veto,FAIL: round trip loses 17.3%
