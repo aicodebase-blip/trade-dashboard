@@ -395,3 +395,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T12:00:24+00:00,paper,BEARINCH,sell,701750.044906,2.452780748e-06,1.72,0.0000,floor -60% (-64%)
 2026-12-24T12:21:16+00:00,paper,с/Grok,buy,1459046.742888,3.744461961e-06,5.46,0.0000,"7/7 gates, 6m old, liq $3,111, top-10 20%, half size: no creator history"
 2026-12-24T12:36:16+00:00,paper,ZCAT,buy,1088309.087943,4.940647538e-06,5.38,0.0638,"7/7 gates, 313m old, liq $0, top-10 20%, half size: no creator history"
+2026-12-24T12:45:14+00:00,paper,GIANTH,sell,409220.559915,5.742695334e-06,2.35,0.0000,floor -60% (-62%)

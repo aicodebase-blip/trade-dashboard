@@ -485,3 +485,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T11:44:20+00:00,paper,BEARINCH,buy,1366964.797441,7.31547734e-06,10.00,0.0000,"runner: 8m old, liq $0, quote -17% vs screen (paused)"
 2026-12-24T11:55:12+00:00,paper,BEARINCH,sell,1397610.208676,6.148623519e-06,8.59,0.0000,fresh: time limit 10m (-15%)
 2026-12-24T11:57:12+00:00,paper,BEARINCH,sell,1366964.797441,3.861853656e-06,5.28,0.0000,runner: stop -30% (-34%)
+2026-12-24T12:37:17+00:00,paper,Waterbear,buy,440244.049746,2.271467384e-05,10.00,0.0000,"deep_pool: 1m old, liq $10,710, quote -15% vs screen (testing)"
+2026-12-24T12:37:17+00:00,paper,Waterbear,buy,440224.337650,2.271569094e-05,10.00,0.0000,"runner: 1m old, liq $10,710, quote -15% vs screen (paused)"
+2026-12-24T12:46:12+00:00,paper,Waterbear,sell,440244.049746,3.41987223e-05,15.06,0.0000,deep_pool: target +50% (+51%)
