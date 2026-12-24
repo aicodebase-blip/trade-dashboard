@@ -571,3 +571,9 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T21:42:05+00:00,log(x)ball,D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump,1798147914,1.273e-05,0,,skip,pool $0 at first sight
 2026-12-24T21:42:51+00:00,CI,BxmCZUKHmYPAmGRg4wMtD1eFKdb2eMaeqNavcrp9pump,1798147969,7.929e-05,17472,0.450,skip,"price 0.45x, needs 1.0x"
 2026-12-24T21:47:53+00:00,Desk,3CtVQmRgYuQzuRi2KuM8fNRnDC9cEsJeoyr6iUs4pump,1798148270,2.186e-05,0,,skip,pool $0 at first sight
+2026-12-24T21:52:08+00:00,Punk,2yJRr1RYiuv9gSwCq5J5u4gEHXpz88QCQs2Eu66Lpump,1798148516,7.558e-06,0,,skip,pool $0 at first sight
+2026-12-24T21:52:08+00:00,Staking,8uP8Ya5y3N1SU3vaAvpCqcUz7iH1kb2JRD5trPkcpump,1798148516,1.745e-05,0,,skip,pool $0 at first sight
+2026-12-24T21:58:55+00:00,CI,GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump,1798148931,1.784e-05,0,,skip,pool $0 at first sight
+2026-12-24T22:00:58+00:00,SANTANET,9e3XDs34tz43PtEzFcUgScgGWb5YpCky4XfYNWr4pump,1798149051,0.0001242,22258,1.009,bought,"$18.88, round trip -2.5%"
+2026-12-24T22:03:59+00:00,SA,7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump,1798149231,0.0001056,38198,1.713,bought,"$18.93, round trip -2.4%"
+2026-12-24T22:05:57+00:00,PENG,5cDP6YnBqUtycvveZxJ3Qd2vrGPXo81xEnLzox6ppump,1798149352,1.671e-05,0,,skip,pool $0 at first sight
