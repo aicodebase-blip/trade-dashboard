@@ -86,3 +86,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T22:47:08+00:00,paper,PONZMAS,buy,1726265.728247,1.343661982e-05,23.20,0.0000,"7/7 gates, half size: no creator history"
 2026-12-24T22:54:02+00:00,paper,PONZMAS,sell,1726265.728247,8.950152776e-06,15.45,0.0000,stop (-33%)
 2026-12-24T23:11:06+00:00,paper,STACK,buy,871204.000148,2.640203149e-05,23.00,1.9707,"7/7 gates, half size: no creator history"
+2026-12-24T23:37:02+00:00,paper,STACK,sell,871204.000148,1.738967796e-05,15.15,0.0000,stop (-34%)
+2026-12-24T23:43:05+00:00,paper,B,buy,1585690.016984,1.438191906e-05,22.81,1.3985,"7/7 gates, half size: no creator history"
+2026-12-24T23:46:02+00:00,paper,B,sell,1585690.016984,1.95543345e-05,31.01,0.0000,target (+36%)
+2026-12-24T23:46:06+00:00,paper,OTZ,buy,780040.865141,2.94988541e-05,23.01,0.0000,"7/7 gates, half size: no creator history"
