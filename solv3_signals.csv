@@ -455,3 +455,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T04:27:06+00:00,QSOLC,ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump,1798085817,0.0002738,32773,1.009,bought,"$24.85, round trip -2.3%"
 2026-12-24T04:27:06+00:00,JESUS,G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump,1798085817,0.0001911,27988,,veto,FAIL: round trip loses 11.3%
 2026-12-24T04:34:07+00:00,BTCC,Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump,1798086235,0.0001109,20862,,veto,FAIL: Creator history of rugged tokens
+2026-12-24T04:52:01+00:00,COINMAS,5ns2K3814GNu8wpGMiiUbTtsiA365wRnmGNzwrWSpump,1798087316,3.003e-05,10253,,veto,FAIL: Creator history of rugged tokens

@@ -33,3 +33,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T03:41:02+00:00,paper,LEAR,buy,93172.340298,0.0005208341018,48.53,0.0000,"4.39x after 10 min, sell at +30%"
 2026-12-24T04:25:50+00:00,paper,LEAR,sell,93172.340298,9.896601256e-05,9.22,0.0000,pool depth fell 49% in one check (-81.0%)
 2026-12-24T04:34:09+00:00,paper,BTCC,buy,307104.101342,0.0001481893873,45.51,0.0000,"1.34x after 10 min, sell at +30%"
+2026-12-24T04:39:09+00:00,paper,thitcho,sell,302447.617806,0.0002094988166,63.36,0.0000,target (+31.3%)

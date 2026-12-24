@@ -454,3 +454,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T04:13:35+00:00,paper,KolMas,buy,83633.966577,0.0001195686443,10.00,0.7752,"deep_pool: 170m old, liq $21,482, quote +9% vs screen (testing)"
 2026-12-24T04:16:35+00:00,paper,QSOLC,buy,36133.229241,0.0002767535648,10.00,0.1067,"deep_pool: 11m old, liq $32,773, quote +1% vs screen (testing)"
 2026-12-24T04:22:30+00:00,paper,KolMas,sell,83633.966577,0.0001974535309,16.51,0.0000,deep_pool: target +50% (+57%)
+2026-12-24T04:47:30+00:00,paper,QSOLC,sell,36133.229241,0.0002702117194,9.76,0.0000,deep_pool: time limit 30m (-1%)
