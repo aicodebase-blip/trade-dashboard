@@ -468,3 +468,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T06:51:07+00:00,SELFWARE,6hDfyQZeNYWU2cKEum9DgtUvDWA9tTt6k2MrKxiMpump,1798093264,2.101e-05,8456,1.385,skip,"price 1.38x, needs 1.5x"
 2026-12-24T07:07:13+00:00,KEKIUS,3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump,1798094225,7.76e-05,17247,,veto,FAIL: Creator history of rugged tokens
 2026-12-24T07:15:07+00:00,BEARS,8sFrMAYa1e9sjY7LcTgpPT2yjqRe9593MXCcpMLHpump,1798094707,7.717e-06,0,0.234,skip,"price 0.23x, needs 1.5x"
+2026-12-24T07:33:12+00:00,HOLDMAS,7M19PEotwgpncoUzep6isf258jRrmMwJ9Nf8ZXKspump,1798095789,5.844e-06,0,,veto,FAIL: Creator history of rugged tokens
