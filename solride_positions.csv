@@ -1,8 +1,8 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,PAIR,efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump,entry,2026-12-24T09:58:30Z,16,5.47,16.38,3.65,5.13,runner,45,5.2,4475,3833,21.0,
-open,ZECT,699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump,entry,2026-12-24T09:17:26Z,57,5.40,7.68,0.73,2.14,house money,,0.6,4106,3207,26.0,
-open,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,entry,2026-12-24T01:39:06Z,515,5.82,6.37,1.17,1.86,waiting for 2x,,0.6,33,18,23.0,
-open,PAIR,efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump,add-on,2026-12-24T10:01:28Z,13,10.00,11.69,1.31,1.84,first hour,,5.2,4475,3833,,
+open,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,entry,2026-12-24T01:39:06Z,531,5.82,6.44,1.13,1.86,waiting for 2x,,0.7,34,25,22.0,
+closed,PAIR,,add-on,,19,10.00,8.51,0.85,1.84,,,,,,,add-on: parent closed (trail -45% on 5-min close from 5.1x peak (runner) (+114%))
+closed,PAIR,,entry,,22,5.47,13.79,2.52,5.13,runner,,,,,,trail -45% on 5-min close from 5.1x peak (runner) (+114%)
+closed,ZECT,,entry,,63,5.40,7.46,1.38,2.14,,,,,,,stop: 5-min close -30% after first hour (-36%)
 closed,NICHOLAS,,entry,,55,5.39,8.95,1.66,2.88,,,,,,,trail -30% on 5-min close from 2.8x peak (plain) (+48%)
 closed,GOAT,,entry,,64,5.48,2.97,0.54,1.18,,,,,,,stop: 5-min close -30% after first hour (-45%)
 closed,KIN,,entry,,31,5.43,2.04,0.38,1.19,,,,,,,floor -60% (-62%)
@@ -40,6 +40,3 @@ closed,MEOWQ,,entry,,32,6.08,0.57,0.09,1.00,,,,,,,floor -60% (-62%)
 closed,bobbles,,entry,,71,6.44,8.52,1.32,2.11,,,,,,,stop: 5-min close -30% after first hour (-50%)
 closed,XMAS,,entry,,62,6.35,9.67,1.52,2.23,,,,,,,stop: 5-min close -30% after first hour (-26%)
 closed,VIBED,,entry,,180,6.59,6.23,0.95,1.00,,,,,,,stale: never reached 1.5x in 3h (-4%)
-closed,MLDSA44,,entry,,180,6.59,4.79,0.73,1.00,,,,,,,stale: never reached 1.5x in 3h (-26%)
-closed,T2E,,entry,,181,6.59,5.65,0.86,1.00,,,,,,,stale: never reached 1.5x in 3h (-13%)
-closed,SINGULARITY,,entry,,71,6.46,4.31,0.67,1.10,,,,,,,stop: 5-min close -30% after first hour (-33%)

@@ -386,3 +386,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T10:01:24+00:00,paper,PAIR,sell,143851.285527,5.258302679e-05,7.56,0.0000,half at 2x (+165%): rest is house money
 2026-12-24T10:01:28+00:00,paper,PAIR,buy,188753.731118,5.297908519e-05,10.00,0.5038,"add-on: runner at 2.6x, gates re-checked"
 2026-12-24T10:05:24+00:00,paper,NICHOLAS,sell,249254.236484,1.580274043e-05,3.94,0.0000,trail -30% on 5-min close from 2.8x peak (plain) (+48%)
+2026-12-24T10:20:24+00:00,paper,ZECT,sell,28146.545985,6.069803382e-05,1.71,0.0000,stop: 5-min close -30% after first hour (-36%)
+2026-12-24T10:20:24+00:00,paper,PAIR,sell,143851.285528,4.327482356e-05,6.23,0.0000,trail -45% on 5-min close from 5.1x peak (runner) (+114%)
+2026-12-24T10:20:25+00:00,paper,PAIR,sell,188753.731118,4.509208348e-05,8.51,0.0000,add-on: parent closed (trail -45% on 5-min close from 5.1x peak (runner) (+114%))
