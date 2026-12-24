@@ -351,3 +351,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T05:05:05+00:00,paper,SPHINCS+,sell,669073.017592,8.142523845e-06,5.45,0.0000,stale: never reached 1.5x in 3h (-3%)
 2026-12-24T05:23:11+00:00,paper,Tick,buy,506415.129468,1.034252647e-05,5.24,0.2692,"7/7 gates, 7m old, liq $0, top-10 27%, half size: no creator history"
 2026-12-24T05:35:05+00:00,paper,Tick,sell,506415.129468,2.817186764e-06,1.43,0.0000,floor -60% (-75%)
+2026-12-24T05:44:08+00:00,paper,SANTA,buy,258374.118746,2.012554762e-05,5.20,0.0000,"7/7 gates, 1m old, liq $8,267, top-10 24%, half size: no creator history"
+2026-12-24T05:49:08+00:00,paper,SANTA,sell,129187.059373,3.265961793e-05,4.22,0.0000,half at 2x (+122%): rest is house money
+2026-12-24T05:51:05+00:00,paper,SANTA,sell,129187.059373,5.701259891e-06,0.74,0.0000,floor -60% (-62%)
