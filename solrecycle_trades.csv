@@ -16,3 +16,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T12:45:07+00:00,paper,Waterbear,sell,1134212.298055,3.006433721e-05,34.10,0.0000,target (+35%)
 2026-12-24T12:56:10+00:00,paper,REC,buy,1098293.318610,2.319509064e-05,25.48,2.7074,"7/7 gates, half size: no creator history"
 2026-12-24T12:59:07+00:00,paper,REC,sell,1098293.318610,1.535808032e-05,16.87,0.0000,stop (-34%)
+2026-12-24T13:18:10+00:00,paper,wCOIN,buy,2385792.320776,1.058864874e-05,25.26,0.0000,"7/7 gates, half size: no creator history"
+2026-12-24T13:18:14+00:00,paper,Poments,buy,1904389.703602,1.326530846e-05,25.26,2.5049,"7/7 gates, half size: no creator history"
+2026-12-24T13:21:08+00:00,paper,wCOIN,sell,2385792.320776,7.156127066e-06,17.07,0.0000,stop (-32%)
+2026-12-24T13:23:07+00:00,paper,Poments,sell,1904389.703602,2.134180306e-06,4.06,0.0000,stop (-84%)
