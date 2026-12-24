@@ -537,3 +537,10 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T18:45:36+00:00,SJESUS,EQsQVzKkveVSk261sQfMiq5LuV6Y76RRPW1KFrhgpump,1798136125,5.512e-05,14815,0.024,skip,"price 0.02x, needs 1.5x"
 2026-12-24T18:45:36+00:00,RIFFLE,CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump,1798136125,1.761e-05,0,1.199,skip,"price 1.20x, needs 1.5x"
 2026-12-24T18:45:36+00:00,SWARM,BRz468AQqLgmK8q6XcgUWG9cfh8xTb3zfS6DcyRspump,1798136125,1.998e-06,0,0.946,skip,"price 0.95x, needs 1.5x"
+2026-12-24T19:01:27+00:00,SCS,C5pNdLTiWANL4BXxHa43Pwf9msD6CoAcVtKfDA2pSoLC,1798137075,1.889e-05,7867,0.354,skip,"price 0.35x, needs 1.5x"
+2026-12-24T19:01:27+00:00,VAPOR,DjUNWtkd13X9WArBXYnS4qjpRw5hic95665ZWcKvpump,1798137075,2.088e-05,8381,0.093,skip,"price 0.09x, needs 1.5x"
+2026-12-24T19:01:27+00:00,XMASS,8bYVQevfX1PvZb1QvWEyrFmW9XZoc9joK24faHzvpump,1798137075,9.529e-05,19453,1.066,skip,"price 1.07x, needs 1.5x"
+2026-12-24T19:01:27+00:00,RESIST,2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc,1798137075,2.388e-05,10035,,veto,FAIL: error: <urlopen error _ssl.c:1112: The handshake operation timed out>
+2026-12-24T19:01:27+00:00,waged,GjpysLN3HRho9bw6VcKpW2X5pZqDeNPGbTGckPFvpump,1798137075,2.436e-05,9142,0.082,skip,"price 0.08x, needs 1.5x"
+2026-12-24T19:03:13+00:00,ALLOWS,F4mYn2Jroa8HaAefnsLN7MWaJ1uygbcicudmmkoWpump,1798137192,7.521e-06,0,1.304,skip,"price 1.30x, needs 1.5x"
+2026-12-24T19:11:31+00:00,bot,HNMpZFAxbU7syxgJQ3x8wby4WSxN5WfFhHEjCu7gvDpE,1798137677,2.209e-05,9748,0.345,skip,"price 0.34x, needs 1.5x"
