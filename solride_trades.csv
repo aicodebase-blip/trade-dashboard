@@ -317,3 +317,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T01:05:02+00:00,paper,SC,sell,49076.921790,9.88240261e-05,4.85,0.0000,stop: 5-min close -30% after first hour (-25%)
 2026-12-24T01:05:06+00:00,paper,RUDOLPH,buy,227216.432823,2.627430279e-05,5.97,0.1214,"7/7 gates, 39m old, liq $12,491, top-10 30%, half size: no creator history"
 2026-12-24T01:07:03+00:00,paper,BURNBALL,sell,857944.177053,1.902342884e-06,1.63,0.0000,floor -60% (-61%)
+2026-12-24T01:13:06+00:00,paper,ELLIGATOR,buy,355547.890689,1.660708397e-05,5.90,0.4043,"7/7 gates, 8m old, liq $9,523, top-10 20%, half size: no creator history"
+2026-12-24T01:19:02+00:00,paper,ELLIGATOR,sell,355547.890689,7.327811719e-06,2.61,0.0000,floor -60% (-63%)

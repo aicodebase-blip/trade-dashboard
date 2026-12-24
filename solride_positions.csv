@@ -1,6 +1,7 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,LCATS,3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH,entry,2026-12-23T23:19:08Z,111,6.44,12.58,1.54,2.82,house money,,47.5,2512,2435,24.0,
-open,RUDOLPH,9DHDa352gxsKVkEXLRspWJnSjX3dQE2DLqVcZfcTA8wQ,entry,2026-12-24T01:05:06Z,5,5.97,5.57,0.97,1.43,first hour,,1.0,2904,2089,30.0,
+open,LCATS,3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH,entry,2026-12-23T23:19:08Z,126,6.44,12.27,1.42,2.82,house money,,27.2,2666,2568,25.0,
+open,RUDOLPH,9DHDa352gxsKVkEXLRspWJnSjX3dQE2DLqVcZfcTA8wQ,entry,2026-12-24T01:05:06Z,20,5.97,3.88,0.66,1.43,first hour,,0.8,3036,2200,27.0,
+closed,ELLIGATOR,,entry,,6,5.90,2.61,0.44,1.00,,,,,,,floor -60% (-63%)
 closed,BURNBALL,,entry,,3,5.96,1.63,0.27,1.00,,,,,,,floor -60% (-61%)
 closed,SC,,entry,,105,6.44,4.85,0.75,1.09,,,,,,,stop: 5-min close -30% after first hour (-25%)
 closed,Lamiscope,,entry,,64,6.09,2.88,0.47,1.54,,,,,,,stop: 5-min close -30% after first hour (-51%)
@@ -40,4 +41,3 @@ closed,CLAVIS,,entry,,81,6.97,7.78,1.12,1.14,,,,,,,rug guard: no sell route 3 ch
 closed,humanso,,entry,,93,6.96,6.38,0.92,1.45,,,,,,,rug guard: no sell route 3 checks in a row
 closed,Pumpmas,,entry,,31,6.97,0.81,0.12,1.18,,,,,,,floor -60% (-88%)
 closed,ZECC,,entry,,25,7.07,6.85,0.97,1.00,,,,,,,rug guard: no sell route 3 checks in a row
-closed,ZMAS,,entry,,40,7.13,6.10,0.86,1.02,,,,,,,rug guard: no sell route 3 checks in a row

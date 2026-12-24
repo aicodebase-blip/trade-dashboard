@@ -421,3 +421,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T00:40:27+00:00,paper,MANLETS,sell,343898.470113,2.463310464e-05,8.47,0.0000,deep_pool: time limit 30m (-13%)
 2026-12-24T01:04:27+00:00,paper,CLANKER,sell,313977.683203,5.228405991e-05,16.42,0.0000,"runner: target +100% (+208%), sold 50%"
 2026-12-24T01:05:32+00:00,paper,RUDOLPH,buy,299316.727481,3.340942581e-05,10.00,2.1190,"deep_pool: 39m old, liq $12,650, quote +27% vs screen (testing)"
+2026-12-24T01:13:33+00:00,paper,ELLIGATOR,buy,726832.538086,1.375832737e-05,10.00,0.0000,"fresh: 8m old, liq $9,679, quote -13% vs screen (paused)"
+2026-12-24T01:16:28+00:00,paper,RUDOLPH,sell,299316.727481,2.152965207e-05,6.44,0.0000,deep_pool: stop -30% (-36%)
+2026-12-24T01:19:28+00:00,paper,ELLIGATOR,sell,726832.538086,6.929655369e-06,5.04,0.0000,fresh: stop -30% (-50%)
+2026-12-24T01:19:36+00:00,paper,Mameshiba,buy,756664.439415,1.321589793e-05,10.00,0.0000,"runner: 8m old, liq $0, quote -20% vs screen (paused)"
+2026-12-24T01:22:27+00:00,paper,Mameshiba,sell,378332.219707,3.30031738e-05,12.49,0.0000,"runner: target +100% (+158%), sold 50%"
+2026-12-24T01:25:28+00:00,paper,Mameshiba,sell,378332.219708,2.274820793e-05,8.61,0.0000,runner: trail -30% from peak (+59%)

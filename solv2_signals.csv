@@ -420,3 +420,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T01:01:37+00:00,SLIK,SLikDLuE69BG8ybRLQ6fZDwptkJX8evKqJ7F7dFmeta,1798072286,0.006458,5223,,veto,FAIL: mint authority live
 2026-12-24T01:06:40+00:00,Inufluencer,HyLX3aSFD8dUvAoEzvoaYB7ChXVBU3zVf3vMePZpump,1798072586,8.77e-06,0,0.467,skip,"price 0.47x, needs 1.5x"
 2026-12-24T01:08:43+00:00,CLANKER,F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK,1798072710,1.763e-05,8706,2.501,skip,"too costly to trade: impact 3.7%, round trip -9.2%"
+2026-12-24T01:18:44+00:00,ROLL,7zC7z9F7GcBpZ8DaVvDLCrKKFQHsssPtpwvJysuhpump,1798073312,1.003e-05,0,0.173,skip,"price 0.17x, needs 1.5x"

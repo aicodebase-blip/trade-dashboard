@@ -421,3 +421,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T00:46:31+00:00,Inufluencer,HyLX3aSFD8dUvAoEzvoaYB7ChXVBU3zVf3vMePZpump,1798072586,8.77e-06,0,,skip,pool $0 at first sight
 2026-12-24T00:48:32+00:00,CLANKER,F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK,1798072710,1.763e-05,8706,,skip,"pool $8,706 at first sight"
 2026-12-24T00:58:36+00:00,ROLL,7zC7z9F7GcBpZ8DaVvDLCrKKFQHsssPtpwvJysuhpump,1798073312,1.003e-05,0,,skip,pool $0 at first sight
+2026-12-24T01:11:42+00:00,VRAM,9FhuiaBi31Az11cML9dmSjevgTE69pZ7wC4xuoeMpump,1798074089,4.007e-06,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-24T01:14:43+00:00,BURNBALL,56F6n6JazRvrMt81qjn6d8yDGBiV6rwsWhTMc2r7pump,1798074269,7.263e-06,0,,skip,pool $0 at first sight
+2026-12-24T01:15:43+00:00,RUDOLPH,9DHDa352gxsKVkEXLRspWJnSjX3dQE2DLqVcZfcTA8wQ,1798074329,2.715e-05,12798,0.931,skip,"price 0.93x, needs 1.0x"
+2026-12-24T01:19:30+00:00,RUNERY,5ax5qwZbhNnsfvR2HgaULJWssXjxUddfQitWy1tDpump,1798074569,3.345e-06,0,,skip,pool $0 at first sight
+2026-12-24T01:23:46+00:00,ELLIGATOR,2oDo36eCTkvgseumFvaxhJJyLzMxbw49bhhNTxNsETCH,1798074815,1.587e-05,9679,,skip,"pool $9,679 at first sight"
