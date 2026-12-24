@@ -91,3 +91,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T23:57:56+00:00,paper,ZPAD,sell,452041.221481,4.472481499e-05,20.22,0.0000,time limit 360 min (-40.9%)
 2026-12-24T00:19:37+00:00,paper,MANLETS,buy,1000846.086242,2.913785143e-05,29.16,0.7685,"1.11x after 10 min, sell at +50%"
 2026-12-24T02:16:41+00:00,paper,ZOLC,buy,90583.540136,0.0003104112557,28.12,1.1424,"1.45x after 10 min, sell at +50%"
+2026-12-24T02:54:39+00:00,paper,AGI,sell,724530.093566,3.249130741e-06,2.35,0.0000,time limit 360 min (-92.6%)

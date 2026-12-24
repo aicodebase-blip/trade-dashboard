@@ -332,3 +332,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T02:10:03+00:00,paper,LCATS,sell,97939.738749,2.329405846e-05,2.28,0.0000,stop: 5-min close -30% after first hour (-29%)
 2026-12-24T02:15:06+00:00,paper,CONNOR,buy,298428.868605,1.86134652e-05,5.55,0.4278,"7/7 gates, 4m old, liq $0, top-10 16%, half size: no creator history"
 2026-12-24T02:22:03+00:00,paper,CONNOR,sell,298428.868605,4.763463423e-06,1.42,0.0000,floor -60% (-68%)
+2026-12-24T02:56:03+00:00,paper,creb,sell,398548.963507,1.204140379e-05,4.80,0.0000,half at 2x (+106%): rest is house money

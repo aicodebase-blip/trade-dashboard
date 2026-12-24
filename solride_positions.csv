@@ -1,7 +1,7 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,entry,2026-12-24T01:39:06Z,65,5.82,7.28,1.27,1.41,waiting for 2x,,0.2,63,53,21.0,
-open,SPHINCS+,9CRkwDJRhhDzh1fhfzJWL3zghPXFzMDDRTH2Tv5spump,entry,2026-12-24T02:03:07Z,41,5.71,3.50,0.62,1.40,first hour,,0.7,738,530,21.0,
-open,creb,29stg6ieo5NDQh4jG5DLUSGWHHSePtLSJ9sysPEQcreb,entry,2026-12-24T02:04:07Z,40,5.71,7.41,1.18,1.38,first hour,,0.6,813,504,21.0,
+open,creb,29stg6ieo5NDQh4jG5DLUSGWHHSePtLSJ9sysPEQcreb,entry,2026-12-24T02:04:07Z,58,5.71,8.40,1.23,2.06,house money,,0.4,683,427,23.0,
+open,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,entry,2026-12-24T01:39:06Z,83,5.82,7.52,1.31,1.54,waiting for 2x,,0.2,54,42,21.0,
+open,SPHINCS+,9CRkwDJRhhDzh1fhfzJWL3zghPXFzMDDRTH2Tv5spump,entry,2026-12-24T02:03:07Z,59,5.71,4.23,0.75,1.40,first hour,,0.3,340,254,23.0,
 closed,CONNOR,,entry,,7,5.55,1.42,0.26,1.03,,,,,,,floor -60% (-68%)
 closed,LCATS,,entry,,171,6.44,10.02,1.56,2.82,,,,,,,stop: 5-min close -30% after first hour (-29%)
 closed,ZOLC,,entry,,2,11.30,4.68,0.41,1.00,,,,,,,floor -60% (-63%)
