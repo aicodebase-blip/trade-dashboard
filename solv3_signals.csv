@@ -420,3 +420,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T00:41:29+00:00,SLIK,SLikDLuE69BG8ybRLQ6fZDwptkJX8evKqJ7F7dFmeta,1798072286,0.006458,5223,,veto,FAIL: mint authority live
 2026-12-24T00:46:31+00:00,Inufluencer,HyLX3aSFD8dUvAoEzvoaYB7ChXVBU3zVf3vMePZpump,1798072586,8.77e-06,0,,skip,pool $0 at first sight
 2026-12-24T00:48:32+00:00,CLANKER,F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK,1798072710,1.763e-05,8706,,skip,"pool $8,706 at first sight"
+2026-12-24T00:58:36+00:00,ROLL,7zC7z9F7GcBpZ8DaVvDLCrKKFQHsssPtpwvJysuhpump,1798073312,1.003e-05,0,,skip,pool $0 at first sight

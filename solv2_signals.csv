@@ -416,3 +416,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T00:36:27+00:00,bankrupt,AbBkpmV3W7LdADZuAb5wMAps4kp2jNJJSzW4t1eZpump,1798070783,2.806e-05,9776,1.111,skip,"price 1.11x, needs 1.5x"
 2026-12-24T00:39:28+00:00,MANLETS,GZjEvTYqkYjCEHqFiv4qRkq35GxnMBhYTx4FALhfkzHn,1798070962,2.553e-05,10257,0.995,skip,"price 1.00x, needs 1.5x"
 2026-12-24T00:40:28+00:00,AHRI,4WFtyo8pjK5FsvZvSy6UsR48xtWSFh9b7SkB5tPApump,1798071023,1.265e-05,0,0.914,skip,"price 0.91x, needs 1.5x"
+2026-12-24T00:56:35+00:00,BRO,2ZdKQhiUjA3oT1d1C8WmsENdfor7k4faPtf2T3SFpump,1798071986,8.081e-05,18144,,veto,FAIL: Creator history of rugged tokens
+2026-12-24T01:01:37+00:00,SLIK,SLikDLuE69BG8ybRLQ6fZDwptkJX8evKqJ7F7dFmeta,1798072286,0.006458,5223,,veto,FAIL: mint authority live
+2026-12-24T01:06:40+00:00,Inufluencer,HyLX3aSFD8dUvAoEzvoaYB7ChXVBU3zVf3vMePZpump,1798072586,8.77e-06,0,0.467,skip,"price 0.47x, needs 1.5x"
+2026-12-24T01:08:43+00:00,CLANKER,F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK,1798072710,1.763e-05,8706,2.501,skip,"too costly to trade: impact 3.7%, round trip -9.2%"

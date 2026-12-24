@@ -312,3 +312,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T00:35:02+00:00,paper,GIVEMAS,sell,43840.261631,8.916189946e-05,3.91,0.0000,stop: 5-min close -30% after first hour (-34%)
 2026-12-24T00:44:02+00:00,paper,AHRI,sell,490078.189500,2.269462351e-06,1.11,0.0000,floor -60% (-78%)
 2026-12-24T00:50:06+00:00,paper,Lamiscope,sell,719148.660739,4.006430321e-06,2.88,0.0000,stop: 5-min close -30% after first hour (-51%)
+2026-12-24T00:53:02+00:00,paper,LCATS,sell,97939.738749,7.903382324e-05,7.74,0.0000,half at 2x (+182%): rest is house money
+2026-12-24T01:04:05+00:00,paper,BURNBALL,buy,857944.177053,6.949650342e-06,5.96,0.0000,"7/7 gates, 5m old, liq $0, top-10 16%, half size: no creator history"
+2026-12-24T01:05:02+00:00,paper,SC,sell,49076.921790,9.88240261e-05,4.85,0.0000,stop: 5-min close -30% after first hour (-25%)
+2026-12-24T01:05:06+00:00,paper,RUDOLPH,buy,227216.432823,2.627430279e-05,5.97,0.1214,"7/7 gates, 39m old, liq $12,491, top-10 30%, half size: no creator history"
+2026-12-24T01:07:03+00:00,paper,BURNBALL,sell,857944.177053,1.902342884e-06,1.63,0.0000,floor -60% (-61%)
