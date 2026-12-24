@@ -427,3 +427,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T01:19:36+00:00,paper,Mameshiba,buy,756664.439415,1.321589793e-05,10.00,0.0000,"runner: 8m old, liq $0, quote -20% vs screen (paused)"
 2026-12-24T01:22:27+00:00,paper,Mameshiba,sell,378332.219707,3.30031738e-05,12.49,0.0000,"runner: target +100% (+158%), sold 50%"
 2026-12-24T01:25:28+00:00,paper,Mameshiba,sell,378332.219708,2.274820793e-05,8.61,0.0000,runner: trail -30% from peak (+59%)
+2026-12-24T01:28:27+00:00,paper,CLANKER,sell,313977.683204,9.046925791e-05,28.41,0.0000,runner: trail -30% from peak (+436%)
+2026-12-24T01:33:29+00:00,paper,BLUM,sell,5804132.969526,1.628972846e-06,9.45,0.0000,runner: time limit 360m (-4%)

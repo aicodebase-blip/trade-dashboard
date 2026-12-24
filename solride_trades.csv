@@ -319,3 +319,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T01:07:03+00:00,paper,BURNBALL,sell,857944.177053,1.902342884e-06,1.63,0.0000,floor -60% (-61%)
 2026-12-24T01:13:06+00:00,paper,ELLIGATOR,buy,355547.890689,1.660708397e-05,5.90,0.4043,"7/7 gates, 8m old, liq $9,523, top-10 20%, half size: no creator history"
 2026-12-24T01:19:02+00:00,paper,ELLIGATOR,sell,355547.890689,7.327811719e-06,2.61,0.0000,floor -60% (-63%)
+2026-12-24T01:30:13+00:00,paper,QRTX,buy,317724.451921,1.837012443e-05,5.84,0.3368,"7/7 gates, 8m old, liq $0, top-10 19%, half size: no creator history"
+2026-12-24T01:39:06+00:00,paper,Pingu,buy,556012.563045,1.046132506e-05,5.82,0.4077,"7/7 gates, 41m old, liq $0, top-10 21%, half size: no creator history"
+2026-12-24T01:41:03+00:00,paper,RUDOLPH,sell,227216.432823,1.002574493e-05,2.28,0.0000,floor -60% (-60%)
