@@ -357,3 +357,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T05:57:08+00:00,paper,ELF,buy,687735.504853,7.552179853e-06,5.19,0.3770,"7/7 gates, 10m old, liq $0, top-10 24%, half size: no creator history"
 2026-12-24T06:06:05+00:00,paper,ELF,sell,343867.752426,1.730979994e-05,5.95,0.0000,half at 2x (+116%): rest is house money
 2026-12-24T06:06:09+00:00,paper,PUMPBOOK,buy,1041890.677151,1.026306656e-05,10.69,0.0000,"7/7 gates, 2m old, liq $0, top-10 20%"
+2026-12-24T06:20:05+00:00,paper,ELF,sell,343867.752427,3.112551242e-06,1.07,0.0000,trail -30% on 5-min close from 2.7x peak (plain) (-58%)
+2026-12-24T06:21:11+00:00,paper,SELFWARE,buy,258603.131580,2.029093257e-05,5.25,0.0000,"7/7 gates, 117m old, liq $8,456, top-10 29%, half size: no creator history"

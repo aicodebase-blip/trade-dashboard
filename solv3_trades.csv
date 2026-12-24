@@ -102,3 +102,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T05:29:32+00:00,paper,rAgency,sell,788399.527723,2.397195754e-06,1.89,0.0000,time limit 360 min (-93.9%)
 2026-12-24T05:44:24+00:00,paper,GIVEMAS,sell,199013.652388,7.877622873e-05,15.68,0.0000,time limit 360 min (-48.1%)
 2026-12-24T06:06:34+00:00,paper,QSOLC,sell,89813.982460,0.0004720352871,42.40,0.0000,target (+70.6%)
+2026-12-24T06:19:39+00:00,paper,MANLETS,sell,1000846.086242,2.1015592e-05,21.03,0.0000,time limit 360 min (-27.9%)
