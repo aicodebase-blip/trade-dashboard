@@ -373,3 +373,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T08:31:26+00:00,paper,GOAT,buy,56058.428236,9.775325237e-05,5.48,0.3898,"7/7 gates, 8m old, liq $20,394, top-10 28%, half size: no creator history"
 2026-12-24T08:45:28+00:00,paper,PUMPBOOK,sell,520945.338576,2.538705699e-05,13.23,0.0000,trail -30% on 5-min close from 4.2x peak (plain) (+161%)
 2026-12-24T08:45:29+00:00,paper,SELFWARE,sell,258603.131580,1.172910777e-05,3.03,0.0000,stop: 5-min close -30% after first hour (-42%)
+2026-12-24T08:50:26+00:00,paper,KIN,buy,269367.531800,2.016623941e-05,5.43,0.1094,"7/7 gates, 7m old, liq $0, top-10 19%, half size: no creator history"
