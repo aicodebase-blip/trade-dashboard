@@ -449,3 +449,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T03:51:34+00:00,paper,ECHO,buy,272933.389079,3.66389764e-05,10.00,0.0000,"deep_pool: 7m old, liq $12,168, quote -10% vs screen (testing)"
 2026-12-24T03:52:29+00:00,paper,ECHO,sell,272933.389079,1.832539074e-05,5.00,0.0000,deep_pool: stop -30% (-69%)
 2026-12-24T04:05:35+00:00,paper,TWITCHMAS,buy,666648.157222,1.500041647e-05,10.00,0.0000,"fresh: 3m old, liq $0, quote -13% vs screen (paused)"
+2026-12-24T04:06:34+00:00,paper,BRUH,buy,2057577.981909,4.860083111e-06,10.00,0.3212,"runner: 53m old, liq $0, quote +3% vs screen (paused)"
+2026-12-24T04:09:29+00:00,paper,TWITCHMAS,sell,666648.157222,9.211541251e-06,6.14,0.0000,fresh: stop -30% (-40%)
+2026-12-24T04:13:35+00:00,paper,KolMas,buy,83633.966577,0.0001195686443,10.00,0.7752,"deep_pool: 170m old, liq $21,482, quote +9% vs screen (testing)"
+2026-12-24T04:16:35+00:00,paper,QSOLC,buy,36133.229241,0.0002767535648,10.00,0.1067,"deep_pool: 11m old, liq $32,773, quote +1% vs screen (testing)"
