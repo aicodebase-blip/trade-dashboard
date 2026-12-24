@@ -374,3 +374,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T08:45:28+00:00,paper,PUMPBOOK,sell,520945.338576,2.538705699e-05,13.23,0.0000,trail -30% on 5-min close from 4.2x peak (plain) (+161%)
 2026-12-24T08:45:29+00:00,paper,SELFWARE,sell,258603.131580,1.172910777e-05,3.03,0.0000,stop: 5-min close -30% after first hour (-42%)
 2026-12-24T08:50:26+00:00,paper,KIN,buy,269367.531800,2.016623941e-05,5.43,0.1094,"7/7 gates, 7m old, liq $0, top-10 19%, half size: no creator history"
+2026-12-24T09:05:27+00:00,paper,bruh,buy,330898.676435,1.635849267e-05,5.41,0.4462,"7/7 gates, 6m old, liq $0, top-10 27%, half size: no creator history"
+2026-12-24T09:08:24+00:00,paper,bruh,sell,330898.676435,8.34204606e-06,2.76,0.0000,floor -60% (-64%)
+2026-12-24T09:10:29+00:00,paper,NICHOLAS,buy,498508.472968,1.081277415e-05,5.39,0.2805,"7/7 gates, 32m old, liq $0, top-10 22%, half size: no creator history"

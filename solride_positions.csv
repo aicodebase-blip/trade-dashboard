@@ -1,7 +1,9 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,entry,2026-12-24T01:39:06Z,435,5.82,7.12,1.24,1.86,waiting for 2x,,0.6,26,24,21.0,
-open,GOAT,6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump,entry,2026-12-24T08:31:26Z,23,5.48,4.88,0.87,1.18,first hour,,0.4,3419,2372,28.0,
-open,KIN,47SWa8BPQBtokRuQNNy3innErT3PVmCYBG8Xuy1vpump,entry,2026-12-24T08:50:26Z,4,5.43,4.46,0.77,1.00,first hour,,0.8,1022,687,19.0,
+open,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,entry,2026-12-24T01:39:06Z,452,5.82,7.53,1.31,1.86,waiting for 2x,,0.4,23,20,22.0,
+open,GOAT,6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump,entry,2026-12-24T08:31:26Z,40,5.48,3.46,0.62,1.18,first hour,,0.3,3932,2732,28.0,
+open,KIN,47SWa8BPQBtokRuQNNy3innErT3PVmCYBG8Xuy1vpump,entry,2026-12-24T08:50:26Z,21,5.43,5.06,0.91,1.05,first hour,,0.5,177,134,21.0,
+open,NICHOLAS,Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump,entry,2026-12-24T09:10:29Z,1,5.39,4.86,0.98,1.00,first hour,,1.0,1038,713,22.0,
+closed,bruh,,entry,,3,5.41,2.76,0.51,1.00,,,,,,,floor -60% (-64%)
 closed,SELFWARE,,entry,,144,5.25,3.03,0.58,1.83,,,,,,,stop: 5-min close -30% after first hour (-42%)
 closed,PUMPBOOK,,entry,,159,10.69,23.32,2.18,4.30,,,,,,,trail -30% on 5-min close from 4.2x peak (plain) (+161%)
 closed,curveball,,entry,,18,5.37,13.30,2.48,4.60,,,,,,,trail -30% on 5-min close from 4.5x peak (plain) (+150%)
@@ -41,4 +43,3 @@ closed,SINGULARITY,,entry,,71,6.46,4.31,0.67,1.10,,,,,,,stop: 5-min close -30% a
 closed,rAgency,,entry,,19,6.44,1.65,0.26,1.30,,,,,,,floor -60% (-83%)
 closed,fug,,entry,,2,6.23,1.98,0.32,1.00,,,,,,,floor -60% (-72%)
 closed,FOMOC,,entry,,2,6.23,1.47,0.24,1.00,,,,,,,floor -60% (-72%)
-closed,POST,,entry,,15,6.47,2.54,0.39,1.29,,,,,,,floor -60% (-60%)
