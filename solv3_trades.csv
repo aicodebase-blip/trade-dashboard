@@ -116,3 +116,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T15:27:37+00:00,paper,ZECT,sell,186482.441844,0.000163731436,30.53,0.0000,time limit 360 min (+14.4%)
 2026-12-24T15:27:54+00:00,paper,PUDGE,buy,348639.802655,6.903720339e-05,24.07,1.0205,"1.43x after 10 min, sell at +50%"
 2026-12-24T15:53:50+00:00,paper,SantaHat,buy,291798.824882,8.133470337e-05,23.73,1.1627,"1.36x after 10 min, sell at +50%"
+2026-12-24T16:18:52+00:00,paper,SantaHat,sell,291798.824882,0.0001170906018,34.17,0.0000,target (+44.0%)
