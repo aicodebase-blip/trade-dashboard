@@ -20,3 +20,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T13:18:14+00:00,paper,Poments,buy,1904389.703602,1.326530846e-05,25.26,2.5049,"7/7 gates, half size: no creator history"
 2026-12-24T13:21:08+00:00,paper,wCOIN,sell,2385792.320776,7.156127066e-06,17.07,0.0000,stop (-32%)
 2026-12-24T13:23:07+00:00,paper,Poments,sell,1904389.703602,2.134180306e-06,4.06,0.0000,stop (-84%)
+2026-12-24T13:32:11+00:00,paper,STABLEHOUSE,buy,815582.182230,3.008527214e-05,24.54,0.0000,"7/7 gates, half size: no creator history"
+2026-12-24T13:37:08+00:00,paper,ZCAT,sell,5089352.934412,4.865196091e-06,24.76,0.0000,time limit 60 min (-2%)
+2026-12-24T13:40:07+00:00,paper,STABLEHOUSE,sell,815582.182230,4.376211347e-05,35.69,0.0000,target (+45%)

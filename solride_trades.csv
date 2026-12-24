@@ -398,3 +398,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T12:45:14+00:00,paper,GIANTH,sell,409220.559915,5.742695334e-06,2.35,0.0000,floor -60% (-62%)
 2026-12-24T12:55:19+00:00,paper,REC,buy,248545.944333,2.15739718e-05,5.36,0.0000,"7/7 gates, 1m old, liq $8,967, top-10 18%, half size: no creator history"
 2026-12-24T13:00:14+00:00,paper,REC,sell,248545.944333,8.693294134e-06,2.16,0.0000,floor -60% (-67%)
+2026-12-24T13:25:18+00:00,paper,с/Grok,sell,1459046.742888,1.542772369e-06,2.25,0.0000,stop: 5-min close -30% after first hour (-58%)
+2026-12-24T13:31:17+00:00,paper,STABLEHOUSE,buy,168337.818752,3.165028168e-05,5.33,0.0000,"7/7 gates, 8m old, liq $11,269, top-10 24%, half size: no creator history"
+2026-12-24T13:38:17+00:00,paper,LASTMINUTE,buy,4625185.563394,2.301957906e-06,10.65,0.0000,"7/7 gates, 37m old, liq $0, top-10 13%"
+2026-12-24T13:40:14+00:00,paper,SNOWBAG,sell,572069.964654,6.509924013e-06,3.72,0.0000,stop: 5-min close -30% after first hour (-32%)
