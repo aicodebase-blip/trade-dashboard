@@ -83,3 +83,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T22:07:19+00:00,paper,Staking,sell,1334868.765453,1.10300723e-05,14.72,0.0000,stop (-38%)
 2026-12-24T22:14:21+00:00,paper,wINU,buy,183965.814412,0.0001271706722,23.40,0.0000,"7/7 gates, half size: no creator history"
 2026-12-24T22:23:19+00:00,paper,wINU,sell,183965.814412,8.371042766e-05,15.40,0.0000,stop (-34%)
+2026-12-24T22:47:08+00:00,paper,PONZMAS,buy,1726265.728247,1.343661982e-05,23.20,0.0000,"7/7 gates, half size: no creator history"
+2026-12-24T22:54:02+00:00,paper,PONZMAS,sell,1726265.728247,8.950152776e-06,15.45,0.0000,stop (-33%)
