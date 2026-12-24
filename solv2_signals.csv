@@ -494,3 +494,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T13:06:40+00:00,Waterbear,G28GnkWB4ngs9fZCfcYy41wNn2M773hXaoBmJyanSTNK,1798115786,2.292e-05,9879,0.344,skip,"price 0.34x, needs 1.5x"
 2026-12-24T13:06:40+00:00,ZCAT,BUoqXf8qZJeum9UrjH8F2G8vsP9Z3X4a13Zrt9Zct4Yc,1798115786,4.882e-06,0,1.004,skip,"price 1.00x, needs 1.5x"
 2026-12-24T13:25:45+00:00,REC,2BEoKML4qyhZun4fKHmsvgeBmk3kLkqzwqscMabLpump,1798116933,2.237e-05,8740,0.944,skip,"price 0.94x, needs 1.5x"
+2026-12-24T13:47:34+00:00,wCOIN,5RijPopPVnWHNjhN6zg8oh4wRc5W6tivbPNzFKAwpump,1798118249,1.325e-05,0,0.676,skip,"price 0.68x, needs 1.5x"
+2026-12-24T13:47:34+00:00,Poments,GekZARAPWPZCr7wXuUVaXZjiUMAb47uLQGsVccz4pump,1798118249,1.144e-05,0,0.150,skip,"price 0.15x, needs 1.5x"

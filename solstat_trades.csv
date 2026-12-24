@@ -494,3 +494,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T13:04:12+00:00,paper,Waterbear,sell,220112.168825,1.369907905e-05,3.02,0.0000,runner: trail -30% from peak (+41%)
 2026-12-24T13:32:17+00:00,paper,STABLEHOUSE,buy,370188.692895,2.701325079e-05,10.00,0.0000,"deep_pool: 9m old, liq $11,462, quote -20% vs screen (testing)"
 2026-12-24T13:32:23+00:00,paper,REWATCH,buy,2016802.631653,4.958343391e-06,10.00,1.5093,"runner: 25m old, liq $0, quote +18% vs screen (paused)"
+2026-12-24T13:41:12+00:00,paper,STABLEHOUSE,sell,370188.692895,4.719667114e-05,17.47,0.0000,deep_pool: target +50% (+75%)
