@@ -379,3 +379,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T09:10:29+00:00,paper,NICHOLAS,buy,498508.472968,1.081277415e-05,5.39,0.2805,"7/7 gates, 32m old, liq $0, top-10 22%, half size: no creator history"
 2026-12-24T09:17:26+00:00,paper,ZECT,buy,56293.091969,9.588500818e-05,5.40,0.2705,"7/7 gates, 11m old, liq $25,017, top-10 28%, half size: no creator history"
 2026-12-24T09:21:24+00:00,paper,KIN,sell,269367.531800,7.583697955e-06,2.04,0.0000,floor -60% (-62%)
+2026-12-24T09:35:29+00:00,paper,GOAT,sell,56058.428236,5.303149042e-05,2.97,0.0000,stop: 5-min close -30% after first hour (-45%)
+2026-12-24T09:36:32+00:00,paper,NICHOLAS,sell,249254.236484,2.011473935e-05,5.01,0.0000,half at 2x (+108%): rest is house money
+2026-12-24T09:38:26+00:00,paper,ZECT,sell,28146.545984,0.00020424634,5.75,0.0000,half at 2x (+114%): rest is house money

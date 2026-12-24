@@ -477,3 +477,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T09:00:29+00:00,EVE,EVEjohr6dETgEss7FMrmvWqCZAD7W3QwBbrf1u9yWdZy,1798101022,1.003e-05,0,0.416,skip,"price 0.42x, needs 1.5x"
 2026-12-24T09:01:29+00:00,GOAT,6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump,1798101086,8.84e-05,20125,0.952,skip,"price 0.95x, needs 1.5x"
 2026-12-24T09:20:31+00:00,KIN,47SWa8BPQBtokRuQNNy3innErT3PVmCYBG8Xuy1vpump,1798102224,1.976e-05,0,0.525,skip,"price 0.52x, needs 1.5x"
+2026-12-24T09:35:35+00:00,bruh,bruhr4F8NNjXR8ehMqcSc5zgYFhHjTB9E6coi8A2JiC,1798103124,1.501e-05,0,0.215,skip,"price 0.22x, needs 1.5x"
+2026-12-24T09:40:37+00:00,NICHOLAS,Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump,1798103424,1.054e-05,0,2.061,skip,"too costly to trade: impact 3.3%, round trip -6.6%"

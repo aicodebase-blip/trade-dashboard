@@ -479,3 +479,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T09:10:29+00:00,paper,NICHOLAS,buy,923904.728107,1.082362683e-05,10.00,0.5300,"runner: 32m old, liq $0, quote +6% vs screen (paused)"
 2026-12-24T09:17:27+00:00,paper,ZECT,buy,103348.889191,9.67596273e-05,10.00,0.5870,"deep_pool: 11m old, liq $25,017, quote +5% vs screen (testing)"
 2026-12-24T09:26:23+00:00,paper,ZECT,sell,103348.889191,0.0001342268902,13.87,0.0000,deep_pool: target +50% (+53%)
+2026-12-24T09:36:28+00:00,paper,NICHOLAS,sell,461952.364053,1.996945945e-05,9.22,0.0000,"runner: target +100% (+108%), sold 50%"
