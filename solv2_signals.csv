@@ -582,3 +582,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T22:59:06+00:00,PUMPMAS,6Lxc97NPKwB2kCKsfB4JrivhBCzq2agxdYStFgNTpump,1798151338,8.095e-06,0,,veto,FAIL: Creator history of rugged tokens
 2026-12-24T23:16:57+00:00,JA,rHJwkfjYaTebh46CUGHTy5eop8wzizqcbu1waeHpump,1798152404,6.737e-06,4556,1.231,skip,"price 1.23x, needs 1.5x"
 2026-12-24T23:16:57+00:00,PONZMAS,5EhMigEPSY8jzWKLwByf89r6xmmb2GgMzYWou2cTpump,1798152404,1.286e-05,0,0.143,skip,"price 0.14x, needs 1.5x"
+2026-12-24T23:19:44+00:00,ELONMAS,ADZeMvLJsgRA7ftSRq9nMidcL2QtFMvX2L4ciJ6Dpump,1798152577,0.0001215,22315,1.053,skip,"price 1.05x, needs 1.5x"
