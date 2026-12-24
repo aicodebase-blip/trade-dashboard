@@ -468,3 +468,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T07:52:12+00:00,paper,SA,buy,222500.244637,4.494377081e-05,10.00,2.1346,"runner: 83m old, liq $12,674, quote +27% vs screen (paused)"
 2026-12-24T08:14:21+00:00,paper,SA,sell,222482.654298,7.467034251e-05,16.61,0.0000,deep_pool: target +50% (+64%)
 2026-12-24T08:21:22+00:00,paper,SA,sell,111250.122318,8.820309403e-05,9.81,0.0000,"runner: target +100% (+100%), sold 50%"
+2026-12-24T08:30:28+00:00,paper,EVE,buy,781251.730855,1.279997164e-05,10.00,2.1640,"surge: 2m old, liq $0, quote +27% vs screen (paused)"
+2026-12-24T08:30:29+00:00,paper,EVE,buy,767926.262392,1.302208362e-05,10.00,2.2977,"fresh: 2m old, liq $0, quote +27% vs screen (paused)"
+2026-12-24T08:31:26+00:00,paper,GOAT,buy,102248.833115,9.780062711e-05,10.00,0.9612,"deep_pool: 8m old, liq $20,125, quote +11% vs screen (testing)"
+2026-12-24T08:33:22+00:00,paper,SA,sell,111250.122319,9.125193562e-05,10.15,0.0000,runner: trail -30% from peak (+103%)
+2026-12-24T08:36:23+00:00,paper,EVE,sell,781251.730855,2.017139723e-05,15.76,0.0000,surge: target +50% (+76%)
+2026-12-24T08:38:22+00:00,paper,EVE,sell,767926.262392,2.754502748e-05,21.15,0.0000,fresh: target +100% (+139%)
