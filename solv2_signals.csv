@@ -410,3 +410,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T00:04:28+00:00,GIVEMAS,3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump,1798068859,0.000145,24026,0.611,skip,"price 0.61x, needs 1.5x"
 2026-12-24T00:16:34+00:00,Lamiscope,LamiGPr7V1p6FMZo6jUygEtPGA7cz4LqLTVrc7cBwgY,1798069586,7.628e-06,0,0.988,skip,"price 0.99x, needs 1.5x"
 2026-12-24T00:16:34+00:00,SI,DVd4TopCBsrCJnjhuNsLESVAnJLvQguC7y1HXMBUpump,1798069586,2.41e-06,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-24T00:24:22+00:00,20267,7D7JNGiGyRsLS2UcZiaH6b3E5WbqYMsT74NBketEpump,1798070061,1.059e-05,0,1.264,skip,"price 1.26x, needs 1.5x"
+2026-12-24T00:26:38+00:00,ZBALL,21dsjBi5vYRYNiJDAvVHf82j7JGK8QmuppvdqCqWpump,1798070183,2.428e-05,0,,veto,FAIL: round trip loses 11.1%
+2026-12-24T00:29:24+00:00,MEOWQ,58hKaBMEbAzNRFuH8uMDavqYJLGc1nfobJG4uE8epump,1798070362,2.02e-05,0,0.460,skip,"price 0.46x, needs 1.5x"
+2026-12-24T00:36:27+00:00,bankrupt,AbBkpmV3W7LdADZuAb5wMAps4kp2jNJJSzW4t1eZpump,1798070783,2.806e-05,9776,1.111,skip,"price 1.11x, needs 1.5x"
