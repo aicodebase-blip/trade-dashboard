@@ -376,3 +376,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T15:11:50+00:00,ELF,CyjUT48pMxgo5Eo59erKv8g8iCJajjsfc5aXhLFzpump,1798124497,1.731e-05,7940,,veto,FAIL: round trip loses 10.8%
 2026-12-24T15:15:52+00:00,ZEAL,35PX32s3d4tccdz5FSe2aZnGBw6WemPJ7A2CDuxr1zUE,1798124743,1.57e-05,8028,,veto,FAIL: transfer tax can be changed
 2026-12-24T15:15:52+00:00,FROSTY,ExZ6vz65DLu3q2FdoGYdkHr6n1HXTCTsjsdHwpFBpump,1798124743,1.488e-05,0,,veto,not a rug creator
+2026-12-24T15:16:54+00:00,blizzy,29AHnY67G7qoxo6uLA6YJ4XZ5NELX7HnfSt4yQWqpump,1798124798,5.01e-06,0,1.160,bought,"$43.14, round trip -4.9%"
+2026-12-24T15:25:55+00:00,S0NDER,EkVTSXHRuBF8aF7RKYauaVEqapbYeAjQ1cRoTUf6NB6E,1798125344,2.66e-05,10785,,veto,not a rug creator
+2026-12-24T15:27:40+00:00,PUDGE,UmYZqApA41N84sjuBN8nFE2YXvfrPbuC2Qv353Bpump,1798125459,4.633e-05,13322,,veto,not a rug creator
+2026-12-24T15:30:57+00:00,Thicken,3seGCzTt24bEcHLY2cYbyxN588TTKt4dry9DZCeTpump,1798125644,8.712e-06,0,,veto,not a rug creator

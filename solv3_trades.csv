@@ -113,3 +113,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T13:41:35+00:00,paper,STABLEHOUSE,buy,540722.097268,5.074367348e-05,27.44,1.8783,"1.56x after 10 min, sell at +50%"
 2026-12-24T14:04:40+00:00,paper,BIT,buy,255415.137598,0.0001016485331,25.96,0.0000,"4.30x after 10 min, sell at +50%"
 2026-12-24T14:42:38+00:00,paper,RUDOLPH,buy,388317.686702,6.647808457e-05,25.81,2.1622,"1.09x after 10 min, sell at +50%"
+2026-12-24T15:27:37+00:00,paper,ZECT,sell,186482.441844,0.000163731436,30.53,0.0000,time limit 360 min (+14.4%)
+2026-12-24T15:27:54+00:00,paper,PUDGE,buy,348639.802655,6.903720339e-05,24.07,1.0205,"1.43x after 10 min, sell at +50%"
