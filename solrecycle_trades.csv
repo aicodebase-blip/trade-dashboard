@@ -71,3 +71,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T21:31:20+00:00,paper,페페,sell,2992424.422923,4.519235606e-06,13.52,0.0000,stop (-45%)
 2026-12-24T21:31:24+00:00,paper,Fuck,buy,1741577.133330,1.39821182e-05,24.35,0.8745,"7/7 gates, half size: no creator history"
 2026-12-24T21:33:22+00:00,paper,CI,buy,282855.667288,8.629712004e-05,24.41,0.2311,"7/7 gates, half size: no creator history"
+2026-12-24T21:36:20+00:00,paper,CI,sell,282855.667288,5.28128149e-05,14.94,0.0000,stop (-39%)
+2026-12-24T21:38:21+00:00,paper,Fuck,sell,1741577.133330,7.787528178e-06,13.56,0.0000,stop (-44%)
+2026-12-24T21:42:21+00:00,paper,Punk,buy,3119263.472808,7.644255766e-06,23.84,0.2691,"7/7 gates, half size: no creator history"
+2026-12-24T21:42:24+00:00,paper,Staking,buy,1334868.765453,1.786276554e-05,23.84,1.5254,"7/7 gates, half size: no creator history"
+2026-12-24T21:44:20+00:00,paper,Punk,sell,3119263.472808,5.14227161e-06,16.04,0.0000,stop (-33%)
