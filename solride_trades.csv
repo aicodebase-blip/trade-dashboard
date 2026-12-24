@@ -404,3 +404,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T13:40:14+00:00,paper,SNOWBAG,sell,572069.964654,6.509924013e-06,3.72,0.0000,stop: 5-min close -30% after first hour (-32%)
 2026-12-24T13:49:14+00:00,paper,STABLEHOUSE,sell,168337.818752,7.667320449e-06,1.29,0.0000,floor -60% (-76%)
 2026-12-24T14:19:17+00:00,paper,MACHINE,buy,410379.661302,1.273761479e-05,5.23,0.0000,"7/7 gates, 23m old, liq $0, top-10 26%, half size: no creator history"
+2026-12-24T14:32:19+00:00,paper,ZHELTER,buy,782059.465358,6.655348218e-06,5.20,0.0000,"7/7 gates, 15m old, liq $0, top-10 16%, half size: no creator history"
+2026-12-24T14:37:19+00:00,paper,Pingu,sell,556012.563045,1.369919046e-05,7.62,0.0000,end of test
+2026-12-24T14:37:20+00:00,paper,ZCAT,sell,1088309.087943,4.508627241e-06,4.91,0.0000,end of test
+2026-12-24T14:37:20+00:00,paper,LASTMINUTE,sell,4625185.563394,1.880394393e-06,8.70,0.0000,end of test
+2026-12-24T14:37:21+00:00,paper,MACHINE,sell,410379.661302,1.19848727e-05,4.92,0.0000,end of test
+2026-12-24T14:37:21+00:00,paper,ZHELTER,sell,782059.465358,7.32920098e-06,5.73,0.0000,end of test

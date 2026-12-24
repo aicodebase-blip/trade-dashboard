@@ -495,3 +495,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T13:32:17+00:00,paper,STABLEHOUSE,buy,370188.692895,2.701325079e-05,10.00,0.0000,"deep_pool: 9m old, liq $11,462, quote -20% vs screen (testing)"
 2026-12-24T13:32:23+00:00,paper,REWATCH,buy,2016802.631653,4.958343391e-06,10.00,1.5093,"runner: 25m old, liq $0, quote +18% vs screen (paused)"
 2026-12-24T13:41:12+00:00,paper,STABLEHOUSE,sell,370188.692895,4.719667114e-05,17.47,0.0000,deep_pool: target +50% (+75%)
+2026-12-24T14:29:13+00:00,paper,REWATCH,sell,2016802.631653,3.393208583e-06,6.84,0.0000,runner: stop -30% (-30%)
+2026-12-24T14:33:18+00:00,paper,RUDOLPH,buy,158688.621993,6.301649025e-05,10.00,0.0359,"deep_pool: 12m old, liq $16,345, quote -1% vs screen (testing)"
+2026-12-24T14:33:19+00:00,paper,RUDOLPH,buy,160893.111868,6.215306475e-05,10.00,0.0000,"runner: 12m old, liq $16,345, quote -1% vs screen (paused)"
+2026-12-24T14:37:15+00:00,paper,RUDOLPH,sell,158688.621993,5.592967466e-05,8.88,0.0000,deep_pool: end of test
+2026-12-24T14:37:15+00:00,paper,RUDOLPH,sell,160893.111868,5.999820557e-05,9.65,0.0000,runner: end of test

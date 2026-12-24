@@ -25,3 +25,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T13:40:07+00:00,paper,STABLEHOUSE,sell,815582.182230,4.376211347e-05,35.69,0.0000,target (+45%)
 2026-12-24T14:19:12+00:00,paper,MACHINE,buy,1930737.713130,1.28510876e-05,24.81,0.5234,"7/7 gates, half size: no creator history"
 2026-12-24T14:25:07+00:00,paper,MACHINE,sell,1930737.713130,8.798916541e-06,16.99,0.0000,stop (-32%)
+2026-12-24T14:32:10+00:00,paper,ZHELTER,buy,3643895.155651,6.7555422e-06,24.62,0.0000,"7/7 gates, half size: no creator history"

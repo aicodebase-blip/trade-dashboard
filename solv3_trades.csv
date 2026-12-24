@@ -112,3 +112,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T10:14:58+00:00,paper,GOAT,sell,337662.013859,0.0001187287505,40.09,0.0000,target (+48.8%)
 2026-12-24T13:41:35+00:00,paper,STABLEHOUSE,buy,540722.097268,5.074367348e-05,27.44,1.8783,"1.56x after 10 min, sell at +50%"
 2026-12-24T14:04:40+00:00,paper,BIT,buy,255415.137598,0.0001016485331,25.96,0.0000,"4.30x after 10 min, sell at +50%"
+2026-12-24T14:42:38+00:00,paper,RUDOLPH,buy,388317.686702,6.647808457e-05,25.81,2.1622,"1.09x after 10 min, sell at +50%"
