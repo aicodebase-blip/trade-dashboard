@@ -414,3 +414,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T00:26:38+00:00,ZBALL,21dsjBi5vYRYNiJDAvVHf82j7JGK8QmuppvdqCqWpump,1798070183,2.428e-05,0,,veto,FAIL: round trip loses 11.1%
 2026-12-24T00:29:24+00:00,MEOWQ,58hKaBMEbAzNRFuH8uMDavqYJLGc1nfobJG4uE8epump,1798070362,2.02e-05,0,0.460,skip,"price 0.46x, needs 1.5x"
 2026-12-24T00:36:27+00:00,bankrupt,AbBkpmV3W7LdADZuAb5wMAps4kp2jNJJSzW4t1eZpump,1798070783,2.806e-05,9776,1.111,skip,"price 1.11x, needs 1.5x"
+2026-12-24T00:39:28+00:00,MANLETS,GZjEvTYqkYjCEHqFiv4qRkq35GxnMBhYTx4FALhfkzHn,1798070962,2.553e-05,10257,0.995,skip,"price 1.00x, needs 1.5x"
+2026-12-24T00:40:28+00:00,AHRI,4WFtyo8pjK5FsvZvSy6UsR48xtWSFh9b7SkB5tPApump,1798071023,1.265e-05,0,0.914,skip,"price 0.91x, needs 1.5x"

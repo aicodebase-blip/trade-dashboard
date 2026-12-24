@@ -310,3 +310,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T00:30:02+00:00,paper,bobbles,sell,282082.288572,6.053191105e-06,1.71,0.0000,stop: 5-min close -30% after first hour (-50%)
 2026-12-24T00:31:07+00:00,paper,MEOWQ,sell,282412.233405,2.007441367e-06,0.57,0.0000,floor -60% (-62%)
 2026-12-24T00:35:02+00:00,paper,GIVEMAS,sell,43840.261631,8.916189946e-05,3.91,0.0000,stop: 5-min close -30% after first hour (-34%)
+2026-12-24T00:44:02+00:00,paper,AHRI,sell,490078.189500,2.269462351e-06,1.11,0.0000,floor -60% (-78%)
+2026-12-24T00:50:06+00:00,paper,Lamiscope,sell,719148.660739,4.006430321e-06,2.88,0.0000,stop: 5-min close -30% after first hour (-51%)

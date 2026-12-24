@@ -417,3 +417,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T00:07:27+00:00,paper,20267,sell,795445.502085,9.211620382e-06,7.33,0.0000,survivor: stop -10% (-20%)
 2026-12-24T00:09:26+00:00,paper,bankrupt,sell,299517.758196,2.286444731e-05,6.85,0.0000,surge: stop -30% (-31%)
 2026-12-24T00:09:35+00:00,paper,MANLETS,buy,343898.470113,2.907834977e-05,10.00,1.2203,"deep_pool: 164m old, liq $10,257, quote +14% vs screen (testing)"
+2026-12-24T00:38:32+00:00,paper,CLANKER,buy,627955.366407,1.592469869e-05,10.00,0.0000,"runner: 31m old, liq $8,517, quote -6% vs screen (paused)"
+2026-12-24T00:40:27+00:00,paper,MANLETS,sell,343898.470113,2.463310464e-05,8.47,0.0000,deep_pool: time limit 30m (-13%)
