@@ -337,3 +337,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T03:11:08+00:00,paper,T800,buy,666025.970550,8.329221163e-06,5.55,0.0000,"7/7 gates, 6m old, liq $0, top-10 26%, half size: no creator history"
 2026-12-24T03:13:07+00:00,paper,LDOGE,buy,51873.109894,0.0001074623724,5.57,0.5183,"7/7 gates, 6m old, liq $19,448, top-10 21%, half size: no creator history"
 2026-12-24T03:18:04+00:00,paper,T800,sell,666025.970550,2.988380466e-06,1.99,0.0000,floor -60% (-65%)
+2026-12-24T03:31:10+00:00,paper,LDOGE,sell,51873.109894,1.339711464e-06,0.07,0.0000,"rug guard: liquidity pulled (33% of pool depth gone in 5 min, now $1,537) (-99%)"
