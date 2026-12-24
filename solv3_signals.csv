@@ -408,3 +408,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T23:39:32+00:00,BTCKEK,DN4mWRswgypfbLaZaypvn9q8D15emjaqAvZCn2KKpump,1798068558,0.0001714,26205,,veto,FAIL: Creator history of rugged tokens
 2026-12-23T23:41:18+00:00,fug,G95tVtDYpuaNJtxT7PqT2Lcp36jHFzS68twGUJjnpump,1798068678,2.645e-05,9840,,skip,"pool $9,840 at first sight"
 2026-12-23T23:44:21+00:00,GIVEMAS,3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump,1798068859,0.000145,24026,1.003,bought,"$30.19, round trip -2.6%"
+2026-12-23T23:56:40+00:00,Lamiscope,LamiGPr7V1p6FMZo6jUygEtPGA7cz4LqLTVrc7cBwgY,1798069586,7.628e-06,0,,skip,pool $0 at first sight
+2026-12-23T23:56:40+00:00,SI,DVd4TopCBsrCJnjhuNsLESVAnJLvQguC7y1HXMBUpump,1798069586,2.41e-06,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-24T00:04:28+00:00,20267,7D7JNGiGyRsLS2UcZiaH6b3E5WbqYMsT74NBketEpump,1798070061,1.059e-05,0,,skip,pool $0 at first sight
+2026-12-24T00:06:29+00:00,ZBALL,21dsjBi5vYRYNiJDAvVHf82j7JGK8QmuppvdqCqWpump,1798070183,2.428e-05,0,,veto,FAIL: round trip loses 11.1%

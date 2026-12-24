@@ -407,3 +407,10 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T23:31:31+00:00,paper,fug,buy,364460.028321,2.743785113e-05,10.00,0.8593,"runner: 4m old, liq $9,566, quote +10% vs screen (paused)"
 2026-12-23T23:33:26+00:00,paper,fug,sell,364460.028321,6.709158234e-06,2.45,0.0000,runner: stop -30% (-72%)
 2026-12-23T23:34:31+00:00,paper,GIVEMAS,buy,69979.449708,0.0001428990945,10.00,0.0000,"deep_pool: 10m old, liq $24,098, quote -2% vs screen (testing)"
+2026-12-23T23:54:31+00:00,paper,20267,buy,795445.502085,1.25715715e-05,10.00,1.5762,"survivor: 70m old, liq $0, quote +19% vs screen (paused)"
+2026-12-23T23:59:31+00:00,paper,MEOWQ,buy,479995.758296,2.083351744e-05,10.00,1.3217,"fresh: 4m old, liq $0, quote +15% vs screen (paused)"
+2026-12-23T23:59:32+00:00,paper,MEOWQ,buy,478483.619845,2.089935702e-05,10.00,1.3490,"runner: 4m old, liq $0, quote +15% vs screen (paused)"
+2026-12-24T00:01:26+00:00,paper,MEOWQ,sell,479995.758296,1.67555439e-05,8.04,0.0000,fresh: stop -30% (-33%)
+2026-12-24T00:01:27+00:00,paper,MEOWQ,sell,478483.619845,1.672171767e-05,8.00,0.0000,runner: stop -30% (-33%)
+2026-12-24T00:04:26+00:00,paper,GIVEMAS,sell,69979.449708,9.099508537e-05,6.37,0.0000,deep_pool: stop -30% (-38%)
+2026-12-24T00:06:33+00:00,paper,bankrupt,buy,299517.758196,3.338700203e-05,10.00,1.5955,"surge: 0m old, liq $9,776, quote +19% vs screen (paused)"

@@ -403,3 +403,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-23T23:49:22+00:00,rAgency,6EPwAh9r9KqfThzurjHwgeZS5QmFKb3XhuqrzVbvpump,1798067956,3.24e-05,11043,0.356,skip,"price 0.36x, needs 1.5x"
 2026-12-23T23:49:22+00:00,LCATS,3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH,1798067956,3.213e-05,0,0.892,skip,"price 0.89x, needs 1.5x"
 2026-12-23T23:49:22+00:00,bobbles,6AoNtiCx5AfaifcYSfLubCrNBeA6FBt2kQbM7hkVpump,1798067956,1.293e-05,0,1.193,skip,"price 1.19x, needs 1.5x"
+2026-12-23T23:50:22+00:00,SC,5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump,1798068016,0.0001298,22584,0.787,skip,"price 0.79x, needs 1.5x"
+2026-12-23T23:56:25+00:00,FOMOC,4D4Ra7Dijb9vU7xN5xprD4ZNKswPa9rWcGabDHFzpump,1798068378,1.052e-05,0,0.159,skip,"price 0.16x, needs 1.5x"
+2026-12-23T23:59:26+00:00,BTCKEK,DN4mWRswgypfbLaZaypvn9q8D15emjaqAvZCn2KKpump,1798068558,0.0001714,26205,,veto,FAIL: Creator history of rugged tokens
+2026-12-24T00:01:27+00:00,fug,G95tVtDYpuaNJtxT7PqT2Lcp36jHFzS68twGUJjnpump,1798068678,2.645e-05,9840,0.054,skip,"price 0.05x, needs 1.5x"
+2026-12-24T00:04:28+00:00,GIVEMAS,3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump,1798068859,0.000145,24026,0.611,skip,"price 0.61x, needs 1.5x"
