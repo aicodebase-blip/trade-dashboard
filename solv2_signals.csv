@@ -427,3 +427,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T01:39:40+00:00,RUNERY,5ax5qwZbhNnsfvR2HgaULJWssXjxUddfQitWy1tDpump,1798074569,3.345e-06,0,3.537,bought,"$93.73, round trip -6.3%"
 2026-12-24T01:43:40+00:00,ELLIGATOR,2oDo36eCTkvgseumFvaxhJJyLzMxbw49bhhNTxNsETCH,1798074815,1.587e-05,9679,0.458,skip,"price 0.46x, needs 1.5x"
 2026-12-24T01:49:43+00:00,Mameshiba,AVG9ki1G8PuEPXCerLUAfLoikxEH2k1vu2zAyVKjpump,1798075172,1.652e-05,0,0.156,skip,"price 0.16x, needs 1.5x"
+2026-12-24T02:00:47+00:00,Mameshiba,BgERAUnLDqm96sJtpiHdYULSeLrszSpYunLGpjrXpump,1798075833,1.75e-05,7700,0.536,skip,"price 0.54x, needs 1.5x"
+2026-12-24T02:00:47+00:00,QRTX,AEq7H6BXZDuWJ87RxREk4AKz9wxyDG4y2sfaXUcQpump,1798075833,1.785e-05,0,0.411,skip,"price 0.41x, needs 1.5x"
+2026-12-24T02:09:36+00:00,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,1798076373,1.124e-05,0,0.967,skip,"price 0.97x, needs 1.5x"
+2026-12-24T02:09:36+00:00,pENGINE,9GkAnhVPSVuW67G7if6yCftTGHvoRmdu2fmiR2wwpump,1798076373,1.208e-05,0,0.746,skip,"price 0.75x, needs 1.5x"

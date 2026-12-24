@@ -322,3 +322,11 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T01:30:13+00:00,paper,QRTX,buy,317724.451921,1.837012443e-05,5.84,0.3368,"7/7 gates, 8m old, liq $0, top-10 19%, half size: no creator history"
 2026-12-24T01:39:06+00:00,paper,Pingu,buy,556012.563045,1.046132506e-05,5.82,0.4077,"7/7 gates, 41m old, liq $0, top-10 21%, half size: no creator history"
 2026-12-24T01:41:03+00:00,paper,RUDOLPH,sell,227216.432823,1.002574493e-05,2.28,0.0000,floor -60% (-60%)
+2026-12-24T01:57:06+00:00,paper,COMPED,buy,1085314.906449,1.062706176e-05,11.53,0.0000,"7/7 gates, 11m old, liq $0, top-10 17%"
+2026-12-24T02:01:03+00:00,paper,QRTX,sell,317724.451921,6.933756551e-06,2.20,0.0000,floor -60% (-62%)
+2026-12-24T02:03:07+00:00,paper,SPHINCS+,buy,669073.017592,8.540748617e-06,5.71,0.4996,"7/7 gates, 46m old, liq $0, top-10 24%, half size: no creator history"
+2026-12-24T02:04:07+00:00,paper,creb,buy,797097.927015,7.164798453e-06,5.71,0.1983,"7/7 gates, 20m old, liq $0, top-10 19%, half size: no creator history"
+2026-12-24T02:05:03+00:00,paper,COMPED,sell,1085314.906449,2.238002063e-06,2.43,0.0000,floor -60% (-70%)
+2026-12-24T02:06:07+00:00,paper,ZOLC,buy,48219.926999,0.0002343886318,11.30,0.0000,"7/7 gates, 5m old, liq $32,255, top-10 25%"
+2026-12-24T02:08:05+00:00,paper,ZOLC,sell,48219.926999,9.712582103e-05,4.68,0.0000,floor -60% (-63%)
+2026-12-24T02:10:03+00:00,paper,LCATS,sell,97939.738749,2.329405846e-05,2.28,0.0000,stop: 5-min close -30% after first hour (-29%)
