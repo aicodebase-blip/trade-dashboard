@@ -554,3 +554,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T19:48:50+00:00,WELP,5boWQHarbxqr2yttprvV6KDcHM74LDvqSoH3R8Bhpump,1798139916,4.505e-06,3393,0.699,skip,"price 0.70x, needs 1.5x"
 2026-12-24T19:50:48+00:00,ZPAY,GhWqmrdy2ZMGEXaN1hv7RMn4FjNGpSwAi5MhT4sCpump,1798140034,1.005e-05,0,1.282,skip,"price 1.28x, needs 1.5x"
 2026-12-24T20:01:40+00:00,GRINCH,5y1YJJyc2R4SRAik1i7xtestkLnUKwVWKVM49jqcvaw6,1798140696,2.03e-05,9991,2.007,skip,"too costly to trade: impact 4.5%, round trip -4.9%"
+2026-12-24T20:16:44+00:00,EUREKA,HLbVUpG79NuPDPmpmbLoq4hNXn7NDQAmBuaXAjvsZMK7,1798141597,1.102e-05,0,0.341,skip,"price 0.34x, needs 1.5x"
+2026-12-24T20:20:48+00:00,WICK,HtZH721jtGUkLtH8KPZt6ZSi8sMPLZupZwyE2zD7pump,1798141838,1.148e-05,0,2.750,bought,"$113.68, round trip -3.4%"
+2026-12-24T20:21:46+00:00,Chris,Bx6iK9cBA8GVtpFNHrwFxDNtWNqJtScVSUbtuNaQpump,1798141898,7.011e-06,0,0.423,skip,"price 0.42x, needs 1.5x"
