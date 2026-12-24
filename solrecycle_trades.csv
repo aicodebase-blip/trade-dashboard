@@ -1,3 +1,5 @@
 time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T09:10:21+00:00,paper,NICHOLAS,buy,2302350.306439,1.085846925e-05,25.00,1.4009,"7/7 gates, half size: no creator history"
 2026-12-24T09:27:16+00:00,paper,NICHOLAS,sell,2302350.306439,1.413309647e-05,32.54,0.0000,target (+30%)
+2026-12-24T09:58:23+00:00,paper,PAIR,buy,1435970.626490,1.754108546e-05,25.19,0.5472,"7/7 gates, half size: no creator history"
+2026-12-24T10:00:17+00:00,paper,PAIR,sell,1435970.626490,3.390797423e-05,48.69,0.0000,target (+93%)

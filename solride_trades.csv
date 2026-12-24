@@ -382,3 +382,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T09:35:29+00:00,paper,GOAT,sell,56058.428236,5.303149042e-05,2.97,0.0000,stop: 5-min close -30% after first hour (-45%)
 2026-12-24T09:36:32+00:00,paper,NICHOLAS,sell,249254.236484,2.011473935e-05,5.01,0.0000,half at 2x (+108%): rest is house money
 2026-12-24T09:38:26+00:00,paper,ZECT,sell,28146.545984,0.00020424634,5.75,0.0000,half at 2x (+114%): rest is house money
+2026-12-24T09:58:30+00:00,paper,PAIR,buy,287702.571055,1.900258766e-05,5.47,0.2654,"7/7 gates, 7m old, liq $0, top-10 25%, half size: no creator history"
+2026-12-24T10:01:24+00:00,paper,PAIR,sell,143851.285527,5.258302679e-05,7.56,0.0000,half at 2x (+165%): rest is house money
+2026-12-24T10:01:28+00:00,paper,PAIR,buy,188753.731118,5.297908519e-05,10.00,0.5038,"add-on: runner at 2.6x, gates re-checked"
+2026-12-24T10:05:24+00:00,paper,NICHOLAS,sell,249254.236484,1.580274043e-05,3.94,0.0000,trail -30% on 5-min close from 2.8x peak (plain) (+48%)
