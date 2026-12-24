@@ -1,5 +1,5 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,entry,2026-12-24T01:39:06Z,531,5.82,6.44,1.13,1.86,waiting for 2x,,0.7,34,25,22.0,
+open,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,entry,2026-12-24T01:39:06Z,546,5.82,6.32,1.12,1.86,waiting for 2x,,0.6,19,21,22.0,
 closed,PAIR,,add-on,,19,10.00,8.51,0.85,1.84,,,,,,,add-on: parent closed (trail -45% on 5-min close from 5.1x peak (runner) (+114%))
 closed,PAIR,,entry,,22,5.47,13.79,2.52,5.13,runner,,,,,,trail -45% on 5-min close from 5.1x peak (runner) (+114%)
 closed,ZECT,,entry,,63,5.40,7.46,1.38,2.14,,,,,,,stop: 5-min close -30% after first hour (-36%)
