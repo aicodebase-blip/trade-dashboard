@@ -118,3 +118,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T15:53:50+00:00,paper,SantaHat,buy,291798.824882,8.133470337e-05,23.73,1.1627,"1.36x after 10 min, sell at +50%"
 2026-12-24T16:18:52+00:00,paper,SantaHat,sell,291798.824882,0.0001170906018,34.17,0.0000,target (+44.0%)
 2026-12-24T16:20:54+00:00,paper,XMASMOON,buy,188353.991791,0.0001272832622,23.97,0.0000,"1.16x after 10 min, sell at +50%"
+2026-12-24T18:41:21+00:00,paper,XMASS,buy,222468.671985,9.950293315e-05,22.14,0.7704,"1.01x after 10 min, sell at +50%"
