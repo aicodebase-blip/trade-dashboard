@@ -1,8 +1,9 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,GOLEM,5hxMwh5Q7dqCQnABMa5rhx37WnGjjotEX4hYfBX9pump,entry,2026-12-24T03:09:09Z,230,5.55,9.51,1.68,1.97,waiting for 2x,,0.3,66,57,22.0,
-open,PUMPBOOK,B5hLR9k5tc9jZwf7yqFD7XuAqqrQ7LRNTPxDsXk6book,entry,2026-12-24T06:06:09Z,53,10.69,8.84,0.74,1.96,first hour,,0.1,418,348,30.0,
-open,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,entry,2026-12-24T01:39:06Z,320,5.82,9.26,1.61,1.86,waiting for 2x,,0.9,79,39,22.0,
-open,SELFWARE,6hDfyQZeNYWU2cKEum9DgtUvDWA9tTt6k2MrKxiMpump,entry,2026-12-24T06:21:11Z,38,5.25,6.56,1.27,1.83,first hour,,0.3,199,167,28.0,
+open,GOLEM,5hxMwh5Q7dqCQnABMa5rhx37WnGjjotEX4hYfBX9pump,entry,2026-12-24T03:09:09Z,250,5.55,11.04,2.13,2.13,house money,,0.6,124,84,22.0,
+open,PUMPBOOK,B5hLR9k5tc9jZwf7yqFD7XuAqqrQ7LRNTPxDsXk6book,entry,2026-12-24T06:06:09Z,73,10.69,10.91,1.01,1.96,waiting for 2x,,0.1,495,408,29.0,
+open,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,entry,2026-12-24T01:39:06Z,340,5.82,9.47,1.65,1.86,waiting for 2x,,0.7,65,23,22.0,
+open,SELFWARE,6hDfyQZeNYWU2cKEum9DgtUvDWA9tTt6k2MrKxiMpump,entry,2026-12-24T06:21:11Z,58,5.25,7.24,1.40,1.83,first hour,,0.4,245,191,28.0,
+open,Christmas,3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump,entry,2026-12-24T07:06:09Z,13,5.22,9.64,1.65,1.65,first hour,,0.8,390,293,27.0,
 closed,BEARS,,entry,,2,5.33,1.32,0.25,1.00,,,,,,,floor -60% (-75%)
 closed,ELF,,entry,,23,5.19,7.02,1.35,4.22,,,,,,,trail -30% on 5-min close from 2.7x peak (plain) (-58%)
 closed,SANTA,,entry,,7,5.20,4.96,0.95,2.22,,,,,,,floor -60% (-62%)

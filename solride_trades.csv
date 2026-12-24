@@ -361,3 +361,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T06:21:11+00:00,paper,SELFWARE,buy,258603.131580,2.029093257e-05,5.25,0.0000,"7/7 gates, 117m old, liq $8,456, top-10 29%, half size: no creator history"
 2026-12-24T06:45:09+00:00,paper,BEARS,buy,662521.595701,8.039757145e-06,5.33,0.2138,"7/7 gates, 3m old, liq $0, top-10 24%, half size: no creator history"
 2026-12-24T06:47:06+00:00,paper,BEARS,sell,662521.595701,1.990540397e-06,1.32,0.0000,floor -60% (-75%)
+2026-12-24T07:03:06+00:00,paper,GOLEM,sell,273164.901419,1.961737387e-05,5.36,0.0000,half at 2x (+103%): rest is house money
+2026-12-24T07:06:09+00:00,paper,Christmas,buy,339210.147772,1.539153625e-05,5.22,0.3160,"7/7 gates, 3m old, liq $0, top-10 27%, half size: no creator history"
