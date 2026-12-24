@@ -89,3 +89,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T23:29:30+00:00,paper,rAgency,buy,788399.527723,3.915872513e-05,30.87,0.0000,"1.37x after 10 min, sell at +50%"
 2026-12-23T23:44:21+00:00,paper,GIVEMAS,buy,199013.652388,0.000151697096,30.19,1.2532,"1.00x after 10 min, sell at +50%"
 2026-12-23T23:57:56+00:00,paper,ZPAD,sell,452041.221481,4.472481499e-05,20.22,0.0000,time limit 360 min (-40.9%)
+2026-12-24T00:19:37+00:00,paper,MANLETS,buy,1000846.086242,2.913785143e-05,29.16,0.7685,"1.11x after 10 min, sell at +50%"

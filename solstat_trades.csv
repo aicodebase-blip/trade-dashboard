@@ -414,3 +414,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T00:01:27+00:00,paper,MEOWQ,sell,478483.619845,1.672171767e-05,8.00,0.0000,runner: stop -30% (-33%)
 2026-12-24T00:04:26+00:00,paper,GIVEMAS,sell,69979.449708,9.099508537e-05,6.37,0.0000,deep_pool: stop -30% (-38%)
 2026-12-24T00:06:33+00:00,paper,bankrupt,buy,299517.758196,3.338700203e-05,10.00,1.5955,"surge: 0m old, liq $9,776, quote +19% vs screen (paused)"
+2026-12-24T00:07:27+00:00,paper,20267,sell,795445.502085,9.211620382e-06,7.33,0.0000,survivor: stop -10% (-20%)
+2026-12-24T00:09:26+00:00,paper,bankrupt,sell,299517.758196,2.286444731e-05,6.85,0.0000,surge: stop -30% (-31%)
+2026-12-24T00:09:35+00:00,paper,MANLETS,buy,343898.470113,2.907834977e-05,10.00,1.2203,"deep_pool: 164m old, liq $10,257, quote +14% vs screen (testing)"

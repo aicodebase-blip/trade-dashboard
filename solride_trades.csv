@@ -306,3 +306,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-23T23:46:06+00:00,paper,Lamiscope,buy,719148.660739,8.469546513e-06,6.09,0.6052,"7/7 gates, 4m old, liq $0, top-10 15%, half size: no creator history"
 2026-12-23T23:55:02+00:00,paper,XMAS,sell,22108.470773,0.0001071665256,2.37,0.0000,stop: 5-min close -30% after first hour (-26%)
 2026-12-23T23:59:05+00:00,paper,MEOWQ,buy,282412.233405,2.152063e-05,6.08,0.3730,"7/7 gates, 4m old, liq $0, top-10 20%, half size: no creator history"
+2026-12-24T00:10:05+00:00,paper,AHRI,buy,490078.189500,1.236843224e-05,6.06,0.0000,"7/7 gates, 15m old, liq $0, top-10 12%, half size: no creator history"

@@ -1,10 +1,11 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,bobbles,6AoNtiCx5AfaifcYSfLubCrNBeA6FBt2kQbM7hkVpump,entry,2026-12-23T23:19:12Z,47,6.44,9.98,1.02,2.11,house money,,0.2,746,600,30.0,
-open,Lamiscope,LamiGPr7V1p6FMZo6jUygEtPGA7cz4LqLTVrc7cBwgY,entry,2026-12-23T23:46:06Z,20,6.09,5.66,0.96,1.54,first hour,,0.4,1254,857,16.0,
-open,GIVEMAS,3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump,entry,2026-12-23T23:34:04Z,32,6.16,3.83,0.61,1.11,first hour,,0.3,3896,1532,8.0,
-open,SC,5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump,entry,2026-12-23T23:20:04Z,46,6.44,6.55,1.03,1.03,first hour,,0.3,5155,1139,16.0,
-open,LCATS,3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH,entry,2026-12-23T23:19:08Z,47,6.44,5.35,0.85,1.00,first hour,,0.0,26,60,25.0,
-open,MEOWQ,58hKaBMEbAzNRFuH8uMDavqYJLGc1nfobJG4uE8epump,entry,2026-12-23T23:59:05Z,7,6.08,4.77,0.71,1.00,first hour,,0.5,1095,831,20.0,
+open,bobbles,6AoNtiCx5AfaifcYSfLubCrNBeA6FBt2kQbM7hkVpump,entry,2026-12-23T23:19:12Z,63,6.44,9.81,0.97,2.11,house money,,0.2,829,673,33.0,
+open,Lamiscope,LamiGPr7V1p6FMZo6jUygEtPGA7cz4LqLTVrc7cBwgY,entry,2026-12-23T23:46:06Z,36,6.09,4.84,0.83,1.54,first hour,,0.3,1382,987,19.0,
+open,AHRI,4WFtyo8pjK5FsvZvSy6UsR48xtWSFh9b7SkB5tPApump,entry,2026-12-24T00:10:05Z,12,6.06,7.77,1.36,1.36,first hour,,0.6,1150,797,12.0,
+open,GIVEMAS,3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump,entry,2026-12-23T23:34:04Z,48,6.16,5.26,0.87,1.11,first hour,,0.3,5074,1931,8.0,
+open,SC,5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump,entry,2026-12-23T23:20:04Z,62,6.44,6.60,0.98,1.06,waiting for 2x,,0.1,4958,1104,14.0,
+open,LCATS,3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH,entry,2026-12-23T23:19:08Z,63,6.44,5.26,0.83,1.00,waiting for 2x,,0.0,13,39,25.0,
+open,MEOWQ,58hKaBMEbAzNRFuH8uMDavqYJLGc1nfobJG4uE8epump,entry,2026-12-23T23:59:05Z,23,6.08,4.04,0.69,1.00,first hour,,0.2,1303,1074,32.0,
 closed,XMAS,,entry,,62,6.35,9.67,1.52,2.23,,,,,,,stop: 5-min close -30% after first hour (-26%)
 closed,VIBED,,entry,,180,6.59,6.23,0.95,1.00,,,,,,,stale: never reached 1.5x in 3h (-4%)
 closed,MLDSA44,,entry,,180,6.59,4.79,0.73,1.00,,,,,,,stale: never reached 1.5x in 3h (-26%)
