@@ -548,3 +548,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T19:19:20+00:00,Cater ,7pjb4yDH4rSNNnkKdCngakLRgmPRakAVHxZLL5zBpump,1798138153,5.066e-06,3970,0.349,skip,"price 0.35x, needs 1.5x"
 2026-12-24T19:20:20+00:00,SA,ETFrbEfEPmLiBVPNRDbRXYzDaLQrpqxDogkazWzspump,1798138213,9.397e-05,31014,1.341,skip,"price 1.34x, needs 1.5x"
 2026-12-24T19:24:24+00:00,CLANKER,5jtko5n38dMBwUt5tTJWCrbhMCmSLb9cDjH8TsXmpHTV,1798138454,4.832e-06,1,1.987,skip,"too costly to trade: impact 4.1%, round trip --4.5%"
+2026-12-24T19:31:25+00:00,SEALX,7yHvbLxa4NMpifPty4MKmJH78nkuTnKdUry9PfponvSu,1798138874,2.644e-05,10612,1.447,skip,"price 1.45x, needs 1.5x"
