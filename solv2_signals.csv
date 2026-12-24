@@ -433,3 +433,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T02:09:36+00:00,pENGINE,9GkAnhVPSVuW67G7if6yCftTGHvoRmdu2fmiR2wwpump,1798076373,1.208e-05,0,0.746,skip,"price 0.75x, needs 1.5x"
 2026-12-24T02:16:54+00:00,friend,5wWXh7J4yvTkTeUcbd52ZY4797eaxebzodbsscidpump,1798076801,4.776e-06,0,0.378,skip,"price 0.38x, needs 1.5x"
 2026-12-24T02:27:44+00:00,COMPED,ATa99z5zZxivkzsng6CwpiD9Rct6mhgdfEJEqqZ3pump,1798077455,1.067e-05,0,0.178,skip,"price 0.18x, needs 1.5x"
+2026-12-24T02:33:46+00:00,SPHINCS+,9CRkwDJRhhDzh1fhfzJWL3zghPXFzMDDRTH2Tv5spump,1798077819,7.831e-06,0,0.966,skip,"price 0.97x, needs 1.5x"
+2026-12-24T02:34:46+00:00,creb,29stg6ieo5NDQh4jG5DLUSGWHHSePtLSJ9sysPEQcreb,1798077879,7.053e-06,0,1.113,skip,"price 1.11x, needs 1.5x"
+2026-12-24T02:36:49+00:00,ZOLC,E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump,1798077996,0.0002051,28969,1.831,bought,"$95.87, round trip -2.9%"
