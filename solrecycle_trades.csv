@@ -42,3 +42,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T16:26:09+00:00,paper,Niche,sell,2711914.853785,3.640715337e-06,9.87,0.0000,stop (-60%)
 2026-12-24T16:27:08+00:00,paper,XMASMOON,sell,193339.753727,0.0001713482218,33.13,0.0000,target (+35%)
 2026-12-24T16:31:11+00:00,paper,VTC,buy,1602661.700940,1.519943898e-05,24.36,2.2909,"7/7 gates, half size: no creator history"
+2026-12-24T16:49:09+00:00,paper,VTC,sell,1602661.700940,2.28923384e-05,36.69,0.0000,target (+51%)
