@@ -482,3 +482,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T09:47:37+00:00,ZECT,699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump,1798103846,9.108e-05,25017,0.767,skip,"price 0.77x, needs 1.5x"
 2026-12-24T10:14:26+00:00,RSI,6ar4nHRTmCRgoixBSuWgwK2oKAqpDP75WGx1HCtPVQ2p,1798105466,1.734e-05,9825,,veto,FAIL: transfer tax can be changed
 2026-12-24T10:28:31+00:00,PAIR,efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump,1798106307,1.808e-05,0,6.256,bought,"$100.75, round trip -4.0%"
+2026-12-24T11:25:45+00:00,SNOWBAG,6gvHQ8GariBzaazMPcC15UFuBVycQGo2GY4nuo1dfhJU,1798109730,9.876e-06,0,0.854,skip,"price 0.85x, needs 1.5x"
+2026-12-24T11:28:30+00:00,MR,FwpG4GjaG4obRW83rDHFpahEYSdu63M5KgNQpksvpump,1798109910,1.927e-05,0,0.153,skip,"price 0.15x, needs 1.5x"

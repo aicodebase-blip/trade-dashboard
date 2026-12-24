@@ -1,6 +1,7 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,entry,2026-12-24T01:39:06Z,579,5.82,6.61,1.15,1.86,waiting for 2x,,0.3,21,24,22.0,
-open,SNOWBAG,6gvHQ8GariBzaazMPcC15UFuBVycQGo2GY4nuo1dfhJU,entry,2026-12-24T10:55:27Z,23,5.49,5.06,0.92,1.20,first hour,,0.7,1141,756,25.0,
+open,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,entry,2026-12-24T01:39:06Z,610,5.82,6.82,1.19,1.86,waiting for 2x,,0.3,26,18,22.0,
+open,SNOWBAG,6gvHQ8GariBzaazMPcC15UFuBVycQGo2GY4nuo1dfhJU,entry,2026-12-24T10:55:27Z,54,5.49,5.34,1.03,1.20,first hour,,0.3,662,443,26.0,
+open,BEARINCH,CXUGJRBasxRFiVu6oe3F5ybfgTE3PCsd7NAFmy5xbear,entry,2026-12-24T11:44:27Z,5,5.50,4.74,0.91,1.10,first hour,,0.7,1366,929,23.0,
 closed,PAIR,,add-on,,19,10.00,8.51,0.85,1.84,,,,,,,add-on: parent closed (trail -45% on 5-min close from 5.1x peak (runner) (+114%))
 closed,PAIR,,entry,,22,5.47,13.79,2.52,5.13,runner,,,,,,trail -45% on 5-min close from 5.1x peak (runner) (+114%)
 closed,ZECT,,entry,,63,5.40,7.46,1.38,2.14,,,,,,,stop: 5-min close -30% after first hour (-36%)
