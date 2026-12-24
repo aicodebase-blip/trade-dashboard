@@ -354,3 +354,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T05:44:08+00:00,paper,SANTA,buy,258374.118746,2.012554762e-05,5.20,0.0000,"7/7 gates, 1m old, liq $8,267, top-10 24%, half size: no creator history"
 2026-12-24T05:49:08+00:00,paper,SANTA,sell,129187.059373,3.265961793e-05,4.22,0.0000,half at 2x (+122%): rest is house money
 2026-12-24T05:51:05+00:00,paper,SANTA,sell,129187.059373,5.701259891e-06,0.74,0.0000,floor -60% (-62%)
+2026-12-24T05:57:08+00:00,paper,ELF,buy,687735.504853,7.552179853e-06,5.19,0.3770,"7/7 gates, 10m old, liq $0, top-10 24%, half size: no creator history"
+2026-12-24T06:06:05+00:00,paper,ELF,sell,343867.752426,1.730979994e-05,5.95,0.0000,half at 2x (+116%): rest is house money
+2026-12-24T06:06:09+00:00,paper,PUMPBOOK,buy,1041890.677151,1.026306656e-05,10.69,0.0000,"7/7 gates, 2m old, liq $0, top-10 20%"
