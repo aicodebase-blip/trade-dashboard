@@ -29,3 +29,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T14:57:11+00:00,paper,USEFUL,buy,2827100.066315,8.712146946e-06,24.63,0.0000,"7/7 gates, half size: no creator history"
 2026-12-24T14:57:16+00:00,paper,RUDOLPH,buy,1126712.705816,2.186015218e-05,24.63,2.8620,"7/7 gates, half size: no creator history"
 2026-12-24T14:58:09+00:00,paper,USEFUL,sell,2827100.066315,2.090649733e-06,5.91,0.0000,stop (-76%)
+2026-12-24T15:06:16+00:00,paper,FROSTY,buy,1544512.130643,1.553336448e-05,23.99,1.0091,"7/7 gates, half size: no creator history"
+2026-12-24T15:13:09+00:00,paper,RUDOLPH,sell,1126712.705816,3.334770506e-05,37.57,0.0000,target (+53%)

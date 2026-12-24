@@ -505,3 +505,9 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T14:28:46+00:00,MACHINE,FFyZPD1ZHQ3r2DxAG3Y1QiGQ3exPBrYfENNX5H5apump,1798121912,1.423e-05,0,,skip,pool $0 at first sight
 2026-12-24T14:41:35+00:00,ZHELTER,6oadJ4jLmVaJXU2B8Jf4oFANnh3Y9cKYeWnJjYx6qgDm,1798122694,6.466e-06,0,,skip,pool $0 at first sight
 2026-12-24T14:42:38+00:00,RUDOLPH,L2ZCp4hVcsrXdiBfL8JfVsxHfZB5xzmjPPneyqspump,1798122754,5.566e-05,15322,1.094,bought,"$25.81, round trip -2.4%"
+2026-12-24T15:06:45+00:00,USEFUL,6pDTZj8F86fq4QjHLvNN8MFC7zqc2TsJpJNVPFRppump,1798124196,1.05e-05,0,,skip,pool $0 at first sight
+2026-12-24T15:06:45+00:00,RUDOLPH,Degm7iLq1yHKR437f3XgVKC9FBc45dPi5yMx7JC3pump,1798124196,1.971e-05,8420,,skip,"pool $8,420 at first sight"
+2026-12-24T15:06:45+00:00,bye,9k7g4QjS2HZiU9zDDTZpCd568QKt2gtth8Km3mU5pump,1798124196,2.29e-05,8866,,skip,"pool $8,866 at first sight"
+2026-12-24T15:11:47+00:00,ELF,CyjUT48pMxgo5Eo59erKv8g8iCJajjsfc5aXhLFzpump,1798124497,1.731e-05,7940,,veto,FAIL: round trip loses 10.8%
+2026-12-24T15:15:49+00:00,ZEAL,35PX32s3d4tccdz5FSe2aZnGBw6WemPJ7A2CDuxr1zUE,1798124743,1.57e-05,8028,,veto,FAIL: transfer tax can be changed
+2026-12-24T15:15:49+00:00,FROSTY,ExZ6vz65DLu3q2FdoGYdkHr6n1HXTCTsjsdHwpFBpump,1798124743,1.488e-05,0,,skip,pool $0 at first sight
