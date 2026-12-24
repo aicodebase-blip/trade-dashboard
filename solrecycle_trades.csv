@@ -11,3 +11,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T11:56:06+00:00,paper,BEARINCH,sell,3319752.389675,3.978472624e-06,13.21,0.0000,stop (-48%)
 2026-12-24T11:59:09+00:00,paper,Honke,buy,1049145.817196,2.386667766e-05,25.04,2.9971,"7/7 gates, half size: no creator history"
 2026-12-24T12:06:07+00:00,paper,Honke,sell,1049145.817196,3.283007894e-05,34.44,0.0000,target (+38%)
+2026-12-24T12:36:08+00:00,paper,ZCAT,buy,5089352.934412,4.96619575e-06,25.27,0.4285,"7/7 gates, half size: no creator history"

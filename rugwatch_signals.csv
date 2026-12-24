@@ -355,3 +355,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T12:00:26+00:00,GIANTH,FirAcpq5HqCY9YQd4PnrWwi3TH4qHZHjC2HfoWV7pump,1798113023,1.283e-05,0,,veto,not a rug creator
 2026-12-24T12:08:29+00:00,Honke,3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump,1798113503,2.188e-05,0,,veto,not a rug creator
 2026-12-24T12:21:32+00:00,Rudolph,EAvZTKBVkKssN3ev3nDnzeq8CxyrenaDrB7vHctgpump,1798114284,1.138e-05,0,0.792,skip,"price 0.79x, needs 1.0x"
+2026-12-24T12:31:34+00:00,с/Grok,AtJDKZrGDMpyVYAW1WtaBVfuk14D2apQ5eMGZ89zpump,1798114886,3.876e-06,3064,,veto,FAIL: round trip loses 24.1%
