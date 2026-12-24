@@ -444,3 +444,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T02:45:28+00:00,paper,PUMPAGOTCHI,sell,7858471.227895,1.231521211e-06,9.68,0.0000,runner: time limit 360m (-2%)
 2026-12-24T03:13:36+00:00,paper,LDOGE,buy,87888.565789,0.0001137804436,10.00,0.8508,"deep_pool: 6m old, liq $20,144, quote +8% vs screen (testing)"
 2026-12-24T03:17:28+00:00,paper,LDOGE,sell,87888.565789,7.239845073e-05,6.36,0.0000,deep_pool: stop -30% (-39%)
+2026-12-24T03:43:33+00:00,paper,Botfeed,buy,465347.457535,2.148931908e-05,10.00,0.5302,"runner: 9m old, liq $8,889, quote +5% vs screen (paused)"
