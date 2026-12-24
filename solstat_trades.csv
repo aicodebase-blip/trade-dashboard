@@ -463,3 +463,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T06:10:31+00:00,paper,PUMPBOOK,sell,1001442.166739,7.293325808e-06,7.30,0.0000,fresh: stop -30% (-30%)
 2026-12-24T06:21:36+00:00,paper,SELFWARE,buy,493373.300102,2.026862823e-05,10.00,0.0000,"survivor: 117m old, liq $8,456, quote -4% vs screen (paused)"
 2026-12-24T06:21:36+00:00,paper,SELFWARE,buy,493372.969961,2.02686418e-05,10.00,0.0000,"runner: 117m old, liq $8,456, quote -4% vs screen (paused)"
+2026-12-24T06:37:30+00:00,paper,SELFWARE,sell,493373.300102,1.868197164e-05,9.22,0.0000,survivor: stop -10% (-13%)
