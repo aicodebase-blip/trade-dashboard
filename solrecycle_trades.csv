@@ -34,3 +34,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T15:18:12+00:00,paper,PUDGE,buy,529749.673469,4.613946766e-05,24.44,0.4182,"7/7 gates, half size: no creator history"
 2026-12-24T15:28:09+00:00,paper,PUDGE,sell,529749.673469,6.60947741e-05,35.01,0.0000,target (+43%)
 2026-12-24T15:33:09+00:00,paper,ZHELTER,sell,3643895.155651,5.263896238e-06,19.18,0.0000,time limit 60 min (-22%)
+2026-12-24T16:02:11+00:00,paper,SYM,buy,2686106.757044,9.183303238e-06,24.67,1.8354,"7/7 gates, half size: no creator history"

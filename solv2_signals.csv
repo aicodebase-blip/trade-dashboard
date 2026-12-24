@@ -513,3 +513,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T15:35:56+00:00,FROSTY,ExZ6vz65DLu3q2FdoGYdkHr6n1HXTCTsjsdHwpFBpump,1798124743,1.488e-05,0,1.075,skip,"price 1.08x, needs 1.5x"
 2026-12-24T15:36:41+00:00,blizzy,29AHnY67G7qoxo6uLA6YJ4XZ5NELX7HnfSt4yQWqpump,1798124798,5.01e-06,0,,veto,FAIL: Creator history of rugged tokens
 2026-12-24T15:45:58+00:00,S0NDER,EkVTSXHRuBF8aF7RKYauaVEqapbYeAjQ1cRoTUf6NB6E,1798125344,2.66e-05,10785,0.431,skip,"price 0.43x, needs 1.5x"
+2026-12-24T15:47:44+00:00,PUDGE,UmYZqApA41N84sjuBN8nFE2YXvfrPbuC2Qv353Bpump,1798125459,4.633e-05,13322,0.775,skip,"price 0.78x, needs 1.5x"
+2026-12-24T15:50:45+00:00,Thicken,3seGCzTt24bEcHLY2cYbyxN588TTKt4dry9DZCeTpump,1798125644,8.712e-06,0,0.216,skip,"price 0.22x, needs 1.5x"
+2026-12-24T16:00:47+00:00,TREE,2fekbZWapKsjf987LyXm1RC8BwveMAhc82CQP66mpump,1798126246,6.964e-05,17527,0.018,skip,"price 0.02x, needs 1.5x"
