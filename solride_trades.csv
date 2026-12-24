@@ -369,3 +369,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T07:37:18+00:00,paper,curveball,buy,355641.143323,1.510430689e-05,5.37,0.3429,"7/7 gates, 4m old, liq $0, top-10 20%, half size: no creator history"
 2026-12-24T07:38:13+00:00,paper,PUMPBOOK,sell,520945.338575,1.937169844e-05,10.09,0.0000,half at 2x (+100%): rest is house money
 2026-12-24T07:45:06+00:00,paper,curveball,sell,177820.571661,3.482094868e-05,6.19,0.0000,half at 2x (+141%): rest is house money
+2026-12-24T07:55:06+00:00,paper,curveball,sell,177820.571662,3.998000306e-05,7.11,0.0000,trail -30% on 5-min close from 4.5x peak (plain) (+150%)

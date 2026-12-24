@@ -55,3 +55,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T04:43:58+00:00,paper,KolMas,buy,208304.628259,0.00045971105,95.76,0.3981,"3.84x after 30 min, sell at +10%"
 2026-12-24T06:12:06+00:00,paper,KolMas,sell,208304.628259,0.00050101472,104.36,0.0000,target (+9.0%)
 2026-12-24T06:31:59+00:00,paper,SOLGOS,sell,3523333.069291,7.143189561e-06,25.17,0.0000,time limit 120 min (-74.1%)
+2026-12-24T08:07:34+00:00,paper,curveball,buy,2593859.390761,3.507195836e-05,90.97,22.9089,"1.86x after 30 min, sell at +10%"

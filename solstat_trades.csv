@@ -464,3 +464,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T06:21:36+00:00,paper,SELFWARE,buy,493373.300102,2.026862823e-05,10.00,0.0000,"survivor: 117m old, liq $8,456, quote -4% vs screen (paused)"
 2026-12-24T06:21:36+00:00,paper,SELFWARE,buy,493372.969961,2.02686418e-05,10.00,0.0000,"runner: 117m old, liq $8,456, quote -4% vs screen (paused)"
 2026-12-24T06:37:30+00:00,paper,SELFWARE,sell,493373.300102,1.868197164e-05,9.22,0.0000,survivor: stop -10% (-13%)
+2026-12-24T07:52:12+00:00,paper,SA,buy,222482.654298,4.494732424e-05,10.00,2.1352,"deep_pool: 83m old, liq $12,674, quote +27% vs screen (testing)"
+2026-12-24T07:52:12+00:00,paper,SA,buy,222500.244637,4.494377081e-05,10.00,2.1346,"runner: 83m old, liq $12,674, quote +27% vs screen (paused)"
