@@ -485,3 +485,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T11:25:45+00:00,SNOWBAG,6gvHQ8GariBzaazMPcC15UFuBVycQGo2GY4nuo1dfhJU,1798109730,9.876e-06,0,0.854,skip,"price 0.85x, needs 1.5x"
 2026-12-24T11:28:30+00:00,MR,FwpG4GjaG4obRW83rDHFpahEYSdu63M5KgNQpksvpump,1798109910,1.927e-05,0,0.153,skip,"price 0.15x, needs 1.5x"
 2026-12-24T11:50:36+00:00,Elf,CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump,1798111233,1.187e-05,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-24T12:14:43+00:00,BEARINCH,CXUGJRBasxRFiVu6oe3F5ybfgTE3PCsd7NAFmy5xbear,1798112669,8.856e-06,0,0.258,skip,"price 0.26x, needs 1.5x"
+2026-12-24T12:14:43+00:00,PQSOL,H1qCdzitM2CcFmXpWavTE3GGZmpUeMY5dPQruqPppump,1798112669,6.971e-05,16235,,veto,FAIL: Creator history of rugged tokens
+2026-12-24T12:20:29+00:00,GIANTH,FirAcpq5HqCY9YQd4PnrWwi3TH4qHZHjC2HfoWV7pump,1798113023,1.283e-05,0,0.857,skip,"price 0.86x, needs 1.5x"

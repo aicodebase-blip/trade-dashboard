@@ -353,3 +353,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T11:54:39+00:00,BEARINCH,CXUGJRBasxRFiVu6oe3F5ybfgTE3PCsd7NAFmy5xbear,1798112669,8.856e-06,0,,veto,not a rug creator
 2026-12-24T11:54:41+00:00,PQSOL,H1qCdzitM2CcFmXpWavTE3GGZmpUeMY5dPQruqPppump,1798112669,6.971e-05,16235,1.022,bought,"$44.83, round trip -3.4%"
 2026-12-24T12:00:26+00:00,GIANTH,FirAcpq5HqCY9YQd4PnrWwi3TH4qHZHjC2HfoWV7pump,1798113023,1.283e-05,0,,veto,not a rug creator
+2026-12-24T12:08:29+00:00,Honke,3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump,1798113503,2.188e-05,0,,veto,not a rug creator
+2026-12-24T12:21:32+00:00,Rudolph,EAvZTKBVkKssN3ev3nDnzeq8CxyrenaDrB7vHctgpump,1798114284,1.138e-05,0,0.792,skip,"price 0.79x, needs 1.0x"
