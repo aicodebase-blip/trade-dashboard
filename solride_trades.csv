@@ -391,3 +391,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T10:20:25+00:00,paper,PAIR,sell,188753.731118,4.509208348e-05,8.51,0.0000,add-on: parent closed (trail -45% on 5-min close from 5.1x peak (runner) (+114%))
 2026-12-24T10:55:27+00:00,paper,SNOWBAG,buy,572069.964654,9.603462687e-06,5.49,0.0000,"7/7 gates, 29m old, liq $0, top-10 25%, half size: no creator history"
 2026-12-24T11:44:27+00:00,paper,BEARINCH,buy,701750.044906,7.830914697e-06,5.50,0.0000,"7/7 gates, 8m old, liq $0, top-10 23%, half size: no creator history"
+2026-12-24T11:50:16+00:00,paper,GIANTH,buy,409220.559915,1.339119235e-05,5.48,0.2297,"7/7 gates, 6m old, liq $0, top-10 21%, half size: no creator history"
+2026-12-24T12:00:24+00:00,paper,BEARINCH,sell,701750.044906,2.452780748e-06,1.72,0.0000,floor -60% (-64%)

@@ -6,3 +6,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T10:58:19+00:00,paper,MR,buy,1351453.445658,1.90728307e-05,25.78,0.0000,"7/7 gates, half size: no creator history"
 2026-12-24T11:05:17+00:00,paper,MR,sell,1351453.445658,1.280133034e-05,17.30,0.0000,stop (-33%)
 2026-12-24T11:45:09+00:00,paper,BEARINCH,buy,3319752.389675,7.700620029e-06,25.56,0.0000,"7/7 gates, half size: no creator history"
+2026-12-24T11:51:10+00:00,paper,GIANTH,buy,1748846.715299,1.454703847e-05,25.44,2.8454,"7/7 gates, half size: no creator history"
+2026-12-24T11:55:07+00:00,paper,GIANTH,sell,1748846.715299,9.615525393e-06,16.82,0.0000,stop (-34%)
+2026-12-24T11:56:06+00:00,paper,BEARINCH,sell,3319752.389675,3.978472624e-06,13.21,0.0000,stop (-48%)
+2026-12-24T11:59:09+00:00,paper,Honke,buy,1049145.817196,2.386667766e-05,25.04,2.9971,"7/7 gates, half size: no creator history"
+2026-12-24T12:06:07+00:00,paper,Honke,sell,1049145.817196,3.283007894e-05,34.44,0.0000,target (+38%)
