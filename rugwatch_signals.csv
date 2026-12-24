@@ -425,3 +425,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T20:11:44+00:00,GWBR,GxzizrhBjwiryXEBm7jcy42T7PnUdrX2KniAmj1Qpump,1798142499,2.457e-05,0,,veto,not a rug creator
 2026-12-24T20:32:53+00:00,DARWIN,8KCbabFGob12CPA5Rs3q1ELWLcrUgZEF4REiriPvHSNi,1798143761,1.589e-05,2,,veto,not a rug creator
 2026-12-24T20:32:53+00:00,eˣball,HC2HtqKg3YUNgUMLHDEm3tRxP4H222x6rfdBtG2vpump,1798143761,1.898e-05,7944,,veto,FAIL: round trip loses 13.9%
+2026-12-24T20:57:49+00:00,BRAWL,9AA2orHF2dziWG95pWS7Jf3XrTUPrt6kniobnqDApump,1798145264,4.815e-06,0,,veto,not a rug creator
+2026-12-24T21:03:52+00:00,S&P500,EpWB3C3b9otjyvEkgTi2qfij9u9PJsnthLXBzhafpump,1798145625,3.621e-06,0,,veto,not a rug creator

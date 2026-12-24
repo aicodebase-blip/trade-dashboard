@@ -558,3 +558,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T20:20:48+00:00,WICK,HtZH721jtGUkLtH8KPZt6ZSi8sMPLZupZwyE2zD7pump,1798141838,1.148e-05,0,2.750,bought,"$113.68, round trip -3.4%"
 2026-12-24T20:21:46+00:00,Chris,Bx6iK9cBA8GVtpFNHrwFxDNtWNqJtScVSUbtuNaQpump,1798141898,7.011e-06,0,0.423,skip,"price 0.42x, needs 1.5x"
 2026-12-24T20:31:51+00:00,GWBR,GxzizrhBjwiryXEBm7jcy42T7PnUdrX2KniAmj1Qpump,1798142499,2.457e-05,0,1.000,skip,"price 1.00x, needs 1.5x"
+2026-12-24T20:52:48+00:00,DARWIN,8KCbabFGob12CPA5Rs3q1ELWLcrUgZEF4REiriPvHSNi,1798143761,1.589e-05,2,2.390,bought,"$114.98, round trip -8.2%"
+2026-12-24T20:52:48+00:00,eˣball,HC2HtqKg3YUNgUMLHDEm3tRxP4H222x6rfdBtG2vpump,1798143761,1.898e-05,7944,,veto,FAIL: round trip loses 13.9%
