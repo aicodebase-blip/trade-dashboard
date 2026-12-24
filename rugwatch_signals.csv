@@ -331,3 +331,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T06:16:04+00:00,PUMPBOOK,B5hLR9k5tc9jZwf7yqFD7XuAqqrQ7LRNTPxDsXk6book,1798092363,1.213e-05,0,,veto,not a rug creator
 2026-12-24T06:26:08+00:00,BILL,Gy2iyXYE8PfNLAF2T5kciwtbJf7MAndjEGnTyLPUpump,1798092964,2.13e-05,8461,,veto,not a rug creator
 2026-12-24T06:31:10+00:00,SELFWARE,6hDfyQZeNYWU2cKEum9DgtUvDWA9tTt6k2MrKxiMpump,1798093264,2.101e-05,8456,,veto,not a rug creator
+2026-12-24T06:47:17+00:00,KEKIUS,3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump,1798094225,7.76e-05,17247,0.611,skip,"price 0.61x, needs 1.0x"
+2026-12-24T06:55:21+00:00,BEARS,8sFrMAYa1e9sjY7LcTgpPT2yjqRe9593MXCcpMLHpump,1798094707,7.717e-06,0,,veto,not a rug creator
