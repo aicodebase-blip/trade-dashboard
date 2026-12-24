@@ -496,3 +496,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T13:25:45+00:00,REC,2BEoKML4qyhZun4fKHmsvgeBmk3kLkqzwqscMabLpump,1798116933,2.237e-05,8740,0.944,skip,"price 0.94x, needs 1.5x"
 2026-12-24T13:47:34+00:00,wCOIN,5RijPopPVnWHNjhN6zg8oh4wRc5W6tivbPNzFKAwpump,1798118249,1.325e-05,0,0.676,skip,"price 0.68x, needs 1.5x"
 2026-12-24T13:47:34+00:00,Poments,GekZARAPWPZCr7wXuUVaXZjiUMAb47uLQGsVccz4pump,1798118249,1.144e-05,0,0.150,skip,"price 0.15x, needs 1.5x"
+2026-12-24T13:56:36+00:00,Coin,8Mj78rHoJvoWF8Z97Ug1BwKqunZq6ySvxn6LgsEGpump,1798118789,8.783e-06,5217,,veto,FAIL: Creator history of rugged tokens
+2026-12-24T14:01:37+00:00,STABLEHOUSE,GBGzjc6aSt57xhsrG9Kp5j3P1Tj715eToqnHxzEqpump,1798119089,3.038e-05,10865,0.216,skip,"price 0.22x, needs 1.5x"
+2026-12-24T14:01:37+00:00,REWATCH,G12nDjGNZdJAMDgpbfnF53HETVWB7mHzQqb16X2zpump,1798119089,4.21e-06,0,0.878,skip,"price 0.88x, needs 1.5x"
+2026-12-24T14:07:39+00:00,LASTMINUTE,5oPsBoEtehYc3VxaFTwrd3KqAHbKrZdJ6LPsoQHFpump,1798119450,2.78e-06,0,0.665,skip,"price 0.66x, needs 1.5x"

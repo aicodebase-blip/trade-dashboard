@@ -500,3 +500,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T13:41:35+00:00,STABLEHOUSE,GBGzjc6aSt57xhsrG9Kp5j3P1Tj715eToqnHxzEqpump,1798119089,3.038e-05,10865,1.556,bought,"$27.44, round trip -3.1%"
 2026-12-24T13:41:35+00:00,REWATCH,G12nDjGNZdJAMDgpbfnF53HETVWB7mHzQqb16X2zpump,1798119089,4.21e-06,0,,skip,pool $0 at first sight
 2026-12-24T13:47:34+00:00,LASTMINUTE,5oPsBoEtehYc3VxaFTwrd3KqAHbKrZdJ6LPsoQHFpump,1798119450,2.78e-06,0,,skip,pool $0 at first sight
+2026-12-24T13:59:36+00:00,Christ,AYNAVUrUywyGCfJNX5iwexBtsZLkFtWXgAUYpVFhpump,1798120176,2.491e-05,0,,skip,pool $0 at first sight
+2026-12-24T14:04:40+00:00,BIT,569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit,1798120471,2.414e-05,10146,4.296,bought,"$25.96, round trip -1.1%"
