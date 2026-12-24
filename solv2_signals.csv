@@ -575,3 +575,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T22:11:58+00:00,Staking,8uP8Ya5y3N1SU3vaAvpCqcUz7iH1kb2JRD5trPkcpump,1798148516,1.745e-05,0,0.520,skip,"price 0.52x, needs 1.5x"
 2026-12-24T22:19:00+00:00,CI,GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump,1798148931,1.784e-05,0,0.689,skip,"price 0.69x, needs 1.5x"
 2026-12-24T22:21:00+00:00,SANTANET,9e3XDs34tz43PtEzFcUgScgGWb5YpCky4XfYNWr4pump,1798149051,0.0001242,22258,1.024,skip,"price 1.02x, needs 1.5x"
+2026-12-24T22:24:05+00:00,SA,7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump,1798149231,0.0001056,38198,2.529,bought,"$114.04, round trip -2.8%"
+2026-12-24T22:26:01+00:00,PENG,5cDP6YnBqUtycvveZxJ3Qd2vrGPXo81xEnLzox6ppump,1798149352,1.671e-05,0,0.831,skip,"price 0.83x, needs 1.5x"
+2026-12-24T22:36:03+00:00,MATRIX,matMa9owYCqEeiQ7ctoFDsYbjsufnbHZBLA3x1dRLne,1798149952,1.497e-05,1,0.175,skip,"price 0.18x, needs 1.5x"
+2026-12-24T22:46:16+00:00,wINU,7tW9WiH46yhgoUC17NsfUuwaJasdz54jzqp4Fuaypump,1798150434,0.000142,23920,0.601,skip,"price 0.60x, needs 1.5x"

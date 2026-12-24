@@ -578,3 +578,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T22:03:59+00:00,SA,7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump,1798149231,0.0001056,38198,1.713,bought,"$18.93, round trip -2.4%"
 2026-12-24T22:05:57+00:00,PENG,5cDP6YnBqUtycvveZxJ3Qd2vrGPXo81xEnLzox6ppump,1798149352,1.671e-05,0,,skip,pool $0 at first sight
 2026-12-24T22:15:59+00:00,MATRIX,matMa9owYCqEeiQ7ctoFDsYbjsufnbHZBLA3x1dRLne,1798149952,1.497e-05,1,,skip,pool $1 at first sight
+2026-12-24T22:24:05+00:00,wINU,7tW9WiH46yhgoUC17NsfUuwaJasdz54jzqp4Fuaypump,1798150434,0.000142,23920,0.601,skip,"price 0.60x, needs 1.0x"
+2026-12-24T22:46:16+00:00,PUMPMAS,6Lxc97NPKwB2kCKsfB4JrivhBCzq2agxdYStFgNTpump,1798151338,8.095e-06,0,,missed,7 min late
