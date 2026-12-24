@@ -57,3 +57,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T18:44:00+00:00,paper,XMASS,sell,281447.189046,0.0001117484673,31.45,0.0000,target (+28%)
 2026-12-24T18:49:04+00:00,paper,Cater ,buy,4913426.915988,4.996264251e-06,24.55,0.0000,"7/7 gates, half size: no creator history"
 2026-12-24T18:57:00+00:00,paper,Cater ,sell,4913426.915988,3.482030015e-06,17.11,0.0000,stop (-30%)
+2026-12-24T19:19:21+00:00,paper,APEWIRE,buy,787485.141599,3.093744374e-05,24.36,2.3368,"7/7 gates, half size: no creator history"
+2026-12-24T19:22:17+00:00,paper,APEWIRE,sell,787485.141599,7.331622522e-05,57.74,0.0000,target (+137%)
