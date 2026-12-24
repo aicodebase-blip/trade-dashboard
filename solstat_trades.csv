@@ -436,3 +436,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T02:03:32+00:00,paper,SPHINCS+,buy,1488198.372266,6.719534295e-06,10.00,0.0000,"survivor: 47m old, liq $0, quote -14% vs screen (paused)"
 2026-12-24T02:06:34+00:00,paper,ZOLC,buy,51642.086321,0.0001936405113,10.00,0.0000,"deep_pool: 5m old, liq $30,100, quote -4% vs screen (testing)"
 2026-12-24T02:07:28+00:00,paper,ZOLC,sell,51642.086321,0.0001031774349,5.33,0.0000,deep_pool: stop -30% (-38%)
+2026-12-24T02:15:32+00:00,paper,CONNOR,buy,587922.306299,1.700905016e-05,10.00,0.2052,"fresh: 4m old, liq $0, quote +2% vs screen (paused)"
+2026-12-24T02:15:33+00:00,paper,CONNOR,buy,587919.298762,1.700913717e-05,10.00,0.2053,"runner: 4m old, liq $0, quote +2% vs screen (paused)"
+2026-12-24T02:19:29+00:00,paper,SPHINCS+,sell,1488198.372266,9.981397828e-06,14.85,0.0000,survivor: time limit 15m (+48%)
+2026-12-24T02:21:28+00:00,paper,CONNOR,sell,587922.306299,4.471257464e-06,2.63,0.0000,fresh: stop -30% (-31%)
+2026-12-24T02:21:29+00:00,paper,CONNOR,sell,587919.298762,4.471256524e-06,2.63,0.0000,runner: stop -30% (-31%)

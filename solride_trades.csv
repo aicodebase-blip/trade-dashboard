@@ -330,3 +330,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T02:06:07+00:00,paper,ZOLC,buy,48219.926999,0.0002343886318,11.30,0.0000,"7/7 gates, 5m old, liq $32,255, top-10 25%"
 2026-12-24T02:08:05+00:00,paper,ZOLC,sell,48219.926999,9.712582103e-05,4.68,0.0000,floor -60% (-63%)
 2026-12-24T02:10:03+00:00,paper,LCATS,sell,97939.738749,2.329405846e-05,2.28,0.0000,stop: 5-min close -30% after first hour (-29%)
+2026-12-24T02:15:06+00:00,paper,CONNOR,buy,298428.868605,1.86134652e-05,5.55,0.4278,"7/7 gates, 4m old, liq $0, top-10 16%, half size: no creator history"
+2026-12-24T02:22:03+00:00,paper,CONNOR,sell,298428.868605,4.763463423e-06,1.42,0.0000,floor -60% (-68%)

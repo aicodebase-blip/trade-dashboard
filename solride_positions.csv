@@ -1,7 +1,8 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,SPHINCS+,9CRkwDJRhhDzh1fhfzJWL3zghPXFzMDDRTH2Tv5spump,entry,2026-12-24T02:03:07Z,11,5.71,5.61,1.07,1.40,first hour,,1.0,1002,846,24.0,
-open,creb,29stg6ieo5NDQh4jG5DLUSGWHHSePtLSJ9sysPEQcreb,entry,2026-12-24T02:04:07Z,10,5.71,5.25,1.00,1.24,first hour,,0.8,588,326,19.0,
-open,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,entry,2026-12-24T01:39:06Z,35,5.82,6.66,1.13,1.22,first hour,,0.4,119,96,21.0,
+open,SPHINCS+,9CRkwDJRhhDzh1fhfzJWL3zghPXFzMDDRTH2Tv5spump,entry,2026-12-24T02:03:07Z,26,5.71,7.03,1.25,1.40,first hour,,0.8,805,562,22.0,
+open,creb,29stg6ieo5NDQh4jG5DLUSGWHHSePtLSJ9sysPEQcreb,entry,2026-12-24T02:04:07Z,25,5.71,6.48,1.12,1.24,first hour,,0.6,664,396,20.0,
+open,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,entry,2026-12-24T01:39:06Z,50,5.82,6.26,1.09,1.22,first hour,,0.3,102,80,21.0,
+closed,CONNOR,,entry,,7,5.55,1.42,0.26,1.03,,,,,,,floor -60% (-68%)
 closed,LCATS,,entry,,171,6.44,10.02,1.56,2.82,,,,,,,stop: 5-min close -30% after first hour (-29%)
 closed,ZOLC,,entry,,2,11.30,4.68,0.41,1.00,,,,,,,floor -60% (-63%)
 closed,COMPED,,entry,,8,11.53,2.43,0.21,1.00,,,,,,,floor -60% (-70%)
@@ -41,4 +42,3 @@ closed,CUBS,,entry,,15,6.59,8.89,1.35,2.74,,,,,,,trail -30% on 5-min close from 
 closed,BABYELON,,entry,,38,6.73,1.99,0.30,1.00,,,,,,,floor -60% (-70%)
 closed,DREAM,,entry,,16,6.81,1.09,0.16,1.00,,,,,,,floor -60% (-84%)
 closed,$PASS,,entry,,55,6.71,6.50,0.97,1.00,,,,,,,rug guard: no sell route 4 checks in a row
-closed,KM,,entry,,49,6.71,4.07,0.61,1.00,,,,,,,rug guard: no sell route 3 checks in a row
