@@ -1,7 +1,7 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,LCATS,3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH,entry,2026-12-23T23:19:08Z,142,6.44,11.91,1.36,2.82,house money,,18.9,2771,2649,24.0,
-open,QRTX,AEq7H6BXZDuWJ87RxREk4AKz9wxyDG4y2sfaXUcQpump,entry,2026-12-24T01:30:13Z,11,5.84,7.34,1.10,1.11,first hour,,0.5,592,424,19.0,
-open,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,entry,2026-12-24T01:39:06Z,2,5.82,5.95,0.91,1.00,first hour,,1.1,235,156,21.0,
+open,LCATS,3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH,entry,2026-12-23T23:19:08Z,157,6.44,10.42,0.85,2.82,house money,,5.5,1140,935,24.0,
+open,QRTX,AEq7H6BXZDuWJ87RxREk4AKz9wxyDG4y2sfaXUcQpump,entry,2026-12-24T01:30:13Z,26,5.84,2.90,0.54,1.41,first hour,,0.1,273,314,22.0,
+open,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,entry,2026-12-24T01:39:06Z,17,5.82,6.25,1.06,1.22,first hour,,0.9,270,182,20.0,
 closed,RUDOLPH,,entry,,36,5.97,2.28,0.38,1.43,,,,,,,floor -60% (-60%)
 closed,ELLIGATOR,,entry,,6,5.90,2.61,0.44,1.00,,,,,,,floor -60% (-63%)
 closed,BURNBALL,,entry,,3,5.96,1.63,0.27,1.00,,,,,,,floor -60% (-61%)
