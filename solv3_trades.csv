@@ -124,3 +124,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T19:41:44+00:00,paper,STABLEHOUSE,sell,540722.097268,1.679838876e-06,0.91,0.0000,time limit 360 min (-96.7%)
 2026-12-24T20:04:54+00:00,paper,BIT,sell,255415.137598,4.361746177e-06,1.11,0.0000,time limit 360 min (-95.7%)
 2026-12-24T20:42:41+00:00,paper,RUDOLPH,sell,388317.686702,1.177947891e-06,0.46,0.0000,time limit 360 min (-98.2%)
+2026-12-24T21:27:59+00:00,paper,PUDGE,sell,348639.802655,2.178454652e-06,0.76,0.0000,time limit 360 min (-96.8%)

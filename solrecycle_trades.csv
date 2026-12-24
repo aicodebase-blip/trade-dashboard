@@ -67,3 +67,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T20:06:19+00:00,paper,GWBR,sell,1277360.339963,9.689421703e-06,12.38,0.0000,stop (-50%)
 2026-12-24T20:54:24+00:00,paper,S&P500,buy,6226870.092362,3.917564547e-06,24.39,0.0000,"7/7 gates, half size: no creator history"
 2026-12-24T21:00:19+00:00,paper,S&P500,sell,6226870.092362,5.423291557e-06,33.77,0.0000,target (+38%)
+2026-12-24T21:25:22+00:00,paper,페페,buy,2992424.422923,8.23030466e-06,24.63,0.0000,"7/7 gates, half size: no creator history"
+2026-12-24T21:31:20+00:00,paper,페페,sell,2992424.422923,4.519235606e-06,13.52,0.0000,stop (-45%)
+2026-12-24T21:31:24+00:00,paper,Fuck,buy,1741577.133330,1.39821182e-05,24.35,0.8745,"7/7 gates, half size: no creator history"
+2026-12-24T21:33:22+00:00,paper,CI,buy,282855.667288,8.629712004e-05,24.41,0.2311,"7/7 gates, half size: no creator history"

@@ -562,3 +562,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T20:32:51+00:00,eˣball,HC2HtqKg3YUNgUMLHDEm3tRxP4H222x6rfdBtG2vpump,1798143761,1.898e-05,7944,,veto,FAIL: round trip loses 13.9%
 2026-12-24T20:57:47+00:00,BRAWL,9AA2orHF2dziWG95pWS7Jf3XrTUPrt6kniobnqDApump,1798145264,4.815e-06,0,,skip,pool $0 at first sight
 2026-12-24T21:03:50+00:00,S&P500,EpWB3C3b9otjyvEkgTi2qfij9u9PJsnthLXBzhafpump,1798145625,3.621e-06,0,,skip,pool $0 at first sight
+2026-12-24T21:25:58+00:00,SI,Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump,1798146952,0.0001599,25544,,veto,FAIL: Creator history of rugged tokens
+2026-12-24T21:25:58+00:00,ONLYPUMP,6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump,1798146952,0.0001968,28411,,veto,FAIL: Creator history of rugged tokens
+2026-12-24T21:26:59+00:00,Christmas,Asuep4T5Y27K1kKRuv6HHUs5dLh6zde6sBmXH1gtpump,1798147010,1.415e-05,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-24T21:35:02+00:00,페페,3iAb5g1yu8SFtrqPSfoQkHnosXjWQX7HnfYi94wApump,1798147489,1.006e-05,0,,skip,pool $0 at first sight

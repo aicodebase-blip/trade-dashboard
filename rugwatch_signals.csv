@@ -427,3 +427,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T20:32:53+00:00,eˣball,HC2HtqKg3YUNgUMLHDEm3tRxP4H222x6rfdBtG2vpump,1798143761,1.898e-05,7944,,veto,FAIL: round trip loses 13.9%
 2026-12-24T20:57:49+00:00,BRAWL,9AA2orHF2dziWG95pWS7Jf3XrTUPrt6kniobnqDApump,1798145264,4.815e-06,0,,veto,not a rug creator
 2026-12-24T21:03:52+00:00,S&P500,EpWB3C3b9otjyvEkgTi2qfij9u9PJsnthLXBzhafpump,1798145625,3.621e-06,0,,veto,not a rug creator
+2026-12-24T21:26:04+00:00,SI,Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump,1798146952,0.0001599,25544,1.756,bought,"$44.25, round trip -5.2%"
+2026-12-24T21:26:08+00:00,ONLYPUMP,6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump,1798146952,0.0001968,28411,1.029,bought,"$44.14, round trip -2.7%"
+2026-12-24T21:27:02+00:00,Christmas,Asuep4T5Y27K1kKRuv6HHUs5dLh6zde6sBmXH1gtpump,1798147010,1.415e-05,0,0.504,skip,"price 0.50x, needs 1.0x"
+2026-12-24T21:34:50+00:00,페페,3iAb5g1yu8SFtrqPSfoQkHnosXjWQX7HnfYi94wApump,1798147489,1.006e-05,0,,veto,not a rug creator
