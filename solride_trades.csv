@@ -403,3 +403,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T13:38:17+00:00,paper,LASTMINUTE,buy,4625185.563394,2.301957906e-06,10.65,0.0000,"7/7 gates, 37m old, liq $0, top-10 13%"
 2026-12-24T13:40:14+00:00,paper,SNOWBAG,sell,572069.964654,6.509924013e-06,3.72,0.0000,stop: 5-min close -30% after first hour (-32%)
 2026-12-24T13:49:14+00:00,paper,STABLEHOUSE,sell,168337.818752,7.667320449e-06,1.29,0.0000,floor -60% (-76%)
+2026-12-24T14:19:17+00:00,paper,MACHINE,buy,410379.661302,1.273761479e-05,5.23,0.0000,"7/7 gates, 23m old, liq $0, top-10 26%, half size: no creator history"
