@@ -63,3 +63,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T19:52:22+00:00,paper,Chris,buy,3374579.703783,7.45347138e-06,25.15,2.6169,"7/7 gates, half size: no creator history"
 2026-12-24T19:53:19+00:00,paper,Chris,sell,3374579.703783,4.846808621e-06,16.36,0.0000,stop (-35%)
 2026-12-24T19:58:18+00:00,paper,WICK,sell,1823150.533731,7.789686994e-06,14.20,0.0000,stop (-44%)
+2026-12-24T20:02:20+00:00,paper,GWBR,buy,1277360.339963,1.933855325e-05,24.70,0.0000,"7/7 gates, half size: no creator history"
+2026-12-24T20:06:19+00:00,paper,GWBR,sell,1277360.339963,9.689421703e-06,12.38,0.0000,stop (-50%)

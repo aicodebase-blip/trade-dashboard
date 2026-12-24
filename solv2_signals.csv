@@ -553,3 +553,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T19:48:50+00:00,KEKMODE,8E5ffdtBsPtKWm9ehpCWcZZwSJcfT5LSXrJ8CSePpump,1798139916,0.0001013,20094,,veto,FAIL: Creator history of rugged tokens
 2026-12-24T19:48:50+00:00,WELP,5boWQHarbxqr2yttprvV6KDcHM74LDvqSoH3R8Bhpump,1798139916,4.505e-06,3393,0.699,skip,"price 0.70x, needs 1.5x"
 2026-12-24T19:50:48+00:00,ZPAY,GhWqmrdy2ZMGEXaN1hv7RMn4FjNGpSwAi5MhT4sCpump,1798140034,1.005e-05,0,1.282,skip,"price 1.28x, needs 1.5x"
+2026-12-24T20:01:40+00:00,GRINCH,5y1YJJyc2R4SRAik1i7xtestkLnUKwVWKVM49jqcvaw6,1798140696,2.03e-05,9991,2.007,skip,"too costly to trade: impact 4.5%, round trip -4.9%"

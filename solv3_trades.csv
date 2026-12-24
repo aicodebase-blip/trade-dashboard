@@ -122,3 +122,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T19:00:29+00:00,paper,SA,buy,172219.031051,0.0001282799856,22.09,0.6510,"1.32x after 10 min, sell at +50%"
 2026-12-24T19:11:19+00:00,paper,SEALX,buy,456276.063585,4.85920537e-05,22.17,0.2428,"1.82x after 10 min, sell at +50%"
 2026-12-24T19:41:44+00:00,paper,STABLEHOUSE,sell,540722.097268,1.679838876e-06,0.91,0.0000,time limit 360 min (-96.7%)
+2026-12-24T20:04:54+00:00,paper,BIT,sell,255415.137598,4.361746177e-06,1.11,0.0000,time limit 360 min (-95.7%)
