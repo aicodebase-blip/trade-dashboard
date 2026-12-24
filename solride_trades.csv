@@ -346,3 +346,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T04:01:12+00:00,paper,SOLGOS,buy,395743.920025,1.347120344e-05,5.33,0.3764,"7/7 gates, 26m old, liq $6,194, top-10 14%, half size: no creator history"
 2026-12-24T04:05:09+00:00,paper,TWITCHMAS,buy,336086.356057,1.582284516e-05,5.32,0.0000,"7/7 gates, 2m old, liq $0, top-10 16%, half size: no creator history"
 2026-12-24T04:12:04+00:00,paper,TWITCHMAS,sell,336086.356057,3.149815459e-06,1.06,0.0000,floor -60% (-74%)
+2026-12-24T04:24:04+00:00,paper,SOLGOS,sell,197871.960012,2.737945791e-05,5.42,0.0000,half at 2x (+105%): rest is house money

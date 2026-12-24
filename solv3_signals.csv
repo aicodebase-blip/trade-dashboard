@@ -451,3 +451,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T04:11:57+00:00,SOLGOS,6tpaSFHDGvJMi9z2tvwQLwXRy1S88KEjkBayAuJWpump,1798084909,1.257e-05,6213,,skip,"pool $6,213 at first sight"
 2026-12-24T04:15:59+00:00,TWITCHMAS,6CkoQJ7BQgs7yhoZ44Q1ALWyvveoUPTLX1gMDBQnpump,1798085149,1.52e-05,0,,skip,pool $0 at first sight
 2026-12-24T04:17:02+00:00,BRUH,HdN2DCGJkmTxM9Joeg35HpQTEbPgKUDfNeupnWiGBAGS,1798085209,4.75e-06,0,,skip,pool $0 at first sight
+2026-12-24T04:24:04+00:00,KolMas,3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump,1798085634,0.0001192,22376,1.647,bought,"$24.74, round trip -2.1%"
+2026-12-24T04:27:06+00:00,QSOLC,ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump,1798085817,0.0002738,32773,1.009,bought,"$24.85, round trip -2.3%"
+2026-12-24T04:27:06+00:00,JESUS,G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump,1798085817,0.0001911,27988,,veto,FAIL: round trip loses 11.3%
+2026-12-24T04:34:07+00:00,BTCC,Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump,1798086235,0.0001109,20862,,veto,FAIL: Creator history of rugged tokens

@@ -316,3 +316,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T04:11:58+00:00,SOLGOS,6tpaSFHDGvJMi9z2tvwQLwXRy1S88KEjkBayAuJWpump,1798084909,1.257e-05,6213,,veto,not a rug creator
 2026-12-24T04:16:00+00:00,TWITCHMAS,6CkoQJ7BQgs7yhoZ44Q1ALWyvveoUPTLX1gMDBQnpump,1798085149,1.52e-05,0,,veto,not a rug creator
 2026-12-24T04:17:03+00:00,BRUH,HdN2DCGJkmTxM9Joeg35HpQTEbPgKUDfNeupnWiGBAGS,1798085209,4.75e-06,0,,veto,not a rug creator
+2026-12-24T04:24:03+00:00,KolMas,3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump,1798085634,0.0001192,22376,,veto,not a rug creator
+2026-12-24T04:27:04+00:00,QSOLC,ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump,1798085817,0.0002738,32773,,veto,not a rug creator
+2026-12-24T04:27:04+00:00,JESUS,G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump,1798085817,0.0001911,27988,,veto,FAIL: round trip loses 11.3%
+2026-12-24T04:34:09+00:00,BTCC,Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump,1798086235,0.0001109,20862,1.343,bought,"$45.51, round trip -2.9%"
