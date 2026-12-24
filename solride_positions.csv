@@ -1,7 +1,7 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,ZECT,699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump,entry,2026-12-24T09:17:26Z,25,5.40,10.61,1.83,2.14,house money,,0.8,3270,2340,28.0,
-open,NICHOLAS,Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump,entry,2026-12-24T09:10:29Z,32,5.39,10.16,1.89,2.08,house money,,2.1,227,136,24.0,
-open,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,entry,2026-12-24T01:39:06Z,483,5.82,9.10,1.59,1.86,waiting for 2x,,0.6,52,19,23.0,
+open,NICHOLAS,Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump,entry,2026-12-24T09:10:29Z,47,5.39,11.03,2.18,2.88,house money,30,1.2,763,555,24.0,
+open,ZECT,699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump,entry,2026-12-24T09:17:26Z,40,5.40,7.87,0.76,2.14,house money,,0.8,4932,3653,24.0,
+open,Pingu,7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump,entry,2026-12-24T01:39:06Z,498,5.82,9.22,1.60,1.86,waiting for 2x,,0.4,46,12,23.0,
 closed,GOAT,,entry,,64,5.48,2.97,0.54,1.18,,,,,,,stop: 5-min close -30% after first hour (-45%)
 closed,KIN,,entry,,31,5.43,2.04,0.38,1.19,,,,,,,floor -60% (-62%)
 closed,bruh,,entry,,3,5.41,2.76,0.51,1.00,,,,,,,floor -60% (-64%)
