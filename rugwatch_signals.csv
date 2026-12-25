@@ -485,3 +485,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T03:58:18+00:00,BOLLIEN,HK8PiaWoSiFptRkZRMf26djECqCBayhgqutCxpeZpump,1798170494,8.696e-05,18714,0.037,skip,"price 0.04x, needs 1.0x"
 2026-12-25T04:02:21+00:00,JESUS,8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump,1798170732,0.0002513,31862,1.010,bought,"$50.43, round trip -2.7%"
 2026-12-25T04:20:28+00:00,2099,GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump,1798171814,0.0002294,32726,,veto,not a rug creator
+2026-12-25T04:45:23+00:00,SANT,4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump,1798173318,0.0002137,29400,0.946,skip,"price 0.95x, needs 1.0x"
+2026-12-25T04:46:23+00:00,Hope,P9SzmF6APzJf8MaLkGmmQNPzyCEmQWiPUCGNP6Kpump,1798173378,7.534e-06,0,,veto,not a rug creator

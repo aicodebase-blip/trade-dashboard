@@ -105,3 +105,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T01:43:02+00:00,paper,COINCHAIN,sell,512782.605591,5.742970935e-05,29.45,0.0000,target (+32%)
 2026-12-25T03:48:09+00:00,paper,KEKIUS,buy,1084438.129188,2.069815177e-05,22.45,0.0000,"7/7 gates, half size: no creator history"
 2026-12-25T04:17:03+00:00,paper,KEKIUS,sell,1084438.129188,3.511402908e-05,38.08,0.0000,target (+70%)
+2026-12-25T04:36:06+00:00,paper,Hope,buy,3086838.896900,7.398083904e-06,22.84,0.8615,"7/7 gates, half size: no creator history"
+2026-12-25T04:38:03+00:00,paper,Hope,sell,3086838.896900,1.17933926e-05,36.40,0.0000,target (+59%)

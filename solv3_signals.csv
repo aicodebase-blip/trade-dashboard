@@ -620,3 +620,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T03:58:27+00:00,BOLLIEN,HK8PiaWoSiFptRkZRMf26djECqCBayhgqutCxpeZpump,1798170494,8.696e-05,18714,,veto,FAIL: Creator history of rugged tokens
 2026-12-25T04:02:13+00:00,JESUS,8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump,1798170732,0.0002513,31862,,veto,FAIL: Creator history of rugged tokens
 2026-12-25T04:20:21+00:00,2099,GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump,1798171814,0.0002294,32726,0.639,skip,"price 0.64x, needs 1.0x"
+2026-12-25T04:45:31+00:00,SANT,4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump,1798173318,0.0002137,29400,,veto,FAIL: Creator history of rugged tokens
+2026-12-25T04:46:32+00:00,Hope,P9SzmF6APzJf8MaLkGmmQNPzyCEmQWiPUCGNP6Kpump,1798173378,7.534e-06,0,,skip,pool $0 at first sight
