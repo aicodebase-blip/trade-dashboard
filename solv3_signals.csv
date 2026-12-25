@@ -655,3 +655,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T13:20:30+00:00,MEMES,FeYa5pCAoN4FLKMaYWEwo5qgs1TJQ322odeVobHrmeme,1798204213,1.804e-06,1717,,skip,"pool $1,717 at first sight"
 2026-12-25T13:20:30+00:00,ZBOND,AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump,1798204213,1.651e-05,7522,,skip,"pool $7,522 at first sight"
 2026-12-25T13:46:17+00:00,Niche,ED7z3aqN8SyqvJJ6B4fHjqKVFZZHhm4GUkNNairhpump,1798205762,6.346e-06,0,,skip,pool $0 at first sight
+2026-12-25T14:42:55+00:00,REPL,EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL,1798208640,2.428e-05,10311,,missed,9 min late
+2026-12-25T14:42:55+00:00,JELLYPAY,FTd7eGndbcfKzSdqMZNjmv7waeoLQHr7evQm7LXMpump,1798208820,5.822e-05,15144,,missed,6 min late
