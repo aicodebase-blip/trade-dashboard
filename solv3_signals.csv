@@ -589,3 +589,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T23:29:50+00:00,JellyJelly,DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump,1798154381,6.65e-05,17063,1.266,bought,"$17.50, round trip -1.6%"
 2026-12-24T23:37:52+00:00,HOE,AVEvRLhPZPh9o8npoKGbtPrpBsW8EA4cogh6TCuppump,1798154861,0.0001201,21907,0.795,skip,"price 0.80x, needs 1.0x"
 2026-12-24T23:47:58+00:00,CEPE,3nQYxp7Tnhu2QVrm8i2DfdH85b13w1y9VMp2J61ypump,1798155463,0.0001252,22377,1.092,bought,"$18.80, round trip -2.6%"
+2026-12-24T23:51:58+00:00,Jek,EfoaLSbvc2xYr1dSxWEdcvbcSXhxSMbKR8iqC1dvpump,1798155707,8.602e-06,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-24T23:52:43+00:00,B,9gccJR6mohn1ZjANn3tAmgGXx7fwVgcusnV87vPepump,1798155763,1.133e-05,0,,skip,pool $0 at first sight
+2026-12-24T23:55:44+00:00,OTZ,3yvqG1UqbDFE7AKvnu7FMm8vDNuJDTQb8JMpniUFpump,1798155944,3.025e-05,0,,skip,pool $0 at first sight
+2026-12-24T23:57:00+00:00,SMITH,AqmXFTdhzjswCzCYeS1HHvgEFMGnrLnvcdcCHuJHdU2o,1798156009,1.061e-05,2,,veto,FAIL: transfer tax can be changed

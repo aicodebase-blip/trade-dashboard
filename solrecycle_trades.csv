@@ -90,3 +90,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T23:43:05+00:00,paper,B,buy,1585690.016984,1.438191906e-05,22.81,1.3985,"7/7 gates, half size: no creator history"
 2026-12-24T23:46:02+00:00,paper,B,sell,1585690.016984,1.95543345e-05,31.01,0.0000,target (+36%)
 2026-12-24T23:46:06+00:00,paper,OTZ,buy,780040.865141,2.94988541e-05,23.01,0.0000,"7/7 gates, half size: no creator history"
+2026-12-24T23:58:02+00:00,paper,OTZ,sell,780040.865141,4.038101901e-05,31.50,0.0000,target (+37%)

@@ -587,3 +587,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T23:46:56+00:00,OpenTape,openFetfZiHGjCpa92hF1xUhjtS8Wd31D62Ht3Bevvu,1798154206,9.137e-06,0,0.295,skip,"price 0.30x, needs 1.5x"
 2026-12-24T23:49:42+00:00,GATEAWAY,2TChDAa4jHhdW9WGZmn4ZSDcsfdpjAUGt9LTAjZpndwE,1798154381,1.079e-05,0,0.480,skip,"price 0.48x, needs 1.5x"
 2026-12-24T23:49:44+00:00,JellyJelly,DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump,1798154381,6.65e-05,17063,1.669,skip,"too costly to trade: impact 3.1%, round trip -4.2%"
+2026-12-24T23:57:45+00:00,HOE,AVEvRLhPZPh9o8npoKGbtPrpBsW8EA4cogh6TCuppump,1798154861,0.0001201,21907,0.022,skip,"price 0.02x, needs 1.5x"
