@@ -630,3 +630,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T06:18:42+00:00,neuronball,4KVxzHCBcjRNaB5kB66e9g7QWJgJpGa1Pp5p6XKSpump,1798177708,2.292e-05,0,1.000,skip,"price 1.00x, needs 1.5x"
 2026-12-25T06:42:36+00:00,crypto,3zoHYkDQCEwx8VjGmkAsdBr98n8ZhTRJzW2RJZ6cpump,1798179147,2.451e-05,0,1.000,skip,"price 1.00x, needs 1.5x"
 2026-12-25T06:47:38+00:00,stairwell,Dc6owS2yfXkHgghsxw4fmr3W3kij1iAZvwzABLUZweLL,1798179449,1.034e-05,0,0.177,skip,"price 0.18x, needs 1.5x"
+2026-12-25T07:04:30+00:00,ULTRON,ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump,1798180469,7.986e-05,17815,,veto,FAIL: Creator history of rugged tokens
