@@ -108,3 +108,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T04:36:06+00:00,paper,Hope,buy,3086838.896900,7.398083904e-06,22.84,0.8615,"7/7 gates, half size: no creator history"
 2026-12-25T04:38:03+00:00,paper,Hope,sell,3086838.896900,1.17933926e-05,36.40,0.0000,target (+59%)
 2026-12-25T04:54:06+00:00,paper,FUGGLER,buy,1430957.493977,1.619606697e-05,23.18,2.4413,"7/7 gates, half size: no creator history"
+2026-12-25T05:31:04+00:00,paper,FUGGLER,sell,1430957.493977,1.071995364e-05,15.34,0.0000,stop (-34%)
+2026-12-25T05:37:08+00:00,paper,ˣMass,buy,2172385.030666,1.057822667e-05,22.98,1.3452,"7/7 gates, half size: no creator history"
