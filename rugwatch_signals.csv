@@ -480,3 +480,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T02:10:01+00:00,call,3jFx8YhymiZmqdJVTnU1pBsuzTWTLfyzoS8YNajPpump,1798163999,1.825e-05,0,,veto,not a rug creator
 2026-12-25T02:39:14+00:00,FLUX,Etcu3LRN6ryNMzpUr6DDwSgsXXXt13N85dxVsXHZEaHC,1798165742,2.076e-05,9568,,veto,not a rug creator
 2026-12-25T03:22:20+00:00,67MAS,6covoyDT1dD5ViRaSQ9Zt774EANAzMymMjsPamMGpump,1798168327,0.0001457,24041,1.017,bought,"$50.46, round trip -3.0%"
+2026-12-25T03:58:18+00:00,Pub,5MWEU3A4ZDKWvVR4d3xFdaqkc5YxWu7UaqsphMECpump,1798170494,8.856e-06,0,,veto,not a rug creator
+2026-12-25T03:58:18+00:00,KEKIUS,H6Q3fPpvhF3H7H81v52wXWaG9xcSde6oPJHXG7KVpump,1798170494,2.269e-05,0,,veto,not a rug creator
+2026-12-25T03:58:18+00:00,BOLLIEN,HK8PiaWoSiFptRkZRMf26djECqCBayhgqutCxpeZpump,1798170494,8.696e-05,18714,0.037,skip,"price 0.04x, needs 1.0x"
+2026-12-25T04:02:21+00:00,JESUS,8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump,1798170732,0.0002513,31862,1.010,bought,"$50.43, round trip -2.7%"
