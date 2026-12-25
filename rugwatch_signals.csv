@@ -500,3 +500,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T07:19:39+00:00,nousball,Dcj44K4KsQbZs8Sh7AksTGJ1sjUpL6XeyUiNphZjpump,1798182573,1.765e-05,0,,veto,not a rug creator
 2026-12-25T07:19:39+00:00,cca,66WEP7H7ZujKTQ23w7E2XmGcf7yEiaVXXCxsWpKGpump,1798182573,2.09e-05,8508,,veto,not a rug creator
 2026-12-25T07:57:39+00:00,CROWN,3zGeQwFh5S6RDw2dW7kd3aScnE8Aq4aG3yCKLN5jpump,1798184856,4.768e-06,0,,veto,not a rug creator
+2026-12-25T08:04:42+00:00,SANTAGATE,DiSCmFSVv8m1J82VsaCU3AeX1tJhSuWeQv6dAXAzpump,1798185277,6.623e-06,0,,veto,not a rug creator
+2026-12-25T08:09:44+00:00,UNKNOWN,BNsRVaxZb8oDE4YDxcvnjVaq6eso5hqAPupHvxq89nBC,1798185578,0.0008549,4960,,veto,FAIL: round trip loses 10.3%
