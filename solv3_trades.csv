@@ -139,3 +139,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T01:00:42+00:00,paper,SA,sell,172219.031051,1.234062221e-06,0.21,0.0000,time limit 360 min (-99.0%)
 2026-12-25T01:11:31+00:00,paper,SEALX,sell,456276.063585,2.136355767e-06,0.97,0.0000,time limit 360 min (-95.6%)
 2026-12-25T01:41:01+00:00,paper,PS5,buy,312012.373712,5.867455963e-05,18.31,0.1949,"1.11x after 10 min, sell at +50%"
+2026-12-25T01:49:04+00:00,paper,COINCHAIN,buy,192280.471795,9.413375277e-05,18.10,0.8064,"2.12x after 10 min, sell at +50%"
