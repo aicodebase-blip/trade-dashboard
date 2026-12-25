@@ -654,3 +654,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T13:40:16+00:00,Token,FHLAVVeBwSVr2wsagFnfQTmVmE4XTEkMsK5YVMnn2GA5,1798204213,1.618e-06,1571,0.927,skip,"price 0.93x, needs 1.5x"
 2026-12-25T13:40:16+00:00,MEMES,FeYa5pCAoN4FLKMaYWEwo5qgs1TJQ322odeVobHrmeme,1798204213,1.804e-06,1717,0.922,skip,"price 0.92x, needs 1.5x"
 2026-12-25T13:40:16+00:00,ZBOND,AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump,1798204213,1.651e-05,7522,0.399,skip,"price 0.40x, needs 1.5x"
+2026-12-25T14:06:11+00:00,Niche,ED7z3aqN8SyqvJJ6B4fHjqKVFZZHhm4GUkNNairhpump,1798205762,6.346e-06,0,3.596,skip,"too costly to trade: impact 4.7%, round trip -7.5%"
