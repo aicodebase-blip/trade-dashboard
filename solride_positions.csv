@@ -1,18 +1,18 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,TEX,5YxYkQhDy9dAb4tk3MUngR8unHpXWJneRMfXFGuACTEX,entry,2026-12-25T22:22:11Z,3,5.23,5.44,1.05,1.05,first hour,,0.0,159,146,26.0,
-open,TVEIL,2DB8Mn2pyFwh8D2Gynqz8r1PypnLmymTVJtp9dh1pump,entry,2026-12-25T22:21:59Z,3,5.23,5.25,1.02,1.02,first hour,,0.1,71,47,20.0,
-open,JCARD,94Xt5ED9qFMkUTVNSFTZ6jLehW7sSn4uFwbBiJRopump,entry,2026-12-25T22:21:50Z,3,5.23,6.07,1.02,1.02,first hour,,0.1,374,259,27.0,
-open,PULLEY,DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump,entry,2026-12-25T22:21:34Z,3,5.23,5.17,1.00,1.00,first hour,,0.7,31,84,13.0,
-open,Daughter,2tFdPxVrPp3z6rpfxe3jRnE6zy6mNgxFPrRhNyJPpump,entry,2026-12-25T22:21:19Z,4,5.23,4.82,0.95,1.00,first hour,,0.8,189,231,26.0,
-open,VANISH,A6C14gWhq5AKKWCnHzZ6z8Pk1mCC1F5kaGTZ5JH4pump,entry,2026-12-25T22:20:56Z,4,5.23,4.84,0.94,1.00,first hour,,0.8,431,403,7.0,
-open,GENESIS,HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde,entry,2026-12-25T22:21:08Z,4,5.23,4.45,0.86,1.00,first hour,,0.9,3571,2398,25.0,
-open,HUSH,FdY7adkJATLogi3nE7wVht57f6pj8hJCMeaLpt6upump,entry,2026-12-25T22:21:12Z,4,5.23,4.83,0.93,1.00,first hour,,0.9,1002,714,26.0,
-open,ZPAID,5jmqSP5SUfNwGa3yNQ8H8w5zpKdA3TysjNTGJW9pump,entry,2026-12-25T22:21:15Z,4,5.23,5.01,0.97,1.00,first hour,,0.9,1119,891,7.0,
-open,HelpClub,AgqjN3Hoozbk3Y8H7rJEzkwmnJLwU5GWuvT1wiJpump,entry,2026-12-25T22:21:30Z,3,5.23,5.11,0.99,1.00,first hour,,0.1,111,98,21.0,
-open,QuCard,8jcK8H4bMP9PLiQiFS77MjHVb4mQjCLERnR2bDMHpump,entry,2026-12-25T22:21:42Z,3,5.23,5.08,0.99,1.00,first hour,,1.0,0,12,4.0,
-open,COT,3DPBcViqbYL8VivKHH9Re8LAr2biQCoBjNPftBHepump,entry,2026-12-25T22:22:03Z,3,5.23,5.27,0.98,1.00,first hour,,0.0,22,28,15.0,
-open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,3,5.23,5.11,0.98,1.00,first hour,,0.0,11,8,13.0,
-open,wobbles,49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump,entry,2026-12-25T22:22:17Z,3,5.23,5.19,0.99,1.00,first hour,,0.4,9791,3474,17.0,
+open,TVEIL,2DB8Mn2pyFwh8D2Gynqz8r1PypnLmymTVJtp9dh1pump,entry,2026-12-25T22:21:59Z,18,5.23,8.16,1.59,1.59,first hour,,0.1,63,35,20.0,
+open,JCARD,94Xt5ED9qFMkUTVNSFTZ6jLehW7sSn4uFwbBiJRopump,entry,2026-12-25T22:21:50Z,18,5.23,8.09,1.57,1.57,first hour,,0.1,226,167,27.0,
+open,wobbles,49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump,entry,2026-12-25T22:22:17Z,18,5.23,6.88,1.24,1.24,first hour,,0.3,10950,3280,12.0,
+open,TEX,5YxYkQhDy9dAb4tk3MUngR8unHpXWJneRMfXFGuACTEX,entry,2026-12-25T22:22:11Z,18,5.23,4.02,0.78,1.06,first hour,,0.1,134,121,24.0,
+open,HUSH,FdY7adkJATLogi3nE7wVht57f6pj8hJCMeaLpt6upump,entry,2026-12-25T22:21:12Z,19,5.23,4.17,0.81,1.05,first hour,,0.7,1087,792,26.0,
+open,COT,3DPBcViqbYL8VivKHH9Re8LAr2biQCoBjNPftBHepump,entry,2026-12-25T22:22:03Z,18,5.23,5.28,1.03,1.03,first hour,,0.0,21,12,17.0,
+open,PULLEY,DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump,entry,2026-12-25T22:21:34Z,19,5.23,5.13,0.98,1.02,first hour,,0.1,13,39,13.0,
+open,Daughter,2tFdPxVrPp3z6rpfxe3jRnE6zy6mNgxFPrRhNyJPpump,entry,2026-12-25T22:21:19Z,19,5.23,4.22,0.81,1.00,first hour,,0.4,70,84,26.0,
+open,VANISH,A6C14gWhq5AKKWCnHzZ6z8Pk1mCC1F5kaGTZ5JH4pump,entry,2026-12-25T22:20:56Z,19,5.23,4.44,0.86,1.00,first hour,,0.5,431,408,1.0,
+open,ZPAID,5jmqSP5SUfNwGa3yNQ8H8w5zpKdA3TysjNTGJW9pump,entry,2026-12-25T22:21:15Z,19,5.23,4.98,0.96,1.00,first hour,,0.5,1021,783,7.0,
+open,HelpClub,AgqjN3Hoozbk3Y8H7rJEzkwmnJLwU5GWuvT1wiJpump,entry,2026-12-25T22:21:30Z,19,5.23,4.28,0.83,1.00,first hour,,0.1,72,86,21.0,
+open,QuCard,8jcK8H4bMP9PLiQiFS77MjHVb4mQjCLERnR2bDMHpump,entry,2026-12-25T22:21:42Z,19,5.23,4.83,0.93,1.00,first hour,,0.0,0,12,2.0,
+open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,18,5.23,5.09,0.99,1.00,first hour,,0.0,12,8,13.0,
+closed,GENESIS,,entry,,16,5.23,2.11,0.40,1.00,,,,,,,floor -60% (-61%)
 closed,ZHELTER,,entry,,5,5.20,5.73,1.10,1.09,,,,,,,end of test
 closed,MACHINE,,entry,,18,5.23,4.92,0.94,1.01,,,,,,,end of test
 closed,LASTMINUTE,,entry,,59,10.65,8.70,0.82,1.09,,,,,,,end of test
@@ -52,4 +52,3 @@ closed,CONNOR,,entry,,7,5.55,1.42,0.26,1.03,,,,,,,floor -60% (-68%)
 closed,LCATS,,entry,,171,6.44,10.02,1.56,2.82,,,,,,,stop: 5-min close -30% after first hour (-29%)
 closed,ZOLC,,entry,,2,11.30,4.68,0.41,1.00,,,,,,,floor -60% (-63%)
 closed,COMPED,,entry,,8,11.53,2.43,0.21,1.00,,,,,,,floor -60% (-70%)
-closed,QRTX,,entry,,31,5.84,2.20,0.38,1.41,,,,,,,floor -60% (-62%)

@@ -139,3 +139,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T22:22:07+00:00,paper,TVEIL,buy,3535805.395361,7.070524875e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-25T22:22:18+00:00,paper,TEX,buy,2884909.753607,8.665782342e-06,25.00,0.6196,"7/7 gates, half size: no creator history"
 2026-12-25T22:22:25+00:00,paper,wobbles,buy,207702.817221,0.0001203642798,25.00,0.5949,"7/7 gates, half size: no creator history"
+2026-12-25T22:33:57+00:00,paper,Orchard,buy,3201030.419774,7.809985137e-06,25.00,1.5236,"7/7 gates, half size: no creator history"

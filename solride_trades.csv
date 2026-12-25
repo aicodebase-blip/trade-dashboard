@@ -424,3 +424,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T22:22:11+00:00,paper,TEX,buy,608055.526872,8.60894986e-06,5.23,0.0960,"7/7 gates, 128m old, liq $5,093, top-10 26%, half size: no creator history"
 2026-12-25T22:22:14+00:00,paper,Fred,buy,2311068.009952,2.265065122e-06,5.23,0.0810,"7/7 gates, 164m old, liq $0, top-10 13%, half size: no creator history"
 2026-12-25T22:22:17+00:00,paper,wobbles,buy,43297.750471,0.0001209004968,5.23,0.1472,"7/7 gates, 250m old, liq $22,975, top-10 17%, half size: no creator history"
+2026-12-25T22:36:41+00:00,paper,GENESIS,sell,105003.041832,2.00516953e-05,2.11,0.0000,floor -60% (-61%)
