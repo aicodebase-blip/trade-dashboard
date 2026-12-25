@@ -638,3 +638,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T08:04:41+00:00,SANTAGATE,DiSCmFSVv8m1J82VsaCU3AeX1tJhSuWeQv6dAXAzpump,1798185277,6.623e-06,0,,skip,pool $0 at first sight
 2026-12-25T08:09:43+00:00,UNKNOWN,BNsRVaxZb8oDE4YDxcvnjVaq6eso5hqAPupHvxq89nBC,1798185578,0.0008549,4960,,veto,FAIL: round trip loses 10.3%
 2026-12-25T08:24:55+00:00,DSI,3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump,1798186479,8.306e-05,30772,1.589,bought,"$18.09, round trip -2.4%"
+2026-12-25T08:35:53+00:00,KEKMAS,4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump,1798187151,9.183e-05,19157,,veto,FAIL: Creator history of rugged tokens

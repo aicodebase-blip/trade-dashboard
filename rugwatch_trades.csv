@@ -65,3 +65,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T06:44:43+00:00,paper,ULTRON,buy,376797.328377,0.0001283846021,48.37,4.4781,"1.46x after 10 min, sell at +30%"
 2026-12-25T07:48:37+00:00,paper,3000,sell,3279260.319886,3.068223934e-06,10.06,0.0000,time limit 120 min (-80.0%)
 2026-12-25T08:11:00+00:00,paper,ULTRON,sell,376797.328377,0.0001006987633,37.94,0.0000,pool depth fell 45% in one check (-21.6%)
+2026-12-25T08:35:56+00:00,paper,KEKMAS,buy,213062.783402,0.000224594463,47.85,4.3240,"2.22x after 10 min, sell at +30%"
+2026-12-25T08:36:39+00:00,paper,KEKMAS,sell,213062.783402,0.0002113580668,45.03,0.0000,creator sold 100% of their coins (-5.9%)
