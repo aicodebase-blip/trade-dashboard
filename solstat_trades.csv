@@ -527,3 +527,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T22:53:09+00:00,paper,STUPIDINU,buy,191249.028020,5.228784744e-05,10.00,0.0000,"deep_pool: 23m old, liq $14,440, quote -2% vs screen (testing)"
 2026-12-25T22:53:09+00:00,paper,STUPIDINU,buy,193851.744115,5.158581392e-05,10.00,0.0000,"runner: 23m old, liq $14,440, quote -2% vs screen (paused)"
 2026-12-25T22:54:16+00:00,paper,wobbles,sell,82443.444707,0.0001121192841,9.24,0.0000,deep_pool: time limit 30m (-8%)
+2026-12-25T22:57:54+00:00,paper,JELLYTAPP,buy,1958172.046763,5.10680357e-06,10.00,0.0000,"fresh: 9m old, liq $0, quote -26% vs screen (paused)"
+2026-12-25T22:59:50+00:00,paper,JELLYTAPP,sell,1958172.046763,2.678904547e-06,5.25,0.0000,fresh: stop -30% (-36%)
+2026-12-25T23:00:48+00:00,paper,STUPIDINU,sell,191249.028020,9.807510759e-05,18.76,0.0000,deep_pool: target +50% (+90%)
+2026-12-25T23:01:48+00:00,paper,STUPIDINU,sell,96925.872057,9.113883437e-05,8.83,0.0000,"runner: target +100% (+107%), sold 50%"
+2026-12-25T23:04:48+00:00,paper,STUPIDINU,sell,96925.872058,7.335952568e-05,7.11,0.0000,runner: trail -30% from peak (+34%)
+2026-12-25T23:05:48+00:00,paper,STUPIDINU,sell,284729.829824,2.31781124e-05,6.60,0.0000,deep_pool: stop -30% (-37%)
