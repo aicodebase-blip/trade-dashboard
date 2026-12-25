@@ -637,3 +637,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T07:57:37+00:00,CROWN,3zGeQwFh5S6RDw2dW7kd3aScnE8Aq4aG3yCKLN5jpump,1798184856,4.768e-06,0,,skip,pool $0 at first sight
 2026-12-25T08:04:41+00:00,SANTAGATE,DiSCmFSVv8m1J82VsaCU3AeX1tJhSuWeQv6dAXAzpump,1798185277,6.623e-06,0,,skip,pool $0 at first sight
 2026-12-25T08:09:43+00:00,UNKNOWN,BNsRVaxZb8oDE4YDxcvnjVaq6eso5hqAPupHvxq89nBC,1798185578,0.0008549,4960,,veto,FAIL: round trip loses 10.3%
+2026-12-25T08:24:55+00:00,DSI,3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump,1798186479,8.306e-05,30772,1.589,bought,"$18.09, round trip -2.4%"
