@@ -100,3 +100,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T01:07:08+00:00,paper,NEOBLOX,buy,1771317.506386,1.290908021e-05,22.87,0.0000,"7/7 gates, half size: no creator history"
 2026-12-25T01:12:02+00:00,paper,NEOBLOX,sell,1771317.506386,8.949481921e-06,15.85,0.0000,stop (-31%)
 2026-12-25T01:25:05+00:00,paper,Shawtymas,buy,1754591.001233,1.293220876e-05,22.69,0.0000,"7/7 gates, half size: no creator history"
+2026-12-25T01:26:03+00:00,paper,Shawtymas,sell,1754591.001233,3.256140033e-06,5.71,0.0000,stop (-75%)
+2026-12-25T01:39:05+00:00,paper,COINCHAIN,buy,512782.605591,4.342249191e-05,22.27,2.1703,"7/7 gates, half size: no creator history"

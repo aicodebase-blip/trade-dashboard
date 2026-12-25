@@ -602,3 +602,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T01:00:57+00:00,QUARMA,5Fw11Bo3zUB3Vn3yTVd4fR6E8UMn8D9aqT5PKVUmpump,1798158649,1.901e-05,0,0.095,skip,"price 0.10x, needs 1.5x"
 2026-12-25T01:00:57+00:00,ANTIOCH,GbbXyHJv6hY17bQLFaocRWWJh3QaKkjBR2hZgbJApump,1798158649,7.449e-06,0,0.806,skip,"price 0.81x, needs 1.5x"
 2026-12-25T01:11:01+00:00,CHAMELEON,BX4Dqon3xCDcvbELZ9DXHGtdW6GG9v2CcCGFccbr21VA,1798159250,1.53e-05,0,0.727,skip,"price 0.73x, needs 1.5x"
+2026-12-25T01:31:55+00:00,Christmas,3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump,1798160512,1.236e-05,0,0.153,skip,"price 0.15x, needs 1.5x"
+2026-12-25T01:36:56+00:00,wobbles,FEw2LaQKPiMrChS651CzPk7bFU3tesmx77UJupmkpump,1798160813,1.435e-05,6836,1.040,skip,"price 1.04x, needs 1.5x"
+2026-12-25T01:36:56+00:00,NEOBLOX,GDJNz8UQTzEY5xyBekjper41fEnzqDQd8tyrscq2pump,1798160813,1.48e-05,0,0.100,skip,"price 0.10x, needs 1.5x"
