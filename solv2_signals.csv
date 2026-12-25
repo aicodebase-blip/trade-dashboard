@@ -648,3 +648,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T10:52:13+00:00,HELP,69y6JDMRVqbQRrZfjDh21nX8cFWZm2ziWkb7guL5HELP,1798194126,1.406e-05,0,0.104,skip,"price 0.10x, needs 1.5x"
 2026-12-25T10:52:13+00:00,Mootoo,3mYoVJJgNHvETeRK5bNvCqJPDFJViEyzLsp28uJepump,1798194126,1.928e-05,0,0.978,skip,"price 0.98x, needs 1.5x"
 2026-12-25T10:52:13+00:00,REFUND,BBSDpsWs7jisD8tvJQoeQofrqWXz5Qoraxve3GB1pump,1798194126,6.435e-06,0,1.103,skip,"price 1.10x, needs 1.5x"
+2026-12-25T11:30:09+00:00,RNWP,Hysvqx9RJWZgVBf8BEgWgdjTnsKYBHQX6BNhU9DWpump,1798196405,1.066e-05,0,1.402,skip,"price 1.40x, needs 1.5x"
