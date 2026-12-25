@@ -593,3 +593,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T00:12:53+00:00,B,9gccJR6mohn1ZjANn3tAmgGXx7fwVgcusnV87vPepump,1798155763,1.133e-05,0,0.252,skip,"price 0.25x, needs 1.5x"
 2026-12-25T00:15:54+00:00,OTZ,3yvqG1UqbDFE7AKvnu7FMm8vDNuJDTQb8JMpniUFpump,1798155944,3.025e-05,0,0.416,skip,"price 0.42x, needs 1.5x"
 2026-12-25T00:16:54+00:00,SMITH,AqmXFTdhzjswCzCYeS1HHvgEFMGnrLnvcdcCHuJHdU2o,1798156009,1.061e-05,2,,veto,FAIL: transfer tax can be changed
+2026-12-25T00:30:00+00:00,WIRED,BSvgDQpz7sgXacJD2htbAQZGSFu3b8joHeKAskY7pump,1798156786,3.001e-05,10323,0.345,skip,"price 0.35x, needs 1.5x"

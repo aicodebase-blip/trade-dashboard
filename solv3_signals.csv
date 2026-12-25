@@ -594,3 +594,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T23:55:44+00:00,OTZ,3yvqG1UqbDFE7AKvnu7FMm8vDNuJDTQb8JMpniUFpump,1798155944,3.025e-05,0,,skip,pool $0 at first sight
 2026-12-24T23:57:00+00:00,SMITH,AqmXFTdhzjswCzCYeS1HHvgEFMGnrLnvcdcCHuJHdU2o,1798156009,1.061e-05,2,,veto,FAIL: transfer tax can be changed
 2026-12-25T00:09:50+00:00,WIRED,BSvgDQpz7sgXacJD2htbAQZGSFu3b8joHeKAskY7pump,1798156786,3.001e-05,10323,0.671,skip,"price 0.67x, needs 1.0x"
+2026-12-25T00:22:57+00:00,BOXINU,4hR1zoTTyXzYHPhRRH5s2XvejLQgzLb4JPtpSD5Qpump,1798157566,6.909e-06,0,,skip,pool $0 at first sight
+2026-12-25T00:37:02+00:00,SANTAPEPE,EWsLZWKAXgf8QdHMMNdP4gTauRs5fCoJHcnrTYdApump,1798158409,0.0001726,26707,,veto,FAIL: Creator history of rugged tokens
+2026-12-25T00:37:02+00:00,JellyJelly,99KrSByj1ZFcNiLZ1kEUm3qB7AUYMU36eEBdpiMkVTTR,1798158409,5.495e-05,16396,0.782,skip,"price 0.78x, needs 1.0x"
