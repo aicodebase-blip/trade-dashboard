@@ -614,3 +614,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T02:28:03+00:00,JESUS,2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump,1798163882,0.0002671,33984,,veto,FAIL: Creator history of rugged tokens
 2026-12-25T02:30:06+00:00,call,3jFx8YhymiZmqdJVTnU1pBsuzTWTLfyzoS8YNajPpump,1798163999,1.825e-05,0,4.853,bought,"$108.56, round trip -4.9%"
 2026-12-25T02:59:02+00:00,FLUX,Etcu3LRN6ryNMzpUr6DDwSgsXXXt13N85dxVsXHZEaHC,1798165742,2.076e-05,9568,0.368,skip,"price 0.37x, needs 1.5x"
+2026-12-25T03:42:20+00:00,67MAS,6covoyDT1dD5ViRaSQ9Zt774EANAzMymMjsPamMGpump,1798168327,0.0001457,24041,,veto,FAIL: Creator history of rugged tokens
