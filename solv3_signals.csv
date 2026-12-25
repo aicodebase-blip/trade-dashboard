@@ -625,3 +625,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T04:52:19+00:00,ANTUMP,2zMERLkGDC5Ji6DgFQ9JcvThPppGF2i3SwRodzs6pump,1798173737,5.901e-06,0,,skip,pool $0 at first sight
 2026-12-25T04:55:21+00:00,STAMPED,6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump,1798173919,9.861e-06,0,,skip,pool $0 at first sight
 2026-12-25T05:04:40+00:00,FUGGLER,DzxrhU4xLQGbevvTf88mYtcBt53WwuEHnxpXGpmepump,1798174471,1.454e-05,0,,skip,pool $0 at first sight
+2026-12-25T05:47:28+00:00,ˣMass,DdcZrtzYyZtjLqEmpEegbF5rGz6moTanGMRiV5PXMASS,1798177044,9.959e-06,0,,skip,pool $0 at first sight
+2026-12-25T05:48:28+00:00,3000,HjNBKdDv5FYsLZW3Z5uLpwNb61SkmYHt3oobXCx5pump,1798177107,1.273e-05,6396,,veto,FAIL: Creator history of rugged tokens
