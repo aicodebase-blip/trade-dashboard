@@ -98,3 +98,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T00:38:03+00:00,paper,MAS,sell,1508987.077023,2.11543031e-06,3.19,0.0000,stop (-86%)
 2026-12-25T00:39:02+00:00,paper,ANTIOCH,sell,2913910.272676,1.448737403e-05,42.21,0.0000,target (+84%)
 2026-12-25T01:07:08+00:00,paper,NEOBLOX,buy,1771317.506386,1.290908021e-05,22.87,0.0000,"7/7 gates, half size: no creator history"
+2026-12-25T01:12:02+00:00,paper,NEOBLOX,sell,1771317.506386,8.949481921e-06,15.85,0.0000,stop (-31%)
+2026-12-25T01:25:05+00:00,paper,Shawtymas,buy,1754591.001233,1.293220876e-05,22.69,0.0000,"7/7 gates, half size: no creator history"
