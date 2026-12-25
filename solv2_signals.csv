@@ -712,3 +712,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T21:41:29+00:00,PUMPCHAN,3YKuPGE6GY9QBWHheBGuZqe4ChWtQEgGqsjbNQcypump,1798233071,8.1e-06,0,0.964,skip,"price 0.96x, needs 1.5x"
 2026-12-25T21:41:29+00:00,TVEIL,2DB8Mn2pyFwh8D2Gynqz8r1PypnLmymTVJtp9dh1pump,1798233071,7.194e-06,0,0.902,skip,"price 0.90x, needs 1.5x"
 2026-12-25T21:41:29+00:00,COT,3DPBcViqbYL8VivKHH9Re8LAr2biQCoBjNPftBHepump,1798233071,2.077e-06,1964,0.893,skip,"price 0.89x, needs 1.5x"
+2026-12-25T21:56:59+00:00,Daughter,2tFdPxVrPp3z6rpfxe3jRnE6zy6mNgxFPrRhNyJPpump,1798234018,7.802e-06,4829,0.787,skip,"price 0.79x, needs 1.5x"
