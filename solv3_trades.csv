@@ -144,3 +144,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T04:01:13+00:00,paper,SANTANET,sell,147025.263423,1.204609302e-06,0.18,0.0000,time limit 360 min (-99.1%)
 2026-12-25T05:00:08+00:00,paper,ELONMAS,sell,147616.337065,1.174097688e-06,0.17,0.0000,time limit 360 min (-99.1%)
 2026-12-25T05:48:14+00:00,paper,CEPE,sell,140346.719403,7.047630356e-05,9.89,0.0000,time limit 360 min (-47.4%)
+2026-12-25T07:49:20+00:00,paper,COINCHAIN,sell,192280.471795,1.447851659e-05,2.78,0.0000,time limit 360 min (-84.6%)

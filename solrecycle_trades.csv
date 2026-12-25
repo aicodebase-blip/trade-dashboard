@@ -117,3 +117,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T07:05:04+00:00,paper,Fronke,sell,815398.408116,1.732196416e-05,14.12,0.0000,stop (-38%)
 2026-12-25T07:09:08+00:00,paper,nousball,buy,1157991.760597,1.959962765e-05,22.70,0.0806,"7/7 gates, half size: no creator history"
 2026-12-25T07:11:04+00:00,paper,nousball,sell,1157991.760597,1.371564681e-05,15.88,0.0000,stop (-30%)
+2026-12-25T07:54:07+00:00,paper,SANTAGATE,buy,3364020.839862,6.696114076e-06,22.53,0.0000,"7/7 gates, half size: no creator history"
+2026-12-25T07:57:05+00:00,paper,SANTAGATE,sell,3364020.839862,9.23305814e-06,31.06,0.0000,target (+38%)
