@@ -500,3 +500,17 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-24T14:33:19+00:00,paper,RUDOLPH,buy,160893.111868,6.215306475e-05,10.00,0.0000,"runner: 12m old, liq $16,345, quote -1% vs screen (paused)"
 2026-12-24T14:37:15+00:00,paper,RUDOLPH,sell,158688.621993,5.592967466e-05,8.88,0.0000,deep_pool: end of test
 2026-12-24T14:37:15+00:00,paper,RUDOLPH,sell,160893.111868,5.999820557e-05,9.65,0.0000,runner: end of test
+2026-12-25T22:21:09+00:00,paper,GOAT,buy,146840.253446,6.810121724e-05,10.00,0.0472,"deep_pool: 26m old, liq $16,165, quote +0% vs screen (testing)"
+2026-12-25T22:21:15+00:00,paper,GENESIS,buy,200124.935554,4.996878561e-05,10.00,0.0000,"survivor: 36m old, liq $20,215, quote -10% vs screen (paused)"
+2026-12-25T22:21:17+00:00,paper,GENESIS,buy,200128.756953,4.996783147e-05,10.00,0.0000,"deep_pool: 36m old, liq $20,215, quote -10% vs screen (testing)"
+2026-12-25T22:21:31+00:00,paper,ZPAID,buy,4704601.007206,2.125578765e-06,10.00,0.3979,"runner: 42m old, liq $0, quote +4% vs screen (paused)"
+2026-12-25T22:21:48+00:00,paper,SKYNETCAT,buy,53518.411624,0.0001868515843,10.00,0.2971,"survivor: 83m old, liq $26,865, quote +3% vs screen (paused)"
+2026-12-25T22:21:49+00:00,paper,SKYNETCAT,buy,53518.411624,0.0001868515843,10.00,0.2971,"deep_pool: 83m old, liq $26,865, quote +3% vs screen (testing)"
+2026-12-25T22:22:00+00:00,paper,PULLEY,buy,4953501.329155,2.018774062e-06,10.00,0.3159,"runner: 98m old, liq $1,899, quote +3% vs screen (paused)"
+2026-12-25T22:22:18+00:00,paper,ZECARD,buy,31921.771287,0.0003132658244,10.00,0.1362,"deep_pool: 115m old, liq $57,244, quote +1% vs screen (testing)"
+2026-12-25T22:22:24+00:00,paper,JCARD,buy,786479.575104,1.271488837e-05,10.00,0.0000,"survivor: 136m old, liq $6,566, quote -4% vs screen (paused)"
+2026-12-25T22:22:34+00:00,paper,TVEIL,buy,1414918.202682,7.067546365e-06,10.00,0.0000,"runner: 174m old, liq $0, quote -0% vs screen (paused)"
+2026-12-25T22:22:53+00:00,paper,TEX,buy,1155624.773726,8.653327817e-06,10.00,0.2338,"survivor: 128m old, liq $5,093, quote +2% vs screen (paused)"
+2026-12-25T22:23:05+00:00,paper,wobbles,buy,82443.444707,0.0001212952714,10.00,0.3129,"deep_pool: 250m old, liq $22,975, quote +3% vs screen (testing)"
+2026-12-25T22:23:05+00:00,paper,wobbles,buy,82409.453083,0.0001213453023,10.00,0.3169,"runner: 250m old, liq $22,975, quote +3% vs screen (paused)"
+2026-12-25T22:23:24+00:00,paper,GENESIS,sell,200124.935554,4.365106715e-05,8.74,0.0000,survivor: stop -10% (-16%)

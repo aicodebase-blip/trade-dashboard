@@ -713,3 +713,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T21:41:29+00:00,TVEIL,2DB8Mn2pyFwh8D2Gynqz8r1PypnLmymTVJtp9dh1pump,1798233071,7.194e-06,0,0.902,skip,"price 0.90x, needs 1.5x"
 2026-12-25T21:41:29+00:00,COT,3DPBcViqbYL8VivKHH9Re8LAr2biQCoBjNPftBHepump,1798233071,2.077e-06,1964,0.893,skip,"price 0.89x, needs 1.5x"
 2026-12-25T21:56:59+00:00,Daughter,2tFdPxVrPp3z6rpfxe3jRnE6zy6mNgxFPrRhNyJPpump,1798234018,7.802e-06,4829,0.787,skip,"price 0.79x, needs 1.5x"
+2026-12-25T22:17:05+00:00,ZPAID,5jmqSP5SUfNwGa3yNQ8H8w5zpKdA3TysjNTGJW9pump,1798235215,1.373e-05,0,0.138,skip,"price 0.14x, needs 1.5x"
+2026-12-25T22:19:06+00:00,HUSH,FdY7adkJATLogi3nE7wVht57f6pj8hJCMeaLpt6upump,1798235335,2.857e-05,10163,0.646,skip,"price 0.65x, needs 1.5x"
+2026-12-25T22:22:07+00:00,GENESIS,HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde,1798235515,3.763e-05,14033,1.382,skip,"price 1.38x, needs 1.5x"

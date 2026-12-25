@@ -119,3 +119,11 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T07:11:04+00:00,paper,nousball,sell,1157991.760597,1.371564681e-05,15.88,0.0000,stop (-30%)
 2026-12-25T07:54:07+00:00,paper,SANTAGATE,buy,3364020.839862,6.696114076e-06,22.53,0.0000,"7/7 gates, half size: no creator history"
 2026-12-25T07:57:05+00:00,paper,SANTAGATE,sell,3364020.839862,9.23305814e-06,31.06,0.0000,target (+38%)
+2026-12-25T22:21:07+00:00,paper,GENESIS,buy,455015.513249,4.997461615e-05,22.74,0.0000,"7/7 gates, half size: no creator history"
+2026-12-25T22:21:11+00:00,paper,HUSH,buy,1047726.149457,2.170340564e-05,22.74,0.6322,"7/7 gates, half size: no creator history"
+2026-12-25T22:21:19+00:00,paper,Daughter,buy,3576203.850585,6.358481386e-06,22.74,0.0000,"7/7 gates, half size: no creator history"
+2026-12-25T22:21:31+00:00,paper,HelpClub,buy,5540542.819117,4.104151228e-06,22.74,0.4385,"7/7 gates, half size: no creator history"
+2026-12-25T22:21:52+00:00,paper,JCARD,buy,1783851.623382,1.27472629e-05,22.74,0.0000,"7/7 gates, half size: no creator history"
+2026-12-25T22:22:00+00:00,paper,TVEIL,buy,3217691.252022,7.066938322e-06,22.74,0.0000,"7/7 gates, half size: no creator history"
+2026-12-25T22:22:12+00:00,paper,TEX,buy,2626724.462905,8.656875107e-06,22.74,0.5408,"7/7 gates, half size: no creator history"
+2026-12-25T22:22:19+00:00,paper,wobbles,buy,187561.209171,0.0001212362925,22.74,0.7008,"7/7 gates, half size: no creator history"
