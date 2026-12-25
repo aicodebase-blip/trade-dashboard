@@ -534,3 +534,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T23:04:48+00:00,paper,STUPIDINU,sell,96925.872058,7.335952568e-05,7.11,0.0000,runner: trail -30% from peak (+34%)
 2026-12-25T23:05:48+00:00,paper,STUPIDINU,sell,284729.829824,2.31781124e-05,6.60,0.0000,deep_pool: stop -30% (-37%)
 2026-12-25T23:24:51+00:00,paper,wobbles,sell,82409.453083,8.56932759e-05,7.06,0.0000,runner: stop -30% (-31%)
+2026-12-25T23:34:00+00:00,paper,TwitchAI,buy,422326.878434,2.367834138e-05,10.00,0.0000,"deep_pool: 1m old, liq $10,002, quote -10% vs screen (testing)"
+2026-12-25T23:34:00+00:00,paper,TwitchAI,buy,412377.186927,2.424964406e-05,10.00,0.0000,"runner: 1m old, liq $10,002, quote -10% vs screen (paused)"
+2026-12-25T23:40:53+00:00,paper,TwitchAI,sell,422326.878434,1.186099028e-05,5.01,0.0000,deep_pool: stop -30% (-51%)
+2026-12-25T23:40:54+00:00,paper,TwitchAI,sell,412377.186927,1.1786006e-05,4.86,0.0000,runner: stop -30% (-52%)

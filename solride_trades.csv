@@ -428,3 +428,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T23:25:06+00:00,paper,HUSH,sell,242065.630176,1.222549437e-05,2.96,0.0000,stop: 5-min close -30% after first hour (-43%)
 2026-12-25T23:25:19+00:00,paper,HelpClub,sell,1283334.685197,2.236097904e-06,2.87,0.0000,stop: 5-min close -30% after first hour (-44%)
 2026-12-25T23:25:40+00:00,paper,wobbles,sell,43297.750471,8.654119346e-05,3.75,0.0000,stop: 5-min close -30% after first hour (-28%)
+2026-12-25T23:30:04+00:00,paper,TEX,sell,608055.526872,5.757183095e-06,3.50,0.0000,stop: 5-min close -30% after first hour (-33%)
+2026-12-25T23:34:07+00:00,paper,TwitchAI,buy,199487.738605,2.576430328e-05,5.14,0.0000,"7/7 gates, 2m old, liq $9,865, top-10 21%, half size: no creator history"
