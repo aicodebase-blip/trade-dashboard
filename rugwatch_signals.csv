@@ -478,3 +478,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T02:01:15+00:00,COOLMOON,3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump,1798163458,0.0001299,22946,1.431,bought,"$48.59, round trip -2.4%"
 2026-12-25T02:08:18+00:00,JESUS,2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump,1798163882,0.0002671,33984,1.475,bought,"$49.21, round trip -2.4%"
 2026-12-25T02:10:01+00:00,call,3jFx8YhymiZmqdJVTnU1pBsuzTWTLfyzoS8YNajPpump,1798163999,1.825e-05,0,,veto,not a rug creator
+2026-12-25T02:39:14+00:00,FLUX,Etcu3LRN6ryNMzpUr6DDwSgsXXXt13N85dxVsXHZEaHC,1798165742,2.076e-05,9568,,veto,not a rug creator

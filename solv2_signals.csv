@@ -612,3 +612,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T02:16:02+00:00,XMAS,2bvMWLRWQonFQznxzUwgBHRiNooo2zrLZndtWzLiETCH,1798163157,6.051e-06,0,2.160,skip,"too costly to trade: impact 3.5%, round trip -6.9%"
 2026-12-25T02:21:00+00:00,COOLMOON,3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump,1798163458,0.0001299,22946,,veto,FAIL: Creator history of rugged tokens
 2026-12-25T02:28:03+00:00,JESUS,2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump,1798163882,0.0002671,33984,,veto,FAIL: Creator history of rugged tokens
+2026-12-25T02:30:06+00:00,call,3jFx8YhymiZmqdJVTnU1pBsuzTWTLfyzoS8YNajPpump,1798163999,1.825e-05,0,4.853,bought,"$108.56, round trip -4.9%"
