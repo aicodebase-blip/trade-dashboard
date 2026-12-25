@@ -533,3 +533,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T23:01:48+00:00,paper,STUPIDINU,sell,96925.872057,9.113883437e-05,8.83,0.0000,"runner: target +100% (+107%), sold 50%"
 2026-12-25T23:04:48+00:00,paper,STUPIDINU,sell,96925.872058,7.335952568e-05,7.11,0.0000,runner: trail -30% from peak (+34%)
 2026-12-25T23:05:48+00:00,paper,STUPIDINU,sell,284729.829824,2.31781124e-05,6.60,0.0000,deep_pool: stop -30% (-37%)
+2026-12-25T23:24:51+00:00,paper,wobbles,sell,82409.453083,8.56932759e-05,7.06,0.0000,runner: stop -30% (-31%)
