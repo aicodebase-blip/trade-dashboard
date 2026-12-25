@@ -719,3 +719,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T22:36:16+00:00,GOAT,8oLGZoUEU8cUAoUe3Y2cDzSjqaGzPNzHPP2Rpp1wpump,1798236357,0.0001212,21976,0.560,skip,"price 0.56x, needs 1.5x"
 2026-12-25T22:40:58+00:00,VANISH,A6C14gWhq5AKKWCnHzZ6z8Pk1mCC1F5kaGTZ5JH4pump,1798236657,8.531e-06,0,0.208,skip,"price 0.21x, needs 1.5x"
 2026-12-25T22:40:58+00:00,2027,8bHRPhMpciDudYhbQ8q1p6LM73FNuhf7A8Cx5b2cpump,1798236657,0.000181,26955,,veto,FAIL: Creator history of rugged tokens
+2026-12-25T22:50:03+00:00,FLOOD,ARaeXd51EoWHFFwyhG5vHr7jRVg77smdWYgDX4ZbmFLD,1798237198,1.416e-05,0,1.773,bought,"$108.54, round trip -1.7%"

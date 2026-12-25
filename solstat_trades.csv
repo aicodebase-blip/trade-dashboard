@@ -520,3 +520,10 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T22:37:05+00:00,paper,STUPIDINU,buy,284729.829824,3.512101281e-05,10.00,1.4410,"surge: 27m old, liq $12,305, quote +17% vs screen (paused)"
 2026-12-25T22:37:05+00:00,paper,STUPIDINU,buy,284729.829824,3.512101281e-05,10.00,1.4410,"deep_pool: 27m old, liq $12,305, quote +17% vs screen (testing)"
 2026-12-25T22:38:00+00:00,paper,JCARD,sell,786479.575104,1.848432872e-05,14.54,0.0000,survivor: time limit 15m (+47%)
+2026-12-25T22:52:02+00:00,paper,GOAT,sell,146840.253446,6.705221333e-05,9.85,0.0000,deep_pool: time limit 30m (+0%)
+2026-12-25T22:52:02+00:00,paper,SKYNETCAT,sell,53518.411624,0.0001811379805,9.69,0.0000,deep_pool: time limit 30m (-2%)
+2026-12-25T22:53:02+00:00,paper,ZECARD,sell,31921.771287,0.0003014976492,9.62,0.0000,deep_pool: time limit 30m (-3%)
+2026-12-25T22:53:02+00:00,paper,STUPIDINU,sell,284729.829824,3.209229607e-05,9.14,0.0000,surge: time limit 15m (-15%)
+2026-12-25T22:53:09+00:00,paper,STUPIDINU,buy,191249.028020,5.228784744e-05,10.00,0.0000,"deep_pool: 23m old, liq $14,440, quote -2% vs screen (testing)"
+2026-12-25T22:53:09+00:00,paper,STUPIDINU,buy,193851.744115,5.158581392e-05,10.00,0.0000,"runner: 23m old, liq $14,440, quote -2% vs screen (paused)"
+2026-12-25T22:54:16+00:00,paper,wobbles,sell,82443.444707,0.0001121192841,9.24,0.0000,deep_pool: time limit 30m (-8%)
