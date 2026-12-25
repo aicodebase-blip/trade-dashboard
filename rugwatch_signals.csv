@@ -522,3 +522,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T13:46:04+00:00,Niche,ED7z3aqN8SyqvJJ6B4fHjqKVFZZHhm4GUkNNairhpump,1798205762,6.346e-06,0,,veto,not a rug creator
 2026-12-25T14:42:42+00:00,REPL,EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL,1798208640,2.428e-05,10311,,missed,9 min late
 2026-12-25T14:42:42+00:00,JELLYPAY,FTd7eGndbcfKzSdqMZNjmv7waeoLQHr7evQm7LXMpump,1798208820,5.822e-05,15144,,missed,6 min late
+2026-12-25T15:05:17+00:00,ZTRADE,EpHMyMWEu5eECwfr1koDPiBiT7e5zAUuU8Ef91JNpump,1798210511,1.006e-05,0,,veto,not a rug creator
+2026-12-25T15:05:19+00:00,Gift,5KMk5ABiXHxR5fL4DEoebr8UzWb9XHaFfkZzXCXcpump,1798210511,9.219e-06,0,1.005,bought,"$47.71, round trip -5.0%"
+2026-12-25T15:05:21+00:00,ZEC-MAS,AbjVzjWDPUFUNfBDeJvRSgRtd4icV7n3MhRVC46pump,1798210511,5.714e-05,15162,,veto,not a rug creator
