@@ -95,3 +95,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T00:21:02+00:00,paper,BOXINU,sell,3009497.407398,3.096396753e-06,9.32,0.0000,stop (-60%)
 2026-12-25T00:28:04+00:00,paper,MAS,buy,1508987.077023,1.515912706e-05,22.87,1.3115,"7/7 gates, half size: no creator history"
 2026-12-25T00:31:10+00:00,paper,ANTIOCH,buy,2913910.272676,7.854058136e-06,22.89,1.1803,"7/7 gates, half size: no creator history"
+2026-12-25T00:38:03+00:00,paper,MAS,sell,1508987.077023,2.11543031e-06,3.19,0.0000,stop (-86%)
+2026-12-25T00:39:02+00:00,paper,ANTIOCH,sell,2913910.272676,1.448737403e-05,42.21,0.0000,target (+84%)
