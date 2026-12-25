@@ -458,3 +458,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-24T23:52:47+00:00,B,9gccJR6mohn1ZjANn3tAmgGXx7fwVgcusnV87vPepump,1798155763,1.133e-05,0,,veto,not a rug creator
 2026-12-24T23:55:48+00:00,OTZ,3yvqG1UqbDFE7AKvnu7FMm8vDNuJDTQb8JMpniUFpump,1798155944,3.025e-05,0,,veto,not a rug creator
 2026-12-24T23:57:03+00:00,SMITH,AqmXFTdhzjswCzCYeS1HHvgEFMGnrLnvcdcCHuJHdU2o,1798156009,1.061e-05,2,,veto,FAIL: transfer tax can be changed
+2026-12-25T00:09:54+00:00,WIRED,BSvgDQpz7sgXacJD2htbAQZGSFu3b8joHeKAskY7pump,1798156786,3.001e-05,10323,,veto,not a rug creator
