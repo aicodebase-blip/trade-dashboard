@@ -567,3 +567,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T05:02:38+00:00,paper,TELEPAD,sell,24839.335342,0.0003840833045,9.54,0.0000,deep_pool: time limit 30m (-3%)
 2026-12-26T05:12:39+00:00,paper,FMM,sell,44959.105528,0.0001302943404,5.86,0.0000,deep_pool: stop -30% (-30%)
 2026-12-26T05:18:42+00:00,paper,TELEPAD,sell,24838.742991,7.711529527e-05,1.92,0.0000,runner: stop -30% (-71%)
+2026-12-26T05:45:52+00:00,paper,FlyTrader,buy,195623.500239,5.111860276e-05,10.00,0.6688,"deep_pool: 19m old, liq $14,339, quote +7% vs screen (testing)"
+2026-12-26T05:46:00+00:00,paper,NMM,buy,875073.513801,1.142761133e-05,10.00,0.0000,"runner: 4m old, liq $0, quote -8% vs screen (paused)"
+2026-12-26T05:49:45+00:00,paper,NMM,sell,875073.513801,4.392428681e-06,3.84,0.0000,runner: stop -30% (-51%)
