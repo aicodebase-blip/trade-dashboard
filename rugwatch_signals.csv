@@ -697,3 +697,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T23:10:07+00:00,DFM,4utCXva9vLA5cCGtBfKjQWYyASTNzDUC532KvVfhpump,1798326001,9.158e-06,0,,veto,not a rug creator
 2026-12-26T23:10:07+00:00,MKI,9LGxAeDjMGUy83E7udAaNqWxvfscQau1WEvi8cLPNLtH,1798326001,3.207e-05,363,,veto,FAIL: round trip loses 33.4%
 2026-12-26T23:10:07+00:00,GOLD,6tQQDDusqCNcivQnPKHKifG9wVi2hXb4T1c4LMB2ogg4,1798326001,4.479e-05,16599,,veto,not a rug creator
+2026-12-26T23:48:08+00:00,Cryptokoin,DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump,1798328284,0.0001533,25670,,veto,not a rug creator
