@@ -166,3 +166,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T04:57:53+00:00,paper,WICK,buy,3544684.464630,6.328471057e-06,22.43,0.9516,"7/7 gates, half size: no creator history"
 2026-12-26T05:00:55+00:00,paper,FMM,buy,98811.613523,0.0002277583605,22.51,2.3476,"7/7 gates, half size: no creator history"
 2026-12-26T05:01:52+00:00,paper,WICK,sell,3544684.464630,8.538108343e-06,30.26,0.0000,target (+35%)
+2026-12-26T05:11:51+00:00,paper,FMM,sell,98811.613523,0.0001527381394,15.09,0.0000,stop (-33%)
