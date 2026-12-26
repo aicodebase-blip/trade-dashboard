@@ -669,3 +669,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T17:49:48+00:00,paper,WIN,buy,145234.011731,6.885439492e-05,10.00,0.7747,"runner: 16m old, liq $16,787, quote +8% vs screen (paused)"
 2026-12-26T18:11:43+00:00,paper,TOMMY,sell,607811.674787,1.123427253e-05,6.83,0.0000,deep_pool: stop -30% (-30%)
 2026-12-26T18:12:43+00:00,paper,WIN,sell,145271.343395,0.000101443517,14.74,0.0000,deep_pool: target +50% (+51%)
+2026-12-26T19:02:35+00:00,paper,WIN,sell,145234.011731,1.608624572e-06,0.23,0.0000,runner: stop -30% (-98%)
+2026-12-26T19:04:42+00:00,paper,Bumpo,buy,3646748.994907,2.742168439e-06,10.00,2.9800,"surge: 24m old, liq $0, quote +42% vs screen (testing)"
+2026-12-26T19:08:52+00:00,paper,ZANT,buy,30744.466973,0.0003252617783,10.00,3.0886,"surge: 45m old, liq $49,945, quote +38% vs screen (testing)"
+2026-12-26T19:09:11+00:00,paper,ZANT,buy,29356.780890,0.0003406368034,10.00,3.4006,"survivor: 45m old, liq $49,945, quote +38% vs screen (paused)"
+2026-12-26T19:09:22+00:00,paper,ZANT,buy,31575.248655,0.0003167037609,10.00,2.9019,"deep_pool: 45m old, liq $49,945, quote +38% vs screen (testing)"
