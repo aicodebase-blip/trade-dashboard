@@ -582,3 +582,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T07:23:58+00:00,paper,CC,sell,464733.369850,3.735778863e-05,17.36,0.0000,fresh: time limit 10m (+78%)
 2026-12-26T07:28:59+00:00,paper,MYSTERY,sell,749705.780279,1.282576346e-05,9.62,0.0000,runner: trail -30% from peak (+72%)
 2026-12-26T07:34:00+00:00,paper,ZWAP,sell,1419752.138522,7.217668297e-06,10.25,0.0000,survivor: time limit 15m (+12%)
+2026-12-26T08:21:10+00:00,paper,AATS,buy,304227.466439,3.287014193e-05,10.00,0.0000,"deep_pool: 5m old, liq $11,264, quote -8% vs screen (testing)"
+2026-12-26T08:29:04+00:00,paper,AATS,sell,304227.466439,2.46102204e-05,7.49,0.0000,deep_pool: stop -30% (-44%)

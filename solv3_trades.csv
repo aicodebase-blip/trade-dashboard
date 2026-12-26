@@ -164,3 +164,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T05:56:06+00:00,paper,FlyTrader,buy,157305.791217,0.0001010193825,15.89,0.0345,"1.94x after 10 min, sell at +50%"
 2026-12-26T06:11:01+00:00,paper,Pyon,buy,367039.682322,4.323183953e-05,15.87,0.4595,"1.06x after 10 min, sell at +50%"
 2026-12-26T06:27:04+00:00,paper,FlyTrader,sell,157305.791217,0.0001570836255,24.71,0.0000,target (+55.5%)
+2026-12-26T08:21:45+00:00,paper,PEPE++,sell,105054.591826,8.226055472e-05,8.64,0.0000,time limit 360 min (-50.0%)
