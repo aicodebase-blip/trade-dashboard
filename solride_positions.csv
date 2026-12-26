@@ -1,15 +1,16 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,115,5.23,6.38,1.33,2.00,waiting for 2x,,0.3,99,72,22.0,
-open,TVEIL,2DB8Mn2pyFwh8D2Gynqz8r1PypnLmymTVJtp9dh1pump,entry,2026-12-25T22:21:59Z,115,5.23,7.10,1.38,1.93,waiting for 2x,,0.2,30,28,30.0,
-open,Scanny,FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump,entry,2026-12-26T00:00:10Z,17,5.05,4.74,1.17,1.61,first hour,,0.4,4023,4176,23.0,
-open,PULLEY,DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump,entry,2026-12-25T22:21:34Z,116,5.23,5.47,1.05,1.56,waiting for 2x,,0.0,9,19,16.0,
-open,INFINITY,QAhr2a2vgaZ78uQxDjs9fpzBju6KFhJGgGUW29Fpump,entry,2026-12-25T23:46:09Z,31,5.06,4.54,0.98,1.33,first hour,,0.6,1717,1312,24.0,
-open,Daughter,2tFdPxVrPp3z6rpfxe3jRnE6zy6mNgxFPrRhNyJPpump,entry,2026-12-25T22:21:19Z,116,5.23,4.92,0.95,1.09,waiting for 2x,,0.0,15,14,28.0,
-open,ZPAID,5jmqSP5SUfNwGa3yNQ8H8w5zpKdA3TysjNTGJW9pump,entry,2026-12-25T22:21:15Z,116,5.23,5.05,0.97,1.09,waiting for 2x,,0.0,2,6,8.0,
-open,Gany,FgAEiqzAmTpL75VAwazrRQbUmet2GyKTL2P37H6ppump,entry,2026-12-26T00:09:11Z,8,5.06,4.78,0.91,1.04,first hour,,0.9,948,619,28.0,
-open,COT,3DPBcViqbYL8VivKHH9Re8LAr2biQCoBjNPftBHepump,entry,2026-12-25T22:22:03Z,115,5.23,4.81,0.93,1.03,waiting for 2x,,0.0,0,5,15.0,
-open,VANISH,A6C14gWhq5AKKWCnHzZ6z8Pk1mCC1F5kaGTZ5JH4pump,entry,2026-12-25T22:20:56Z,116,5.23,4.38,0.85,1.00,waiting for 2x,,0.0,0,1,,
-open,QuCard,8jcK8H4bMP9PLiQiFS77MjHVb4mQjCLERnR2bDMHpump,entry,2026-12-25T22:21:42Z,116,5.23,4.65,0.90,1.00,waiting for 2x,,0.0,1,3,1.0,
+open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,130,5.23,6.00,1.16,2.00,waiting for 2x,,0.3,87,75,19.0,
+open,TVEIL,2DB8Mn2pyFwh8D2Gynqz8r1PypnLmymTVJtp9dh1pump,entry,2026-12-25T22:21:59Z,130,5.23,7.15,1.38,1.93,waiting for 2x,,0.1,22,18,30.0,
+open,Scanny,FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump,entry,2026-12-26T00:00:10Z,32,5.05,5.61,1.07,1.61,first hour,,0.3,4849,4903,24.0,
+open,PULLEY,DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump,entry,2026-12-25T22:21:34Z,131,5.23,5.31,1.03,1.56,waiting for 2x,,0.0,1,13,16.0,
+open,Gany,FgAEiqzAmTpL75VAwazrRQbUmet2GyKTL2P37H6ppump,entry,2026-12-26T00:09:11Z,23,5.06,7.91,1.46,1.46,first hour,,0.7,1035,679,32.0,
+open,_h(•_•),HN5DX5dgtpawH6eYw3VerSRwuP4G9yyntkZQeP8Npump,entry,2026-12-26T00:21:13Z,11,5.04,2.20,0.44,1.35,first hour,,0.4,497,479,18.0,
+open,INFINITY,QAhr2a2vgaZ78uQxDjs9fpzBju6KFhJGgGUW29Fpump,entry,2026-12-25T23:46:09Z,46,5.06,3.16,0.64,1.33,first hour,,0.3,1034,795,25.0,
+open,Daughter,2tFdPxVrPp3z6rpfxe3jRnE6zy6mNgxFPrRhNyJPpump,entry,2026-12-25T22:21:19Z,131,5.23,4.87,0.95,1.09,waiting for 2x,,0.0,10,13,28.0,
+open,ZPAID,5jmqSP5SUfNwGa3yNQ8H8w5zpKdA3TysjNTGJW9pump,entry,2026-12-25T22:21:15Z,131,5.23,5.09,0.99,1.09,waiting for 2x,,0.0,3,3,8.0,
+open,COT,3DPBcViqbYL8VivKHH9Re8LAr2biQCoBjNPftBHepump,entry,2026-12-25T22:22:03Z,130,5.23,4.76,0.94,1.03,waiting for 2x,,0.0,1,5,15.0,
+open,VANISH,A6C14gWhq5AKKWCnHzZ6z8Pk1mCC1F5kaGTZ5JH4pump,entry,2026-12-25T22:20:56Z,131,5.23,4.38,0.85,1.00,waiting for 2x,,0.0,0,1,,
+open,QuCard,8jcK8H4bMP9PLiQiFS77MjHVb4mQjCLERnR2bDMHpump,entry,2026-12-25T22:21:42Z,131,5.23,4.65,0.90,1.00,waiting for 2x,,0.0,1,2,1.0,
 closed,TwitchAI,,entry,,12,5.14,1.52,0.30,1.00,,,,,,,floor -60% (-73%)
 closed,JCARD,,entry,,83,5.23,3.62,0.69,1.80,,,,,,,stop: 5-min close -30% after first hour (-32%)
 closed,TEX,,entry,,68,5.23,3.50,0.67,1.06,,,,,,,stop: 5-min close -30% after first hour (-33%)

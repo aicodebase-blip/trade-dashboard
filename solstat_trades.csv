@@ -544,3 +544,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T00:09:02+00:00,paper,Gany,buy,1344855.059944,7.43574553e-06,10.00,1.1334,"survivor: 34m old, liq $0, quote +8% vs screen (testing)"
 2026-12-26T00:10:58+00:00,paper,Scanny,sell,197670.781387,6.893112834e-05,13.63,0.0000,fresh: time limit 10m (+43%)
 2026-12-26T00:16:00+00:00,paper,Gany,sell,1344855.059944,6.590106446e-06,8.86,0.0000,survivor: stop -10% (-15%)
+2026-12-26T00:21:04+00:00,paper,_h(•_•),buy,1840599.649706,5.433012009e-06,10.00,0.0000,"runner: 5m old, liq $0, quote -20% vs screen (paused)"
+2026-12-26T00:22:59+00:00,paper,_h(•_•),sell,1840599.649706,1.900717519e-06,3.50,0.0000,runner: stop -30% (-64%)

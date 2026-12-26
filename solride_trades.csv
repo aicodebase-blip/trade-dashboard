@@ -435,3 +435,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T23:46:09+00:00,paper,INFINITY,buy,452201.327662,1.11910087e-05,5.06,0.0000,"7/7 gates, 22m old, liq $0, top-10 26%, half size: no creator history"
 2026-12-26T00:00:10+00:00,paper,Scanny,buy,104718.529862,4.821896538e-05,5.05,0.0000,"7/7 gates, 2m old, liq $14,324, top-10 24%, half size: no creator history"
 2026-12-26T00:09:11+00:00,paper,Gany,buy,686794.924034,7.365419428e-06,5.06,0.5305,"7/7 gates, 34m old, liq $0, top-10 28%, half size: no creator history"
+2026-12-26T00:21:13+00:00,paper,_h(•_•),buy,1256772.874489,4.008239591e-06,5.04,0.0000,"7/7 gates, 5m old, liq $0, top-10 18%, half size: no creator history"
