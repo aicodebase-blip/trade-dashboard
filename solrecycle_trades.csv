@@ -225,3 +225,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T17:42:33+00:00,paper,didi,sell,625335.971124,1.798254621e-05,11.25,0.0000,stop (-45%)
 2026-12-26T17:46:37+00:00,paper,MM,buy,1410887.749663,1.422004608e-05,20.06,0.5221,"7/7 gates, half size: no creator history"
 2026-12-26T17:47:33+00:00,paper,MM,sell,1410887.749663,9.49710351e-06,13.40,0.0000,stop (-33%)
+2026-12-26T19:46:18+00:00,paper,DINO,buy,763453.388527,2.606092338e-05,19.90,1.9399,"7/7 gates, half size: no creator history"

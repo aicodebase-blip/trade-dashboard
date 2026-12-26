@@ -793,3 +793,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T19:30:10+00:00,ATTENTION,BA6Pxj7DLea743T4PqCXA5WbeCL9AsCFVDhjb57upump,1798312668,3.276e-05,11196,0.748,skip,"price 0.75x, needs 1.0x"
 2026-12-26T19:30:25+00:00,PPL,EKwWFQ4CH5rBSRPLtryJgCpxdGtSMghK4XqTRR8Kpump,1798312668,2.672e-06,2413,,skip,"pool $2,413 at first sight"
 2026-12-26T19:30:25+00:00,PUNCHLST,9zL51U7f4QuE5NpQVdSVMfkLfvyKtHvUTFGFKbnEpump,1798312668,2.752e-05,9754,,skip,"pool $9,754 at first sight"
+2026-12-26T19:44:09+00:00,TELEPAD,Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump,1798313630,0.0001375,23625,,veto,FAIL: Creator history of rugged tokens
+2026-12-26T19:45:51+00:00,BRICK,i9XU6uvNJTxsb47YrANSg7FU4BysGjxociy5xLbrick,1798313737,1.56e-05,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-26T19:52:10+00:00,IMP,Cqeg5FMF5uJ28vhz4mnCyyxfv2marTMuUCVjyY7hVXd9,1798314117,6.634e-05,15877,0.487,skip,"price 0.49x, needs 1.0x"
