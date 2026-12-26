@@ -590,3 +590,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T08:49:07+00:00,paper,TFLY,sell,852969.719767,1.037871427e-05,8.85,0.0000,surge: time limit 15m (-14%)
 2026-12-26T08:55:12+00:00,paper,Freenet,buy,316210.090695,3.162454423e-05,10.00,0.0000,"deep_pool: 7m old, liq $11,864, quote -16% vs screen (testing)"
 2026-12-26T08:55:13+00:00,paper,Freenet,buy,343863.540870,2.908130352e-05,10.00,0.0000,"runner: 7m old, liq $11,864, quote -16% vs screen (paused)"
+2026-12-26T09:09:09+00:00,paper,Freenet,sell,316210.090695,4.648502509e-05,14.70,0.0000,deep_pool: target +50% (+51%)
+2026-12-26T09:10:09+00:00,paper,Freenet,sell,171931.770435,5.939620103e-05,10.21,0.0000,"runner: target +100% (+105%), sold 50%"
+2026-12-26T09:17:16+00:00,paper,ZEAL,buy,49540.013802,0.0002018570289,10.00,0.2258,"deep_pool: 8m old, liq $43,847, quote +2% vs screen (testing)"
+2026-12-26T09:18:11+00:00,paper,Freenet,sell,171931.770435,3.715384878e-05,6.39,0.0000,runner: trail -30% from peak (+39%)
+2026-12-26T09:18:13+00:00,paper,ZEAL,sell,49540.013802,1.167460313e-06,0.06,0.0000,deep_pool: stop -30% (-99%)
