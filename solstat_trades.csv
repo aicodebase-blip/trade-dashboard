@@ -724,3 +724,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T22:08:20+00:00,paper,$250,sell,41469.333713,0.0001526621827,6.33,0.0000,runner: stop -30% (-38%)
 2026-12-26T22:14:26+00:00,paper,FORK,buy,169215.050442,5.909639819e-05,10.00,1.9521,"surge: 4m old, liq $14,364, quote +31% vs screen (paused)"
 2026-12-26T22:14:26+00:00,paper,FORK,buy,169732.807118,5.891612924e-05,10.00,1.9275,"deep_pool: 4m old, liq $14,364, quote +31% vs screen (testing)"
+2026-12-26T22:17:19+00:00,paper,FORK,sell,169215.050442,2.798694317e-05,4.74,0.0000,surge: stop -30% (-34%)
+2026-12-26T22:17:20+00:00,paper,FORK,sell,169732.807118,2.689996164e-05,4.57,0.0000,deep_pool: stop -30% (-33%)
+2026-12-26T22:17:26+00:00,paper,BELIEVE,buy,34729.262640,0.0002879416158,10.00,0.5641,"deep_pool: 12m old, liq $33,309, quote +6% vs screen (testing)"
+2026-12-26T22:20:20+00:00,paper,BUDDY,sell,813779.810843,1.190177352e-05,9.69,0.0000,survivor: time limit 15m (-2%)
+2026-12-26T22:25:26+00:00,paper,KING ,buy,317945.728805,3.145190859e-05,10.00,0.8972,"deep_pool: 7m old, liq $11,034, quote +15% vs screen (testing)"
+2026-12-26T22:27:21+00:00,paper,KING ,sell,317945.728805,7.434734251e-06,2.36,0.0000,deep_pool: stop -30% (-59%)
