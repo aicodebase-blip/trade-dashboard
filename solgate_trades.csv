@@ -149,3 +149,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T00:54:03+00:00,paper,FROSTY,buy,1332697.974789,1.875893899e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-26T01:18:08+00:00,paper,CI,buy,8790409.007569,5.68801747e-06,50.00,0.0000,7/7 gates
 2026-12-26T01:36:06+00:00,paper,ATTENTION,buy,9476589.051403,2.638079995e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
+2026-12-26T01:45:07+00:00,paper,JELLYBRAIN,buy,3710903.389049,1.347380806e-05,50.00,0.1997,7/7 gates

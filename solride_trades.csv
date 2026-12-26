@@ -448,3 +448,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T01:25:19+00:00,paper,COT,sell,2565342.056276,1.799915917e-06,4.62,0.0000,stale: never reached 1.5x in 3h (-12%)
 2026-12-26T01:25:20+00:00,paper,Scanny,sell,52359.264931,9.371216358e-05,4.91,0.0000,trail -30% on 5-min close from 3.4x peak (plain) (+97%)
 2026-12-26T01:25:24+00:00,paper,_h(•_•),sell,1256772.874489,1.713458369e-06,2.15,0.0000,stop: 5-min close -30% after first hour (-57%)
+2026-12-26T01:43:22+00:00,paper,JELLYBRAIN,buy,900278.495479,1.099800528e-05,9.90,0.5384,"7/7 gates, 15m old, liq $0, top-10 29%"
