@@ -800,3 +800,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T20:31:41+00:00,FRIED,EfkwSn5CpQnsMPDpW9B4CzWwzH7W21XuoD9sQN3wpump,1798315297,0.0001541,24783,1.693,bought,"$93.67, round trip -3.1%"
 2026-12-26T20:36:42+00:00,UBERDRIVER,56PCdMWNiSFkkjiLhLDv6HxY1Uywuv3WkKezS4dxpump,1798315597,6.559e-05,16012,0.792,skip,"price 0.79x, needs 1.5x"
 2026-12-26T20:38:45+00:00,neuron,G83NWQGJAbp5KxApMfy6N6WUkGNfZkLzA4rdoBQmXjc1,1798315718,4.194e-05,13794,0.049,skip,"price 0.05x, needs 1.5x"
+2026-12-26T20:43:44+00:00,2026,2uz6AaxaJTMvC4XErjjdn26XgebZfKrjEy8KNZ9Npump,1798316019,9.136e-06,0,0.197,skip,"price 0.20x, needs 1.5x"
