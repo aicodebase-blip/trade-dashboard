@@ -167,3 +167,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T05:00:55+00:00,paper,FMM,buy,98811.613523,0.0002277583605,22.51,2.3476,"7/7 gates, half size: no creator history"
 2026-12-26T05:01:52+00:00,paper,WICK,sell,3544684.464630,8.538108343e-06,30.26,0.0000,target (+35%)
 2026-12-26T05:11:51+00:00,paper,FMM,sell,98811.613523,0.0001527381394,15.09,0.0000,stop (-33%)
+2026-12-26T05:32:56+00:00,paper,Eden,buy,1591751.212217,1.409951682e-05,22.44,0.0000,"7/7 gates, half size: no creator history"
+2026-12-26T05:33:54+00:00,paper,Eden,sell,1591751.212217,2.085445247e-05,33.20,0.0000,target (+48%)
