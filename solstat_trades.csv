@@ -674,3 +674,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T19:08:52+00:00,paper,ZANT,buy,30744.466973,0.0003252617783,10.00,3.0886,"surge: 45m old, liq $49,945, quote +38% vs screen (testing)"
 2026-12-26T19:09:11+00:00,paper,ZANT,buy,29356.780890,0.0003406368034,10.00,3.4006,"survivor: 45m old, liq $49,945, quote +38% vs screen (paused)"
 2026-12-26T19:09:22+00:00,paper,ZANT,buy,31575.248655,0.0003167037609,10.00,2.9019,"deep_pool: 45m old, liq $49,945, quote +38% vs screen (testing)"
+2026-12-26T19:21:05+00:00,paper,Bumpo,sell,3646748.994907,1.877009635e-06,6.84,0.0000,surge: time limit 15m (-29%)
+2026-12-26T19:25:29+00:00,paper,ZANT,sell,30744.466973,0.0004208000097,12.94,0.0000,surge: time limit 15m (+40%)
+2026-12-26T19:25:41+00:00,paper,ZANT,sell,29356.780890,0.0004142586357,12.16,0.0000,survivor: time limit 15m (+33%)
+2026-12-26T19:34:01+00:00,paper,ZANT,sell,31575.248655,0.0005056227799,15.97,0.0000,deep_pool: target +50% (+55%)
