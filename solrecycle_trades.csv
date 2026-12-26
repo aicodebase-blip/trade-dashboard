@@ -244,3 +244,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T21:54:29+00:00,paper,DARIO,sell,2769709.853895,3.549975816e-06,9.83,0.0000,stop (-49%)
 2026-12-26T21:55:32+00:00,paper,X,buy,288960.935833,6.636875229e-05,19.18,2.2593,"7/7 gates, half size: no creator history"
 2026-12-26T21:56:32+00:00,paper,IDYL,sell,281893.132785,4.62721453e-05,13.04,0.0000,stop (-33%)
+2026-12-26T22:01:31+00:00,paper,X,sell,288960.935833,9.087173643e-05,26.26,0.0000,target (+37%)
+2026-12-26T22:04:32+00:00,paper,BUDDY,buy,1566779.601649,1.231174601e-05,19.29,0.3631,"7/7 gates, half size: no creator history"

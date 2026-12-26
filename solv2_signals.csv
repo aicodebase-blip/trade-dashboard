@@ -810,3 +810,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T21:45:58+00:00,BURNONE,ApVvHtNS3vCJzKH87a1uGuKPaQ5nyqtvK3SysTZepump,1798319749,6.26e-06,0,1.214,skip,"price 1.21x, needs 1.5x"
 2026-12-26T21:45:58+00:00,Nemotron,Dq6yzGfuSub6K3adMhRB375AzFgyRZo31U95b3uiPtJ3,1798319749,3.21e-05,0,1.301,skip,"price 1.30x, needs 1.5x"
 2026-12-26T21:52:02+00:00,Singularity,4ti22CaiKtD1WgJoMEx29adbmNtjYYA8c6DNVzhjpump,1798320106,1.104e-05,0,2.233,skip,"too costly to trade: impact 6.6%, round trip -10.4%"
+2026-12-26T22:00:49+00:00,IDYL,7GwzRcHTVr7EciqNscynNWxxqcdzKEyD87shNpDrpump,1798320648,6.778e-05,16368,0.716,skip,"price 0.72x, needs 1.5x"
+2026-12-26T22:00:49+00:00,ZAPP,BgHCnHmCWa9hsC9s9LaBuVCoLv36wNp2FRp57V3vpump,1798320648,0.0002248,30111,0.816,skip,"price 0.82x, needs 1.5x"
+2026-12-26T22:05:53+00:00,18,18FX9CMFbnxzK4ijn435Xc9NPX2ooXC6n2sC8iADV94,1798320949,1.367e-05,0,2.979,skip,"too costly to trade: impact 4.2%, round trip -4.9%"
+2026-12-26T22:06:52+00:00,dexⁱⁿᶠ,5N2yHsGD5SjTc1r3RctCrL67LPT8DB7F6pDT9oAvpump,1798321011,8.025e-06,0,0.256,skip,"price 0.26x, needs 1.5x"
+2026-12-26T22:11:55+00:00,$1PILLY,2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump,1798321311,0.0002092,28997,2.259,bought,"$88.02, round trip -2.3%"
