@@ -580,3 +580,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T07:18:02+00:00,paper,ZWAP,buy,1419752.138522,7.043482963e-06,10.00,0.0277,"survivor: 46m old, liq $0, quote +0% vs screen (testing)"
 2026-12-26T07:19:57+00:00,paper,MYSTERY,sell,749705.780279,1.532830385e-05,11.49,0.0000,"runner: target +100% (+145%), sold 50%"
 2026-12-26T07:23:58+00:00,paper,CC,sell,464733.369850,3.735778863e-05,17.36,0.0000,fresh: time limit 10m (+78%)
+2026-12-26T07:28:59+00:00,paper,MYSTERY,sell,749705.780279,1.282576346e-05,9.62,0.0000,runner: trail -30% from peak (+72%)
+2026-12-26T07:34:00+00:00,paper,ZWAP,sell,1419752.138522,7.217668297e-06,10.25,0.0000,survivor: time limit 15m (+12%)

@@ -767,3 +767,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T06:17:01+00:00,MYSTERY,13ZjQETFZFDNqsF4Xk1rUo11SduptY1vj1HXxo4M5Udf,1798264008,5.924e-06,0,1.507,skip,"too costly to trade: impact 5.8%, round trip -7.0%"
 2026-12-26T06:30:50+00:00,Pyon,75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump,1798264850,3.951e-05,13145,1.112,skip,"price 1.11x, needs 1.5x"
 2026-12-26T06:41:54+00:00,mittens,4VGwosqWWhKGN2znULxte6aNfcow2fphH9L7Aq3Dpump,1798265512,1.895e-05,7894,,veto,FAIL: Creator history of rugged tokens
+2026-12-26T07:34:02+00:00,OIL,4b36A1GbBNDnv1ULAb6miL1PKxoUP4JigazgxkmYnyPF,1798268637,1.691e-05,8654,0.114,skip,"price 0.11x, needs 1.5x"
