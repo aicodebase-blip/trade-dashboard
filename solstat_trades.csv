@@ -601,3 +601,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T10:25:17+00:00,paper,zMeme,sell,127412.023137,7.749486867e-05,9.87,0.0000,deep_pool: time limit 30m (+1%)
 2026-12-26T11:12:28+00:00,paper,GROK,buy,521952.789822,1.915882086e-05,10.00,1.5757,"survivor: 51m old, liq $9,477, quote +19% vs screen (testing)"
 2026-12-26T11:28:21+00:00,paper,GROK,sell,521952.789822,2.755029244e-05,14.38,0.0000,survivor: time limit 15m (+75%)
+2026-12-26T12:09:30+00:00,paper,BANKLESS,buy,116812.234434,8.560747124e-05,10.00,0.8302,"deep_pool: 20m old, liq $30,905, quote +9% vs screen (testing)"
+2026-12-26T12:09:30+00:00,paper,BANKLESS,buy,117920.113250,8.4803175e-05,10.00,0.7433,"runner: 20m old, liq $30,905, quote +9% vs screen (paused)"
+2026-12-26T12:12:25+00:00,paper,BANKLESS,sell,116812.234434,1.128734508e-06,0.13,0.0000,deep_pool: stop -30% (-96%)
+2026-12-26T12:12:26+00:00,paper,BANKLESS,sell,117920.113250,1.128730259e-06,0.13,0.0000,runner: stop -30% (-96%)
