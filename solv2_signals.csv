@@ -730,3 +730,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T23:42:09+00:00,ratio,uXqH99sPv3DGmnX5zW7uyg34E37A1SZgZYruJ7opump,1798240323,9.989e-06,0,1.491,skip,"price 1.49x, needs 1.5x"
 2026-12-25T23:43:10+00:00,VIBES,3SjtiPkAugmQHkXFWHzB1yxujEkc8iiuCSWxHhGAVibe,1798240383,1.987e-05,0,0.096,skip,"price 0.10x, needs 1.5x"
 2026-12-25T23:48:13+00:00,SLIDE,j2BxoQ5SQtqeEL1NJ6BSxFqHzDdEFUsek9VX7XQpump,1798240684,1.772e-05,0,3.973,bought,"$111.58, round trip -4.6%"
+2026-12-26T00:00:17+00:00,BEPE,BTiggzoC7hf54GVaEic8D8Ty3BrVhyWw14KwcAnuFZ4N,1798241406,1.359e-05,7,,veto,FAIL: transfer tax can be changed; round trip loses 10.3%
+2026-12-26T00:04:18+00:00,TwitchAI,FuW9VhvgeNPjTE5nPpzWQoaZqfydy1Yucpq5D7Kcpump,1798241646,2.763e-05,9971,0.075,skip,"price 0.08x, needs 1.5x"
+2026-12-26T00:08:20+00:00,VIBES,y5qMrbxKQHhNscHAmkraohgkcYy11m4eorpFS8Bpump,1798241887,6.969e-06,0,0.253,skip,"price 0.25x, needs 1.5x"
+2026-12-26T00:16:39+00:00,INFINITY,QAhr2a2vgaZ78uQxDjs9fpzBju6KFhJGgGUW29Fpump,1798242389,1.271e-05,0,0.862,skip,"price 0.86x, needs 1.5x"

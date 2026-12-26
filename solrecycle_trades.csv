@@ -137,3 +137,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T23:22:10+00:00,paper,Daughter,sell,3576203.850585,5.558846707e-06,19.88,0.0000,time limit 60 min (-13%)
 2026-12-25T23:46:17+00:00,paper,INFINITY,buy,2088652.584597,1.082852351e-05,22.62,0.0000,"7/7 gates, half size: no creator history"
 2026-12-25T23:55:14+00:00,paper,INFINITY,sell,2088652.584597,1.507142367e-05,31.48,0.0000,target (+39%)
+2026-12-26T00:00:20+00:00,paper,Scanny,buy,440148.195669,5.188836954e-05,22.84,0.0000,"7/7 gates, half size: no creator history"
+2026-12-26T00:05:15+00:00,paper,Scanny,sell,440148.195669,6.953277169e-05,30.60,0.0000,target (+34%)
+2026-12-26T00:08:20+00:00,paper,Gany,buy,3451377.336411,6.673488227e-06,23.03,0.3537,"7/7 gates, half size: no creator history"

@@ -144,3 +144,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T23:18:02+00:00,paper,SLIDE,buy,1486886.524192,1.681365699e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-25T23:36:00+00:00,paper,TwitchAI,buy,1387743.505045,1.801485643e-05,25.00,1.1308,"7/7 gates, half size: no creator history"
 2026-12-25T23:48:01+00:00,paper,INFINITY,buy,2067621.535564,1.209118766e-05,25.00,1.2844,"7/7 gates, half size: no creator history"
+2026-12-26T00:09:02+00:00,paper,Gany,buy,3349169.797600,7.464536441e-06,25.00,2.9189,"7/7 gates, half size: no creator history"
