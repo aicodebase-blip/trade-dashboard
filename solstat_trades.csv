@@ -652,3 +652,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T16:47:32+00:00,paper,Hinode,sell,96832.434178,0.0001045312563,10.12,0.0000,"runner: target +100% (+102%), sold 50%"
 2026-12-26T16:50:32+00:00,paper,Hinode,sell,96832.434179,6.13695819e-05,5.94,0.0000,runner: trail -30% from peak (+49%)
 2026-12-26T17:00:34+00:00,paper,Happyfeet,sell,139808.179315,3.436193092e-05,4.80,0.0000,runner: stop -30% (-46%)
+2026-12-26T17:19:41+00:00,paper,BLASTED,buy,581917.974213,1.718455254e-05,10.00,2.5282,"surge: 6m old, liq $0, quote +33% vs screen (paused)"
+2026-12-26T17:22:36+00:00,paper,BLASTED,sell,581917.974213,3.720995907e-05,21.65,0.0000,surge: target +50% (+127%)
+2026-12-26T17:23:41+00:00,paper,didi,buy,176403.143883,5.668833208e-05,10.00,0.0000,"deep_pool: 19m old, liq $15,041, quote -4% vs screen (testing)"
+2026-12-26T17:33:43+00:00,paper,OSEIBO,buy,818160.263940,1.222254421e-05,10.00,0.0000,"fresh: 5m old, liq $0, quote -16% vs screen (paused)"
+2026-12-26T17:33:43+00:00,paper,OSEIBO,buy,818163.042570,1.22225027e-05,10.00,0.0000,"runner: 5m old, liq $0, quote -16% vs screen (paused)"

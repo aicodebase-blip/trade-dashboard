@@ -219,3 +219,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T16:29:24+00:00,paper,OUTPOST,sell,1544761.837728,9.274961777e-06,14.33,0.0000,stop (-30%)
 2026-12-26T16:42:29+00:00,paper,PPL,buy,525821.484791,3.863616074e-05,20.32,0.0000,"7/7 gates, half size: no creator history"
 2026-12-26T16:46:29+00:00,paper,PPL,sell,525821.484791,5.183220882e-05,27.25,0.0000,target (+34%)
+2026-12-26T17:33:34+00:00,paper,OSEIBO,buy,1602126.093498,1.278875154e-05,20.49,2.5614,"7/7 gates, half size: no creator history"
