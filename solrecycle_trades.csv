@@ -233,3 +233,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T20:58:25+00:00,paper,TRUMP,buy,778395.270162,2.546677213e-05,19.82,0.0000,"7/7 gates, half size: no creator history"
 2026-12-26T21:02:24+00:00,paper,TRUMP,sell,778395.270162,8.525313879e-06,6.64,0.0000,stop (-67%)
 2026-12-26T21:08:24+00:00,paper,DRIFFT,sell,2854845.139021,9.715023285e-06,27.73,0.0000,target (+40%)
+2026-12-26T21:15:30+00:00,paper,Nemotron,buy,678939.671118,2.904170696e-05,19.72,0.0000,"7/7 gates, half size: no creator history"
+2026-12-26T21:18:25+00:00,paper,Nemotron,sell,678939.671118,2.00857964e-05,13.64,0.0000,stop (-31%)

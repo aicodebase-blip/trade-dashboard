@@ -804,3 +804,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T20:57:50+00:00,Dex,BUdbdBU9akfj86Sn2S2w3auooU61Ui6wh6qSrKq2pump,1798316861,7.1e-06,0,1.058,skip,"price 1.06x, needs 1.5x"
 2026-12-26T20:57:50+00:00,1SOL,8P5efoiVfNKtUbM2ujmb6JGYC3WxenBF483T2GBxpump,1798316861,2.207e-05,8685,,veto,FAIL: Creator history of rugged tokens
 2026-12-26T21:04:55+00:00,Happyfeet,HhAzD3aDCJMjmtHmfFrtjxkj3dT2JBYDjNwnfyz8pump,1798317283,2.993e-05,10394,2.221,bought,"$83.85, round trip -4.3%"
+2026-12-26T21:25:48+00:00,DRIFFT,8M4gshwXqD66As6Dmjvz6vfZo83cym2skvYDHfDppump,1798318546,7.662e-06,0,0.233,skip,"price 0.23x, needs 1.5x"
