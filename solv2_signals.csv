@@ -758,3 +758,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T04:31:43+00:00,STARKT,CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump,1798257695,0.0002266,30622,,veto,FAIL: Creator history of rugged tokens
 2026-12-26T04:40:47+00:00,ARRAKEEN,3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump,1798258241,0.0002805,33361,,veto,FAIL: Creator history of rugged tokens
 2026-12-26T04:40:47+00:00,CHEWMOD,8i8jADDpDRvtMb83DVG1qaAYER9W4RyVFA2rpjP5pump,1798258241,8.575e-06,0,0.234,skip,"price 0.23x, needs 1.5x"
+2026-12-26T05:01:56+00:00,TELEPAD,AVoHnG9skAde1Gc88h99e9HR8gn755L9rmWhcwNMpump,1798259503,0.0004007,39950,0.977,skip,"price 0.98x, needs 1.5x"

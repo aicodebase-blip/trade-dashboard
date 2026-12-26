@@ -160,3 +160,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T01:04:46+00:00,paper,Scanny,sell,224761.071292,0.0001234699668,27.75,0.0000,target (+60.4%)
 2026-12-26T02:21:36+00:00,paper,PEPE++,buy,105054.591826,0.0001645342338,17.29,0.0000,"1.21x after 10 min, sell at +50%"
 2026-12-26T03:21:45+00:00,paper,MICHAEL,buy,178248.737702,9.495240248e-05,16.93,0.2322,"1.11x after 10 min, sell at +50%"
+2026-12-26T05:03:12+00:00,paper,STUPIDINU,sell,225442.704271,1.385416312e-06,0.31,0.0000,time limit 360 min (-98.2%)

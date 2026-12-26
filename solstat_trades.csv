@@ -563,3 +563,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T04:23:33+00:00,paper,TVEIL,sell,1414918.202682,5.3908558e-06,7.63,0.0000,runner: time limit 360m (-22%)
 2026-12-26T04:31:41+00:00,paper,TELEPAD,buy,24839.335342,0.0004025872618,10.00,0.0469,"deep_pool: 17m old, liq $39,950, quote +0% vs screen (testing)"
 2026-12-26T04:31:42+00:00,paper,TELEPAD,buy,24838.742991,0.0004025968626,10.00,0.0471,"runner: 17m old, liq $39,950, quote +0% vs screen (paused)"
+2026-12-26T05:00:44+00:00,paper,FMM,buy,44959.105528,0.0002224243539,10.00,0.8283,"deep_pool: 16m old, liq $30,380, quote +9% vs screen (testing)"
+2026-12-26T05:02:38+00:00,paper,TELEPAD,sell,24839.335342,0.0003840833045,9.54,0.0000,deep_pool: time limit 30m (-3%)
