@@ -220,3 +220,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T16:42:29+00:00,paper,PPL,buy,525821.484791,3.863616074e-05,20.32,0.0000,"7/7 gates, half size: no creator history"
 2026-12-26T16:46:29+00:00,paper,PPL,sell,525821.484791,5.183220882e-05,27.25,0.0000,target (+34%)
 2026-12-26T17:33:34+00:00,paper,OSEIBO,buy,1602126.093498,1.278875154e-05,20.49,2.5614,"7/7 gates, half size: no creator history"
+2026-12-26T17:34:37+00:00,paper,didi,buy,625335.971124,3.268573355e-05,20.44,1.4856,"7/7 gates, half size: no creator history"
+2026-12-26T17:35:33+00:00,paper,OSEIBO,sell,1602126.093498,7.88419529e-06,12.63,0.0000,stop (-38%)
+2026-12-26T17:42:33+00:00,paper,didi,sell,625335.971124,1.798254621e-05,11.25,0.0000,stop (-45%)
+2026-12-26T17:46:37+00:00,paper,MM,buy,1410887.749663,1.422004608e-05,20.06,0.5221,"7/7 gates, half size: no creator history"
+2026-12-26T17:47:33+00:00,paper,MM,sell,1410887.749663,9.49710351e-06,13.40,0.0000,stop (-33%)

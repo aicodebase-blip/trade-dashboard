@@ -657,3 +657,10 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T17:23:41+00:00,paper,didi,buy,176403.143883,5.668833208e-05,10.00,0.0000,"deep_pool: 19m old, liq $15,041, quote -4% vs screen (testing)"
 2026-12-26T17:33:43+00:00,paper,OSEIBO,buy,818160.263940,1.222254421e-05,10.00,0.0000,"fresh: 5m old, liq $0, quote -16% vs screen (paused)"
 2026-12-26T17:33:43+00:00,paper,OSEIBO,buy,818163.042570,1.22225027e-05,10.00,0.0000,"runner: 5m old, liq $0, quote -16% vs screen (paused)"
+2026-12-26T17:34:43+00:00,paper,didi,buy,329140.996836,3.038211616e-05,10.00,0.0000,"deep_pool: 3m old, liq $11,137, quote -5% vs screen (testing)"
+2026-12-26T17:37:38+00:00,paper,OSEIBO,sell,818160.263940,9.697729589e-06,7.93,0.0000,fresh: stop -30% (-32%)
+2026-12-26T17:37:39+00:00,paper,OSEIBO,sell,818163.042570,9.697641652e-06,7.93,0.0000,runner: stop -30% (-32%)
+2026-12-26T17:40:45+00:00,paper,TOMMY,buy,607811.674787,1.64524645e-05,10.00,0.0000,"deep_pool: 46m old, liq $12,329, quote -7% vs screen (testing)"
+2026-12-26T17:40:52+00:00,paper,FRIED,buy,189080.142911,5.288762662e-05,10.00,0.6386,"deep_pool: 26m old, liq $13,648, quote +7% vs screen (testing)"
+2026-12-26T17:42:39+00:00,paper,didi,sell,329140.996836,1.842237235e-05,6.06,0.0000,deep_pool: stop -30% (-31%)
+2026-12-26T17:44:40+00:00,paper,didi,sell,176403.143883,8.901105533e-05,15.70,0.0000,deep_pool: target +50% (+53%)
