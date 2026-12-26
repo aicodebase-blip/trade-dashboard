@@ -552,3 +552,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T01:46:11+00:00,paper,ATTENTION,sell,3814964.445551,1.78664863e-06,6.82,0.0000,runner: stop -30% (-31%)
 2026-12-26T02:12:20+00:00,paper,PEPE++,buy,74414.451924,0.0001343824988,10.00,0.0000,"deep_pool: 119m old, liq $33,217, quote -2% vs screen (testing)"
 2026-12-26T02:31:18+00:00,paper,PEPE++,sell,74414.451924,0.0001965618052,14.63,0.0000,deep_pool: target +50% (+53%)
+2026-12-26T02:51:26+00:00,paper,CINDER,buy,696978.329317,1.434764838e-05,10.00,0.0000,"runner: 4m old, liq $0, quote -7% vs screen (paused)"

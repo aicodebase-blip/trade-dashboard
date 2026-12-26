@@ -748,3 +748,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T02:05:25+00:00,ATTENTION,5Snc3TZUxvWWWEao8oQNMpaLLFwMvN87iT8BY6Fjpump,1798248922,5.435e-06,0,0.334,skip,"price 0.33x, needs 1.5x"
 2026-12-26T02:10:27+00:00,RACK,5LYkrDnByPZ3juJJKnH9WQ2bMy7tMNx45mZGzN8opump,1798249227,2.031e-05,0,1.243,skip,"price 1.24x, needs 1.5x"
 2026-12-26T02:13:29+00:00,JELLYBRAIN,46H2zqDyuEuighmUD1Yzb84iVmNHWDknCPeUijj3pump,1798249400,1.156e-05,0,0.671,skip,"price 0.67x, needs 1.5x"
+2026-12-26T02:41:26+00:00,PEPE++,5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump,1798251086,0.0001397,33557,1.173,skip,"price 1.17x, needs 1.5x"

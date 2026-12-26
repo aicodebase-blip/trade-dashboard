@@ -157,3 +157,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T02:23:31+00:00,paper,PEPE++,sell,159073.829678,0.0001846033761,29.37,0.0000,target (+32%)
 2026-12-26T02:31:35+00:00,paper,HOLD,buy,1829707.636242,1.226494578e-05,22.44,1.2715,"7/7 gates, half size: no creator history"
 2026-12-26T02:34:32+00:00,paper,HOLD,sell,1829707.636242,1.809741422e-05,33.11,0.0000,target (+48%)
+2026-12-26T02:50:37+00:00,paper,CINDER,buy,1413736.084039,1.606244476e-05,22.71,2.6047,"7/7 gates, half size: no creator history"
+2026-12-26T02:51:39+00:00,paper,GYOAT,buy,1578775.119912,1.434814783e-05,22.65,0.7233,"7/7 gates, half size: no creator history"
+2026-12-26T02:54:36+00:00,paper,GYOAT,sell,1578775.119912,8.855670972e-06,13.98,0.0000,stop (-38%)

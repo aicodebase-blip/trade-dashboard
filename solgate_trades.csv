@@ -152,3 +152,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T01:45:07+00:00,paper,JELLYBRAIN,buy,3710903.389049,1.347380806e-05,50.00,0.1997,7/7 gates
 2026-12-26T02:12:08+00:00,paper,PEPE++,buy,186010.345942,0.0001344011263,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-26T02:33:08+00:00,paper,HOLD,buy,2550078.196739,9.803620937e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
+2026-12-26T02:51:09+00:00,paper,CINDER,buy,1635890.245699,1.528219883e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
+2026-12-26T02:54:09+00:00,paper,GYOAT,buy,2332878.913368,1.071637274e-05,25.00,1.0180,"7/7 gates, half size: no creator history"
