@@ -625,3 +625,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T15:07:17+00:00,paper,INFR,sell,152876.436244,6.440080134e-05,9.85,0.0000,runner: stop -30% (-62%)
 2026-12-26T15:13:23+00:00,paper,SolZ,buy,125984.980685,7.937454088e-05,10.00,0.2110,"deep_pool: 12m old, liq $18,426, quote +2% vs screen (testing)"
 2026-12-26T15:24:20+00:00,paper,SolZ,sell,125984.980685,3.909099302e-05,4.92,0.0000,deep_pool: stop -30% (-39%)
+2026-12-26T15:32:26+00:00,paper,LEVY,buy,1386734.381491,7.211186319e-06,10.00,1.8945,"surge: 5m old, liq $0, quote +23% vs screen (paused)"
+2026-12-26T15:37:26+00:00,paper,elnino,buy,166839.933216,5.993768882e-05,10.00,0.0000,"deep_pool: 20m old, liq $15,200, quote -1% vs screen (testing)"
+2026-12-26T15:37:27+00:00,paper,elnino,buy,166363.844425,6.010921444e-05,10.00,0.0000,"runner: 20m old, liq $15,200, quote -1% vs screen (paused)"

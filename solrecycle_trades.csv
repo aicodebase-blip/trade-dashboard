@@ -207,3 +207,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T15:03:15+00:00,paper,JkRowling,sell,2924306.395550,9.145722911e-06,26.74,0.0000,target (+31%)
 2026-12-26T15:13:18+00:00,paper,SolZ,buy,264380.739382,7.798665812e-05,20.62,0.0758,"7/7 gates, half size: no creator history"
 2026-12-26T15:14:16+00:00,paper,SolZ,sell,264380.739382,0.0001072969955,28.37,0.0000,target (+38%)
+2026-12-26T15:29:20+00:00,paper,prime,buy,2758431.635333,7.544829926e-06,20.81,0.0000,"7/7 gates, half size: no creator history"
+2026-12-26T15:38:19+00:00,paper,prime,sell,2758431.635333,5.270466672e-06,14.54,0.0000,stop (-30%)
