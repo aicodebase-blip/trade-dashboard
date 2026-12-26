@@ -602,3 +602,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T00:10:22+00:00,Scanny,FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump,1798243209,5.322e-05,14324,,veto,not a rug creator
 2026-12-26T00:19:11+00:00,Gany,FgAEiqzAmTpL75VAwazrRQbUmet2GyKTL2P37H6ppump,1798243751,6.729e-06,0,,veto,not a rug creator
 2026-12-26T00:31:16+00:00,_h(•_•),HN5DX5dgtpawH6eYw3VerSRwuP4G9yyntkZQeP8Npump,1798244472,6.845e-06,0,,veto,not a rug creator
+2026-12-26T00:36:18+00:00,JELLYSTOCKS,3kWXav913hRkXN4FmdLhNW6TnbrbeVjahLVVP6mspump,1798244772,1.494e-05,0,0.319,skip,"price 0.32x, needs 1.0x"
