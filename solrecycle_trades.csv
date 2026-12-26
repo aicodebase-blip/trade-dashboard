@@ -155,3 +155,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T01:45:26+00:00,paper,JELLYBRAIN,sell,4049906.259953,1.497238013e-05,60.64,0.0000,target (+39%)
 2026-12-26T02:11:32+00:00,paper,PEPE++,buy,159073.829678,0.0001399584005,22.26,0.0000,"7/7 gates, half size: no creator history"
 2026-12-26T02:23:31+00:00,paper,PEPE++,sell,159073.829678,0.0001846033761,29.37,0.0000,target (+32%)
+2026-12-26T02:31:35+00:00,paper,HOLD,buy,1829707.636242,1.226494578e-05,22.44,1.2715,"7/7 gates, half size: no creator history"
+2026-12-26T02:34:32+00:00,paper,HOLD,sell,1829707.636242,1.809741422e-05,33.11,0.0000,target (+48%)
