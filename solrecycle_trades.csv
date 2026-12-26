@@ -197,3 +197,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T13:17:33+00:00,paper,ROYALDEX,sell,2445350.116235,6.103668305e-06,14.93,0.0000,stop (-31%)
 2026-12-26T13:30:36+00:00,paper,MEMETAPP,buy,2330662.087219,9.168709821e-06,21.37,0.0000,"7/7 gates, half size: no creator history"
 2026-12-26T13:32:34+00:00,paper,MEMETAPP,sell,2330662.087219,5.910757323e-06,13.78,0.0000,stop (-36%)
+2026-12-26T13:53:39+00:00,paper,Council,buy,5909071.202387,3.584207058e-06,21.18,0.0000,"7/7 gates, half size: no creator history"
+2026-12-26T13:55:37+00:00,paper,Council,sell,5909071.202387,2.500674724e-06,14.78,0.0000,stop (-30%)
+2026-12-26T14:02:39+00:00,paper,BTC3,buy,2147037.636712,9.789892645e-06,21.02,0.0000,"7/7 gates, half size: no creator history"

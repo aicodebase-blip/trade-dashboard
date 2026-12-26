@@ -609,3 +609,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T13:30:41+00:00,paper,MEMETAPP,buy,1093525.352177,9.144735401e-06,10.00,0.0000,"runner: 31m old, liq $0, quote -4% vs screen (paused)"
 2026-12-26T13:33:35+00:00,paper,MEMETAPP,sell,1093506.870838,5.796173e-06,6.34,0.0000,survivor: stop -10% (-14%)
 2026-12-26T13:34:35+00:00,paper,MEMETAPP,sell,1093525.352177,5.824741957e-06,6.37,0.0000,runner: stop -30% (-36%)
+2026-12-26T13:48:42+00:00,paper,SCREENR,buy,583214.928431,1.71463375e-05,10.00,1.8117,"fresh: 4m old, liq $0, quote +22% vs screen (paused)"
+2026-12-26T13:53:43+00:00,paper,Council,buy,2801786.021431,3.569151935e-06,10.00,0.0000,"survivor: 40m old, liq $0, quote -2% vs screen (testing)"
+2026-12-26T13:55:38+00:00,paper,SCREENR,sell,583214.928431,8.98965329e-06,5.24,0.0000,fresh: stop -30% (-43%)
+2026-12-26T13:56:38+00:00,paper,Council,sell,2801786.021431,2.270178362e-06,6.36,0.0000,survivor: stop -10% (-29%)
+2026-12-26T14:02:43+00:00,paper,BTC3,buy,1038614.389080,9.628212458e-06,10.00,0.0000,"survivor: 84m old, liq $5,682, quote -7% vs screen (testing)"
+2026-12-26T14:39:13+00:00,paper,BTC3,sell,1038614.389080,3.462433255e-06,3.60,0.0000,survivor: time limit 15m (no price)
