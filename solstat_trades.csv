@@ -647,3 +647,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T16:40:36+00:00,paper,Hinode,buy,193664.868357,5.163559134e-05,10.00,0.6576,"runner: 17m old, liq $13,982, quote +7% vs screen (paused)"
 2026-12-26T16:42:30+00:00,paper,Happyfeet,sell,139809.937405,6.765531246e-05,9.46,0.0000,deep_pool: time limit 30m (-16%)
 2026-12-26T16:42:36+00:00,paper,PPL,buy,364623.928462,2.742551769e-05,10.00,0.0000,"deep_pool: 4m old, liq $12,427, quote -25% vs screen (testing)"
+2026-12-26T16:46:31+00:00,paper,Hinode,sell,192715.921668,0.000102722701,19.80,0.0000,deep_pool: target +50% (+80%)
+2026-12-26T16:46:32+00:00,paper,PPL,sell,364623.928462,5.221811986e-05,19.04,0.0000,deep_pool: target +50% (+103%)
+2026-12-26T16:47:32+00:00,paper,Hinode,sell,96832.434178,0.0001045312563,10.12,0.0000,"runner: target +100% (+102%), sold 50%"
+2026-12-26T16:50:32+00:00,paper,Hinode,sell,96832.434179,6.13695819e-05,5.94,0.0000,runner: trail -30% from peak (+49%)
+2026-12-26T17:00:34+00:00,paper,Happyfeet,sell,139808.179315,3.436193092e-05,4.80,0.0000,runner: stop -30% (-46%)
