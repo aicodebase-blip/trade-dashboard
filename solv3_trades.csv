@@ -169,3 +169,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T09:21:54+00:00,paper,MICHAEL,sell,178248.737702,1.09186187e-05,1.95,0.0000,time limit 360 min (-88.5%)
 2026-12-26T19:28:57+00:00,paper,ZANT,buy,38509.704968,0.0004400262551,16.95,1.9072,"1.04x after 10 min, sell at +50%"
 2026-12-26T19:56:46+00:00,paper,DINO,buy,438199.473309,3.915883073e-05,17.16,2.7645,"1.30x after 10 min, sell at +50%"
+2026-12-26T20:11:49+00:00,paper,FRIED,buy,102549.440808,0.0001679771861,17.23,0.0000,"1.15x after 10 min, sell at +50%"

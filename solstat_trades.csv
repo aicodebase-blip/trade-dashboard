@@ -691,3 +691,10 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T20:01:09+00:00,paper,FRIED,buy,59302.413935,0.0001686271997,10.00,0.4464,"deep_pool: 21m old, liq $25,348, quote +4% vs screen (testing)"
 2026-12-26T20:06:05+00:00,paper,UBERDRIVER,buy,165170.911024,6.054334833e-05,10.00,0.8925,"deep_pool: 13m old, liq $14,476, quote +10% vs screen (testing)"
 2026-12-26T20:08:05+00:00,paper,neuron,buy,194372.947572,5.144748858e-05,10.00,1.5137,"deep_pool: 4m old, liq $13,945, quote +14% vs screen (testing)"
+2026-12-26T20:10:01+00:00,paper,neuron,sell,194372.947572,2.975974832e-05,5.78,0.0000,deep_pool: stop -30% (-39%)
+2026-12-26T20:13:06+00:00,paper,2026,buy,1028278.232146,9.724994352e-06,10.00,4.0524,"surge: 2m old, liq $0, quote +68% vs screen (testing)"
+2026-12-26T20:13:07+00:00,paper,2026,buy,995036.905867,1.004987849e-05,10.00,4.2447,"fresh: 2m old, liq $0, quote +68% vs screen (paused)"
+2026-12-26T20:13:08+00:00,paper,2026,buy,984421.124051,1.015825418e-05,10.00,4.3061,"runner: 2m old, liq $0, quote +68% vs screen (paused)"
+2026-12-26T20:15:01+00:00,paper,2026,sell,1028278.232146,4.102306038e-06,4.22,0.0000,surge: stop -30% (-44%)
+2026-12-26T20:15:02+00:00,paper,2026,sell,995036.905867,4.102518184e-06,4.08,0.0000,fresh: stop -30% (-46%)
+2026-12-26T20:15:02+00:00,paper,2026,sell,984421.124051,4.102438379e-06,4.04,0.0000,runner: stop -30% (-46%)

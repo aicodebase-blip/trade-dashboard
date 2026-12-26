@@ -797,3 +797,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T19:45:51+00:00,BRICK,i9XU6uvNJTxsb47YrANSg7FU4BysGjxociy5xLbrick,1798313737,1.56e-05,0,,veto,FAIL: Creator history of rugged tokens
 2026-12-26T19:52:10+00:00,IMP,Cqeg5FMF5uJ28vhz4mnCyyxfv2marTMuUCVjyY7hVXd9,1798314117,6.634e-05,15877,0.487,skip,"price 0.49x, needs 1.0x"
 2026-12-26T19:56:46+00:00,DINO,2tCcEZEBqnfmYZELvBY92iuXHaUKQjNg3EbMnc585G5R,1798314397,2.533e-05,10429,1.297,bought,"$17.16, round trip --2.5%"
+2026-12-26T20:11:49+00:00,FRIED,EfkwSn5CpQnsMPDpW9B4CzWwzH7W21XuoD9sQN3wpump,1798315297,0.0001541,24783,1.149,bought,"$17.23, round trip -2.4%"
+2026-12-26T20:16:48+00:00,UBERDRIVER,56PCdMWNiSFkkjiLhLDv6HxY1Uywuv3WkKezS4dxpump,1798315597,6.559e-05,16012,0.823,skip,"price 0.82x, needs 1.0x"
+2026-12-26T20:18:49+00:00,neuron,G83NWQGJAbp5KxApMfy6N6WUkGNfZkLzA4rdoBQmXjc1,1798315718,4.194e-05,13794,0.152,skip,"price 0.15x, needs 1.0x"
+2026-12-26T20:23:51+00:00,2026,2uz6AaxaJTMvC4XErjjdn26XgebZfKrjEy8KNZ9Npump,1798316019,9.136e-06,0,,skip,pool $0 at first sight
