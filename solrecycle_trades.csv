@@ -217,3 +217,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T16:19:26+00:00,paper,OUTPOST,buy,1544761.837728,1.332608798e-05,20.59,1.4460,"7/7 gates, half size: no creator history"
 2026-12-26T16:26:25+00:00,paper,Inkfold,sell,1171448.370063,1.202884853e-05,14.09,0.0000,stop (-31%)
 2026-12-26T16:29:24+00:00,paper,OUTPOST,sell,1544761.837728,9.274961777e-06,14.33,0.0000,stop (-30%)
+2026-12-26T16:42:29+00:00,paper,PPL,buy,525821.484791,3.863616074e-05,20.32,0.0000,"7/7 gates, half size: no creator history"
