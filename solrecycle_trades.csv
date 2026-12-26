@@ -210,3 +210,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T15:29:20+00:00,paper,prime,buy,2758431.635333,7.544829926e-06,20.81,0.0000,"7/7 gates, half size: no creator history"
 2026-12-26T15:38:19+00:00,paper,prime,sell,2758431.635333,5.270466672e-06,14.54,0.0000,stop (-30%)
 2026-12-26T15:45:22+00:00,paper,Moppy,buy,3602518.031081,5.733505144e-06,20.66,2.5092,"7/7 gates, half size: no creator history"
+2026-12-26T15:59:20+00:00,paper,Moppy,sell,3602518.031081,3.848696073e-06,13.86,0.0000,stop (-33%)
+2026-12-26T16:11:25+00:00,paper,Happyfeet,buy,285666.127980,7.171065167e-05,20.49,0.0000,"7/7 gates, half size: no creator history"
+2026-12-26T16:11:29+00:00,paper,Inkfold,buy,1171448.370063,1.748715925e-05,20.49,0.0000,"7/7 gates, half size: no creator history"

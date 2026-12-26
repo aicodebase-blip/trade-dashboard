@@ -638,3 +638,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T15:51:29+00:00,paper,PUNCHLST,buy,321427.216633,3.111124224e-05,10.00,0.1386,"survivor: 59m old, liq $10,330, quote +1% vs screen (paused)"
 2026-12-26T15:51:30+00:00,paper,PUNCHLST,buy,321426.249635,3.111133584e-05,10.00,0.1386,"deep_pool: 59m old, liq $10,330, quote +1% vs screen (testing)"
 2026-12-26T15:54:30+00:00,paper,IQ276,buy,127488.799627,7.843826304e-05,10.00,1.9822,"deep_pool: 10m old, liq $15,845, quote +27% vs screen (testing)"
+2026-12-26T16:01:25+00:00,paper,IQ276,sell,127488.799627,2.427138705e-05,3.09,0.0000,deep_pool: stop -30% (-72%)
+2026-12-26T16:07:26+00:00,paper,PUNCHLST,sell,321427.216633,3.021654203e-05,9.71,0.0000,survivor: time limit 15m (-2%)
+2026-12-26T16:11:32+00:00,paper,Happyfeet,buy,139809.937405,7.152567397e-05,10.00,0.0000,"deep_pool: 20m old, liq $17,231, quote -0% vs screen (testing)"
+2026-12-26T16:11:32+00:00,paper,Happyfeet,buy,139808.179315,7.15265734e-05,10.00,0.0000,"runner: 20m old, liq $17,231, quote -0% vs screen (paused)"
