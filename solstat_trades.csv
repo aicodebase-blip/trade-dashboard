@@ -702,3 +702,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T20:28:03+00:00,paper,Dex,sell,1259860.068612,7.47347363e-06,9.42,0.0000,survivor: stop -10% (-11%)
 2026-12-26T20:30:04+00:00,paper,FRIED,sell,59302.413935,0.000281441427,16.69,0.0000,deep_pool: target +50% (+73%)
 2026-12-26T20:37:05+00:00,paper,UBERDRIVER,sell,165170.911024,4.579639328e-05,7.56,0.0000,deep_pool: time limit 30m (-22%)
+2026-12-26T21:04:16+00:00,paper,NALA,buy,1037538.130613,9.63819999e-06,10.00,0.0000,"runner: 8m old, liq $0, quote -12% vs screen (paused)"
+2026-12-26T21:11:10+00:00,paper,NALA,sell,1037538.130613,6.101564669e-06,6.33,0.0000,runner: stop -30% (-46%)

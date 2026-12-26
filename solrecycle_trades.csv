@@ -229,3 +229,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T19:57:15+00:00,paper,DINO,sell,763453.388527,3.737406295e-05,28.53,0.0000,target (+43%)
 2026-12-26T20:08:19+00:00,paper,neuron,buy,419722.371425,4.791792862e-05,20.11,0.8134,"7/7 gates, half size: no creator history"
 2026-12-26T20:10:17+00:00,paper,neuron,sell,419722.371425,2.293952302e-05,9.63,0.0000,stop (-52%)
+2026-12-26T20:55:26+00:00,paper,DRIFFT,buy,2854845.139021,6.953136081e-06,19.85,0.0000,"7/7 gates, half size: no creator history"
+2026-12-26T20:58:25+00:00,paper,TRUMP,buy,778395.270162,2.546677213e-05,19.82,0.0000,"7/7 gates, half size: no creator history"
+2026-12-26T21:02:24+00:00,paper,TRUMP,sell,778395.270162,8.525313879e-06,6.64,0.0000,stop (-67%)
+2026-12-26T21:08:24+00:00,paper,DRIFFT,sell,2854845.139021,9.715023285e-06,27.73,0.0000,target (+40%)
