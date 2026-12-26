@@ -821,3 +821,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T22:33:03+00:00,$250,8HtdQkDMbWP9TkwsYpTjnCymRmGvdWUXNu67Xpyjpump,1798322574,0.0002315,31313,0.007,skip,"price 0.01x, needs 1.5x"
 2026-12-26T22:35:04+00:00,BUDDY,9rxQtUxRi32RMzHu3fVf2mhmyHdaqrXi25HsFWEXpump,1798322693,1.208e-05,0,1.117,skip,"price 1.12x, needs 1.5x"
 2026-12-26T22:44:53+00:00,FORK,5aXKxK2JM4cezktAzzwu6oSL1BtivLyJa1byCSeFfork,1798323293,6.044e-05,16428,1.297,skip,"price 1.30x, needs 1.5x"
+2026-12-26T22:48:10+00:00,BELIEVE,HXfBbBtH3UDrAp1wkd23JXwrqW8EaAo8Vgh9aG17pump,1798323475,0.0003062,35424,1.197,skip,"price 1.20x, needs 1.5x"
+2026-12-26T22:55:58+00:00,KING ,4sgBdsRrhzJWtSVwHnrYnuixsn6EHgH8XVdSxkG3pump,1798323955,2.553e-05,10505,0.062,skip,"price 0.06x, needs 1.5x"

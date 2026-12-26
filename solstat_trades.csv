@@ -734,3 +734,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T22:34:28+00:00,paper,SEMYON,buy,1218465.049024,8.207047061e-06,10.00,0.1109,"runner: 3m old, liq $0, quote +1% vs screen (paused)"
 2026-12-26T22:36:28+00:00,paper,Hako,buy,138202.547107,7.235756655e-05,10.00,1.1302,"deep_pool: 22m old, liq $15,640, quote +11% vs screen (testing)"
 2026-12-26T22:45:25+00:00,paper,SEMYON,sell,1218465.049024,1.021596804e-05,12.45,0.0000,fresh: time limit 10m (+28%)
+2026-12-26T22:48:25+00:00,paper,BELIEVE,sell,34729.262640,0.0003869157874,13.44,0.0000,deep_pool: time limit 30m (+41%)
+2026-12-26T22:56:30+00:00,paper,$1T,buy,11796.660364,0.0008476975425,10.00,0.0082,"deep_pool: 7m old, liq $60,466, quote +2% vs screen (testing)"
+2026-12-26T22:58:26+00:00,paper,Hako,sell,138202.547107,4.766320982e-05,6.59,0.0000,deep_pool: stop -30% (-35%)
+2026-12-26T23:00:32+00:00,paper,DFM,buy,849302.981504,1.177436111e-05,10.00,2.5346,"runner: 7m old, liq $0, quote +31% vs screen (paused)"
+2026-12-26T23:00:42+00:00,paper,GOLD,buy,221639.307529,4.511835067e-05,10.00,0.0041,"deep_pool: 284m old, liq $16,664, quote +0% vs screen (testing)"
+2026-12-26T23:02:26+00:00,paper,$1T,sell,11796.660364,0.001662215779,19.61,0.0000,deep_pool: target +50% (+85%)
