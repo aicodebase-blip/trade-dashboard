@@ -154,3 +154,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T02:33:08+00:00,paper,HOLD,buy,2550078.196739,9.803620937e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-26T02:51:09+00:00,paper,CINDER,buy,1635890.245699,1.528219883e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-26T02:54:09+00:00,paper,GYOAT,buy,2332878.913368,1.071637274e-05,25.00,1.0180,"7/7 gates, half size: no creator history"
+2026-12-26T03:24:09+00:00,paper,HOUSE,buy,2083594.725643,1.199849457e-05,25.00,0.0000,"7/7 gates, half size: no creator history"

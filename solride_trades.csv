@@ -451,3 +451,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T01:43:22+00:00,paper,JELLYBRAIN,buy,900278.495479,1.099800528e-05,9.90,0.5384,"7/7 gates, 15m old, liq $0, top-10 29%"
 2026-12-26T02:27:23+00:00,paper,JELLYBRAIN,sell,900278.495479,4.283766656e-06,3.86,0.0000,floor -60% (-60%)
 2026-12-26T02:55:27+00:00,paper,Gany,sell,686794.924034,2.740314371e-06,1.88,0.0000,floor -60% (-62%)
+2026-12-26T03:20:29+00:00,paper,ZC,sell,566512.476711,1.172773818e-05,6.64,0.0000,stop: 5-min close -30% after first hour (-33%)

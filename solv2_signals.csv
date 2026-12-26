@@ -750,3 +750,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T02:13:29+00:00,JELLYBRAIN,46H2zqDyuEuighmUD1Yzb84iVmNHWDknCPeUijj3pump,1798249400,1.156e-05,0,0.671,skip,"price 0.67x, needs 1.5x"
 2026-12-26T02:41:26+00:00,PEPE++,5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump,1798251086,0.0001397,33557,1.173,skip,"price 1.17x, needs 1.5x"
 2026-12-26T03:01:35+00:00,HOLD,2y9e9PafuMU5uJf53mZAs8QR8ETxiXM75575cP6Apump,1798252285,1.157e-05,0,0.165,skip,"price 0.16x, needs 1.5x"
+2026-12-26T03:20:32+00:00,CINDER,HkmZybDBszf9h96ZzaXsqDZF2Pj8GA1TowwpTjbKCNDR,1798253427,1.422e-05,0,1.748,skip,"too costly to trade: impact 4.9%, round trip -7.1%"
+2026-12-26T03:21:28+00:00,GYOAT,C9uwjFbnT7nvv9ygPcFzQyBBG73GC3DjXzfUhHEGpump,1798253488,1.389e-05,0,0.181,skip,"price 0.18x, needs 1.5x"
