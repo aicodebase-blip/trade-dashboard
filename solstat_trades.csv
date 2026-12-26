@@ -595,3 +595,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T09:17:16+00:00,paper,ZEAL,buy,49540.013802,0.0002018570289,10.00,0.2258,"deep_pool: 8m old, liq $43,847, quote +2% vs screen (testing)"
 2026-12-26T09:18:11+00:00,paper,Freenet,sell,171931.770435,3.715384878e-05,6.39,0.0000,runner: trail -30% from peak (+39%)
 2026-12-26T09:18:13+00:00,paper,ZEAL,sell,49540.013802,1.167460313e-06,0.06,0.0000,deep_pool: stop -30% (-99%)
+2026-12-26T09:44:19+00:00,paper,r/ast,buy,1140518.540098,8.767941641e-06,10.00,0.0000,"fresh: 9m old, liq $0, quote -20% vs screen (paused)"
+2026-12-26T09:46:14+00:00,paper,r/ast,sell,1140518.540098,1.934620896e-06,2.21,0.0000,fresh: stop -30% (-67%)
