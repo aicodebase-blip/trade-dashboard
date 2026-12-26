@@ -818,3 +818,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T22:20:57+00:00,1SOL,2FNxHLL1zboxtkWLukw7iDvTQZkuRNphKt3zKGk4pump,1798321851,0.0002491,32061,,veto,FAIL: Creator history of rugged tokens
 2026-12-26T22:22:59+00:00,DARIO,BJ5CHEGjni1qw9DgnpgQqBTRfgXtb4GXKAFVF2J9pump,1798321970,6.114e-06,0,0.389,skip,"price 0.39x, needs 1.5x"
 2026-12-26T22:26:00+00:00,X,GgvdFjV7mHLn6idmPpYduc4S3R4gDn36rjqZMfBuXXX,1798322151,6.63e-05,17608,0.319,skip,"price 0.32x, needs 1.5x"
+2026-12-26T22:33:03+00:00,$250,8HtdQkDMbWP9TkwsYpTjnCymRmGvdWUXNu67Xpyjpump,1798322574,0.0002315,31313,0.007,skip,"price 0.01x, needs 1.5x"
+2026-12-26T22:35:04+00:00,BUDDY,9rxQtUxRi32RMzHu3fVf2mhmyHdaqrXi25HsFWEXpump,1798322693,1.208e-05,0,1.117,skip,"price 1.12x, needs 1.5x"
+2026-12-26T22:44:53+00:00,FORK,5aXKxK2JM4cezktAzzwu6oSL1BtivLyJa1byCSeFfork,1798323293,6.044e-05,16428,1.297,skip,"price 1.30x, needs 1.5x"

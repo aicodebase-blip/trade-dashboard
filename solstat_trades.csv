@@ -730,3 +730,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T22:20:20+00:00,paper,BUDDY,sell,813779.810843,1.190177352e-05,9.69,0.0000,survivor: time limit 15m (-2%)
 2026-12-26T22:25:26+00:00,paper,KING ,buy,317945.728805,3.145190859e-05,10.00,0.8972,"deep_pool: 7m old, liq $11,034, quote +15% vs screen (testing)"
 2026-12-26T22:27:21+00:00,paper,KING ,sell,317945.728805,7.434734251e-06,2.36,0.0000,deep_pool: stop -30% (-59%)
+2026-12-26T22:34:28+00:00,paper,SEMYON,buy,1218465.049024,8.207047061e-06,10.00,0.1109,"fresh: 3m old, liq $0, quote +1% vs screen (paused)"
+2026-12-26T22:34:28+00:00,paper,SEMYON,buy,1218465.049024,8.207047061e-06,10.00,0.1109,"runner: 3m old, liq $0, quote +1% vs screen (paused)"
+2026-12-26T22:36:28+00:00,paper,Hako,buy,138202.547107,7.235756655e-05,10.00,1.1302,"deep_pool: 22m old, liq $15,640, quote +11% vs screen (testing)"
+2026-12-26T22:45:25+00:00,paper,SEMYON,sell,1218465.049024,1.021596804e-05,12.45,0.0000,fresh: time limit 10m (+28%)

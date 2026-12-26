@@ -822,3 +822,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T22:14:55+00:00,BUDDY,9rxQtUxRi32RMzHu3fVf2mhmyHdaqrXi25HsFWEXpump,1798322693,1.208e-05,0,,skip,pool $0 at first sight
 2026-12-26T22:25:01+00:00,FORK,5aXKxK2JM4cezktAzzwu6oSL1BtivLyJa1byCSeFfork,1798323293,6.044e-05,16428,1.239,bought,"$18.40, round trip -4.9%"
 2026-12-26T22:28:01+00:00,BELIEVE,HXfBbBtH3UDrAp1wkd23JXwrqW8EaAo8Vgh9aG17pump,1798323475,0.0003062,35424,0.962,skip,"price 0.96x, needs 1.0x"
+2026-12-26T22:36:04+00:00,KING ,4sgBdsRrhzJWtSVwHnrYnuixsn6EHgH8XVdSxkG3pump,1798323955,2.553e-05,10505,0.127,skip,"price 0.13x, needs 1.0x"
+2026-12-26T22:44:08+00:00,SEMYON,CetHKnEySueTEFw9iBfdxVnLGmMZbkK3DdrWiLnApump,1798324437,8.116e-06,0,,skip,pool $0 at first sight
