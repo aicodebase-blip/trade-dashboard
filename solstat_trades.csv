@@ -628,3 +628,13 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T15:32:26+00:00,paper,LEVY,buy,1386734.381491,7.211186319e-06,10.00,1.8945,"surge: 5m old, liq $0, quote +23% vs screen (paused)"
 2026-12-26T15:37:26+00:00,paper,elnino,buy,166839.933216,5.993768882e-05,10.00,0.0000,"deep_pool: 20m old, liq $15,200, quote -1% vs screen (testing)"
 2026-12-26T15:37:27+00:00,paper,elnino,buy,166363.844425,6.010921444e-05,10.00,0.0000,"runner: 20m old, liq $15,200, quote -1% vs screen (paused)"
+2026-12-26T15:48:24+00:00,paper,LEVY,sell,1386734.381491,7.948918803e-06,11.02,0.0000,surge: time limit 15m (+13%)
+2026-12-26T15:49:28+00:00,paper,BTC3,buy,66290.073927,0.0001508521474,10.00,0.0000,"fresh: 10m old, liq $27,248, quote -19% vs screen (paused)"
+2026-12-26T15:49:28+00:00,paper,BTC3,buy,66286.033366,0.0001508613428,10.00,0.0000,"deep_pool: 10m old, liq $27,248, quote -19% vs screen (testing)"
+2026-12-26T15:50:23+00:00,paper,elnino,sell,166839.933216,1.181455759e-06,0.20,0.0000,deep_pool: stop -30% (-98%)
+2026-12-26T15:50:24+00:00,paper,elnino,sell,166363.844425,1.181452621e-06,0.20,0.0000,runner: stop -30% (-98%)
+2026-12-26T15:51:24+00:00,paper,BTC3,sell,66290.073927,1.132024684e-06,0.08,0.0000,fresh: stop -30% (-99%)
+2026-12-26T15:51:24+00:00,paper,BTC3,sell,66286.033366,1.132018258e-06,0.08,0.0000,deep_pool: stop -30% (-99%)
+2026-12-26T15:51:29+00:00,paper,PUNCHLST,buy,321427.216633,3.111124224e-05,10.00,0.1386,"survivor: 59m old, liq $10,330, quote +1% vs screen (paused)"
+2026-12-26T15:51:30+00:00,paper,PUNCHLST,buy,321426.249635,3.111133584e-05,10.00,0.1386,"deep_pool: 59m old, liq $10,330, quote +1% vs screen (testing)"
+2026-12-26T15:54:30+00:00,paper,IQ276,buy,127488.799627,7.843826304e-05,10.00,1.9822,"deep_pool: 10m old, liq $15,845, quote +27% vs screen (testing)"
