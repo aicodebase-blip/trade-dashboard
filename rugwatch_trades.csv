@@ -71,3 +71,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T15:05:34+00:00,paper,Gift,sell,7592941.095418,6.399049247e-06,48.59,0.0000,target (+1.8%)
 2026-12-26T01:41:34+00:00,paper,JellyStocks,buy,48403.760936,0.0009866073612,47.76,3.0208,"3.23x after 10 min, sell at +30%"
 2026-12-26T03:41:38+00:00,paper,JellyStocks,sell,48403.760936,0.0005982342785,28.96,0.0000,time limit 120 min (-39.4%)
+2026-12-26T04:11:39+00:00,paper,STARKT,buy,114111.704865,0.0004102609019,46.82,4.1834,"1.65x after 10 min, sell at +30%"
+2026-12-26T04:14:24+00:00,paper,STARKT,sell,114111.704865,0.0002798526938,31.93,0.0000,creator sold 10% of their coins (-31.8%)
