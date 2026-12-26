@@ -827,3 +827,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T23:06:03+00:00,Hako,89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump,1798324556,6.502e-05,15737,0.813,skip,"price 0.81x, needs 1.5x"
 2026-12-26T23:10:05+00:00,1SOL,77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump,1798324798,0.0004337,42664,,veto,FAIL: Creator history of rugged tokens
 2026-12-26T23:14:06+00:00,BLAST,9Z4cUCyCWHZrCsgDdVPp3gCn9aFgmcSpt3aMpwcZpump,1798325038,1.324e-05,0,0.152,skip,"price 0.15x, needs 1.5x"
+2026-12-26T23:20:11+00:00,Memecoin,memecFFGPFM2eEumQmLmZyqMNuB4sTchKQ8gKXRUs8y,1798325398,1.62e-05,0,1.519,bought,"$88.14, round trip -5.2%"
+2026-12-26T23:26:12+00:00,$1T,G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump,1798325758,0.0008598,60905,1.113,skip,"price 1.11x, needs 1.5x"
+2026-12-26T23:30:14+00:00,DFM,4utCXva9vLA5cCGtBfKjQWYyASTNzDUC532KvVfhpump,1798326001,9.158e-06,0,0.519,skip,"price 0.52x, needs 1.5x"
+2026-12-26T23:30:14+00:00,MKI,9LGxAeDjMGUy83E7udAaNqWxvfscQau1WEvi8cLPNLtH,1798326001,3.207e-05,363,,veto,FAIL: round trip loses 33.4%
+2026-12-26T23:30:14+00:00,GOLD,6tQQDDusqCNcivQnPKHKifG9wVi2hXb4T1c4LMB2ogg4,1798326001,4.479e-05,16599,0.998,skip,"price 1.00x, needs 1.5x"
