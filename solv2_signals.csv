@@ -729,3 +729,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T23:27:18+00:00,JELLYTAPP,2gR9bK9hpqqmPBKHmB7LXVYJashQYYL9YjUa2vuzTAPP,1798239434,6.802e-06,0,1.021,skip,"price 1.02x, needs 1.5x"
 2026-12-25T23:42:09+00:00,ratio,uXqH99sPv3DGmnX5zW7uyg34E37A1SZgZYruJ7opump,1798240323,9.989e-06,0,1.491,skip,"price 1.49x, needs 1.5x"
 2026-12-25T23:43:10+00:00,VIBES,3SjtiPkAugmQHkXFWHzB1yxujEkc8iiuCSWxHhGAVibe,1798240383,1.987e-05,0,0.096,skip,"price 0.10x, needs 1.5x"
+2026-12-25T23:48:13+00:00,SLIDE,j2BxoQ5SQtqeEL1NJ6BSxFqHzDdEFUsek9VX7XQpump,1798240684,1.772e-05,0,3.973,bought,"$111.58, round trip -4.6%"

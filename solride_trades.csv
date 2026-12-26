@@ -430,3 +430,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T23:25:40+00:00,paper,wobbles,sell,43297.750471,8.654119346e-05,3.75,0.0000,stop: 5-min close -30% after first hour (-28%)
 2026-12-25T23:30:04+00:00,paper,TEX,sell,608055.526872,5.757183095e-06,3.50,0.0000,stop: 5-min close -30% after first hour (-33%)
 2026-12-25T23:34:07+00:00,paper,TwitchAI,buy,199487.738605,2.576430328e-05,5.14,0.0000,"7/7 gates, 2m old, liq $9,865, top-10 21%, half size: no creator history"
+2026-12-25T23:45:05+00:00,paper,JCARD,sell,412607.218852,8.769197035e-06,3.62,0.0000,stop: 5-min close -30% after first hour (-32%)
+2026-12-25T23:46:05+00:00,paper,TwitchAI,sell,199487.738605,7.640564832e-06,1.52,0.0000,floor -60% (-73%)
+2026-12-25T23:46:09+00:00,paper,INFINITY,buy,452201.327662,1.11910087e-05,5.06,0.0000,"7/7 gates, 22m old, liq $0, top-10 26%, half size: no creator history"

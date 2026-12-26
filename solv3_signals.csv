@@ -732,3 +732,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-25T23:28:18+00:00,SLIDE,j2BxoQ5SQtqeEL1NJ6BSxFqHzDdEFUsek9VX7XQpump,1798240684,1.772e-05,0,,skip,pool $0 at first sight
 2026-12-25T23:40:08+00:00,BEPE,BTiggzoC7hf54GVaEic8D8Ty3BrVhyWw14KwcAnuFZ4N,1798241406,1.359e-05,7,,veto,FAIL: transfer tax can be changed; round trip loses 10.3%
 2026-12-25T23:44:10+00:00,TwitchAI,FuW9VhvgeNPjTE5nPpzWQoaZqfydy1Yucpq5D7Kcpump,1798241646,2.763e-05,9971,,skip,"pool $9,971 at first sight"
+2026-12-25T23:48:13+00:00,VIBES,y5qMrbxKQHhNscHAmkraohgkcYy11m4eorpFS8Bpump,1798241887,6.969e-06,0,,skip,pool $0 at first sight
+2026-12-25T23:56:30+00:00,INFINITY,QAhr2a2vgaZ78uQxDjs9fpzBju6KFhJGgGUW29Fpump,1798242389,1.271e-05,0,,skip,pool $0 at first sight
