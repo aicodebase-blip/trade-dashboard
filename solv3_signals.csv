@@ -796,3 +796,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T19:44:09+00:00,TELEPAD,Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump,1798313630,0.0001375,23625,,veto,FAIL: Creator history of rugged tokens
 2026-12-26T19:45:51+00:00,BRICK,i9XU6uvNJTxsb47YrANSg7FU4BysGjxociy5xLbrick,1798313737,1.56e-05,0,,veto,FAIL: Creator history of rugged tokens
 2026-12-26T19:52:10+00:00,IMP,Cqeg5FMF5uJ28vhz4mnCyyxfv2marTMuUCVjyY7hVXd9,1798314117,6.634e-05,15877,0.487,skip,"price 0.49x, needs 1.0x"
+2026-12-26T19:56:46+00:00,DINO,2tCcEZEBqnfmYZELvBY92iuXHaUKQjNg3EbMnc585G5R,1798314397,2.533e-05,10429,1.297,bought,"$17.16, round trip --2.5%"

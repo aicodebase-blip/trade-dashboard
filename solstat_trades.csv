@@ -687,3 +687,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T19:46:10+00:00,paper,DINO,buy,387435.660153,2.581073718e-05,10.00,1.3951,"surge: 106m old, liq $9,751, quote +16% vs screen (testing)"
 2026-12-26T19:46:10+00:00,paper,DINO,buy,387435.660153,2.581073718e-05,10.00,1.3951,"survivor: 106m old, liq $9,751, quote +16% vs screen (testing)"
 2026-12-26T19:51:13+00:00,paper,DINO,sell,387435.660153,2.171525976e-05,8.41,0.0000,survivor: stop -10% (-14%)
+2026-12-26T19:59:59+00:00,paper,DINO,sell,387435.660153,3.655268334e-05,14.16,0.0000,surge: target +50% (+52%)
+2026-12-26T20:01:09+00:00,paper,FRIED,buy,59302.413935,0.0001686271997,10.00,0.4464,"deep_pool: 21m old, liq $25,348, quote +4% vs screen (testing)"
+2026-12-26T20:06:05+00:00,paper,UBERDRIVER,buy,165170.911024,6.054334833e-05,10.00,0.8925,"deep_pool: 13m old, liq $14,476, quote +10% vs screen (testing)"
+2026-12-26T20:08:05+00:00,paper,neuron,buy,194372.947572,5.144748858e-05,10.00,1.5137,"deep_pool: 4m old, liq $13,945, quote +14% vs screen (testing)"
