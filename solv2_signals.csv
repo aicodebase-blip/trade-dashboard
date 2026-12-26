@@ -739,3 +739,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T00:51:24+00:00,_h(•_•),HN5DX5dgtpawH6eYw3VerSRwuP4G9yyntkZQeP8Npump,1798244472,6.845e-06,0,0.255,skip,"price 0.25x, needs 1.5x"
 2026-12-26T00:56:26+00:00,JELLYSTOCKS,3kWXav913hRkXN4FmdLhNW6TnbrbeVjahLVVP6mspump,1798244772,1.494e-05,0,,veto,FAIL: Creator history of rugged tokens
 2026-12-26T01:17:19+00:00,SPACE,k9zDNqBUguXWSK2eCn6fPp9DKcjwMx3W6Qm5mkSpump,1798246034,1.404e-05,0,0.129,skip,"price 0.13x, needs 1.5x"
+2026-12-26T01:21:21+00:00,JELLYPAY,GgTKAkYMRC82BzwAHYeN5mB2mHyfDxD3wYjAz3kRpump,1798246275,0.0001269,22781,,veto,FAIL: Creator history of rugged tokens
+2026-12-26T01:23:22+00:00,FROSTY,HfvKLuzB1CwxMufAYFNGj1amKucmgsXT42ChoQaZpump,1798246396,1.94e-05,0,0.097,skip,"price 0.10x, needs 1.5x"

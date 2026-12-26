@@ -148,3 +148,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T01:17:26+00:00,paper,ZC,buy,2810794.845205,1.618325469e-05,45.49,0.0000,7/7 gates
 2026-12-26T01:17:30+00:00,paper,CI,buy,2503267.611200,9.085686375e-06,22.74,0.0000,"7/7 gates, half size: no creator history"
 2026-12-26T01:18:24+00:00,paper,CI,sell,2503267.611200,6.044939395e-06,15.13,0.0000,stop (-33%)
+2026-12-26T01:21:23+00:00,paper,ZC,sell,2810794.845205,1.041682998e-05,29.28,0.0000,stop (-36%)
+2026-12-26T01:35:29+00:00,paper,ATTENTION,buy,3954527.526160,5.600771084e-06,22.15,1.9764,"7/7 gates, half size: no creator history"

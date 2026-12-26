@@ -441,3 +441,10 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T00:57:17+00:00,paper,FROSTY,sell,245712.171317,2.115593205e-06,0.52,0.0000,floor -60% (-88%)
 2026-12-26T01:04:18+00:00,paper,Scanny,sell,52359.264931,0.0001124076896,5.89,0.0000,half at 2x (+114%): rest is house money
 2026-12-26T01:18:24+00:00,paper,ZC,buy,566512.476711,1.750449758e-05,9.92,1.1469,"7/7 gates, 7m old, liq $0, top-10 22%"
+2026-12-26T01:25:17+00:00,paper,VANISH,sell,2537918.839570,1.730431222e-06,4.39,0.0000,stale: never reached 1.5x in 3h (-15%)
+2026-12-26T01:25:18+00:00,paper,ZPAID,sell,2467532.488883,1.994154493e-06,4.92,0.0000,stale: never reached 1.5x in 3h (-5%)
+2026-12-26T01:25:18+00:00,paper,Daughter,sell,828620.944679,5.448986088e-06,4.52,0.0000,stale: never reached 1.5x in 3h (-14%)
+2026-12-26T01:25:19+00:00,paper,QuCard,sell,2677579.155438,1.737913141e-06,4.65,0.0000,stale: never reached 1.5x in 3h (-10%)
+2026-12-26T01:25:19+00:00,paper,COT,sell,2565342.056276,1.799915917e-06,4.62,0.0000,stale: never reached 1.5x in 3h (-12%)
+2026-12-26T01:25:20+00:00,paper,Scanny,sell,52359.264931,9.371216358e-05,4.91,0.0000,trail -30% on 5-min close from 3.4x peak (plain) (+97%)
+2026-12-26T01:25:24+00:00,paper,_h(•_•),sell,1256772.874489,1.713458369e-06,2.15,0.0000,stop: 5-min close -30% after first hour (-57%)
