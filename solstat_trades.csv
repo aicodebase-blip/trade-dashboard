@@ -556,3 +556,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T02:57:20+00:00,paper,CINDER,sell,696978.329317,9.91177015e-06,6.91,0.0000,runner: stop -30% (-33%)
 2026-12-26T03:11:27+00:00,paper,MICHAEL,buy,117758.164120,8.491980216e-05,10.00,0.5923,"deep_pool: 27m old, liq $17,665, quote +6% vs screen (testing)"
 2026-12-26T03:23:30+00:00,paper,HOUSE,buy,815856.133751,1.225706296e-05,10.00,0.3239,"fresh: 2m old, liq $0, quote +3% vs screen (paused)"
+2026-12-26T03:34:26+00:00,paper,HOUSE,sell,815856.133751,1.761850822e-05,14.37,0.0000,fresh: time limit 10m (+73%)
+2026-12-26T03:37:26+00:00,paper,MICHAEL,sell,117758.164120,5.447059274e-05,6.41,0.0000,deep_pool: stop -30% (-35%)

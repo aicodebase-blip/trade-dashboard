@@ -70,3 +70,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T15:05:19+00:00,paper,Gift,buy,7592941.095418,6.283693191e-06,47.71,0.0000,"1.00x after 10 min, sell at +30%"
 2026-12-25T15:05:34+00:00,paper,Gift,sell,7592941.095418,6.399049247e-06,48.59,0.0000,target (+1.8%)
 2026-12-26T01:41:34+00:00,paper,JellyStocks,buy,48403.760936,0.0009866073612,47.76,3.0208,"3.23x after 10 min, sell at +30%"
+2026-12-26T03:41:38+00:00,paper,JellyStocks,sell,48403.760936,0.0005982342785,28.96,0.0000,time limit 120 min (-39.4%)
