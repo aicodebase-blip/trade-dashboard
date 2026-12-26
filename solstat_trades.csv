@@ -600,3 +600,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T09:54:19+00:00,paper,zMeme,buy,127412.023137,7.848552871e-05,10.00,0.0083,"deep_pool: 24m old, liq $17,122, quote +0% vs screen (testing)"
 2026-12-26T10:25:17+00:00,paper,zMeme,sell,127412.023137,7.749486867e-05,9.87,0.0000,deep_pool: time limit 30m (+1%)
 2026-12-26T11:12:28+00:00,paper,GROK,buy,521952.789822,1.915882086e-05,10.00,1.5757,"survivor: 51m old, liq $9,477, quote +19% vs screen (testing)"
+2026-12-26T11:28:21+00:00,paper,GROK,sell,521952.789822,2.755029244e-05,14.38,0.0000,survivor: time limit 15m (+75%)
