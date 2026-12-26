@@ -598,3 +598,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T09:44:19+00:00,paper,r/ast,buy,1140518.540098,8.767941641e-06,10.00,0.0000,"fresh: 9m old, liq $0, quote -20% vs screen (paused)"
 2026-12-26T09:46:14+00:00,paper,r/ast,sell,1140518.540098,1.934620896e-06,2.21,0.0000,fresh: stop -30% (-67%)
 2026-12-26T09:54:19+00:00,paper,zMeme,buy,127412.023137,7.848552871e-05,10.00,0.0083,"deep_pool: 24m old, liq $17,122, quote +0% vs screen (testing)"
+2026-12-26T10:25:17+00:00,paper,zMeme,sell,127412.023137,7.749486867e-05,9.87,0.0000,deep_pool: time limit 30m (+1%)
