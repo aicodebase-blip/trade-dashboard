@@ -570,3 +570,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T05:45:52+00:00,paper,FlyTrader,buy,195623.500239,5.111860276e-05,10.00,0.6688,"deep_pool: 19m old, liq $14,339, quote +7% vs screen (testing)"
 2026-12-26T05:46:00+00:00,paper,NMM,buy,875073.513801,1.142761133e-05,10.00,0.0000,"runner: 4m old, liq $0, quote -8% vs screen (paused)"
 2026-12-26T05:49:45+00:00,paper,NMM,sell,875073.513801,4.392428681e-06,3.84,0.0000,runner: stop -30% (-51%)
+2026-12-26T05:55:46+00:00,paper,FlyTrader,sell,195623.500239,9.436572793e-05,18.46,0.0000,deep_pool: target +50% (+56%)
+2026-12-26T06:00:52+00:00,paper,Pyon,buy,251626.374885,3.974146194e-05,10.00,0.1589,"survivor: 284m old, liq $13,070, quote +2% vs screen (paused)"
+2026-12-26T06:00:53+00:00,paper,Pyon,buy,251611.452423,3.974381891e-05,10.00,0.1595,"deep_pool: 284m old, liq $13,070, quote +2% vs screen (testing)"

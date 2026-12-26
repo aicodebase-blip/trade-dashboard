@@ -172,3 +172,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T05:45:58+00:00,paper,FlyTrader,buy,433729.556767,5.236379919e-05,22.71,2.0228,"7/7 gates, half size: no creator history"
 2026-12-26T05:46:03+00:00,paper,NMM,buy,2028914.795221,1.11940272e-05,22.71,0.0000,"7/7 gates, half size: no creator history"
 2026-12-26T05:48:57+00:00,paper,NMM,sell,2028914.795221,5.931185986e-06,12.03,0.0000,stop (-47%)
+2026-12-26T05:52:56+00:00,paper,FlyTrader,sell,433729.556767,7.480706236e-05,32.45,0.0000,target (+43%)
+2026-12-26T06:00:59+00:00,paper,Pyon,buy,544871.364227,4.163944035e-05,22.69,1.1603,"7/7 gates, half size: no creator history"
