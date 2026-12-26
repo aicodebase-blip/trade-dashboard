@@ -621,3 +621,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T03:34:05+00:00,HOUSE,GirknhWaAzif5rqpRnWzKTpWCWiPmENP7qv1nrLepump,1798255432,1.186e-05,0,,veto,not a rug creator
 2026-12-26T03:42:38+00:00,STARKT,A324qhZFeGL5Eefi7TfbNPNnJ9g75FnKaSUxUTrdpump,1798255952,0.0001613,25627,0.435,skip,"price 0.44x, needs 1.0x"
 2026-12-26T04:11:39+00:00,STARKT,CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump,1798257695,0.0002266,30622,1.649,bought,"$46.82, round trip -2.4%"
+2026-12-26T04:20:56+00:00,ARRAKEEN,3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump,1798258241,0.0002805,33361,0.989,skip,"price 0.99x, needs 1.0x"
+2026-12-26T04:20:56+00:00,CHEWMOD,8i8jADDpDRvtMb83DVG1qaAYER9W4RyVFA2rpjP5pump,1798258241,8.575e-06,0,,veto,not a rug creator
