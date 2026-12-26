@@ -619,3 +619,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T14:40:25+00:00,paper,Clara,buy,179065.499735,5.584548679e-05,10.00,0.0000,"deep_pool: 31m old, liq $15,658, quote -9% vs screen (testing)"
 2026-12-26T14:40:26+00:00,paper,Clara,buy,178407.891650,5.605133219e-05,10.00,0.0000,"runner: 31m old, liq $15,658, quote -9% vs screen (paused)"
 2026-12-26T14:43:14+00:00,paper,Amagaeru,sell,131995.861948,5.472595802e-05,7.22,0.0000,deep_pool: stop -30% (-33%)
+2026-12-26T14:58:16+00:00,paper,Clara,sell,179065.499735,7.397066448e-05,13.25,0.0000,deep_pool: target +50% (+52%)
+2026-12-26T15:05:17+00:00,paper,Clara,sell,178407.891650,1.635673161e-06,0.29,0.0000,runner: stop -30% (-97%)
+2026-12-26T15:06:22+00:00,paper,INFR,buy,152876.436244,6.541230451e-05,10.00,6.2362,"runner: 6m old, liq $0, quote +166% vs screen (paused)"
+2026-12-26T15:07:17+00:00,paper,INFR,sell,152876.436244,6.440080134e-05,9.85,0.0000,runner: stop -30% (-62%)
