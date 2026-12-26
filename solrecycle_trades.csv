@@ -184,3 +184,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T08:33:14+00:00,paper,TFLY,buy,1920671.017804,1.175571071e-05,22.58,2.6615,"7/7 gates, half size: no creator history"
 2026-12-26T08:55:17+00:00,paper,Freenet,buy,728382.069366,3.083167953e-05,22.46,0.0000,"7/7 gates, half size: no creator history"
 2026-12-26T08:58:15+00:00,paper,Freenet,sell,728382.069366,4.016081014e-05,29.25,0.0000,target (+30%)
+2026-12-26T09:33:18+00:00,paper,TFLY,sell,1920671.017804,1.298668682e-05,24.94,0.0000,time limit 60 min (+10%)
