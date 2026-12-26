@@ -573,3 +573,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T05:55:46+00:00,paper,FlyTrader,sell,195623.500239,9.436572793e-05,18.46,0.0000,deep_pool: target +50% (+56%)
 2026-12-26T06:00:52+00:00,paper,Pyon,buy,251626.374885,3.974146194e-05,10.00,0.1589,"survivor: 284m old, liq $13,070, quote +2% vs screen (paused)"
 2026-12-26T06:00:53+00:00,paper,Pyon,buy,251611.452423,3.974381891e-05,10.00,0.1595,"deep_pool: 284m old, liq $13,070, quote +2% vs screen (testing)"
+2026-12-26T06:16:49+00:00,paper,Pyon,sell,251626.374885,5.401580024e-05,13.59,0.0000,survivor: time limit 15m (+36%)

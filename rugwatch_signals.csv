@@ -630,3 +630,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T05:55:52+00:00,FlyTrader,8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump,1798263949,5.194e-05,14996,,veto,not a rug creator
 2026-12-26T05:55:52+00:00,NMM,BPmL21ee6yUhHxF9koybpnoRwvXNsX1CwWwjxLn8pump,1798263949,1.228e-05,0,,veto,not a rug creator
 2026-12-26T05:56:53+00:00,MYSTERY,13ZjQETFZFDNqsF4Xk1rUo11SduptY1vj1HXxo4M5Udf,1798264008,5.924e-06,0,,veto,not a rug creator
+2026-12-26T06:11:00+00:00,Pyon,75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump,1798264850,3.951e-05,13145,,veto,not a rug creator
+2026-12-26T06:22:05+00:00,mittens,4VGwosqWWhKGN2znULxte6aNfcow2fphH9L7Aq3Dpump,1798265512,1.895e-05,7894,0.789,skip,"price 0.79x, needs 1.0x"

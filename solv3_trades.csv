@@ -162,3 +162,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T03:21:45+00:00,paper,MICHAEL,buy,178248.737702,9.495240248e-05,16.93,0.2322,"1.11x after 10 min, sell at +50%"
 2026-12-26T05:03:12+00:00,paper,STUPIDINU,sell,225442.704271,1.385416312e-06,0.31,0.0000,time limit 360 min (-98.2%)
 2026-12-26T05:56:06+00:00,paper,FlyTrader,buy,157305.791217,0.0001010193825,15.89,0.0345,"1.94x after 10 min, sell at +50%"
+2026-12-26T06:11:01+00:00,paper,Pyon,buy,367039.682322,4.323183953e-05,15.87,0.4595,"1.06x after 10 min, sell at +50%"

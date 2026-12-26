@@ -762,3 +762,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T05:27:52+00:00,WICK,CdTFLYrnMkt9Mh5p97EHC6DXq12FzA15ZgN5TFqNpump,1798261062,6.06e-06,0,0.313,skip,"price 0.31x, needs 1.5x"
 2026-12-26T05:30:53+00:00,FMM,CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump,1798261243,0.0002241,31944,1.261,skip,"price 1.26x, needs 1.5x"
 2026-12-26T06:02:52+00:00,Eden,7wt1yWvwu9e2vaXEaA7WwsnuUEKmyKMAFZtkSwfnpump,1798263166,1.642e-05,0,0.803,skip,"price 0.80x, needs 1.5x"
+2026-12-26T06:16:03+00:00,FlyTrader,8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump,1798263949,5.194e-05,14996,2.807,bought,"$102.84, round trip -3.1%"
+2026-12-26T06:16:03+00:00,NMM,BPmL21ee6yUhHxF9koybpnoRwvXNsX1CwWwjxLn8pump,1798263949,1.228e-05,0,0.152,skip,"price 0.15x, needs 1.5x"
+2026-12-26T06:17:01+00:00,MYSTERY,13ZjQETFZFDNqsF4Xk1rUo11SduptY1vj1HXxo4M5Udf,1798264008,5.924e-06,0,1.507,skip,"too costly to trade: impact 5.8%, round trip -7.0%"
