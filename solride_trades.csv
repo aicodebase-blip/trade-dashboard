@@ -436,3 +436,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T00:00:10+00:00,paper,Scanny,buy,104718.529862,4.821896538e-05,5.05,0.0000,"7/7 gates, 2m old, liq $14,324, top-10 24%, half size: no creator history"
 2026-12-26T00:09:11+00:00,paper,Gany,buy,686794.924034,7.365419428e-06,5.06,0.5305,"7/7 gates, 34m old, liq $0, top-10 28%, half size: no creator history"
 2026-12-26T00:21:13+00:00,paper,_h(•_•),buy,1256772.874489,4.008239591e-06,5.04,0.0000,"7/7 gates, 5m old, liq $0, top-10 18%, half size: no creator history"
+2026-12-26T00:50:16+00:00,paper,INFINITY,sell,452201.327662,6.836165245e-06,3.09,0.0000,stop: 5-min close -30% after first hour (-36%)
+2026-12-26T00:53:20+00:00,paper,FROSTY,buy,245712.171317,2.046001031e-05,5.03,0.2605,"7/7 gates, 4m old, liq $0, top-10 20%, half size: no creator history"
+2026-12-26T00:57:17+00:00,paper,FROSTY,sell,245712.171317,2.115593205e-06,0.52,0.0000,floor -60% (-88%)
+2026-12-26T01:04:18+00:00,paper,Scanny,sell,52359.264931,0.0001124076896,5.89,0.0000,half at 2x (+114%): rest is house money

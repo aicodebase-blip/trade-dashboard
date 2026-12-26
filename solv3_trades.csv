@@ -157,3 +157,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T22:09:19+00:00,paper,GENESIS,sell,317420.635736,7.27282867e-05,23.09,0.0000,target (+33.1%)
 2026-12-25T23:03:09+00:00,paper,STUPIDINU,buy,225442.704271,7.819238122e-05,17.63,0.0794,"1.39x after 10 min, sell at +50%"
 2026-12-26T00:10:23+00:00,paper,Scanny,buy,224761.071292,7.696352435e-05,17.30,0.0525,"1.44x after 10 min, sell at +50%"
+2026-12-26T01:04:46+00:00,paper,Scanny,sell,224761.071292,0.0001234699668,27.75,0.0000,target (+60.4%)

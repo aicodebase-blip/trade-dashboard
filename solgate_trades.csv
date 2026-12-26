@@ -146,3 +146,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-25T23:48:01+00:00,paper,INFINITY,buy,2067621.535564,1.209118766e-05,25.00,1.2844,"7/7 gates, half size: no creator history"
 2026-12-26T00:09:02+00:00,paper,Gany,buy,3349169.797600,7.464536441e-06,25.00,2.9189,"7/7 gates, half size: no creator history"
 2026-12-26T00:21:02+00:00,paper,_h(•_•),buy,4581143.794451,5.457152432e-06,25.00,0.0000,"7/7 gates, half size: no creator history"
+2026-12-26T00:54:03+00:00,paper,FROSTY,buy,1332697.974789,1.875893899e-05,25.00,0.0000,"7/7 gates, half size: no creator history"
