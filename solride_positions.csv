@@ -1,7 +1,7 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,528,5.23,4.23,0.82,2.00,waiting for 2x,,0.0,0,0,6.0,
-open,TVEIL,2DB8Mn2pyFwh8D2Gynqz8r1PypnLmymTVJtp9dh1pump,entry,2026-12-25T22:21:59Z,528,5.23,4.23,0.82,1.93,waiting for 2x,,0.5,1,9,28.0,
-open,PULLEY,DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump,entry,2026-12-25T22:21:34Z,529,5.23,4.50,0.86,1.56,waiting for 2x,,0.0,0,0,13.0,
+open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,544,5.23,4.23,0.82,2.00,waiting for 2x,,0.0,0,0,6.0,
+open,TVEIL,2DB8Mn2pyFwh8D2Gynqz8r1PypnLmymTVJtp9dh1pump,entry,2026-12-25T22:21:59Z,544,5.23,4.48,0.88,1.93,waiting for 2x,,0.7,5,7,28.0,
+open,PULLEY,DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump,entry,2026-12-25T22:21:34Z,545,5.23,4.29,0.84,1.56,waiting for 2x,,1.8,0,2,12.0,
 closed,ZC,,entry,,122,9.92,6.64,0.67,1.72,,,,,,,stop: 5-min close -30% after first hour (-33%)
 closed,Gany,,entry,,166,5.06,1.88,0.37,1.88,,,,,,,floor -60% (-62%)
 closed,JELLYBRAIN,,entry,,44,9.90,3.86,0.39,1.72,,,,,,,floor -60% (-60%)

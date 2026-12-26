@@ -575,3 +575,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T06:00:53+00:00,paper,Pyon,buy,251611.452423,3.974381891e-05,10.00,0.1595,"deep_pool: 284m old, liq $13,070, quote +2% vs screen (testing)"
 2026-12-26T06:16:49+00:00,paper,Pyon,sell,251626.374885,5.401580024e-05,13.59,0.0000,survivor: time limit 15m (+36%)
 2026-12-26T06:31:51+00:00,paper,Pyon,sell,251611.452423,4.347588273e-05,10.94,0.0000,deep_pool: time limit 30m (+11%)
+2026-12-26T07:13:08+00:00,paper,CC,buy,464733.369850,2.151771456e-05,10.00,0.0000,"fresh: 2m old, liq $8,726, quote -1% vs screen (paused)"
+2026-12-26T07:14:03+00:00,paper,MYSTERY,buy,1499411.560558,6.669282979e-06,10.00,0.4502,"runner: 15m old, liq $0, quote +5% vs screen (paused)"
+2026-12-26T07:18:02+00:00,paper,ZWAP,buy,1419752.138522,7.043482963e-06,10.00,0.0277,"survivor: 46m old, liq $0, quote +0% vs screen (testing)"
+2026-12-26T07:19:57+00:00,paper,MYSTERY,sell,749705.780279,1.532830385e-05,11.49,0.0000,"runner: target +100% (+145%), sold 50%"
+2026-12-26T07:23:58+00:00,paper,CC,sell,464733.369850,3.735778863e-05,17.36,0.0000,fresh: time limit 10m (+78%)

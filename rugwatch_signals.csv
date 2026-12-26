@@ -632,3 +632,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T05:56:53+00:00,MYSTERY,13ZjQETFZFDNqsF4Xk1rUo11SduptY1vj1HXxo4M5Udf,1798264008,5.924e-06,0,,veto,not a rug creator
 2026-12-26T06:11:00+00:00,Pyon,75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump,1798264850,3.951e-05,13145,,veto,not a rug creator
 2026-12-26T06:22:05+00:00,mittens,4VGwosqWWhKGN2znULxte6aNfcow2fphH9L7Aq3Dpump,1798265512,1.895e-05,7894,0.789,skip,"price 0.79x, needs 1.0x"
+2026-12-26T07:13:58+00:00,OIL,4b36A1GbBNDnv1ULAb6miL1PKxoUP4JigazgxkmYnyPF,1798268637,1.691e-05,8654,,veto,not a rug creator
+2026-12-26T07:23:01+00:00,CUBA,5w9G3xMEpgb9skPLE6jJxAcn1SBXyCmBVeBxahqcpump,1798269178,1.292e-05,0,,veto,not a rug creator
+2026-12-26T07:23:01+00:00,CC,catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq,1798269178,2.226e-05,8710,,veto,not a rug creator
+2026-12-26T07:23:01+00:00,ZEAL,5JLyogTyyEa1F29RYzvgYPpNHirtNVrtrD4nYyyRpump,1798269178,8.617e-05,18261,0.015,skip,"price 0.02x, needs 1.0x"
+2026-12-26T07:24:02+00:00,MYSTERY,rU2zRiVQqviCpctv9RLgJs3c7PWnXQWZCGbZqfgwhGu,1798269238,6.172e-06,0,,veto,not a rug creator
