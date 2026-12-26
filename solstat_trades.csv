@@ -711,3 +711,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T21:41:15+00:00,paper,18,sell,376824.548532,2.830025019e-05,10.66,0.0000,"runner: target +100% (+125%), sold 50%"
 2026-12-26T21:41:20+00:00,paper,$1PILLY,buy,44060.250793,0.0002269619401,10.00,0.2495,"fresh: 5m old, liq $29,833, quote +3% vs screen (paused)"
 2026-12-26T21:41:20+00:00,paper,$1PILLY,buy,43813.325635,0.0002282410626,10.00,0.3041,"deep_pool: 5m old, liq $29,833, quote +3% vs screen (testing)"
+2026-12-26T21:49:16+00:00,paper,18,sell,376824.548532,2.147926411e-05,8.09,0.0000,runner: trail -30% from peak (+64%)
+2026-12-26T21:50:16+00:00,paper,$1PILLY,sell,43813.325635,0.0003410961114,14.94,0.0000,deep_pool: target +50% (+54%)
+2026-12-26T21:52:16+00:00,paper,$1PILLY,sell,44060.250793,0.0003552732161,15.65,0.0000,fresh: time limit 10m (+53%)
+2026-12-26T21:55:22+00:00,paper,X,buy,150043.189558,6.664747683e-05,10.00,1.2840,"deep_pool: 5m old, liq $16,382, quote +16% vs screen (testing)"
+2026-12-26T21:57:17+00:00,paper,IDYL,sell,144199.811676,4.949104938e-05,7.14,0.0000,deep_pool: stop -30% (-32%)

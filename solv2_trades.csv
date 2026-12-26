@@ -109,3 +109,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T20:31:41+00:00,paper,FRIED,buy,352489.824094,0.0002657360481,93.67,1.7047,"1.69x after 30 min, sell at +10%"
 2026-12-26T21:04:55+00:00,paper,Happyfeet,buy,1315644.036021,6.373644571e-05,83.85,0.0000,"2.22x after 30 min, sell at +10%"
 2026-12-26T21:05:55+00:00,paper,Happyfeet,sell,1315644.036021,9.528102402e-05,125.36,0.0000,target (+49.5%)
+2026-12-26T21:48:14+00:00,paper,ZANT,sell,172469.995723,0.0004290442676,74.00,0.0000,time limit 120 min (-22.4%)

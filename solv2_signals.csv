@@ -807,3 +807,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T21:25:48+00:00,DRIFFT,8M4gshwXqD66As6Dmjvz6vfZo83cym2skvYDHfDppump,1798318546,7.662e-06,0,0.233,skip,"price 0.23x, needs 1.5x"
 2026-12-26T21:28:49+00:00,TRUMP,Fx8VB2JJZhVrknewxEHk3ENsEkBgcdKxyFtooobcpump,1798318725,2.484e-05,9350,0.212,skip,"price 0.21x, needs 1.5x"
 2026-12-26T21:34:52+00:00,NALA,FWadDfuJ61XnPas4bNd7XeTELAkDnfpptECRo7f6pump,1798319085,7.924e-06,0,0.242,skip,"price 0.24x, needs 1.5x"
+2026-12-26T21:45:58+00:00,BURNONE,ApVvHtNS3vCJzKH87a1uGuKPaQ5nyqtvK3SysTZepump,1798319749,6.26e-06,0,1.214,skip,"price 1.21x, needs 1.5x"
+2026-12-26T21:45:58+00:00,Nemotron,Dq6yzGfuSub6K3adMhRB375AzFgyRZo31U95b3uiPtJ3,1798319749,3.21e-05,0,1.301,skip,"price 1.30x, needs 1.5x"
+2026-12-26T21:52:02+00:00,Singularity,4ti22CaiKtD1WgJoMEx29adbmNtjYYA8c6DNVzhjpump,1798320106,1.104e-05,0,2.233,skip,"too costly to trade: impact 6.6%, round trip -10.4%"
