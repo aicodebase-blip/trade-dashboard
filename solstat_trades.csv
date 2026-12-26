@@ -615,3 +615,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T13:56:38+00:00,paper,Council,sell,2801786.021431,2.270178362e-06,6.36,0.0000,survivor: stop -10% (-29%)
 2026-12-26T14:02:43+00:00,paper,BTC3,buy,1038614.389080,9.628212458e-06,10.00,0.0000,"survivor: 84m old, liq $5,682, quote -7% vs screen (testing)"
 2026-12-26T14:39:13+00:00,paper,BTC3,sell,1038614.389080,3.462433255e-06,3.60,0.0000,survivor: time limit 15m (no price)
+2026-12-26T14:40:19+00:00,paper,Amagaeru,buy,131995.861948,7.575995075e-05,10.00,0.1835,"deep_pool: 16m old, liq $17,485, quote +3% vs screen (testing)"
+2026-12-26T14:40:25+00:00,paper,Clara,buy,179065.499735,5.584548679e-05,10.00,0.0000,"deep_pool: 31m old, liq $15,658, quote -9% vs screen (testing)"
+2026-12-26T14:40:26+00:00,paper,Clara,buy,178407.891650,5.605133219e-05,10.00,0.0000,"runner: 31m old, liq $15,658, quote -9% vs screen (paused)"
+2026-12-26T14:43:14+00:00,paper,Amagaeru,sell,131995.861948,5.472595802e-05,7.22,0.0000,deep_pool: stop -30% (-33%)
