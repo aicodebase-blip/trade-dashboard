@@ -191,3 +191,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T12:32:30+00:00,paper,Aileak.Zip,sell,914036.960857,1.437255665e-05,13.14,0.0000,stop (-41%)
 2026-12-26T12:46:32+00:00,paper,ZPLIT,buy,1706907.996623,1.299934416e-05,22.19,0.0000,"7/7 gates, half size: no creator history"
 2026-12-26T12:51:30+00:00,paper,ZPLIT,sell,1706907.996623,8.717100177e-06,14.88,0.0000,stop (-33%)
+2026-12-26T13:04:34+00:00,paper,e/acc,buy,1106137.693432,1.989440348e-05,22.01,1.8521,"7/7 gates, half size: no creator history"
+2026-12-26T13:10:32+00:00,paper,e/acc,sell,1106137.693432,2.841706795e-06,3.14,0.0000,stop (-86%)
+2026-12-26T13:13:35+00:00,paper,ROYALDEX,buy,2445350.116235,8.806257914e-06,21.53,1.3871,"7/7 gates, half size: no creator history"
