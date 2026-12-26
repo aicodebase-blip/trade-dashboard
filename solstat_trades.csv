@@ -587,3 +587,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T08:33:09+00:00,paper,TFLY,buy,852969.719767,1.17237456e-05,10.00,3.8816,"surge: 77m old, liq $0, quote +63% vs screen (paused)"
 2026-12-26T08:33:10+00:00,paper,TFLY,buy,852969.719767,1.17237456e-05,10.00,3.8816,"survivor: 77m old, liq $0, quote +63% vs screen (testing)"
 2026-12-26T08:34:04+00:00,paper,TFLY,sell,852969.719767,1.316752487e-05,11.23,0.0000,survivor: stop -10% (-13%)
+2026-12-26T08:49:07+00:00,paper,TFLY,sell,852969.719767,1.037871427e-05,8.85,0.0000,surge: time limit 15m (-14%)
+2026-12-26T08:55:12+00:00,paper,Freenet,buy,316210.090695,3.162454423e-05,10.00,0.0000,"deep_pool: 7m old, liq $11,864, quote -16% vs screen (testing)"
+2026-12-26T08:55:13+00:00,paper,Freenet,buy,343863.540870,2.908130352e-05,10.00,0.0000,"runner: 7m old, liq $11,864, quote -16% vs screen (paused)"
