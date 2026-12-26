@@ -755,3 +755,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T03:41:38+00:00,MICHAEL,GjrF89VnFWGtjA92Y5xE7ydU95Gv2tnGV8feNfaXpump,1798254690,8.447e-05,18196,0.542,skip,"price 0.54x, needs 1.5x"
 2026-12-26T03:53:57+00:00,HOUSE,GirknhWaAzif5rqpRnWzKTpWCWiPmENP7qv1nrLepump,1798255432,1.186e-05,0,0.618,skip,"price 0.62x, needs 1.5x"
 2026-12-26T04:02:46+00:00,STARKT,A324qhZFeGL5Eefi7TfbNPNnJ9g75FnKaSUxUTrdpump,1798255952,0.0001613,25627,,veto,FAIL: Creator history of rugged tokens
+2026-12-26T04:31:43+00:00,STARKT,CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump,1798257695,0.0002266,30622,,veto,FAIL: Creator history of rugged tokens
+2026-12-26T04:40:47+00:00,ARRAKEEN,3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump,1798258241,0.0002805,33361,,veto,FAIL: Creator history of rugged tokens
+2026-12-26T04:40:47+00:00,CHEWMOD,8i8jADDpDRvtMb83DVG1qaAYER9W4RyVFA2rpjP5pump,1798258241,8.575e-06,0,0.234,skip,"price 0.23x, needs 1.5x"

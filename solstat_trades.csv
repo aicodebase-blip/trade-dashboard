@@ -561,3 +561,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T04:21:32+00:00,paper,ZPAID,sell,4704601.007206,1.929706682e-06,9.08,0.0000,runner: time limit 360m (-8%)
 2026-12-26T04:22:33+00:00,paper,PULLEY,sell,4953501.329155,1.721942003e-06,8.53,0.0000,runner: time limit 360m (-17%)
 2026-12-26T04:23:33+00:00,paper,TVEIL,sell,1414918.202682,5.3908558e-06,7.63,0.0000,runner: time limit 360m (-22%)
+2026-12-26T04:31:41+00:00,paper,TELEPAD,buy,24839.335342,0.0004025872618,10.00,0.0469,"deep_pool: 17m old, liq $39,950, quote +0% vs screen (testing)"
+2026-12-26T04:31:42+00:00,paper,TELEPAD,buy,24838.742991,0.0004025968626,10.00,0.0471,"runner: 17m old, liq $39,950, quote +0% vs screen (paused)"
