@@ -584,3 +584,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T07:34:00+00:00,paper,ZWAP,sell,1419752.138522,7.217668297e-06,10.25,0.0000,survivor: time limit 15m (+12%)
 2026-12-26T08:21:10+00:00,paper,AATS,buy,304227.466439,3.287014193e-05,10.00,0.0000,"deep_pool: 5m old, liq $11,264, quote -8% vs screen (testing)"
 2026-12-26T08:29:04+00:00,paper,AATS,sell,304227.466439,2.46102204e-05,7.49,0.0000,deep_pool: stop -30% (-44%)
+2026-12-26T08:33:09+00:00,paper,TFLY,buy,852969.719767,1.17237456e-05,10.00,3.8816,"surge: 77m old, liq $0, quote +63% vs screen (paused)"
+2026-12-26T08:33:10+00:00,paper,TFLY,buy,852969.719767,1.17237456e-05,10.00,3.8816,"survivor: 77m old, liq $0, quote +63% vs screen (testing)"
+2026-12-26T08:34:04+00:00,paper,TFLY,sell,852969.719767,1.316752487e-05,11.23,0.0000,survivor: stop -10% (-13%)

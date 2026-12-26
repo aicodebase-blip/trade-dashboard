@@ -180,3 +180,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T07:18:08+00:00,paper,ZWAP,buy,3216796.852884,7.06045509e-06,22.71,0.4840,"7/7 gates, half size: no creator history"
 2026-12-26T08:18:12+00:00,paper,ZWAP,sell,3216796.852884,8.243143168e-06,26.52,0.0000,time limit 60 min (+17%)
 2026-12-26T08:21:14+00:00,paper,AATS,buy,720584.272953,3.165092863e-05,22.81,0.0000,"7/7 gates, half size: no creator history"
+2026-12-26T08:31:11+00:00,paper,AATS,sell,720584.272953,1.897740558e-05,13.67,0.0000,stop (-40%)
+2026-12-26T08:33:14+00:00,paper,TFLY,buy,1920671.017804,1.175571071e-05,22.58,2.6615,"7/7 gates, half size: no creator history"
