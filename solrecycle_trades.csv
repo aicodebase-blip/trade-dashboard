@@ -252,3 +252,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T22:45:36+00:00,paper,BLAST,sell,1721489.656095,1.497263716e-05,25.78,0.0000,target (+32%)
 2026-12-26T22:56:39+00:00,paper,$1T,buy,22635.778538,0.0008688692149,19.67,0.4271,"7/7 gates, half size: no creator history"
 2026-12-26T23:00:37+00:00,paper,$1T,sell,22635.778538,0.00116277865,26.32,0.0000,target (+34%)
+2026-12-26T23:04:37+00:00,paper,BUDDY,sell,1566779.601649,1.377448237e-05,21.58,0.0000,time limit 60 min (+12%)

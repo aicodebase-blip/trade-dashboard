@@ -828,3 +828,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T22:50:11+00:00,1SOL,77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump,1798324798,0.0004337,42664,,veto,FAIL: Creator history of rugged tokens
 2026-12-26T22:54:13+00:00,BLAST,9Z4cUCyCWHZrCsgDdVPp3gCn9aFgmcSpt3aMpwcZpump,1798325038,1.324e-05,0,,skip,pool $0 at first sight
 2026-12-26T23:00:00+00:00,Memecoin,memecFFGPFM2eEumQmLmZyqMNuB4sTchKQ8gKXRUs8y,1798325398,1.62e-05,0,,skip,pool $0 at first sight
+2026-12-26T23:06:05+00:00,$1T,G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump,1798325758,0.0008598,60905,2.285,bought,"$18.38, round trip -1.5%"
+2026-12-26T23:10:05+00:00,DFM,4utCXva9vLA5cCGtBfKjQWYyASTNzDUC532KvVfhpump,1798326001,9.158e-06,0,,skip,pool $0 at first sight
+2026-12-26T23:10:05+00:00,MKI,9LGxAeDjMGUy83E7udAaNqWxvfscQau1WEvi8cLPNLtH,1798326001,3.207e-05,363,,veto,FAIL: round trip loses 33.4%
+2026-12-26T23:10:09+00:00,GOLD,6tQQDDusqCNcivQnPKHKifG9wVi2hXb4T1c4LMB2ogg4,1798326001,4.479e-05,16599,1.209,bought,"$18.25, round trip -2.9%"
