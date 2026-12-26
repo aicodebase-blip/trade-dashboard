@@ -574,3 +574,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T06:00:52+00:00,paper,Pyon,buy,251626.374885,3.974146194e-05,10.00,0.1589,"survivor: 284m old, liq $13,070, quote +2% vs screen (paused)"
 2026-12-26T06:00:53+00:00,paper,Pyon,buy,251611.452423,3.974381891e-05,10.00,0.1595,"deep_pool: 284m old, liq $13,070, quote +2% vs screen (testing)"
 2026-12-26T06:16:49+00:00,paper,Pyon,sell,251626.374885,5.401580024e-05,13.59,0.0000,survivor: time limit 15m (+36%)
+2026-12-26T06:31:51+00:00,paper,Pyon,sell,251611.452423,4.347588273e-05,10.94,0.0000,deep_pool: time limit 30m (+11%)
