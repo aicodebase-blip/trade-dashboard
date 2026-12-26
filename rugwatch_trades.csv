@@ -78,3 +78,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T19:44:22+00:00,paper,TELEPAD,buy,350253.390981,0.0001315740172,46.08,0.0000,"1.02x after 10 min, sell at +30%"
 2026-12-26T19:45:18+00:00,paper,TELEPAD,sell,350253.390981,0.0001315972984,46.09,0.0000,creator sold 80% of their coins (+0.0%)
 2026-12-26T19:56:46+00:00,paper,ELFP,sell,1268232.413444,4.568970276e-05,57.95,0.0000,target (+26.1%)
+2026-12-26T21:28:53+00:00,paper,2027WBG,sell,1408879.422132,3.278834531e-05,46.19,0.0000,time limit 120 min (+0.3%)

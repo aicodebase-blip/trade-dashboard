@@ -235,3 +235,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T21:08:24+00:00,paper,DRIFFT,sell,2854845.139021,9.715023285e-06,27.73,0.0000,target (+40%)
 2026-12-26T21:15:30+00:00,paper,Nemotron,buy,678939.671118,2.904170696e-05,19.72,0.0000,"7/7 gates, half size: no creator history"
 2026-12-26T21:18:25+00:00,paper,Nemotron,sell,678939.671118,2.00857964e-05,13.64,0.0000,stop (-31%)
+2026-12-26T21:30:28+00:00,paper,IDYL,buy,281893.132785,6.940769967e-05,19.57,1.7866,"7/7 gates, half size: no creator history"
+2026-12-26T21:35:30+00:00,paper,18,buy,1576589.026507,1.238079945e-05,19.52,2.3661,"7/7 gates, half size: no creator history"
+2026-12-26T21:36:28+00:00,paper,18,sell,1576589.026507,1.633304531e-05,25.75,0.0000,target (+32%)
+2026-12-26T21:36:32+00:00,paper,dexⁱⁿᶠ,buy,2292485.649410,8.579840846e-06,19.67,0.0000,"7/7 gates, half size: no creator history"
+2026-12-26T21:38:29+00:00,paper,dexⁱⁿᶠ,sell,2292485.649410,4.995521347e-06,11.45,0.0000,stop (-42%)
