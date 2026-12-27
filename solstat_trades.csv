@@ -847,3 +847,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T17:00:35+00:00,paper,clark,sell,118487.785866,4.020135042e-05,4.76,0.0000,deep_pool: stop -30% (-57%)
 2026-12-27T17:13:37+00:00,paper,clark,sell,123556.594077,0.0001401052459,17.31,0.0000,deep_pool: target +50% (+71%)
 2026-12-27T17:15:37+00:00,paper,Inufinite,sell,149715.956143,0.0001126062608,16.86,0.0000,deep_pool: target +50% (+79%)
+2026-12-27T17:27:44+00:00,paper,CONK,buy,256088.239195,3.904904041e-05,10.00,0.4812,"fresh: 6m old, liq $12,584, quote +5% vs screen (paused)"
+2026-12-27T17:27:44+00:00,paper,CONK,buy,256088.239195,3.904904041e-05,10.00,0.4812,"deep_pool: 6m old, liq $12,584, quote +5% vs screen (testing)"
+2026-12-27T17:27:45+00:00,paper,CONK,buy,256088.239195,3.904904041e-05,10.00,0.4812,"runner: 6m old, liq $12,584, quote +5% vs screen (paused)"
+2026-12-27T17:30:39+00:00,paper,CONK,sell,256088.239195,8.362679625e-05,21.42,0.0000,deep_pool: target +50% (+84%)
+2026-12-27T17:32:39+00:00,paper,CONK,sell,256088.239195,8.426626724e-05,21.58,0.0000,fresh: target +100% (+109%)
+2026-12-27T17:32:39+00:00,paper,CONK,sell,128044.119597,8.598921243e-05,11.01,0.0000,"runner: target +100% (+109%), sold 50%"
