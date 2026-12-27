@@ -877,3 +877,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T06:22:54+00:00,EARLY,3r5cMYNqs4HxMC8XtuTnh6TxcCEMgiREtLF2GQ8mpump,1798351967,4.252e-05,12482,0.693,skip,"price 0.69x, needs 1.0x"
 2026-12-27T06:28:56+00:00,TESTNET,DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump,1798352330,4.033e-05,12299,0.793,skip,"price 0.79x, needs 1.0x"
 2026-12-27T06:56:04+00:00,UNION DUES,MPfRCfwSjnd7LsRncdezJMFWAFBbdCioPERF1TaxMBP,1798353951,0.0002564,1122,,veto,FAIL: transfer tax can be changed; round trip loses 16.9%
+2026-12-27T07:31:03+00:00,HP,2XBwY3vvdxQJnAUEgrAfDscHaVDyjNYMijdvYGf5pump,1798356058,2.482e-05,9534,,skip,"pool $9,534 at first sight"
+2026-12-27T07:32:04+00:00,PRISTINE,59EDQPRZk7CUV4jwpS8QiGBxjstkjhwDZh8hQoMCpump,1798356115,7.868e-06,0,,skip,pool $0 at first sight
