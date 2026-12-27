@@ -879,3 +879,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T07:15:57+00:00,UNION DUES,MPfRCfwSjnd7LsRncdezJMFWAFBbdCioPERF1TaxMBP,1798353951,0.0002564,1122,,veto,FAIL: transfer tax can be changed; round trip loses 16.9%
 2026-12-27T07:51:12+00:00,HP,2XBwY3vvdxQJnAUEgrAfDscHaVDyjNYMijdvYGf5pump,1798356058,2.482e-05,9534,1.077,skip,"price 1.08x, needs 1.5x"
 2026-12-27T07:51:57+00:00,PRISTINE,59EDQPRZk7CUV4jwpS8QiGBxjstkjhwDZh8hQoMCpump,1798356115,7.868e-06,0,1.012,skip,"price 1.01x, needs 1.5x"
+2026-12-27T08:09:04+00:00,EcoGPT,93SspvC78Lqzud1gmbpbetiGbCxKGMUarKBXsKktKqUF,1798357137,7.082e-06,0,0.809,skip,"price 0.81x, needs 1.5x"
+2026-12-27T08:14:07+00:00,FEMME,AzLzrGurG9QYsXAuYqZUYDzHyksaPnbekWEVuKTvfVHQ,1798357437,6.135e-05,2413,1.049,skip,"price 1.05x, needs 1.5x"
