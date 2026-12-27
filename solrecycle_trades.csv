@@ -271,3 +271,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T01:33:55+00:00,paper,2027,sell,1304110.328241,5.974923924e-06,7.79,0.0000,stop (-61%)
 2026-12-27T03:23:09+00:00,paper,ALTS,buy,1070632.467457,1.839813228e-05,19.70,0.0000,"7/7 gates, half size: no creator history"
 2026-12-27T03:32:07+00:00,paper,ALTS,sell,1070632.467457,2.424333914e-05,25.96,0.0000,target (+32%)
+2026-12-27T04:44:18+00:00,paper,QGLOW,buy,2144332.587475,9.258866644e-06,19.85,0.0000,"7/7 gates, half size: no creator history"
+2026-12-27T04:53:17+00:00,paper,QGLOW,sell,2144332.587475,1.896556543e-06,4.07,0.0000,stop (-80%)
