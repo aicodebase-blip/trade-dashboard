@@ -784,3 +784,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T04:07:19+00:00,paper,PLUG,sell,205751.938317,3.306885979e-05,6.80,0.0000,deep_pool: stop -30% (-30%)
 2026-12-27T04:13:20+00:00,paper,$250,sell,38424.876977,0.0002569819548,9.87,0.0000,deep_pool: time limit 30m (-1%)
 2026-12-27T04:25:21+00:00,paper,ROLLY,sell,263352.643958,4.717675438e-05,12.42,0.0000,deep_pool: time limit 30m (+28%)
+2026-12-27T05:35:36+00:00,paper,E=MC²,buy,1179360.226291,8.479173519e-06,10.00,0.0000,"fresh: 5m old, liq $0, quote -5% vs screen (paused)"
+2026-12-27T05:36:36+00:00,paper,KING,buy,632119.545433,1.581979243e-05,10.00,0.8153,"runner: 15m old, liq $0, quote +9% vs screen (paused)"
