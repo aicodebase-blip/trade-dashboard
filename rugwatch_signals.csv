@@ -741,3 +741,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T05:47:18+00:00,KING,4ZyzdWvStwXFLbynJVo8Yb5obwZW2MiPLVanXq4gpump,1798349828,1.453e-05,0,,veto,not a rug creator
 2026-12-27T06:22:49+00:00,EARLY,3r5cMYNqs4HxMC8XtuTnh6TxcCEMgiREtLF2GQ8mpump,1798351967,4.252e-05,12482,,veto,not a rug creator
 2026-12-27T06:28:51+00:00,TESTNET,DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump,1798352330,4.033e-05,12299,,veto,not a rug creator
+2026-12-27T06:56:04+00:00,UNION DUES,MPfRCfwSjnd7LsRncdezJMFWAFBbdCioPERF1TaxMBP,1798353951,0.0002564,1122,,veto,FAIL: transfer tax can be changed; round trip loses 16.9%

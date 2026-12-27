@@ -875,3 +875,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T06:05:46+00:00,SCOUTRA,DyjmPpP3RLwpacg6urdySNPQ1KwTnUexwkdpwDz7pump,1798349743,0.0001034,20181,,veto,FAIL: Creator history of rugged tokens
 2026-12-27T06:07:17+00:00,KING,4ZyzdWvStwXFLbynJVo8Yb5obwZW2MiPLVanXq4gpump,1798349828,1.453e-05,0,0.136,skip,"price 0.14x, needs 1.5x"
 2026-12-27T06:42:58+00:00,EARLY,3r5cMYNqs4HxMC8XtuTnh6TxcCEMgiREtLF2GQ8mpump,1798351967,4.252e-05,12482,0.195,skip,"price 0.19x, needs 1.5x"
+2026-12-27T06:49:04+00:00,TESTNET,DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump,1798352330,4.033e-05,12299,2.004,skip,"too costly to trade: impact 3.2%, round trip -2.6%"
