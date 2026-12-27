@@ -182,3 +182,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T23:48:09+00:00,paper,Cryptokoin,buy,91090.942024,0.000189702149,17.28,0.0000,"1.25x after 10 min, sell at +50%"
 2026-12-27T01:03:23+00:00,paper,TORRES,buy,89181.778385,0.0001831855585,16.34,1.5326,"2.12x after 10 min, sell at +50%"
 2026-12-27T01:14:09+00:00,paper,TORRES,sell,89181.778385,0.0002834140724,25.28,0.0000,target (+54.7%)
+2026-12-27T02:44:50+00:00,paper,Happyfeet,sell,227640.230314,5.293261206e-05,12.05,0.0000,time limit 360 min (-31.3%)
