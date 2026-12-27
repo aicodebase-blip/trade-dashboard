@@ -881,3 +881,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T07:51:57+00:00,PRISTINE,59EDQPRZk7CUV4jwpS8QiGBxjstkjhwDZh8hQoMCpump,1798356115,7.868e-06,0,1.012,skip,"price 1.01x, needs 1.5x"
 2026-12-27T08:09:04+00:00,EcoGPT,93SspvC78Lqzud1gmbpbetiGbCxKGMUarKBXsKktKqUF,1798357137,7.082e-06,0,0.809,skip,"price 0.81x, needs 1.5x"
 2026-12-27T08:14:07+00:00,FEMME,AzLzrGurG9QYsXAuYqZUYDzHyksaPnbekWEVuKTvfVHQ,1798357437,6.135e-05,2413,1.049,skip,"price 1.05x, needs 1.5x"
+2026-12-27T09:43:34+00:00,LEGS,Ey7ifgRa7LRCsw6ndTgE6B9Z5ceSrp155X8UfzbEpump,1798362787,1.503e-05,0,0.130,skip,"price 0.13x, needs 1.5x"
+2026-12-27T09:43:34+00:00,zQash,A1zmmLXQUPWfu2UB42YgwkDmpjb5Q1XrrM4de6iPpump,1798362787,0.0002931,34333,0.004,skip,"price 0.00x, needs 1.5x"
+2026-12-27T09:44:55+00:00,FLYWHEEL,EpBNS9X4VcXnn5utkfW7RuMqCBDrY4cahsWkc4eppump,1798362876,1.636e-05,0,0.721,skip,"price 0.72x, needs 1.5x"
