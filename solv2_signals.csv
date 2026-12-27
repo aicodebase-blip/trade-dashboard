@@ -901,3 +901,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T12:44:05+00:00,Loopad,6hfgVpG8XgXqsjzNEmUwfNu4oc48cZPRaVdcdED9pump,1798373633,6.933e-06,0,0.274,skip,"price 0.27x, needs 1.5x"
 2026-12-27T12:50:12+00:00,btc,DSK98himxHMAYeCtUztaVRvT726K5ESqmnTCc3jApump,1798373996,9.966e-06,0,2.822,skip,"too costly to trade: impact 3.2%, round trip -5.1%"
 2026-12-27T13:24:08+00:00,XPAIR,Aj4zqcmDKyyqynaVx1UR98wwjm8JeeM2GxTyRkDFpump,1798376038,1.55e-05,0,1.371,skip,"price 1.37x, needs 1.5x"
+2026-12-27T13:44:02+00:00,IRA,BTfRBRpGeiXChuT1peTK4qmb13C3Wwzn8oTDLTbzpump,1798377240,5.094e-06,0,0.398,skip,"price 0.40x, needs 1.5x"
