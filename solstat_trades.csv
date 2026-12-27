@@ -883,3 +883,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T20:15:05+00:00,paper,DOVUKA,buy,1395239.070672,7.167230484e-06,10.00,1.5742,"runner: 12m old, liq $0, quote +22% vs screen (paused)"
 2026-12-27T20:26:57+00:00,paper,DOVUKA,sell,1395239.070672,4.108301667e-06,5.73,0.0000,runner: stop -30% (-32%)
 2026-12-27T20:59:07+00:00,paper,RUSHPAD,buy,50993.019442,0.000196105273,10.00,0.0000,"deep_pool: 29m old, liq $32,118, quote -5% vs screen (testing)"
+2026-12-27T21:30:06+00:00,paper,RUSHPAD,sell,50993.019442,0.000162050553,8.26,0.0000,deep_pool: time limit 30m (-17%)
