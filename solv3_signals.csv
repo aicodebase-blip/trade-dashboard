@@ -914,3 +914,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T14:40:16+00:00,UASF,BxTE4rUXAZa57ku6Kid4MYAh1YpgSyRZGoTiQsEsuasf,1798381810,3.349e-05,11995,1.933,bought,"$15.49, round trip -4.6%"
 2026-12-27T14:56:20+00:00,FORMA,1M3o6EqJFrsfYw8TRTdrWkZHQB2qCMxBWUnfwbLpump,1798382771,8.996e-06,0,,skip,pool $0 at first sight
 2026-12-27T14:58:22+00:00,Burt,3J1SPmwcyP4uKKtBJcYcU7HjQA7nX5gWFNXwoT5Fpump,1798382891,6.254e-05,16094,1.161,bought,"$15.05, round trip -2.7%"
+2026-12-27T15:08:25+00:00,MOTEL,MotELvvUnbitnkCGV4jp2vab2jwzvCWdAnDywhCA6vh,1798383492,3.584e-05,10535,0.467,skip,"price 0.47x, needs 1.0x"
+2026-12-27T15:14:13+00:00,COMMUNITY,Eu4MxKgTu4j3YMZ9SH6xP48BA6hzYnWgL6QSrtvRpump,1798383853,2.624e-05,9708,,skip,"pool $9,708 at first sight"
+2026-12-27T15:14:13+00:00,Ember,Sp4yLT6iJCuo3pEd3YYbZrLDTgwbRBzSbZGxF4pWEmb,1798383853,4.443e-06,0,,veto,FAIL: Creator history of rugged tokens

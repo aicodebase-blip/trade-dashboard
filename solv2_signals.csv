@@ -911,3 +911,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T14:54:19+00:00,NEWYEARINU,7RR31uurbcFKZLRhCnBh9cmwE4XZJDzHrfwaymqdpump,1798381448,2.119e-05,0,1.015,skip,"price 1.01x, needs 1.5x"
 2026-12-27T14:56:20+00:00,ai/acc,J5ZBzy8Uyoq5UeBJapGYdu5zoHMdPkcqjeHAVpm5kTaD,1798381569,2.496e-05,9453,0.087,skip,"price 0.09x, needs 1.5x"
 2026-12-27T14:57:20+00:00,GenZ,BmCQNYLzEchs5KEdeT7eEe3gYEqoBAx3N5LmGvGYpump,1798381629,6.614e-05,16656,0.023,skip,"price 0.02x, needs 1.5x"
+2026-12-27T15:00:21+00:00,UASF,BxTE4rUXAZa57ku6Kid4MYAh1YpgSyRZGoTiQsEsuasf,1798381810,3.349e-05,11995,0.697,skip,"price 0.70x, needs 1.5x"
