@@ -839,3 +839,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T15:38:23+00:00,paper,Aguri,sell,530878.972504,6.743113187e-06,3.58,0.0000,runner: stop -30% (-68%)
 2026-12-27T15:52:31+00:00,paper,HOGWARTS,buy,160553.544150,6.228451731e-05,10.00,1.0010,"deep_pool: 17m old, liq $14,658, quote +11% vs screen (testing)"
 2026-12-27T16:23:31+00:00,paper,HOGWARTS,sell,160553.544150,0.0001018525507,16.35,0.0000,deep_pool: target +50% (+55%)
+2026-12-27T16:37:38+00:00,paper,SEND,buy,2982887.666951,3.352456115e-06,10.00,0.0000,"runner: 5m old, liq $0, quote -38% vs screen (paused)"
+2026-12-27T16:40:32+00:00,paper,SEND,sell,2982887.666951,2.326409096e-06,6.94,0.0000,runner: stop -30% (-31%)
+2026-12-27T16:43:38+00:00,paper,clark,buy,123556.594077,8.093457152e-05,10.00,0.0000,"deep_pool: 30m old, liq $18,643, quote -6% vs screen (testing)"

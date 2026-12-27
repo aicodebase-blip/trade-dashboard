@@ -791,3 +791,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T16:08:33+00:00,Layerstone,CsQvSkPh3fgoLVpWKTQokHhzEq5C95BbsQFLUgJvpump,1798387099,2.222e-05,0,,veto,not a rug creator
 2026-12-27T16:18:22+00:00,BabyBTC,8jGQFsiWvrvhx2RiWmZVsuPaDLBRiQu6hpzSmFBbQVH9,1798387701,1.59e-05,8373,,veto,FAIL: transfer tax can be changed; round trip loses 10.3%
 2026-12-27T16:28:29+00:00,CLAUDIA,EyM46st9ZBS811q2waauvBeRrW8WTUeTRoNMg8S2pump,1798388302,4.673e-05,13136,1.093,skip,"too costly to trade: impact 3.3%, round trip -3.6%"
+2026-12-27T16:39:31+00:00,oracle,7bRtEPhED4Xn5MpDxeJyYgoxKoE7kpJLzhXknhwopump,1798388963,1.407e-05,0,,veto,not a rug creator
+2026-12-27T16:48:35+00:00,SEND,GLX72EkKtUM5yTbhEu4WtrvcXhhPQzkDwpXHHBkTpump,1798389508,3.091e-06,0,,veto,not a rug creator
