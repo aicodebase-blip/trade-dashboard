@@ -850,3 +850,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T01:45:22+00:00,NFTIED,2ULATg5PhuLKt97bu94WexZs4zdmcUEW9KUnxZaXcNFT,1798334115,8.789e-06,0,0.862,skip,"price 0.86x, needs 1.5x"
 2026-12-27T01:47:23+00:00,$250,J4xm84fQQQMCERxBxsZE6dL7shHStJUSFb3vtfdpump,1798334235,0.000142,23978,,veto,FAIL: Creator history of rugged tokens
 2026-12-27T01:51:25+00:00,DIH,HvBxkrGb1fwG2iEqyfDxcukgcGaHc8nwc75CtVsSpump,1798334475,1.782e-05,0,0.116,skip,"price 0.12x, needs 1.5x"
+2026-12-27T01:59:29+00:00,2027,8rjyKtLKuD8AB1UY5us2Mem1km8XRuorCeWnGM6Upump,1798334956,1.329e-05,0,0.157,skip,"price 0.16x, needs 1.5x"
+2026-12-27T02:03:31+00:00,CatCursor,8nvb91gRtQXC73HpwTGSJu74iiCGsHQacApUtsrHpump,1798335196,0.0001022,20149,,veto,FAIL: Creator history of rugged tokens
