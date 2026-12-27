@@ -895,3 +895,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T11:31:48+00:00,CIRCUIT,2osB66YQz2o9Vts2aPAFLskDXQBQEFTNKSpYCuFUpump,1798369303,6.342e-06,0,0.357,skip,"price 0.36x, needs 1.5x"
 2026-12-27T11:34:50+00:00,Ocean,DQsMdXCL4kF54nC3pHfAaxpxh3ie6J3s6PXUtjkeXuiH,1798369486,1.202e-05,0,0.891,skip,"price 0.89x, needs 1.5x"
 2026-12-27T11:35:53+00:00,BridgePad,6oC6iDrZ5E1q2VepEtfTCAuPWmSqjuUEZZJ1rqhNpump,1798369543,8.668e-06,0,3.575,skip,"too costly to trade: impact 3.5%, round trip -5.1%"
+2026-12-27T12:23:57+00:00,AFTERPAD,EkuGodRUaHvtKY6NNCqiyLaw7xQoAMAtjo6XxPw4pump,1798372431,9.321e-06,0,1.302,skip,"price 1.30x, needs 1.5x"
+2026-12-27T12:33:01+00:00,HEDWIG,8YC2NC5VmmYVciqaxRaM1xmwiQ8ZTnFSky6rS1xEpump,1798372972,2.036e-05,7900,0.557,skip,"price 0.56x, needs 1.5x"
+2026-12-27T12:37:03+00:00,SINK,GgyLxhtwM3dH4JUy3mEsEg9teLWSS2Jvb6PW1Te7pump,1798373212,1.885e-05,7963,0.285,skip,"price 0.29x, needs 1.5x"
