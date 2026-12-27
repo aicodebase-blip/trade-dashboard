@@ -746,3 +746,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T23:38:38+00:00,paper,Cryptokoin,buy,55184.831963,0.0001812092136,10.00,1.2974,"deep_pool: 7m old, liq $26,142, quote +14% vs screen (testing)"
 2026-12-26T23:44:37+00:00,paper,Plugin,buy,665629.811072,1.502336559e-05,10.00,0.6945,"fresh: 4m old, liq $0, quote +9% vs screen (paused)"
 2026-12-26T23:44:37+00:00,paper,Plugin,buy,681553.509025,1.467236228e-05,10.00,0.4719,"runner: 4m old, liq $0, quote +9% vs screen (paused)"
+2026-12-26T23:55:34+00:00,paper,Plugin,sell,665629.811072,1.797954779e-05,11.97,0.0000,fresh: time limit 10m (+36%)
+2026-12-26T23:59:34+00:00,paper,Cryptokoin,sell,55184.831963,0.0001228082746,6.78,0.0000,deep_pool: stop -30% (-31%)
+2026-12-26T23:59:35+00:00,paper,Plugin,sell,681553.509025,8.079700166e-06,5.51,0.0000,runner: stop -30% (-60%)

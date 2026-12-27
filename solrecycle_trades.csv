@@ -255,3 +255,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T23:04:37+00:00,paper,BUDDY,sell,1566779.601649,1.377448237e-05,21.58,0.0000,time limit 60 min (+12%)
 2026-12-26T23:38:43+00:00,paper,Cryptokoin,buy,110104.670775,0.0001801364979,19.83,2.4704,"7/7 gates, half size: no creator history"
 2026-12-26T23:40:44+00:00,paper,3DDAMIEN,buy,1421206.795954,1.396229863e-05,19.84,0.0000,"7/7 gates, half size: no creator history"
+2026-12-26T23:51:43+00:00,paper,3DDAMIEN,sell,1421206.795954,3.546358921e-05,50.40,0.0000,target (+154%)
+2026-12-26T23:58:43+00:00,paper,Cryptokoin,sell,110104.670775,0.0001234529826,13.59,0.0000,stop (-31%)
