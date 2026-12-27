@@ -303,3 +303,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T15:18:15+00:00,paper,nynm,sell,2418586.991013,3.133342331e-06,7.58,0.0000,stop (-59%)
 2026-12-27T15:21:17+00:00,paper,TRADEVERSE,buy,982758.692005,1.833938327e-05,18.02,1.6996,"7/7 gates, half size: no creator history"
 2026-12-27T15:23:16+00:00,paper,TRADEVERSE,sell,982758.692005,2.78138471e-05,27.33,0.0000,target (+52%)
+2026-12-27T15:34:20+00:00,paper,Aguri,buy,916312.736790,1.992329188e-05,18.26,2.3488,"7/7 gates, half size: no creator history"
+2026-12-27T15:37:18+00:00,paper,Aguri,sell,916312.736790,7.841638244e-06,7.19,0.0000,stop (-61%)

@@ -835,3 +835,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T15:04:22+00:00,paper,COMMUNITY,buy,312411.306775,3.200908476e-05,10.00,1.5118,"surge: 7m old, liq $9,898, quote +18% vs screen (testing)"
 2026-12-27T15:07:18+00:00,paper,COMMUNITY,sell,312411.306775,1.923046276e-05,6.01,0.0000,surge: stop -30% (-46%)
 2026-12-27T15:19:20+00:00,paper,Burt,sell,155425.079644,8.113485307e-05,12.61,0.0000,deep_pool: time limit 30m (+16%)
+2026-12-27T15:34:27+00:00,paper,Aguri,buy,530878.972504,1.883668504e-05,10.00,0.0000,"runner: 13m old, liq $0, quote -2% vs screen (paused)"
+2026-12-27T15:38:23+00:00,paper,Aguri,sell,530878.972504,6.743113187e-06,3.58,0.0000,runner: stop -30% (-68%)
