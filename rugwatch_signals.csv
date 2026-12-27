@@ -730,3 +730,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T03:52:43+00:00,$250,TBnddtzbhsRmAdiuahbcMHSiwrZ3ArBEQwqGYbipump,1798342950,0.0002588,31961,,veto,not a rug creator
 2026-12-27T04:04:33+00:00,ROLLY,JCPSxhrC7dhVAuDpENDEnDLgZ4DvuHyvW2KFbSpZpump,1798343672,3.731e-05,11687,,veto,not a rug creator
 2026-12-27T04:05:33+00:00,drosophila,7axfAkftr1hpqgzfnf4zLKxYDfd8kimt8Erz6Ap2pump,1798343731,1.546e-05,7091,,veto,not a rug creator
+2026-12-27T04:10:35+00:00,PLUG,6KzJvZRtdPCPz13TwmMnE5P4V4cBB3EvDBkXpMEmpump,1798344032,4.672e-05,13487,,veto,not a rug creator
+2026-12-27T04:12:36+00:00,Rogalik,Ain8W577D5hBv4Cx56vCf1UCrx8RS19kTrTzFxyfpump,1798344152,4.652e-05,13766,,veto,not a rug creator
+2026-12-27T04:14:37+00:00,PEPE++,81UMKhVgjN5osgBTVJQSWhZrVZ3rwdsMPZZbgnihpump,1798344272,0.0001569,25132,0.202,skip,"price 0.20x, needs 1.0x"

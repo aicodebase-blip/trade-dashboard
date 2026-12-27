@@ -782,3 +782,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T04:02:23+00:00,paper,Rogalik,buy,213345.205425,4.687239153e-05,10.00,0.1200,"deep_pool: 17m old, liq $13,722, quote +0% vs screen (testing)"
 2026-12-27T04:05:18+00:00,paper,Rogalik,sell,213345.205425,7.037597105e-05,15.01,0.0000,deep_pool: target +50% (+55%)
 2026-12-27T04:07:19+00:00,paper,PLUG,sell,205751.938317,3.306885979e-05,6.80,0.0000,deep_pool: stop -30% (-30%)
+2026-12-27T04:13:20+00:00,paper,$250,sell,38424.876977,0.0002569819548,9.87,0.0000,deep_pool: time limit 30m (-1%)
