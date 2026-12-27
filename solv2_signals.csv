@@ -941,3 +941,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T18:34:38+00:00,HARD,G7zPcjd8RyuPEafvGsEr716UjxA4HPgUJ3xN692THARD,1798394673,1.061e-05,0,,veto,FAIL: Creator history of rugged tokens
 2026-12-27T18:45:40+00:00,SIM,Gvrt6mSgvLbGekULWF8bmB3hsoz336ejYpDkR536LG3d,1798395333,1.27e-05,0,0.431,skip,"price 0.43x, needs 1.5x"
 2026-12-27T18:50:44+00:00,minecat,CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4,1798395633,7.519e-05,21802,1.650,bought,"$85.03, round trip -5.9%"
+2026-12-27T19:03:46+00:00,rovers,8MB6AbxqecuPVJqf8A9RXsgroKewdDrfqXw3mFsspump,1798396414,1.022e-05,0,0.861,skip,"price 0.86x, needs 1.5x"
+2026-12-27T19:04:48+00:00,PAIRED,6QbyhA6KzHkvtkpnQGBvT7rnqqu1aDTUFDK5r5Hypump,1798396475,6.275e-06,0,1.806,skip,"too costly to trade: impact 3.5%, round trip -5.6%"
+2026-12-27T19:11:48+00:00,clark,6eMpGkn5HUmCAVp17Av5embnfS2Vxe2sqLYMKrakpump,1798396894,3.981e-06,0,0.473,skip,"price 0.47x, needs 1.5x"

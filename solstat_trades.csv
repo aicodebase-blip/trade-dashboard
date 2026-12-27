@@ -866,3 +866,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T18:44:49+00:00,paper,tacocat,buy,850677.386273,1.175533776e-05,10.00,0.0000,"runner: 9m old, liq $0, quote -17% vs screen (paused)"
 2026-12-27T18:46:45+00:00,paper,tacocat,sell,850677.386273,2.795581543e-06,2.38,0.0000,runner: stop -30% (-69%)
 2026-12-27T18:50:47+00:00,paper,clark,sell,2978922.998393,1.874490547e-06,5.58,0.0000,fresh: stop -30% (-41%)
+2026-12-27T18:58:46+00:00,paper,FORMA,sell,580235.003784,2.240357944e-05,13.00,0.0000,"runner: target +100% (+123%), sold 50%"
+2026-12-27T19:03:47+00:00,paper,FORMA,sell,580235.003785,1.666365686e-05,9.67,0.0000,runner: trail -30% from peak (+101%)
