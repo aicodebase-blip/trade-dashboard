@@ -3,4 +3,4 @@ surge,min_quote_premium_pct=15; tp_pct=50; stop_pct=30; max_minutes=15,paused,80
 survivor,min_age_min=30; tp_pct=100; stop_pct=10; max_minutes=15,paused,118,40,0.275,-4.38,0.111,-17.53,0,10.00
 fresh,max_age_min=10; tp_pct=100; stop_pct=30; max_minutes=10,paused,216,50,0.280,-18.27,0.005,-91.34,0,10.00
 deep_pool,min_liq_usd=10000; tp_pct=50; stop_pct=30; max_minutes=30,testing,147,147,0.361,-2.11,0.303,-61.78,0,10.00
-runner,tp_pct=100; stop_pct=30; max_minutes=360; tp_frac=0.5; trail_pct=30,paused,491,124,0.169,-15.99,0.019,-198.27,1,10.00
+runner,tp_pct=100; stop_pct=30; max_minutes=360; tp_frac=0.5; trail_pct=30,paused,491,125,0.168,-16.30,0.017,-203.73,0,10.00

@@ -796,3 +796,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T07:38:53+00:00,paper,EcoGPT,buy,841031.578762,1.189015996e-05,10.00,4.0438,"surge: 10m old, liq $0, quote +68% vs screen (paused)"
 2026-12-27T07:38:54+00:00,paper,EcoGPT,buy,841031.578762,1.189015996e-05,10.00,4.0438,"runner: 10m old, liq $0, quote +68% vs screen (paused)"
 2026-12-27T07:45:49+00:00,paper,EcoGPT,sell,841031.578762,1.965965657e-05,16.53,0.0000,surge: target +50% (+56%)
+2026-12-27T07:56:51+00:00,paper,EcoGPT,sell,841031.578762,5.401342963e-06,4.54,0.0000,runner: stop -30% (-62%)
