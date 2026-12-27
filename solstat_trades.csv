@@ -853,3 +853,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T17:30:39+00:00,paper,CONK,sell,256088.239195,8.362679625e-05,21.42,0.0000,deep_pool: target +50% (+84%)
 2026-12-27T17:32:39+00:00,paper,CONK,sell,256088.239195,8.426626724e-05,21.58,0.0000,fresh: target +100% (+109%)
 2026-12-27T17:32:39+00:00,paper,CONK,sell,128044.119597,8.598921243e-05,11.01,0.0000,"runner: target +100% (+109%), sold 50%"
+2026-12-27T17:41:41+00:00,paper,CONK,sell,128044.119598,7.447589182e-05,9.54,0.0000,runner: trail -30% from peak (+81%)

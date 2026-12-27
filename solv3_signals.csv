@@ -934,3 +934,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T17:09:37+00:00,Inufinite,CM3nFbScDa7b8BrAFPE246RBf31ZRn61nQf1mG4ipump,1798390766,6.651e-05,16091,1.240,bought,"$14.51, round trip -2.3%"
 2026-12-27T17:17:39+00:00,PERC,2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc,1798391247,2.151e-05,9686,,skip,"pool $9,686 at first sight"
 2026-12-27T17:37:37+00:00,CONK,FUQZ1EdEe3o651p71hkjK7Vsf9PWMbs6h71ATXH5hCT5,1798392450,3.522e-05,12246,3.325,skip,"too costly to trade: impact 8.3%, round trip -9.0%"
+2026-12-27T17:52:45+00:00,GenZ,35Ccv6UMGCMSXmwb3gnu2HCauUwhVu87CBpbcrD5Y7jm,1798393352,6.222e-06,0,,skip,pool $0 at first sight

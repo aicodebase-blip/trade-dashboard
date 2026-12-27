@@ -42,3 +42,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T17:04:38+00:00,Inufinite,CM3nFbScDa7b8BrAFPE246RBf31ZRn61nQf1mG4ipump,1798390766,6.651e-05,16091,0.831,skip,"price 0.83x, needs 1.0-2.0x"
 2026-12-27T17:12:41+00:00,PERC,2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc,1798391247,2.151e-05,9686,1.621,skip,"pool $13,264, needs $20,000"
 2026-12-27T17:32:35+00:00,CONK,FUQZ1EdEe3o651p71hkjK7Vsf9PWMbs6h71ATXH5hCT5,1798392450,3.522e-05,12246,2.547,skip,"price 2.55x, needs 1.0-2.0x"
+2026-12-27T17:47:42+00:00,GenZ,35Ccv6UMGCMSXmwb3gnu2HCauUwhVu87CBpbcrD5Y7jm,1798393352,6.222e-06,0,0.921,skip,"price 0.92x, needs 1.0-2.0x"

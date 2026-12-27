@@ -310,3 +310,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T16:29:26+00:00,paper,oracle,buy,1317847.340073,1.386687013e-05,18.27,0.0000,"7/7 gates, half size: no creator history"
 2026-12-27T16:38:27+00:00,paper,SEND,buy,7208351.918302,2.537626943e-06,18.29,0.0000,"7/7 gates, half size: no creator history"
 2026-12-27T16:42:25+00:00,paper,oracle,sell,1317847.340073,7.177190948e-06,9.46,0.0000,stop (-48%)
+2026-12-27T17:38:32+00:00,paper,SEND,sell,7208351.918302,1.941466116e-06,13.99,0.0000,time limit 60 min (-23%)
