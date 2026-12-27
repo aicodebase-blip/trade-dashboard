@@ -956,3 +956,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T20:31:46+00:00,FreeFilms,free9yV2QyvP3j9gCxtpbpmWeHjYLRh6Cmzyqze1GdV,1798401702,1.171e-05,0,0.700,skip,"price 0.70x, needs 1.5x"
 2026-12-27T20:44:51+00:00,CASINU,9DWRWqdNbB8JS72DjgFTgaWo1wi9ANNYzQv39LXvcinu,1798402484,5.877e-06,0,0.309,skip,"price 0.31x, needs 1.5x"
 2026-12-27T20:44:51+00:00,DOVUKA,J9Y6TCvkp9e3EuYyWsVpaf1u5sk7dkDh7Xkbtnyjpump,1798402484,6.039e-06,0,0.916,skip,"price 0.92x, needs 1.5x"
+2026-12-27T21:20:52+00:00,bacteria,6DDRce8xnHaoYBbEdWpHjF275rXpVJEVUjvNhJinfctd,1798404647,9.484e-06,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-27T21:22:53+00:00,Pumpdit,GbajNrWvBpLZSvEcNngbmKMvGvSVN9XEevsuAZgnpump,1798404771,1.885e-05,0,0.406,skip,"price 0.41x, needs 1.5x"

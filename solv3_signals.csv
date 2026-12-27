@@ -960,3 +960,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T21:02:59+00:00,Pumpdit,GbajNrWvBpLZSvEcNngbmKMvGvSVN9XEevsuAZgnpump,1798404771,1.885e-05,0,,skip,pool $0 at first sight
 2026-12-27T21:04:02+00:00,OTTO,2KpTXKLC4EPnhvAuQ7Xe8jheUk1fqLsfnK47vcTGpump,1798404828,1.037e-05,0,,skip,pool $0 at first sight
 2026-12-27T21:06:01+00:00,RUTCHY,92Q7ktQq5zUVFMY2NLe68iHMyF9Utz8M2YSwcMeUYqPX,1798404948,2.167e-05,9786,,skip,"pool $9,786 at first sight"
+2026-12-27T21:09:09+00:00,RUSHPAD,F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE,1798405128,0.0002072,32118,1.262,bought,"$14.38, round trip -0.8%"
