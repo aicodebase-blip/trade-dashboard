@@ -837,3 +837,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T00:14:19+00:00,Plugin,H6brrF18CCVjcebqbRAqDqhwMHn1LLXGYXPMtWBYpump,1798328645,1.366e-05,0,0.216,skip,"price 0.22x, needs 1.5x"
 2026-12-27T00:31:11+00:00,2027,3nF5KLCNSE3AKktTc9wzio4ZCftnV7FkNHvEFWMGpump,1798329666,1.619e-05,0,0.834,skip,"price 0.83x, needs 1.5x"
 2026-12-27T00:40:14+00:00,RATTLAS,5q3gvKtmGhpM7xdckMUoBay4q7tqFD68L6d4UDaVpump,1798330207,8.513e-06,0,0.247,skip,"price 0.25x, needs 1.5x"
+2026-12-27T00:54:23+00:00,BMM,4ByVM6U613yrc7EANV6G3f3Qg7ZueatnGohWx3QsBEES,1798331049,8.253e-06,0,5.399,skip,"too costly to trade: impact 3.2%, round trip -4.6%"
+2026-12-27T00:56:22+00:00,STG,H96g9dpHk4LNixKq83eRkj7y4sgf5j7t8EY8vhdPpump,1798331169,1.236e-05,0,0.179,skip,"price 0.18x, needs 1.5x"
+2026-12-27T01:01:18+00:00,$250,6H6DBgmrXHAJtGB15fhJ1bvEjNxCFnBUfYJDc2Kcpump,1798331469,0.0001383,23615,,veto,FAIL: Creator history of rugged tokens
+2026-12-27T01:03:19+00:00,GOAT,CEoAH7iJjRnZk7Jva4FSQ2LoFBbryXNpjdy8DFo9pump,1798331591,2.164e-05,0,1.139,skip,"price 1.14x, needs 1.5x"

@@ -753,3 +753,10 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T00:32:39+00:00,paper,STG,sell,549510.871609,1.077095888e-05,5.92,0.0000,surge: stop -30% (-43%)
 2026-12-27T00:33:44+00:00,paper,GOAT,buy,459626.746105,2.175678436e-05,10.00,0.0537,"runner: 20m old, liq $0, quote +5% vs screen (paused)"
 2026-12-27T00:53:46+00:00,paper,TORRES,buy,120429.542885,8.30361036e-05,10.00,0.6041,"deep_pool: 18m old, liq $28,913, quote +6% vs screen (testing)"
+2026-12-27T00:55:47+00:00,paper,IF,buy,283217.243404,3.53085846e-05,10.00,0.2432,"deep_pool: 3m old, liq $11,279, quote -3% vs screen (testing)"
+2026-12-27T00:58:52+00:00,paper,IF,sell,283217.243404,1.330138644e-05,3.77,0.0000,deep_pool: stop -30% (-40%)
+2026-12-27T00:59:52+00:00,paper,TORRES,sell,120429.542885,0.0001344992733,16.20,0.0000,deep_pool: target +50% (+59%)
+2026-12-27T01:06:58+00:00,paper,EVEREST,buy,869475.799953,1.150118267e-05,10.00,0.0000,"fresh: 5m old, liq $0, quote -23% vs screen (paused)"
+2026-12-27T01:07:04+00:00,paper,CANDLE,buy,481534.478186,2.076694495e-05,10.00,0.0000,"runner: 8m old, liq $0, quote -3% vs screen (paused)"
+2026-12-27T01:08:53+00:00,paper,EVEREST,sell,869475.799953,2.598103363e-06,2.26,0.0000,fresh: stop -30% (-50%)
+2026-12-27T01:09:53+00:00,paper,CANDLE,sell,481534.478186,1.521830592e-05,7.33,0.0000,runner: stop -30% (-32%)
