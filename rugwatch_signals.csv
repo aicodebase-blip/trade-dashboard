@@ -806,3 +806,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T18:14:38+00:00,HARD,G7zPcjd8RyuPEafvGsEr716UjxA4HPgUJ3xN692THARD,1798394673,1.061e-05,0,0.876,skip,"price 0.88x, needs 1.0x"
 2026-12-27T18:25:41+00:00,SIM,Gvrt6mSgvLbGekULWF8bmB3hsoz336ejYpDkR536LG3d,1798395333,1.27e-05,0,,veto,not a rug creator
 2026-12-27T18:30:42+00:00,minecat,CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4,1798395633,7.519e-05,21802,,veto,not a rug creator
+2026-12-27T18:43:45+00:00,rovers,8MB6AbxqecuPVJqf8A9RXsgroKewdDrfqXw3mFsspump,1798396414,1.022e-05,0,,veto,not a rug creator
+2026-12-27T18:44:45+00:00,PAIRED,6QbyhA6KzHkvtkpnQGBvT7rnqqu1aDTUFDK5r5Hypump,1798396475,6.275e-06,0,,veto,not a rug creator
+2026-12-27T18:51:47+00:00,clark,6eMpGkn5HUmCAVp17Av5embnfS2Vxe2sqLYMKrakpump,1798396894,3.981e-06,0,,veto,not a rug creator
+2026-12-27T18:54:48+00:00,tacocat,LhsyZuWwR85JCcuLgjU4KieE1jqTkaAUehFQh75pump,1798397076,1.471e-05,0,,veto,not a rug creator
