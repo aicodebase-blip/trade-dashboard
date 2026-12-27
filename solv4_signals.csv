@@ -8,3 +8,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T12:11:56+00:00,SINK,GgyLxhtwM3dH4JUy3mEsEg9teLWSS2Jvb6PW1Te7pump,1798373212,1.885e-05,7963,0.399,skip,"price 0.40x, needs 1.0-2.0x"
 2026-12-27T12:19:00+00:00,Loopad,6hfgVpG8XgXqsjzNEmUwfNu4oc48cZPRaVdcdED9pump,1798373633,6.933e-06,0,0.626,skip,"price 0.63x, needs 1.0-2.0x"
 2026-12-27T12:25:03+00:00,btc,DSK98himxHMAYeCtUztaVRvT726K5ESqmnTCc3jApump,1798373996,9.966e-06,0,1.188,skip,"pool $0, needs $20,000"
+2026-12-27T12:59:03+00:00,XPAIR,Aj4zqcmDKyyqynaVx1UR98wwjm8JeeM2GxTyRkDFpump,1798376038,1.55e-05,0,1.754,skip,"pool $9,722, needs $20,000"
