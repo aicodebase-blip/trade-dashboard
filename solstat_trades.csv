@@ -797,3 +797,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T07:38:54+00:00,paper,EcoGPT,buy,841031.578762,1.189015996e-05,10.00,4.0438,"runner: 10m old, liq $0, quote +68% vs screen (paused)"
 2026-12-27T07:45:49+00:00,paper,EcoGPT,sell,841031.578762,1.965965657e-05,16.53,0.0000,surge: target +50% (+56%)
 2026-12-27T07:56:51+00:00,paper,EcoGPT,sell,841031.578762,5.401342963e-06,4.54,0.0000,runner: stop -30% (-62%)
+2026-12-27T09:13:12+00:00,paper,zQash,buy,34087.240244,0.0002933649051,10.00,0.2885,"deep_pool: 6m old, liq $33,837, quote +3% vs screen (testing)"
+2026-12-27T09:23:03+00:00,paper,zQash,sell,34087.240244,7.926446907e-05,2.70,0.0000,deep_pool: stop -30% (-52%)

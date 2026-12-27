@@ -275,3 +275,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T04:53:17+00:00,paper,QGLOW,sell,2144332.587475,1.896556543e-06,4.07,0.0000,stop (-80%)
 2026-12-27T06:18:29+00:00,paper,TESTNET,buy,463512.452172,4.198249333e-05,19.46,0.3302,"7/7 gates, half size: no creator history"
 2026-12-27T06:26:27+00:00,paper,TESTNET,sell,463512.452172,2.701459247e-05,12.52,0.0000,stop (-36%)
+2026-12-27T09:13:50+00:00,paper,FLYWHEEL,buy,1189349.736020,1.621555261e-05,19.29,0.0000,"7/7 gates, half size: no creator history"
+2026-12-27T09:22:48+00:00,paper,FLYWHEEL,sell,1189349.736020,8.399069422e-06,9.99,0.0000,stop (-48%)
