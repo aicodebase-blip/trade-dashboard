@@ -902,3 +902,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T12:50:12+00:00,btc,DSK98himxHMAYeCtUztaVRvT726K5ESqmnTCc3jApump,1798373996,9.966e-06,0,2.822,skip,"too costly to trade: impact 3.2%, round trip -5.1%"
 2026-12-27T13:24:08+00:00,XPAIR,Aj4zqcmDKyyqynaVx1UR98wwjm8JeeM2GxTyRkDFpump,1798376038,1.55e-05,0,1.371,skip,"price 1.37x, needs 1.5x"
 2026-12-27T13:44:02+00:00,IRA,BTfRBRpGeiXChuT1peTK4qmb13C3Wwzn8oTDLTbzpump,1798377240,5.094e-06,0,0.398,skip,"price 0.40x, needs 1.5x"
+2026-12-27T14:02:11+00:00,Zvika,F7rrYjDkKvPi8E4GuxvBexYgKfNW8QL22DnYnyrLcQyo,1798378328,6.693e-06,0,0.278,skip,"price 0.28x, needs 1.5x"
+2026-12-27T14:07:13+00:00,IRA,JE95cYypF2VBqmM9ufgSQvFLTpWjMK5k2vFkb55Vpump,1798378627,6.119e-05,15387,0.148,skip,"price 0.15x, needs 1.5x"
+2026-12-27T14:07:13+00:00,PINA,4eANLP81aZmUVN3e82wPz62Z4CTTbiEvmQsB73FKpump,1798378627,8.348e-06,0,0.558,skip,"price 0.56x, needs 1.5x"
+2026-12-27T14:11:15+00:00,Duo,BroqA7zzPKQFiG3wh8pPCsZXQRkYpk6P8ZfYzdL4pump,1798378864,5.713e-06,0,0.556,skip,"price 0.56x, needs 1.5x"
+2026-12-27T14:11:15+00:00,LAYER,Hg4NzTEBjSbgAA8R8uhRwVuAfnTGxQuNRheseMgpump,1798378864,8.725e-06,0,0.528,skip,"price 0.53x, needs 1.5x"
