@@ -53,3 +53,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T18:39:38+00:00,PAIRED,6QbyhA6KzHkvtkpnQGBvT7rnqqu1aDTUFDK5r5Hypump,1798396475,6.275e-06,0,0.868,skip,"price 0.87x, needs 1.0-2.0x"
 2026-12-27T18:46:43+00:00,clark,6eMpGkn5HUmCAVp17Av5embnfS2Vxe2sqLYMKrakpump,1798396894,3.981e-06,0,0.797,skip,"price 0.80x, needs 1.0-2.0x"
 2026-12-27T18:49:40+00:00,tacocat,LhsyZuWwR85JCcuLgjU4KieE1jqTkaAUehFQh75pump,1798397076,1.471e-05,0,0.149,skip,"price 0.15x, needs 1.0-2.0x"
+2026-12-27T19:35:58+00:00,TORRENT,4aZk4ifky8hy59dZ37LDAr3Ui8qqCkDTSLjhB94STuQu,1798399842,0.0001167,23335,1.150,bought,"$50.00, round trip -3.0%, v4.0"
+2026-12-27T19:35:58+00:00,Feepipe,FPre1piACEgSvDnxwbxkE5ghnDMZNsjYAcW2romsCH68,1798399842,5.522e-06,0,0.389,skip,"price 0.39x, needs 1.0-2.0x"

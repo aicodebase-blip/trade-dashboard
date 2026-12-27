@@ -315,3 +315,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T18:44:40+00:00,paper,tacocat,buy,1546241.137084,1.162146284e-05,17.97,0.0000,"7/7 gates, half size: no creator history"
 2026-12-27T18:45:36+00:00,paper,tacocat,sell,1546241.137084,3.601565025e-06,5.57,0.0000,stop (-69%)
 2026-12-27T18:49:36+00:00,paper,PAIRED,sell,2999421.089039,8.972132022e-06,26.91,0.0000,target (+50%)
+2026-12-27T19:30:46+00:00,paper,TORRENT,buy,145299.653879,0.0001229230947,17.86,0.8025,"7/7 gates, half size: no creator history"
+2026-12-27T19:41:49+00:00,paper,Bee,buy,1253622.732505,1.420990725e-05,17.81,0.4136,"7/7 gates, half size: no creator history"
+2026-12-27T19:44:42+00:00,paper,Bee,sell,1253622.732505,9.025983421e-06,11.32,0.0000,stop (-36%)

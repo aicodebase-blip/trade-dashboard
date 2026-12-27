@@ -868,3 +868,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T18:50:47+00:00,paper,clark,sell,2978922.998393,1.874490547e-06,5.58,0.0000,fresh: stop -30% (-41%)
 2026-12-27T18:58:46+00:00,paper,FORMA,sell,580235.003784,2.240357944e-05,13.00,0.0000,"runner: target +100% (+123%), sold 50%"
 2026-12-27T19:03:47+00:00,paper,FORMA,sell,580235.003785,1.666365686e-05,9.67,0.0000,runner: trail -30% from peak (+101%)
+2026-12-27T19:30:57+00:00,paper,TORRENT,buy,81265.120789,0.0001230540225,10.00,0.5164,"survivor: 32m old, liq $23,335, quote +5% vs screen (testing)"
+2026-12-27T19:30:58+00:00,paper,TORRENT,buy,81128.829163,0.0001232607459,10.00,0.5323,"deep_pool: 32m old, liq $23,335, quote +5% vs screen (testing)"
+2026-12-27T19:31:49+00:00,paper,TORRENT,sell,81265.120789,0.0001132132939,9.20,0.0000,survivor: stop -10% (-11%)
