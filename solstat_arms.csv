@@ -1,6 +1,6 @@
 arm,rule,state,signals,trades,win_rate,mean_ret_pct,p_positive,pnl,open,next_stake
 surge,min_quote_premium_pct=15; tp_pct=50; stop_pct=30; max_minutes=15,testing,91,30,0.367,-8.45,0.163,-25.34,0,10.00
-survivor,min_age_min=30; tp_pct=100; stop_pct=10; max_minutes=15,paused,120,41,0.268,-4.55,0.101,-18.67,0,10.00
+survivor,min_age_min=30; tp_pct=100; stop_pct=10; max_minutes=15,paused,121,41,0.268,-4.55,0.101,-18.67,0,10.00
 fresh,max_age_min=10; tp_pct=100; stop_pct=30; max_minutes=10,paused,235,54,0.259,-19.26,0.003,-104.01,0,10.00
-deep_pool,min_liq_usd=10000; tp_pct=50; stop_pct=30; max_minutes=30,testing,150,149,0.356,-2.76,0.281,-71.91,1,10.00
-runner,tp_pct=100; stop_pct=30; max_minutes=360; tp_frac=0.5; trail_pct=30,paused,519,130,0.169,-16.86,0.014,-219.17,0,10.00
+deep_pool,min_liq_usd=10000; tp_pct=50; stop_pct=30; max_minutes=30,testing,151,150,0.353,-2.98,0.258,-75.58,1,10.00
+runner,tp_pct=100; stop_pct=30; max_minutes=360; tp_frac=0.5; trail_pct=30,paused,521,130,0.169,-16.86,0.014,-219.17,1,10.00

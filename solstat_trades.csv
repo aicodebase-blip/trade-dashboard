@@ -829,3 +829,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T14:29:13+00:00,paper,SHEAF,sell,1430197.002901,2.588946133e-06,3.70,0.0000,surge: stop -30% (-52%)
 2026-12-27T14:30:13+00:00,paper,ai/acc,sell,350154.971247,1.937825694e-05,6.79,0.0000,fresh: stop -30% (-31%)
 2026-12-27T14:31:14+00:00,paper,NEWYEARINU,sell,474080.758331,1.86788471e-05,8.86,0.0000,survivor: stop -10% (-10%)
+2026-12-27T14:46:16+00:00,paper,GenZ,sell,135926.050176,4.659445332e-05,6.33,0.0000,deep_pool: stop -30% (-38%)
+2026-12-27T14:46:21+00:00,paper,FORMA,buy,1160470.007569,8.617198148e-06,10.00,0.0000,"runner: 64m old, liq $0, quote +1% vs screen (paused)"
+2026-12-27T14:48:25+00:00,paper,Burt,buy,155425.079644,6.433968072e-05,10.00,0.5750,"deep_pool: 29m old, liq $15,827, quote +7% vs screen (testing)"

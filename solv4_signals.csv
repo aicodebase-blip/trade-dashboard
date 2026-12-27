@@ -20,3 +20,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T14:31:14+00:00,ai/acc,J5ZBzy8Uyoq5UeBJapGYdu5zoHMdPkcqjeHAVpm5kTaD,1798381569,2.496e-05,9453,0.768,skip,"price 0.77x, needs 1.0-2.0x"
 2026-12-27T14:32:14+00:00,GenZ,BmCQNYLzEchs5KEdeT7eEe3gYEqoBAx3N5LmGvGYpump,1798381629,6.614e-05,16656,0.906,skip,"price 0.91x, needs 1.0-2.0x"
 2026-12-27T14:35:23+00:00,UASF,BxTE4rUXAZa57ku6Kid4MYAh1YpgSyRZGoTiQsEsuasf,1798381810,3.349e-05,11995,1.476,skip,"pool $14,570, needs $20,000"
+2026-12-27T14:51:23+00:00,FORMA,1M3o6EqJFrsfYw8TRTdrWkZHQB2qCMxBWUnfwbLpump,1798382771,8.996e-06,0,0.848,skip,"price 0.85x, needs 1.0-2.0x"
+2026-12-27T14:53:23+00:00,Burt,3J1SPmwcyP4uKKtBJcYcU7HjQA7nX5gWFNXwoT5Fpump,1798382891,6.254e-05,16094,0.975,skip,"price 0.98x, needs 1.0-2.0x"
