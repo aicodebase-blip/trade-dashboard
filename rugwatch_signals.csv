@@ -735,3 +735,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T04:14:37+00:00,PEPE++,81UMKhVgjN5osgBTVJQSWhZrVZ3rwdsMPZZbgnihpump,1798344272,0.0001569,25132,0.202,skip,"price 0.20x, needs 1.0x"
 2026-12-27T04:32:45+00:00,BUNKER,84caJnyA4aYP8VKuFp3es5BsWpXJRai9pSkgYBhEpump,1798345354,0.0001924,27426,0.972,skip,"price 0.97x, needs 1.0x"
 2026-12-27T04:54:40+00:00,QGLOW,5upB9avRKrQdmXYgyTfmwQo9v1ShMzGkZQyRmUtTpump,1798346677,9.353e-06,0,,veto,not a rug creator
+2026-12-27T05:43:47+00:00,BABYGROK,EazPeRMzT4fTu5nN6doXHqY8G26ayeQmfGd8GrC7pump,1798349623,7.362e-05,16810,0.994,skip,"price 0.99x, needs 1.0x"
+2026-12-27T05:45:47+00:00,E=MC²,BBuXPzBvBJ2uNoRFbsvmy5AR3vNiGZCToKbDc8Xpump,1798349743,8.885e-06,0,,veto,not a rug creator
+2026-12-27T05:45:47+00:00,SCOUTRA,DyjmPpP3RLwpacg6urdySNPQ1KwTnUexwkdpwDz7pump,1798349743,0.0001034,20181,0.509,skip,"price 0.51x, needs 1.0x"
+2026-12-27T05:47:18+00:00,KING,4ZyzdWvStwXFLbynJVo8Yb5obwZW2MiPLVanXq4gpump,1798349828,1.453e-05,0,,veto,not a rug creator
