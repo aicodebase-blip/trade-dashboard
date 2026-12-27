@@ -774,3 +774,11 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T03:17:12+00:00,paper,ANYONE,sell,557025.294437,1.741805641e-05,9.70,0.0000,runner: stop -30% (-35%)
 2026-12-27T03:31:19+00:00,paper,LEAN,buy,35462.043453,0.0002819916459,10.00,0.0955,"deep_pool: 23m old, liq $33,194, quote +1% vs screen (testing)"
 2026-12-27T03:42:20+00:00,paper,$250,buy,38424.876977,0.0002602480681,10.00,0.0556,"deep_pool: 11m old, liq $31,961, quote +1% vs screen (testing)"
+2026-12-27T03:54:22+00:00,paper,ROLLY,buy,263352.643958,3.797189901e-05,10.00,0.7879,"deep_pool: 21m old, liq $11,278, quote +8% vs screen (testing)"
+2026-12-27T03:55:22+00:00,paper,drosophila,buy,1344077.094226,7.440049416e-06,10.00,0.0000,"runner: 4m old, liq $6,982, quote -52% vs screen (paused)"
+2026-12-27T03:58:17+00:00,paper,drosophila,sell,1344077.094226,3.09737218e-06,4.16,0.0000,runner: stop -30% (-55%)
+2026-12-27T04:00:23+00:00,paper,PLUG,buy,205751.938317,4.860221528e-05,10.00,0.4737,"deep_pool: 25m old, liq $13,417, quote +5% vs screen (testing)"
+2026-12-27T04:02:18+00:00,paper,LEAN,sell,35462.043453,0.0002699015925,9.57,0.0000,deep_pool: time limit 30m (-4%)
+2026-12-27T04:02:23+00:00,paper,Rogalik,buy,213345.205425,4.687239153e-05,10.00,0.1200,"deep_pool: 17m old, liq $13,722, quote +0% vs screen (testing)"
+2026-12-27T04:05:18+00:00,paper,Rogalik,sell,213345.205425,7.037597105e-05,15.01,0.0000,deep_pool: target +50% (+55%)
+2026-12-27T04:07:19+00:00,paper,PLUG,sell,205751.938317,3.306885979e-05,6.80,0.0000,deep_pool: stop -30% (-30%)
