@@ -793,3 +793,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T06:18:43+00:00,paper,TESTNET,buy,238636.006578,4.19048246e-05,10.00,0.0000,"deep_pool: 4m old, liq $12,750, quote -1% vs screen (testing)"
 2026-12-27T06:34:40+00:00,paper,GOAT,sell,459626.746105,4.820128547e-05,22.15,0.0000,runner: time limit 360m (+13%)
 2026-12-27T06:35:40+00:00,paper,TESTNET,sell,238636.006578,8.008270954e-05,19.11,0.0000,deep_pool: target +50% (+83%)
+2026-12-27T07:38:53+00:00,paper,EcoGPT,buy,841031.578762,1.189015996e-05,10.00,4.0438,"surge: 10m old, liq $0, quote +68% vs screen (paused)"
+2026-12-27T07:38:54+00:00,paper,EcoGPT,buy,841031.578762,1.189015996e-05,10.00,4.0438,"runner: 10m old, liq $0, quote +68% vs screen (paused)"
+2026-12-27T07:45:49+00:00,paper,EcoGPT,sell,841031.578762,1.965965657e-05,16.53,0.0000,surge: target +50% (+56%)
