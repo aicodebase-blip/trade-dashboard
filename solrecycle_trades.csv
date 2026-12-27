@@ -338,3 +338,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T22:00:58+00:00,paper,XLaunch,buy,1250315.560118,1.335765305e-05,16.70,1.1974,"7/7 gates, half size: no creator history"
 2026-12-27T22:12:14+00:00,paper,XLaunch,sell,1250315.560118,8.743970201e-06,10.93,0.0000,stop (-35%)
 2026-12-27T23:19:06+00:00,paper,tangent,buy,2127768.701883,7.781422601e-06,16.56,0.0000,"7/7 gates, half size: no creator history"
+2026-12-27T23:33:05+00:00,paper,tangent,sell,2127768.701883,5.137489329e-06,10.93,0.0000,stop (-34%)
