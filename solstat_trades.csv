@@ -837,3 +837,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T15:19:20+00:00,paper,Burt,sell,155425.079644,8.113485307e-05,12.61,0.0000,deep_pool: time limit 30m (+16%)
 2026-12-27T15:34:27+00:00,paper,Aguri,buy,530878.972504,1.883668504e-05,10.00,0.0000,"runner: 13m old, liq $0, quote -2% vs screen (paused)"
 2026-12-27T15:38:23+00:00,paper,Aguri,sell,530878.972504,6.743113187e-06,3.58,0.0000,runner: stop -30% (-68%)
+2026-12-27T15:52:31+00:00,paper,HOGWARTS,buy,160553.544150,6.228451731e-05,10.00,1.0010,"deep_pool: 17m old, liq $14,658, quote +11% vs screen (testing)"

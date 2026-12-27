@@ -30,3 +30,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T15:26:23+00:00,TRADEVERSE,5zPJoMhdfrbq2wq4dPuWRWBbfT8HNjxXrswwEajspump,1798384875,1.661e-05,0,1.134,skip,"pool $8,070, needs $20,000"
 2026-12-27T15:39:29+00:00,Aguri,2ZB6LHGpFATgXjK1LJxZucwyKpt8WGcEkrFzW9Lppump,1798385657,1.916e-05,0,0.364,skip,"price 0.36x, needs 1.0-2.0x"
 2026-12-27T15:46:32+00:00,XBALL,CXPdqMC6AeWC7SR34nv8wtoWkDfaWyTrEC8Nxtunpump,1798386081,5.822e-06,0,1.030,skip,"pool $0, needs $20,000"
+2026-12-27T15:58:22+00:00,HOGWARTS,B4pbkQGzkwGN8Ynudq4Z52pogQ7SDKbtVdLfnrw6pump,1798386799,6.346e-05,15728,1.096,skip,"pool $16,845, needs $20,000"
+2026-12-27T16:03:25+00:00,Layerstone,CsQvSkPh3fgoLVpWKTQokHhzEq5C95BbsQFLUgJvpump,1798387099,2.222e-05,0,0.933,skip,"price 0.93x, needs 1.0-2.0x"
