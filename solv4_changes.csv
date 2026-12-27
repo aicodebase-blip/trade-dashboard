@@ -1,0 +1,2 @@
+time,gen,change,rule,trades_tested,score_before,score_after,recent_mean,extra_cost,why
+2026-12-27T10:44:32+00:00,v4.0,,"wait 5 min · price 1.0-2.0x first sight · pool $20,000 · buyers 55%+ · sell +100% / stop -10% / 20 min",33,+7.15%,+7.15%,+9.98%,0.00%,"starting rule, best of 725 recorded launches"

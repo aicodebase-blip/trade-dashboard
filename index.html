@@ -104,7 +104,7 @@ details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px
   <div class="tiles" id="tiles"></div>
 
   <div class="card">
-    <h2>Strategy versions: v2, v3 and Rugwatch <span class="sub" style="font-weight:400">· paper only, from 22 Dec · $1,000 each</span></h2>
+    <h2>Strategy versions: v2, v3, Rugwatch and v4 <span class="sub" style="font-weight:400">· paper only, from 22 Dec · $1,000 each</span></h2>
     <div class="sub">New Solana launches, taken from the launch recorder. Both rules were picked from one day of data and are unproven: this is the live test. A version's rules never change once it starts. Improvements run as new versions beside it.</div>
     <div class="legend" id="versLegend" style="margin-top:8px"></div>
     <div class="chart" id="versChart"></div>
@@ -239,6 +239,7 @@ const VERSIONS = [
   { id: "solv2", name: "v2 · high win rate", color: "var(--series-1)", rule: "Wait 30 min · buy only if the price is 1.5× first sight or more · sell at +10%, or after 2 h · 10% of the balance per trade", test: "Day 1: 9 of 10 won, +5.4% a trade. Day 2: 6 of 9 won, −24.3% a trade" },
   { id: "solv3", name: "v3 · better profit", color: "var(--series-2)", rule: "Wait 10 min · buy only if the price has held and the pool was $10K+ · sell at +50%, or after 6 h · 5% of the balance per trade", test: "Day 1: 12 of 16 won, +13.2% a trade. Day 2: 5 of 9 won, −10.8% a trade" },
   { id: "rugwatch", name: "Rugwatch · rug creators", color: "var(--series-3)", rule: "Only coins whose creator has rugged before · wait 10 min · buy if the price has held (1.0× first sight or more) · sell at +30%, after 2 h, or at once if the creator sells or the pool is pulled · 5% of the balance per trade", test: "Picked on 30 history launches: 5 of 5 won, +26% a trade. Live since: 3 of 3 won. Only 8 trades, and waiting 15 or 20 min instead lost money" },
+  { id: "solv4", name: "v4 · self-adjusting", color: "var(--series-4)", learns: true, rule: "", test: "" },
 ];
 const MARKETS = [
   { id: "gold", file: "gold_market.csv", name: "Gold", color: "var(--series-4)", sub: "USD per troy ounce · PAXG on Kraken",
@@ -261,6 +262,14 @@ async function refresh() {
   GATES = await load("solgate_checks.csv");
   ARMS = await load("solstat_arms.csv");
   RIDE = await load("solride_positions.csv");
+  for (const v of VERSIONS.filter(v => v.learns)) {
+    const ch = await load(v.id + "_changes.csv"), st = await load(v.id + "_status.csv");
+    const c = ch[ch.length - 1], s = st[st.length - 1], n = ch.filter(x => x.change).length;
+    if (c) v.rule = `<b>${c.gen}</b> (re-tunes itself every 12 h) · ${c.rule}`;
+    if (s) v.test = `Replay of current rule: ${c ? c.score_after + " a trade (cautious), " + c.trades_tested + " trades" : "—"} · ${n} change${n === 1 ? "" : "s"} so far` +
+      ` · floor $${(+s.floor).toFixed(0)}, can risk $${(+s.room).toFixed(0)}` + (+s.standby ? " · STANDBY: not trading, rule failed its test" : "") +
+      (s.pending ? ` · next change: ${s.pending}` : "") + (c && c.change ? ` · last change: ${c.change}` : "");
+  }
   VERS = await Promise.all(VERSIONS.map(async v => ({ ...v, tr: await load(v.id + "_trades.csv"), sig: await load(v.id + "_signals.csv"),
     eq: (await load(v.id + "_equity.csv")).map(x => ({ t: new Date(x.time), equity: +x.equity, holding: +x.holding, unsellable: +x.unsellable })) })));
   SOLC = (await load("sol_market.csv")).map(c => ({ coin: c.coin, t: new Date(c.time), c: +c.close }));
