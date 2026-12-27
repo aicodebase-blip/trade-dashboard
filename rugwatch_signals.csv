@@ -803,3 +803,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T18:01:36+00:00,PERPI,JCHnGeAnw9g44HfZvQVG8e82gJqRFzCYntu7ccf9pump,1798393893,1.665e-05,7418,,veto,not a rug creator
 2026-12-27T18:07:37+00:00,LUMINA,DgPSGqrcCVLHiUYMH7nMxHzUMdJwQwFHWKMk6hZKpump,1798394253,7.158e-06,0,,veto,not a rug creator
 2026-12-27T18:08:37+00:00,CELL,BtkcuHa6xBhCXsEfwQFBntBVedZhtapMETvz1Zsxpump,1798394313,1.155e-05,0,,veto,not a rug creator
+2026-12-27T18:14:38+00:00,HARD,G7zPcjd8RyuPEafvGsEr716UjxA4HPgUJ3xN692THARD,1798394673,1.061e-05,0,0.876,skip,"price 0.88x, needs 1.0x"
+2026-12-27T18:25:41+00:00,SIM,Gvrt6mSgvLbGekULWF8bmB3hsoz336ejYpDkR536LG3d,1798395333,1.27e-05,0,,veto,not a rug creator

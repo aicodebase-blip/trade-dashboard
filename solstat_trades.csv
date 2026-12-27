@@ -855,3 +855,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T17:32:39+00:00,paper,CONK,sell,128044.119597,8.598921243e-05,11.01,0.0000,"runner: target +100% (+109%), sold 50%"
 2026-12-27T17:41:41+00:00,paper,CONK,sell,128044.119598,7.447589182e-05,9.54,0.0000,runner: trail -30% from peak (+81%)
 2026-12-27T17:57:46+00:00,paper,LUMINA,buy,1143869.203552,8.742258266e-06,10.00,1.8122,"surge: 16m old, liq $0, quote +22% vs screen (paused)"
+2026-12-27T18:13:42+00:00,paper,LUMINA,sell,1143869.203552,8.717941675e-06,9.97,0.0000,surge: time limit 15m (+10%)
+2026-12-27T18:15:48+00:00,paper,SIM,buy,674608.634087,1.482340945e-05,10.00,1.7428,"runner: 16m old, liq $0, quote +21% vs screen (paused)"
+2026-12-27T18:18:43+00:00,paper,SIM,sell,674608.634087,5.16819801e-06,3.49,0.0000,runner: stop -30% (-61%)
+2026-12-27T18:20:48+00:00,paper,minecat,buy,107858.317079,9.271422242e-05,10.00,1.8901,"survivor: 129m old, liq $21,802, quote +23% vs screen (paused)"
+2026-12-27T18:20:49+00:00,paper,minecat,buy,107852.411818,9.271929882e-05,10.00,1.8906,"deep_pool: 129m old, liq $21,802, quote +23% vs screen (testing)"
+2026-12-27T18:23:43+00:00,paper,minecat,sell,107852.411818,0.0001653391769,17.83,0.0000,deep_pool: target +50% (+69%)
