@@ -83,3 +83,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-26T22:03:39+00:00,paper,1SOL,sell,136105.631955,0.0001408150179,19.17,0.0000,creator sold 100% of their coins (-58.9%)
 2026-12-26T22:50:00+00:00,paper,1SOL,buy,36473.788819,0.001242037881,45.30,1.0226,"2.80x after 10 min, sell at +30%"
 2026-12-26T23:03:20+00:00,paper,1SOL,sell,36473.788819,0.001050939654,38.33,0.0000,creator sold 75% of their coins (-15.4%)
+2026-12-27T01:27:28+00:00,paper,$250,buy,188562.734585,0.0002383998283,44.95,2.7907,"1.57x after 10 min, sell at +30%"
