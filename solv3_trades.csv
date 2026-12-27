@@ -198,3 +198,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T14:40:16+00:00,paper,UASF,buy,242258.722951,6.395318664e-05,15.49,0.0000,"1.93x after 10 min, sell at +50%"
 2026-12-27T14:58:22+00:00,paper,Burt,buy,210150.949485,7.159200587e-05,15.05,0.0000,"1.16x after 10 min, sell at +50%"
 2026-12-27T16:03:23+00:00,paper,HOGWARTS,buy,190976.677406,7.401721901e-05,14.14,0.0000,"1.36x after 10 min, sell at +50%"
+2026-12-27T16:26:46+00:00,paper,HOGWARTS,sell,190976.677406,0.0001139721682,21.77,0.0000,target (+54.0%)

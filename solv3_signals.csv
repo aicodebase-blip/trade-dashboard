@@ -925,3 +925,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T16:03:23+00:00,HOGWARTS,B4pbkQGzkwGN8Ynudq4Z52pogQ7SDKbtVdLfnrw6pump,1798386799,6.346e-05,15728,1.360,bought,"$14.14, round trip -2.5%"
 2026-12-27T16:08:23+00:00,Layerstone,CsQvSkPh3fgoLVpWKTQokHhzEq5C95BbsQFLUgJvpump,1798387099,2.222e-05,0,,skip,pool $0 at first sight
 2026-12-27T16:18:27+00:00,BabyBTC,8jGQFsiWvrvhx2RiWmZVsuPaDLBRiQu6hpzSmFBbQVH9,1798387701,1.59e-05,8373,,veto,FAIL: transfer tax can be changed; round trip loses 10.3%
+2026-12-27T16:28:32+00:00,CLAUDIA,EyM46st9ZBS811q2waauvBeRrW8WTUeTRoNMg8S2pump,1798388302,4.673e-05,13136,,veto,FAIL: Creator history of rugged tokens
