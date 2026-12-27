@@ -835,3 +835,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T23:48:09+00:00,Cryptokoin,DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump,1798328284,0.0001533,25670,1.248,bought,"$17.28, round trip -2.6%"
 2026-12-26T23:50:08+00:00,3DDAMIEN,7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump,1798328405,1.452e-05,7031,,skip,"pool $7,031 at first sight"
 2026-12-26T23:54:10+00:00,Plugin,H6brrF18CCVjcebqbRAqDqhwMHn1LLXGYXPMtWBYpump,1798328645,1.366e-05,0,,skip,pool $0 at first sight
+2026-12-27T00:11:17+00:00,2027,3nF5KLCNSE3AKktTc9wzio4ZCftnV7FkNHvEFWMGpump,1798329666,1.619e-05,0,,skip,pool $0 at first sight
+2026-12-27T00:20:21+00:00,RATTLAS,5q3gvKtmGhpM7xdckMUoBay4q7tqFD68L6d4UDaVpump,1798330207,8.513e-06,0,,skip,pool $0 at first sight

@@ -832,3 +832,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-26T23:30:14+00:00,DFM,4utCXva9vLA5cCGtBfKjQWYyASTNzDUC532KvVfhpump,1798326001,9.158e-06,0,0.519,skip,"price 0.52x, needs 1.5x"
 2026-12-26T23:30:14+00:00,MKI,9LGxAeDjMGUy83E7udAaNqWxvfscQau1WEvi8cLPNLtH,1798326001,3.207e-05,363,,veto,FAIL: round trip loses 33.4%
 2026-12-26T23:30:14+00:00,GOLD,6tQQDDusqCNcivQnPKHKifG9wVi2hXb4T1c4LMB2ogg4,1798326001,4.479e-05,16599,0.998,skip,"price 1.00x, needs 1.5x"
+2026-12-27T00:08:16+00:00,Cryptokoin,DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump,1798328284,0.0001533,25670,1.054,skip,"price 1.05x, needs 1.5x"
+2026-12-27T00:10:19+00:00,3DDAMIEN,7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump,1798328405,1.452e-05,7031,2.579,skip,"too costly to trade: impact 3.3%, round trip -4.7%"
+2026-12-27T00:14:19+00:00,Plugin,H6brrF18CCVjcebqbRAqDqhwMHn1LLXGYXPMtWBYpump,1798328645,1.366e-05,0,0.216,skip,"price 0.22x, needs 1.5x"
