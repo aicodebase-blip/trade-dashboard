@@ -189,3 +189,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T04:04:41+00:00,paper,ROLLY,buy,386545.399651,4.346667298e-05,16.80,0.0000,"1.20x after 10 min, sell at +50%"
 2026-12-27T04:12:44+00:00,paper,Rogalik,buy,258683.502711,6.495359166e-05,16.80,0.0000,"1.44x after 10 min, sell at +50%"
 2026-12-27T04:20:17+00:00,paper,Rogalik,sell,258683.502711,9.73361646e-05,25.18,0.0000,target (+49.9%)
+2026-12-27T04:25:03+00:00,paper,FORK,sell,247716.800281,1.827547423e-05,4.53,0.0000,time limit 360 min (-75.4%)

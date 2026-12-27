@@ -868,3 +868,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T04:10:42+00:00,PLUG,6KzJvZRtdPCPz13TwmMnE5P4V4cBB3EvDBkXpMEmpump,1798344032,4.672e-05,13487,0.525,skip,"price 0.53x, needs 1.0x"
 2026-12-27T04:12:44+00:00,Rogalik,Ain8W577D5hBv4Cx56vCf1UCrx8RS19kTrTzFxyfpump,1798344152,4.652e-05,13766,1.440,bought,"$16.80, round trip -2.7%"
 2026-12-27T04:14:43+00:00,PEPE++,81UMKhVgjN5osgBTVJQSWhZrVZ3rwdsMPZZbgnihpump,1798344272,0.0001569,25132,,veto,FAIL: Creator history of rugged tokens
+2026-12-27T04:32:38+00:00,BUNKER,84caJnyA4aYP8VKuFp3es5BsWpXJRai9pSkgYBhEpump,1798345354,0.0001924,27426,,veto,FAIL: Creator history of rugged tokens
