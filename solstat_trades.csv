@@ -760,3 +760,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T01:07:04+00:00,paper,CANDLE,buy,481534.478186,2.076694495e-05,10.00,0.0000,"runner: 8m old, liq $0, quote -3% vs screen (paused)"
 2026-12-27T01:08:53+00:00,paper,EVEREST,sell,869475.799953,2.598103363e-06,2.26,0.0000,fresh: stop -30% (-50%)
 2026-12-27T01:09:53+00:00,paper,CANDLE,sell,481534.478186,1.521830592e-05,7.33,0.0000,runner: stop -30% (-32%)
+2026-12-27T01:53:04+00:00,paper,NEBARI,buy,895347.216525,1.116885139e-05,10.00,0.0000,"fresh: 2m old, liq $8,005, quote -25% vs screen (paused)"
+2026-12-27T01:53:05+00:00,paper,NEBARI,buy,889336.194450,1.124434164e-05,10.00,0.0000,"runner: 2m old, liq $8,005, quote -25% vs screen (paused)"
+2026-12-27T01:57:00+00:00,paper,NEBARI,sell,895347.216525,6.218700296e-06,5.57,0.0000,fresh: stop -30% (-48%)
+2026-12-27T01:57:01+00:00,paper,NEBARI,sell,889336.194450,6.218788839e-06,5.53,0.0000,runner: stop -30% (-49%)

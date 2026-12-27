@@ -847,3 +847,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T01:36:18+00:00,EVEREST,HhwcP8xaLnZTHyBFZdNzHzRbQkKU5WYEn2AK9CMMpump,1798333573,1.351e-05,0,0.142,skip,"price 0.14x, needs 1.5x"
 2026-12-27T01:36:18+00:00,CANDLE,E3crPj3GujpSm5MD9FFG2uZeWtbctT9FSP3npXhfpump,1798333573,2.114e-05,0,0.685,skip,"price 0.68x, needs 1.5x"
 2026-12-27T01:38:19+00:00,NEXUM,5SDKkjFk9smhixbj6zqyRmdAWcmd8DJkWRCrudS1pump,1798333695,9.208e-06,0,0.194,skip,"price 0.19x, needs 1.5x"
+2026-12-27T01:45:22+00:00,NFTIED,2ULATg5PhuLKt97bu94WexZs4zdmcUEW9KUnxZaXcNFT,1798334115,8.789e-06,0,0.862,skip,"price 0.86x, needs 1.5x"
+2026-12-27T01:47:23+00:00,$250,J4xm84fQQQMCERxBxsZE6dL7shHStJUSFb3vtfdpump,1798334235,0.000142,23978,,veto,FAIL: Creator history of rugged tokens
+2026-12-27T01:51:25+00:00,DIH,HvBxkrGb1fwG2iEqyfDxcukgcGaHc8nwc75CtVsSpump,1798334475,1.782e-05,0,0.116,skip,"price 0.12x, needs 1.5x"
