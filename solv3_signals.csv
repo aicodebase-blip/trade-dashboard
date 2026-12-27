@@ -844,3 +844,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T01:03:23+00:00,TORRES,AVfNgKUS5KodtnvyoodW76veveb7nDS2EkiAsGQRpump,1798332793,7.814e-05,28935,2.124,bought,"$16.34, round trip -2.3%"
 2026-12-27T01:05:20+00:00,IF,73jVFXgXu6SY77LzsQypt36FVwNtk7NEenQRnXospump,1798332912,4.235e-05,12560,0.287,skip,"price 0.29x, needs 1.0x"
 2026-12-27T01:08:21+00:00,JOBS,4eidqpPhSqeqhCSoRn2zHMU3HvMWzyHdrxFYMHjnpuqa,1798333093,1.121e-05,6892,,skip,"pool $6,892 at first sight"
+2026-12-27T01:16:25+00:00,EVEREST,HhwcP8xaLnZTHyBFZdNzHzRbQkKU5WYEn2AK9CMMpump,1798333573,1.351e-05,0,,skip,pool $0 at first sight
+2026-12-27T01:16:25+00:00,CANDLE,E3crPj3GujpSm5MD9FFG2uZeWtbctT9FSP3npXhfpump,1798333573,2.114e-05,0,,skip,pool $0 at first sight
+2026-12-27T01:18:26+00:00,NEXUM,5SDKkjFk9smhixbj6zqyRmdAWcmd8DJkWRCrudS1pump,1798333695,9.208e-06,0,,skip,pool $0 at first sight
+2026-12-27T01:25:29+00:00,NFTIED,2ULATg5PhuLKt97bu94WexZs4zdmcUEW9KUnxZaXcNFT,1798334115,8.789e-06,0,,skip,pool $0 at first sight
