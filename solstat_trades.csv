@@ -812,3 +812,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T11:09:12+00:00,paper,BridgePad,sell,586604.766413,1.644302186e-05,9.65,0.0000,fresh: stop -30% (-31%)
 2026-12-27T11:53:56+00:00,paper,AFTERPAD,buy,947693.434055,1.055193551e-05,10.00,2.2498,"runner: 6m old, liq $0, quote +29% vs screen (paused)"
 2026-12-27T11:58:52+00:00,paper,AFTERPAD,sell,947693.434055,7.930223773e-06,7.52,0.0000,runner: stop -30% (-33%)
+2026-12-27T13:14:07+00:00,paper,IRA,buy,2056995.848420,4.861458523e-06,10.00,0.0000,"fresh: 9m old, liq $0, quote -5% vs screen (paused)"
+2026-12-27T13:14:08+00:00,paper,IRA,buy,2057001.003271,4.861446341e-06,10.00,0.0000,"runner: 9m old, liq $0, quote -5% vs screen (paused)"
+2026-12-27T13:21:05+00:00,paper,IRA,sell,2056995.848420,1.849064986e-06,3.80,0.0000,fresh: stop -30% (-61%)
+2026-12-27T13:21:07+00:00,paper,IRA,sell,2057001.003271,1.849070075e-06,3.80,0.0000,runner: stop -30% (-61%)

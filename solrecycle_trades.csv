@@ -289,3 +289,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T11:15:10+00:00,paper,CIRCUIT,sell,2546505.180523,1.020138117e-05,25.98,0.0000,target (+36%)
 2026-12-27T12:06:55+00:00,paper,SINK,buy,1019625.975313,1.889221044e-05,19.26,0.5529,"7/7 gates, half size: no creator history"
 2026-12-27T12:10:56+00:00,paper,SINK,sell,1019625.975313,1.156376091e-05,11.79,0.0000,stop (-39%)
+2026-12-27T13:14:02+00:00,paper,IRA,buy,3765529.561466,5.066002337e-06,19.08,0.0000,"7/7 gates, half size: no creator history"
+2026-12-27T13:20:01+00:00,paper,IRA,sell,3765529.561466,1.864995317e-06,7.02,0.0000,stop (-63%)
