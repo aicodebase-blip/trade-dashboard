@@ -898,3 +898,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T22:07:09+00:00,paper,XLaunch,sell,785625.543820,1.046317048e-05,8.22,0.0000,survivor: stop -10% (-15%)
 2026-12-27T23:09:48+00:00,paper,MISO,buy,183854.226027,5.439091728e-05,10.00,0.0000,"deep_pool: 29m old, liq $15,107, quote -6% vs screen (testing)"
 2026-12-27T23:09:54+00:00,paper,LION,buy,2314422.367948,4.320732524e-06,10.00,0.0000,"runner: 7m old, liq $0, quote -45% vs screen (paused)"
+2026-12-27T23:14:12+00:00,paper,LION,sell,2314422.367948,2.382495121e-06,5.51,0.0000,runner: stop -30% (-40%)
+2026-12-27T23:17:21+00:00,paper,MISO,sell,183854.226027,9.060545607e-05,16.66,0.0000,deep_pool: target +50% (+86%)
