@@ -912,3 +912,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T14:56:20+00:00,ai/acc,J5ZBzy8Uyoq5UeBJapGYdu5zoHMdPkcqjeHAVpm5kTaD,1798381569,2.496e-05,9453,0.087,skip,"price 0.09x, needs 1.5x"
 2026-12-27T14:57:20+00:00,GenZ,BmCQNYLzEchs5KEdeT7eEe3gYEqoBAx3N5LmGvGYpump,1798381629,6.614e-05,16656,0.023,skip,"price 0.02x, needs 1.5x"
 2026-12-27T15:00:21+00:00,UASF,BxTE4rUXAZa57ku6Kid4MYAh1YpgSyRZGoTiQsEsuasf,1798381810,3.349e-05,11995,0.697,skip,"price 0.70x, needs 1.5x"
+2026-12-27T15:16:14+00:00,FORMA,1M3o6EqJFrsfYw8TRTdrWkZHQB2qCMxBWUnfwbLpump,1798382771,8.996e-06,0,0.828,skip,"price 0.83x, needs 1.5x"
+2026-12-27T15:18:14+00:00,Burt,3J1SPmwcyP4uKKtBJcYcU7HjQA7nX5gWFNXwoT5Fpump,1798382891,6.254e-05,16094,1.180,skip,"price 1.18x, needs 1.5x"
+2026-12-27T15:28:19+00:00,MOTEL,MotELvvUnbitnkCGV4jp2vab2jwzvCWdAnDywhCA6vh,1798383492,3.584e-05,10535,0.424,skip,"price 0.42x, needs 1.5x"

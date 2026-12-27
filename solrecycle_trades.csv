@@ -300,3 +300,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T14:14:11+00:00,paper,SHEAF,buy,2741906.112010,6.773521628e-06,18.57,2.2964,"7/7 gates, half size: no creator history"
 2026-12-27T14:28:09+00:00,paper,SHEAF,sell,2741906.112010,2.669028297e-06,7.32,0.0000,stop (-61%)
 2026-12-27T15:14:17+00:00,paper,nynm,buy,2418586.991013,7.562683102e-06,18.29,0.0000,"7/7 gates, half size: no creator history"
+2026-12-27T15:18:15+00:00,paper,nynm,sell,2418586.991013,3.133342331e-06,7.58,0.0000,stop (-59%)
+2026-12-27T15:21:17+00:00,paper,TRADEVERSE,buy,982758.692005,1.833938327e-05,18.02,1.6996,"7/7 gates, half size: no creator history"
+2026-12-27T15:23:16+00:00,paper,TRADEVERSE,sell,982758.692005,2.78138471e-05,27.33,0.0000,target (+52%)
