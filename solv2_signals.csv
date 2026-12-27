@@ -891,3 +891,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T10:37:57+00:00,UDI,t1JyXRHHbHKikQBfgNeexa5fbXErPenhurnkXGjYdog,1798366062,2.578e-05,9426,0.417,skip,"price 0.42x, needs 1.5x"
 2026-12-27T10:42:56+00:00,QRCOW,93PEXgkvXEP8uDZH1EJRQSvGqa9YJ1UqJVf939NYqrcw,1798366362,8.052e-06,0,0.237,skip,"price 0.24x, needs 1.5x"
 2026-12-27T10:53:01+00:00,APPBACK,4uaaJjuXdsFjA1FyQVHfLxh3kaDMcpscAwgDfS2Zpump,1798366977,4.845e-06,0,1.973,skip,"too costly to trade: impact 3.1%, round trip -6.1%"
+2026-12-27T11:28:47+00:00,BITCOIN,5ykyahv26wFp8y4f7xWvXUaK1wX97cLVEFyJuoWJpump,1798369003,1.4e-05,0,0.113,skip,"price 0.11x, needs 1.5x"
+2026-12-27T11:31:48+00:00,CIRCUIT,2osB66YQz2o9Vts2aPAFLskDXQBQEFTNKSpYCuFUpump,1798369303,6.342e-06,0,0.357,skip,"price 0.36x, needs 1.5x"
