@@ -318,3 +318,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T19:30:46+00:00,paper,TORRENT,buy,145299.653879,0.0001229230947,17.86,0.8025,"7/7 gates, half size: no creator history"
 2026-12-27T19:41:49+00:00,paper,Bee,buy,1253622.732505,1.420990725e-05,17.81,0.4136,"7/7 gates, half size: no creator history"
 2026-12-27T19:44:42+00:00,paper,Bee,sell,1253622.732505,9.025983421e-06,11.32,0.0000,stop (-36%)
+2026-12-27T19:49:53+00:00,paper,arcpad,buy,1680384.811040,1.045597456e-05,17.57,0.0000,"7/7 gates, half size: no creator history"
+2026-12-27T19:50:42+00:00,paper,TORRENT,sell,145299.653879,7.647252903e-05,11.11,0.0000,stop (-38%)
+2026-12-27T19:54:46+00:00,paper,CLARK,buy,239149.183952,7.373658507e-05,17.63,0.1929,"7/7 gates, half size: no creator history"
+2026-12-27T19:56:43+00:00,paper,CLARK,sell,239149.183952,1.158883319e-06,0.28,0.0000,stop (-98%)
+2026-12-27T19:58:43+00:00,paper,arcpad,sell,1680384.811040,6.489567704e-06,10.90,0.0000,stop (-38%)
+2026-12-27T20:01:45+00:00,paper,FreeFilms,buy,1485845.121515,1.139347215e-05,16.93,0.0000,"7/7 gates, half size: no creator history"
