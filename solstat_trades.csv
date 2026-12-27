@@ -773,3 +773,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T03:16:21+00:00,paper,ANYONE,buy,557025.294437,1.795250611e-05,10.00,5.4430,"runner: 6m old, liq $0, quote +119% vs screen (paused)"
 2026-12-27T03:17:12+00:00,paper,ANYONE,sell,557025.294437,1.741805641e-05,9.70,0.0000,runner: stop -30% (-35%)
 2026-12-27T03:31:19+00:00,paper,LEAN,buy,35462.043453,0.0002819916459,10.00,0.0955,"deep_pool: 23m old, liq $33,194, quote +1% vs screen (testing)"
+2026-12-27T03:42:20+00:00,paper,$250,buy,38424.876977,0.0002602480681,10.00,0.0556,"deep_pool: 11m old, liq $31,961, quote +1% vs screen (testing)"
