@@ -887,3 +887,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T09:42:39+00:00,BATCH,TfDzBauNEC1oMZytbmSsXrtGWvQUGz7ffAs39mvBTCH,1798363930,1.224e-05,0,,skip,pool $0 at first sight
 2026-12-27T09:44:41+00:00,DOOMGROK,CP2kMmXoJ5xVsZZpAXX7gj5ZBWbFWwqGXjqnGNnQpump,1798364050,3.142e-06,0,,skip,pool $0 at first sight
 2026-12-27T09:54:17+00:00,Flytrap,SCLsn1VdcAhKyZPxDb3va5dgMtABpTAbjbz2egcpump,1798364612,9.695e-06,0,,veto,FAIL: round trip loses 12.2%
+2026-12-27T09:59:45+00:00,zQash,HFHZyRPJLwe8G7qhJfUeAcEbCrsdSKf4KiwXn6uMpump,1798364974,7.666e-05,17020,,veto,FAIL: error: The read operation timed out

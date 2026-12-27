@@ -884,3 +884,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T09:43:34+00:00,LEGS,Ey7ifgRa7LRCsw6ndTgE6B9Z5ceSrp155X8UfzbEpump,1798362787,1.503e-05,0,0.130,skip,"price 0.13x, needs 1.5x"
 2026-12-27T09:43:34+00:00,zQash,A1zmmLXQUPWfu2UB42YgwkDmpjb5Q1XrrM4de6iPpump,1798362787,0.0002931,34333,0.004,skip,"price 0.00x, needs 1.5x"
 2026-12-27T09:44:55+00:00,FLYWHEEL,EpBNS9X4VcXnn5utkfW7RuMqCBDrY4cahsWkc4eppump,1798362876,1.636e-05,0,0.721,skip,"price 0.72x, needs 1.5x"
+2026-12-27T10:02:16+00:00,BATCH,TfDzBauNEC1oMZytbmSsXrtGWvQUGz7ffAs39mvBTCH,1798363930,1.224e-05,0,0.127,skip,"price 0.13x, needs 1.5x"
+2026-12-27T10:04:16+00:00,DOOMGROK,CP2kMmXoJ5xVsZZpAXX7gj5ZBWbFWwqGXjqnGNnQpump,1798364050,3.142e-06,0,1.303,skip,"price 1.30x, needs 1.5x"
+2026-12-27T10:13:32+00:00,Flytrap,SCLsn1VdcAhKyZPxDb3va5dgMtABpTAbjbz2egcpump,1798364612,9.695e-06,0,,veto,FAIL: round trip loses 12.2%

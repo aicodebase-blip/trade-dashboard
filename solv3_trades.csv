@@ -194,3 +194,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T05:10:23+00:00,paper,GOLD,sell,327995.082776,3.626009542e-05,11.89,0.0000,time limit 360 min (-34.8%)
 2026-12-27T05:48:24+00:00,paper,Cryptokoin,sell,91090.942024,1.323715589e-05,1.21,0.0000,time limit 360 min (-93.0%)
 2026-12-27T09:52:53+00:00,paper,$250,sell,64429.849115,1.137500724e-06,0.07,0.0000,time limit 360 min (-99.6%)
+2026-12-27T10:04:46+00:00,paper,ROLLY,sell,386545.399651,1.31476665e-06,0.51,0.0000,time limit 360 min (-97.0%)
