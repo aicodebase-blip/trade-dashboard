@@ -804,3 +804,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T09:40:41+00:00,paper,BATCH,sell,548259.603112,1.294409977e-05,7.10,0.0000,fresh: stop -30% (-31%)
 2026-12-27T09:41:43+00:00,paper,BATCH,sell,556087.628395,3.025827071e-06,1.68,0.0000,runner: stop -30% (-54%)
 2026-12-27T10:23:18+00:00,paper,APPBACK,buy,2279155.415421,4.387590215e-06,10.00,0.0000,"runner: 5m old, liq $0, quote -9% vs screen (paused)"
+2026-12-27T10:32:08+00:00,paper,APPBACK,sell,1139577.707710,7.576341606e-06,8.63,0.0000,"runner: target +100% (+108%), sold 50%"
+2026-12-27T10:40:33+00:00,paper,APPBACK,sell,1139577.707711,6.460560741e-06,7.36,0.0000,runner: trail -30% from peak (+43%)

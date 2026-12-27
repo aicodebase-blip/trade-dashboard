@@ -890,3 +890,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T09:59:45+00:00,zQash,HFHZyRPJLwe8G7qhJfUeAcEbCrsdSKf4KiwXn6uMpump,1798364974,7.666e-05,17020,,veto,FAIL: error: The read operation timed out
 2026-12-27T10:17:49+00:00,UDI,t1JyXRHHbHKikQBfgNeexa5fbXErPenhurnkXGjYdog,1798366062,2.578e-05,9426,,skip,"pool $9,426 at first sight"
 2026-12-27T10:22:51+00:00,QRCOW,93PEXgkvXEP8uDZH1EJRQSvGqa9YJ1UqJVf939NYqrcw,1798366362,8.052e-06,0,,skip,pool $0 at first sight
+2026-12-27T10:33:09+00:00,APPBACK,4uaaJjuXdsFjA1FyQVHfLxh3kaDMcpscAwgDfS2Zpump,1798366977,4.845e-06,0,,skip,pool $0 at first sight
