@@ -739,3 +739,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T05:45:47+00:00,E=MC²,BBuXPzBvBJ2uNoRFbsvmy5AR3vNiGZCToKbDc8Xpump,1798349743,8.885e-06,0,,veto,not a rug creator
 2026-12-27T05:45:47+00:00,SCOUTRA,DyjmPpP3RLwpacg6urdySNPQ1KwTnUexwkdpwDz7pump,1798349743,0.0001034,20181,0.509,skip,"price 0.51x, needs 1.0x"
 2026-12-27T05:47:18+00:00,KING,4ZyzdWvStwXFLbynJVo8Yb5obwZW2MiPLVanXq4gpump,1798349828,1.453e-05,0,,veto,not a rug creator
+2026-12-27T06:22:49+00:00,EARLY,3r5cMYNqs4HxMC8XtuTnh6TxcCEMgiREtLF2GQ8mpump,1798351967,4.252e-05,12482,,veto,not a rug creator
+2026-12-27T06:28:51+00:00,TESTNET,DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump,1798352330,4.033e-05,12299,,veto,not a rug creator
