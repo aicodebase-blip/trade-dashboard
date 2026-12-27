@@ -857,3 +857,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T02:20:24+00:00,QPUMP,QNTHvMNPbj2fBVEFmsggwXGjP2xybWDC7FhtDjtJyvK,1798337423,2.45e-05,0,,skip,pool $0 at first sight
 2026-12-27T03:08:32+00:00,sapijiju,DupG4vVbKbJpsSu3wHAFgLFnWLH2TgcuWJAEsigupump,1798340305,4.883e-05,14109,1.472,bought,"$16.57, round trip -2.0%"
 2026-12-27T03:12:31+00:00,OFFLINE,5Cdvk8cCiTixwuuv4TkMZg9ng6yKrYb9hDPoNsZPpump,1798340545,4.523e-05,13875,0.628,skip,"price 0.63x, needs 1.0x"
+2026-12-27T03:21:35+00:00,Bullyear,BTtBVQGg3g4RPmNEmUcD4BRpyo7WJ7FaxxDyDdq8pump,1798341087,1.218e-05,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-27T03:26:37+00:00,$1,GNgQJxeVdY65RQAP71j6Jn4CCtG5KEYMNcJxdhUapump,1798341387,7.469e-05,16721,,veto,FAIL: Creator history of rugged tokens
+2026-12-27T03:26:37+00:00,ANYONE,85Y9KVjP76oYVV1XHpmF4b3A7ETZCGrfuKc3BThRpump,1798341387,8.181e-06,0,,skip,pool $0 at first sight
+2026-12-27T03:33:40+00:00,ALTS,89nAuKv4pMhJce78eZGYDy27Wa4LdVcC6e48gLmkpump,1798341808,1.829e-05,0,,skip,pool $0 at first sight
