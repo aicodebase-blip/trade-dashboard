@@ -947,3 +947,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T19:14:49+00:00,tacocat,LhsyZuWwR85JCcuLgjU4KieE1jqTkaAUehFQh75pump,1798397076,1.471e-05,0,0.123,skip,"price 0.12x, needs 1.5x"
 2026-12-27T20:00:47+00:00,TORRENT,4aZk4ifky8hy59dZ37LDAr3Ui8qqCkDTSLjhB94STuQu,1798399842,0.0001167,23335,0.589,skip,"price 0.59x, needs 1.5x"
 2026-12-27T20:00:47+00:00,Feepipe,FPre1piACEgSvDnxwbxkE5ghnDMZNsjYAcW2romsCH68,1798399842,5.522e-06,0,0.355,skip,"price 0.35x, needs 1.5x"
+2026-12-27T20:11:52+00:00,Bee,7tz7y4Ew5mcMAre1nwUMBGTqK6ZU5cgxEVURXtcapump,1798400502,1.388e-05,0,0.535,skip,"price 0.53x, needs 1.5x"
+2026-12-27T20:13:53+00:00,Bitcoiners,CybEFhCBq1wWefhRQh3ZHio146PRA3FJ5gL8AzPZpump,1798400621,0.0001242,22313,,veto,FAIL: Creator history of rugged tokens

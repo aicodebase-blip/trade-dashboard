@@ -324,3 +324,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T19:56:43+00:00,paper,CLARK,sell,239149.183952,1.158883319e-06,0.28,0.0000,stop (-98%)
 2026-12-27T19:58:43+00:00,paper,arcpad,sell,1680384.811040,6.489567704e-06,10.90,0.0000,stop (-38%)
 2026-12-27T20:01:45+00:00,paper,FreeFilms,buy,1485845.121515,1.139347215e-05,16.93,0.0000,"7/7 gates, half size: no creator history"
+2026-12-27T20:03:42+00:00,paper,FreeFilms,sell,1485845.121515,7.93416274e-06,11.79,0.0000,stop (-30%)
+2026-12-27T20:14:47+00:00,paper,CASINU,buy,8153687.281211,2.060470863e-06,16.80,0.0000,"7/7 gates, half size: no creator history"

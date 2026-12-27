@@ -950,3 +950,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T19:51:49+00:00,Bee,7tz7y4Ew5mcMAre1nwUMBGTqK6ZU5cgxEVURXtcapump,1798400502,1.388e-05,0,,skip,pool $0 at first sight
 2026-12-27T19:53:48+00:00,Bitcoiners,CybEFhCBq1wWefhRQh3ZHio146PRA3FJ5gL8AzPZpump,1798400621,0.0001242,22313,,veto,FAIL: Creator history of rugged tokens
 2026-12-27T20:00:02+00:00,arcpad,HXTkg77UPxvnxdAt4zeS75fg5gpo5QosW4cQ3vVapump,1798400990,1.059e-05,0,,skip,pool $0 at first sight
+2026-12-27T20:04:49+00:00,CLARK,G5xXY7yXtXPpkY3j9P8qC494aqAve4CBvyc7zd92pump,1798401285,7.209e-05,16798,0.016,skip,"price 0.02x, needs 1.0x"
+2026-12-27T20:06:50+00:00,Civilia,D6QTxtvzcsjnDgU7VkfMQJkz32UKWnSesNzwzRvVpump,1798401401,1.54e-05,0,,skip,pool $0 at first sight
+2026-12-27T20:07:50+00:00,Somebody,98RaBL6e4boyqcbGswzfUEUwJa1Vor5rxuavwCXWpump,1798401461,4.198e-05,13055,0.347,skip,"price 0.35x, needs 1.0x"
+2026-12-27T20:11:52+00:00,FreeFilms,free9yV2QyvP3j9gCxtpbpmWeHjYLRh6Cmzyqze1GdV,1798401702,1.171e-05,0,,skip,pool $0 at first sight
