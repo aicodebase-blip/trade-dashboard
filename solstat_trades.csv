@@ -845,3 +845,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T16:52:38+00:00,paper,clark,buy,118487.785866,8.439688468e-05,10.00,0.2947,"deep_pool: 72m old, liq $18,911, quote +3% vs screen (testing)"
 2026-12-27T16:59:40+00:00,paper,Inufinite,buy,149715.956143,6.679314789e-05,10.00,0.2206,"deep_pool: 15m old, liq $15,950, quote +3% vs screen (testing)"
 2026-12-27T17:00:35+00:00,paper,clark,sell,118487.785866,4.020135042e-05,4.76,0.0000,deep_pool: stop -30% (-57%)
+2026-12-27T17:13:37+00:00,paper,clark,sell,123556.594077,0.0001401052459,17.31,0.0000,deep_pool: target +50% (+71%)
+2026-12-27T17:15:37+00:00,paper,Inufinite,sell,149715.956143,0.0001126062608,16.86,0.0000,deep_pool: target +50% (+79%)
