@@ -791,3 +791,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T06:12:42+00:00,paper,EARLY,buy,242308.266692,4.126974344e-05,10.00,0.4288,"deep_pool: 12m old, liq $12,001, quote +4% vs screen (testing)"
 2026-12-27T06:17:37+00:00,paper,EARLY,sell,242308.266692,1.930723645e-05,4.68,0.0000,deep_pool: stop -30% (-33%)
 2026-12-27T06:18:43+00:00,paper,TESTNET,buy,238636.006578,4.19048246e-05,10.00,0.0000,"deep_pool: 4m old, liq $12,750, quote -1% vs screen (testing)"
+2026-12-27T06:34:40+00:00,paper,GOAT,sell,459626.746105,4.820128547e-05,22.15,0.0000,runner: time limit 360m (+13%)
+2026-12-27T06:35:40+00:00,paper,TESTNET,sell,238636.006578,8.008270954e-05,19.11,0.0000,deep_pool: target +50% (+83%)
