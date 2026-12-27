@@ -816,3 +816,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T13:14:08+00:00,paper,IRA,buy,2057001.003271,4.861446341e-06,10.00,0.0000,"runner: 9m old, liq $0, quote -5% vs screen (paused)"
 2026-12-27T13:21:05+00:00,paper,IRA,sell,2056995.848420,1.849064986e-06,3.80,0.0000,fresh: stop -30% (-61%)
 2026-12-27T13:21:07+00:00,paper,IRA,sell,2057001.003271,1.849070075e-06,3.80,0.0000,runner: stop -30% (-61%)
+2026-12-27T13:37:12+00:00,paper,IRA,buy,174601.698976,5.727321131e-05,10.00,1.1879,"deep_pool: 22m old, liq $13,865, quote +15% vs screen (testing)"

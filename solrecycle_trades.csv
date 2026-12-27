@@ -291,3 +291,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T12:10:56+00:00,paper,SINK,sell,1019625.975313,1.156376091e-05,11.79,0.0000,stop (-39%)
 2026-12-27T13:14:02+00:00,paper,IRA,buy,3765529.561466,5.066002337e-06,19.08,0.0000,"7/7 gates, half size: no creator history"
 2026-12-27T13:20:01+00:00,paper,IRA,sell,3765529.561466,1.864995317e-06,7.02,0.0000,stop (-63%)
+2026-12-27T13:32:06+00:00,paper,Zvika,buy,3312716.139832,5.667507749e-06,18.77,0.4853,"7/7 gates, half size: no creator history"
+2026-12-27T13:33:03+00:00,paper,Zvika,sell,3312716.139832,3.473601273e-06,11.51,0.0000,stop (-39%)
+2026-12-27T13:36:25+00:00,paper,IRA,buy,416682.252223,4.462189008e-05,18.59,0.0000,"7/7 gates, half size: no creator history"
+2026-12-27T13:36:29+00:00,paper,PINA,buy,2284096.249529,8.140265395e-06,18.59,1.1061,"7/7 gates, half size: no creator history"
+2026-12-27T13:38:15+00:00,paper,IRA,sell,416682.252223,5.794484855e-05,24.14,0.0000,target (+30%)
