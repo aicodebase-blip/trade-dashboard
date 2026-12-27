@@ -285,3 +285,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T10:20:05+00:00,paper,QRCOW,sell,1857517.217360,5.745734091e-06,10.67,0.0000,stop (-44%)
 2026-12-27T10:23:15+00:00,paper,APPBACK,buy,4301315.999526,4.400625952e-06,18.93,0.0000,"7/7 gates, half size: no creator history"
 2026-12-27T10:28:06+00:00,paper,APPBACK,sell,4301315.999526,5.910203297e-06,25.42,0.0000,target (+34%)
+2026-12-27T11:02:11+00:00,paper,CIRCUIT,buy,2546505.180523,7.496867547e-06,19.09,0.3383,"7/7 gates, half size: no creator history"
