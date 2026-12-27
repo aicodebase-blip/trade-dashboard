@@ -195,3 +195,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T05:48:24+00:00,paper,Cryptokoin,sell,91090.942024,1.323715589e-05,1.21,0.0000,time limit 360 min (-93.0%)
 2026-12-27T09:52:53+00:00,paper,$250,sell,64429.849115,1.137500724e-06,0.07,0.0000,time limit 360 min (-99.6%)
 2026-12-27T10:04:46+00:00,paper,ROLLY,sell,386545.399651,1.31476665e-06,0.51,0.0000,time limit 360 min (-97.0%)
+2026-12-27T14:40:16+00:00,paper,UASF,buy,242258.722951,6.395318664e-05,15.49,0.0000,"1.93x after 10 min, sell at +50%"
