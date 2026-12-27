@@ -752,3 +752,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T00:26:43+00:00,paper,STG,buy,549510.871609,1.819800211e-05,10.00,3.2080,"surge: 3m old, liq $0, quote +48% vs screen (paused)"
 2026-12-27T00:32:39+00:00,paper,STG,sell,549510.871609,1.077095888e-05,5.92,0.0000,surge: stop -30% (-43%)
 2026-12-27T00:33:44+00:00,paper,GOAT,buy,459626.746105,2.175678436e-05,10.00,0.0537,"runner: 20m old, liq $0, quote +5% vs screen (paused)"
+2026-12-27T00:53:46+00:00,paper,TORRES,buy,120429.542885,8.30361036e-05,10.00,0.6041,"deep_pool: 18m old, liq $28,913, quote +6% vs screen (testing)"
