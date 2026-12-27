@@ -822,3 +822,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T13:45:08+00:00,paper,IRA,sell,174601.698976,4.102832356e-05,7.16,0.0000,deep_pool: stop -30% (-30%)
 2026-12-27T13:50:08+00:00,paper,LAYER,sell,964480.077762,1.76022008e-05,16.98,0.0000,surge: target +50% (+73%)
 2026-12-27T13:54:08+00:00,paper,LAYER,sell,964480.077762,5.768090112e-06,5.56,0.0000,runner: stop -30% (-33%)
+2026-12-27T14:14:17+00:00,paper,SHEAF,buy,1430197.002901,6.992043739e-06,10.00,1.5104,"surge: 2m old, liq $0, quote +18% vs screen (testing)"
+2026-12-27T14:24:18+00:00,paper,NEWYEARINU,buy,474080.758331,2.109345259e-05,10.00,0.0000,"survivor: 116m old, liq $0, quote -0% vs screen (paused)"
+2026-12-27T14:26:19+00:00,paper,ai/acc,buy,350154.971247,2.855878346e-05,10.00,1.1761,"fresh: 8m old, liq $9,505, quote +13% vs screen (paused)"
+2026-12-27T14:27:19+00:00,paper,GenZ,buy,135926.050176,7.356941504e-05,10.00,0.8440,"deep_pool: 15m old, liq $16,814, quote +5% vs screen (testing)"

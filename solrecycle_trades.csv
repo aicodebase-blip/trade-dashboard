@@ -297,3 +297,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T13:36:29+00:00,paper,PINA,buy,2284096.249529,8.140265395e-06,18.59,1.1061,"7/7 gates, half size: no creator history"
 2026-12-27T13:38:15+00:00,paper,IRA,sell,416682.252223,5.794484855e-05,24.14,0.0000,target (+30%)
 2026-12-27T13:57:05+00:00,paper,PINA,sell,2284096.249529,5.345719123e-06,12.21,0.0000,stop (-34%)
+2026-12-27T14:14:11+00:00,paper,SHEAF,buy,2741906.112010,6.773521628e-06,18.57,2.2964,"7/7 gates, half size: no creator history"
+2026-12-27T14:28:09+00:00,paper,SHEAF,sell,2741906.112010,2.669028297e-06,7.32,0.0000,stop (-61%)
