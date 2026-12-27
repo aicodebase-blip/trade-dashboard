@@ -949,3 +949,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T20:00:47+00:00,Feepipe,FPre1piACEgSvDnxwbxkE5ghnDMZNsjYAcW2romsCH68,1798399842,5.522e-06,0,0.355,skip,"price 0.35x, needs 1.5x"
 2026-12-27T20:11:52+00:00,Bee,7tz7y4Ew5mcMAre1nwUMBGTqK6ZU5cgxEVURXtcapump,1798400502,1.388e-05,0,0.535,skip,"price 0.53x, needs 1.5x"
 2026-12-27T20:13:53+00:00,Bitcoiners,CybEFhCBq1wWefhRQh3ZHio146PRA3FJ5gL8AzPZpump,1798400621,0.0001242,22313,,veto,FAIL: Creator history of rugged tokens
+2026-12-27T20:19:55+00:00,arcpad,HXTkg77UPxvnxdAt4zeS75fg5gpo5QosW4cQ3vVapump,1798400990,1.059e-05,0,0.924,skip,"price 0.92x, needs 1.5x"
+2026-12-27T20:24:58+00:00,CLARK,G5xXY7yXtXPpkY3j9P8qC494aqAve4CBvyc7zd92pump,1798401285,7.209e-05,16798,0.016,skip,"price 0.02x, needs 1.5x"
+2026-12-27T20:26:43+00:00,Civilia,D6QTxtvzcsjnDgU7VkfMQJkz32UKWnSesNzwzRvVpump,1798401401,1.54e-05,0,0.834,skip,"price 0.83x, needs 1.5x"
+2026-12-27T20:27:44+00:00,Somebody,98RaBL6e4boyqcbGswzfUEUwJa1Vor5rxuavwCXWpump,1798401461,4.198e-05,13055,0.180,skip,"price 0.18x, needs 1.5x"
+2026-12-27T20:31:46+00:00,FreeFilms,free9yV2QyvP3j9gCxtpbpmWeHjYLRh6Cmzyqze1GdV,1798401702,1.171e-05,0,0.700,skip,"price 0.70x, needs 1.5x"

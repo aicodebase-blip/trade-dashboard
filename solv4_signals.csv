@@ -62,3 +62,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T20:01:49+00:00,Civilia,D6QTxtvzcsjnDgU7VkfMQJkz32UKWnSesNzwzRvVpump,1798401401,1.54e-05,0,1.454,skip,"pool $0, needs $20,000"
 2026-12-27T20:02:49+00:00,Somebody,98RaBL6e4boyqcbGswzfUEUwJa1Vor5rxuavwCXWpump,1798401461,4.198e-05,13055,1.317,skip,"pool $15,257, needs $20,000"
 2026-12-27T20:06:51+00:00,FreeFilms,free9yV2QyvP3j9gCxtpbpmWeHjYLRh6Cmzyqze1GdV,1798401702,1.171e-05,0,1.037,skip,"pool $0, needs $20,000"
+2026-12-27T20:19:56+00:00,CASINU,9DWRWqdNbB8JS72DjgFTgaWo1wi9ANNYzQv39LXvcinu,1798402484,5.877e-06,0,0.319,skip,"price 0.32x, needs 1.0-2.0x"
+2026-12-27T20:19:56+00:00,DOVUKA,J9Y6TCvkp9e3EuYyWsVpaf1u5sk7dkDh7Xkbtnyjpump,1798402484,6.039e-06,0,1.208,skip,"pool $0, needs $20,000"
