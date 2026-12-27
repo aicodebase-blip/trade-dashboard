@@ -861,3 +861,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T18:20:48+00:00,paper,minecat,buy,107858.317079,9.271422242e-05,10.00,1.8901,"survivor: 129m old, liq $21,802, quote +23% vs screen (paused)"
 2026-12-27T18:20:49+00:00,paper,minecat,buy,107852.411818,9.271929882e-05,10.00,1.8906,"deep_pool: 129m old, liq $21,802, quote +23% vs screen (testing)"
 2026-12-27T18:23:43+00:00,paper,minecat,sell,107852.411818,0.0001653391769,17.83,0.0000,deep_pool: target +50% (+69%)
+2026-12-27T18:29:43+00:00,paper,minecat,sell,107858.317079,0.0002158108121,23.28,0.0000,survivor: target +100% (+111%)
+2026-12-27T18:41:53+00:00,paper,clark,buy,2978922.998393,3.356917921e-06,10.00,0.0000,"fresh: 10m old, liq $0, quote -16% vs screen (paused)"
