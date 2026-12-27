@@ -956,3 +956,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T20:11:52+00:00,FreeFilms,free9yV2QyvP3j9gCxtpbpmWeHjYLRh6Cmzyqze1GdV,1798401702,1.171e-05,0,,skip,pool $0 at first sight
 2026-12-27T20:24:58+00:00,CASINU,9DWRWqdNbB8JS72DjgFTgaWo1wi9ANNYzQv39LXvcinu,1798402484,5.877e-06,0,,skip,pool $0 at first sight
 2026-12-27T20:24:58+00:00,DOVUKA,J9Y6TCvkp9e3EuYyWsVpaf1u5sk7dkDh7Xkbtnyjpump,1798402484,6.039e-06,0,,skip,pool $0 at first sight
+2026-12-27T21:00:59+00:00,bacteria,6DDRce8xnHaoYBbEdWpHjF275rXpVJEVUjvNhJinfctd,1798404647,9.484e-06,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-27T21:02:59+00:00,Pumpdit,GbajNrWvBpLZSvEcNngbmKMvGvSVN9XEevsuAZgnpump,1798404771,1.885e-05,0,,skip,pool $0 at first sight
+2026-12-27T21:04:02+00:00,OTTO,2KpTXKLC4EPnhvAuQ7Xe8jheUk1fqLsfnK47vcTGpump,1798404828,1.037e-05,0,,skip,pool $0 at first sight
+2026-12-27T21:06:01+00:00,RUTCHY,92Q7ktQq5zUVFMY2NLe68iHMyF9Utz8M2YSwcMeUYqPX,1798404948,2.167e-05,9786,,skip,"pool $9,786 at first sight"

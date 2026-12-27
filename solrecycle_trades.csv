@@ -326,3 +326,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T20:01:45+00:00,paper,FreeFilms,buy,1485845.121515,1.139347215e-05,16.93,0.0000,"7/7 gates, half size: no creator history"
 2026-12-27T20:03:42+00:00,paper,FreeFilms,sell,1485845.121515,7.93416274e-06,11.79,0.0000,stop (-30%)
 2026-12-27T20:14:47+00:00,paper,CASINU,buy,8153687.281211,2.060470863e-06,16.80,0.0000,"7/7 gates, half size: no creator history"
+2026-12-27T20:52:54+00:00,paper,Pumpdit,buy,977123.522352,1.713198414e-05,16.74,0.0000,"7/7 gates, half size: no creator history"
+2026-12-27T20:53:53+00:00,paper,OTTO,buy,1421873.214174,1.174785361e-05,16.70,1.9591,"7/7 gates, half size: no creator history"
+2026-12-27T20:55:52+00:00,paper,Pumpdit,sell,977123.522352,2.617977811e-05,25.58,0.0000,target (+53%)
+2026-12-27T20:58:54+00:00,paper,RUSHPAD,buy,85092.683889,0.000198543907,16.89,0.0000,"7/7 gates, half size: no creator history"
