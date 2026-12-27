@@ -767,3 +767,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T02:10:07+00:00,paper,QPUMP,buy,91462.428254,0.0001093345124,10.00,7.7592,"survivor: 83m old, liq $0, quote +346% vs screen (paused)"
 2026-12-27T02:11:02+00:00,paper,QPUMP,sell,91462.428254,9.467814452e-05,8.66,0.0000,survivor: stop -10% (-78%)
 2026-12-27T02:58:15+00:00,paper,sapijiju,buy,203415.722755,4.916040837e-05,10.00,0.0000,"deep_pool: 15m old, liq $14,650, quote -4% vs screen (testing)"
+2026-12-27T03:02:15+00:00,paper,OFFLINE,buy,215363.590624,4.643310399e-05,10.00,2.3826,"deep_pool: 15m old, liq $12,193, quote +28% vs screen (testing)"
+2026-12-27T03:09:10+00:00,paper,sapijiju,sell,203415.722755,8.214655079e-05,16.71,0.0000,deep_pool: target +50% (+70%)
+2026-12-27T03:13:11+00:00,paper,OFFLINE,sell,215363.590624,3.288385924e-05,7.08,0.0000,deep_pool: stop -30% (-37%)
+2026-12-27T03:16:21+00:00,paper,ANYONE,buy,557025.294437,1.795250611e-05,10.00,5.4430,"runner: 6m old, liq $0, quote +119% vs screen (paused)"
+2026-12-27T03:17:12+00:00,paper,ANYONE,sell,557025.294437,1.741805641e-05,9.70,0.0000,runner: stop -30% (-35%)
