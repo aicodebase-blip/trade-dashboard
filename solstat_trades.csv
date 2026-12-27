@@ -884,3 +884,12 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T20:26:57+00:00,paper,DOVUKA,sell,1395239.070672,4.108301667e-06,5.73,0.0000,runner: stop -30% (-32%)
 2026-12-27T20:59:07+00:00,paper,RUSHPAD,buy,50993.019442,0.000196105273,10.00,0.0000,"deep_pool: 29m old, liq $32,118, quote -5% vs screen (testing)"
 2026-12-27T21:30:06+00:00,paper,RUSHPAD,sell,50993.019442,0.000162050553,8.26,0.0000,deep_pool: time limit 30m (-17%)
+2026-12-27T21:39:17+00:00,paper,SCOOP,buy,312917.988460,3.195725516e-05,10.00,0.0000,"deep_pool: 19m old, liq $13,982, quote -30% vs screen (testing)"
+2026-12-27T21:39:17+00:00,paper,SCOOP,buy,304250.828548,3.286761797e-05,10.00,0.0000,"runner: 19m old, liq $13,982, quote -30% vs screen (paused)"
+2026-12-27T21:41:13+00:00,paper,FABU,buy,573818.091843,1.742712567e-05,10.00,3.4240,"surge: 3m old, liq $0, quote +52% vs screen (paused)"
+2026-12-27T21:41:14+00:00,paper,FABU,buy,573795.972033,1.742779749e-05,10.00,3.4243,"fresh: 3m old, liq $0, quote +52% vs screen (paused)"
+2026-12-27T21:44:07+00:00,paper,FABU,sell,573818.091843,9.517650415e-06,5.46,0.0000,surge: stop -30% (-65%)
+2026-12-27T21:44:08+00:00,paper,FABU,sell,573795.972033,9.539488367e-06,5.47,0.0000,fresh: stop -30% (-65%)
+2026-12-27T21:49:13+00:00,paper,CUSTOS,buy,700215.277615,1.428132222e-05,10.00,0.0000,"survivor: 76m old, liq $0, quote -3% vs screen (testing)"
+2026-12-27T21:52:09+00:00,paper,SCOOP,sell,312917.988460,2.191397188e-05,6.86,0.0000,deep_pool: stop -30% (-32%)
+2026-12-27T21:52:09+00:00,paper,SCOOP,sell,304250.828548,2.196433131e-05,6.68,0.0000,runner: stop -30% (-34%)
