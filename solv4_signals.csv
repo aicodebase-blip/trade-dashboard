@@ -3,3 +3,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T11:06:58+00:00,CIRCUIT,2osB66YQz2o9Vts2aPAFLskDXQBQEFTNKSpYCuFUpump,1798369303,6.342e-06,0,1.028,skip,"pool $0, needs $20,000"
 2026-12-27T11:09:59+00:00,Ocean,DQsMdXCL4kF54nC3pHfAaxpxh3ie6J3s6PXUtjkeXuiH,1798369486,1.202e-05,0,1.213,skip,"pool $0, needs $20,000"
 2026-12-27T11:10:45+00:00,BridgePad,6oC6iDrZ5E1q2VepEtfTCAuPWmSqjuUEZZJ1rqhNpump,1798369543,8.668e-06,0,2.090,skip,"price 2.09x, needs 1.0-2.0x"
+2026-12-27T11:59:06+00:00,AFTERPAD,EkuGodRUaHvtKY6NNCqiyLaw7xQoAMAtjo6XxPw4pump,1798372431,9.321e-06,0,0.762,skip,"price 0.76x, needs 1.0-2.0x"
