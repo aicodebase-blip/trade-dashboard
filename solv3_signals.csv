@@ -928,3 +928,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-27T16:28:32+00:00,CLAUDIA,EyM46st9ZBS811q2waauvBeRrW8WTUeTRoNMg8S2pump,1798388302,4.673e-05,13136,,veto,FAIL: Creator history of rugged tokens
 2026-12-27T16:39:37+00:00,oracle,7bRtEPhED4Xn5MpDxeJyYgoxKoE7kpJLzhXknhwopump,1798388963,1.407e-05,0,,skip,pool $0 at first sight
 2026-12-27T16:48:41+00:00,SEND,GLX72EkKtUM5yTbhEu4WtrvcXhhPQzkDwpXHHBkTpump,1798389508,3.091e-06,0,,skip,pool $0 at first sight
+2026-12-27T16:50:27+00:00,ADIT,14ewQbPx11xvtDAbc2MU2PfZUTEB2HDgrMgTJJP6adit,1798389624,0.00152,0,,skip,pool $0 at first sight
+2026-12-27T16:54:29+00:00,clark,DRxutXhkKTa36F2Et6utGBDWA41zydb7pxQhPbhDpump,1798389865,8.398e-05,18395,0.959,skip,"price 0.96x, needs 1.0x"
+2026-12-27T17:02:32+00:00,clark,2bcKjAZC6PmNe9qBzZzifs6S3MDAb6Sm6Umv9DtXpump,1798390346,8.208e-05,18931,0.325,skip,"price 0.32x, needs 1.0x"
