@@ -1017,3 +1017,13 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T17:29:34+00:00,paper,MARVIN,sell,298246.195527,2.211642629e-05,6.60,0.0000,deep_pool: stop -30% (-38%)
 2026-12-28T17:29:34+00:00,paper,MARVIN,sell,297902.210742,2.157381103e-05,6.43,0.0000,runner: stop -30% (-38%)
 2026-12-28T17:38:34+00:00,paper,FINAL,sell,4138650.825364,1.818155316e-06,7.52,0.0000,runner: time limit 360m (-23%)
+2026-12-28T17:40:41+00:00,paper,FNDR,buy,1771140.468873,5.64607956e-06,10.00,1.9006,"surge: 7m old, liq $0, quote +23% vs screen (paused)"
+2026-12-28T17:40:48+00:00,paper,STACKS,buy,1954033.947786,5.117618356e-06,10.00,0.0000,"fresh: 5m old, liq $0, quote -13% vs screen (paused)"
+2026-12-28T17:40:49+00:00,paper,STACKS,buy,1954033.947786,5.117618356e-06,10.00,0.0000,"runner: 5m old, liq $0, quote -13% vs screen (paused)"
+2026-12-28T17:40:57+00:00,paper,CUBA,buy,182579.897755,5.477054223e-05,10.00,0.0000,"deep_pool: 13m old, liq $14,704, quote +1% vs screen (testing)"
+2026-12-28T17:45:35+00:00,paper,STACKS,sell,1954033.947786,1.714921588e-06,3.35,0.0000,fresh: stop -30% (-41%)
+2026-12-28T17:45:35+00:00,paper,STACKS,sell,1954033.947786,1.714832029e-06,3.35,0.0000,runner: stop -30% (-41%)
+2026-12-28T17:46:40+00:00,paper,FOX,buy,195385.505906,5.118086909e-05,10.00,0.0000,"survivor: 163m old, liq $16,139, quote -0% vs screen (testing)"
+2026-12-28T17:46:41+00:00,paper,FOX,buy,195382.254467,5.118172081e-05,10.00,0.0000,"deep_pool: 163m old, liq $16,139, quote -0% vs screen (testing)"
+2026-12-28T17:49:38+00:00,paper,FNDR,sell,1771140.468873,2.046298452e-06,3.62,0.0000,surge: stop -30% (-31%)
+2026-12-28T17:53:35+00:00,paper,CUBA,sell,182579.897755,1.151725916e-06,0.21,0.0000,deep_pool: stop -30% (-98%)
