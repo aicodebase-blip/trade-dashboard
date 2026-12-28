@@ -931,3 +931,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T06:16:44+00:00,paper,UNREDACTED,sell,465100.508285,1.290384313e-05,6.00,0.0000,survivor: stop -10% (-42%)
 2026-12-28T06:16:47+00:00,paper,SI,sell,174621.577903,8.475806471e-05,14.80,0.0000,deep_pool: target +50% (+51%)
 2026-12-28T06:26:48+00:00,paper,SI,sell,168940.802398,6.333922207e-05,10.70,0.0000,survivor: time limit 15m (+7%)
+2026-12-28T07:49:22+00:00,paper,CIGARS,buy,1298310.462263,7.702317967e-06,10.00,0.0000,"runner: 13m old, liq $0, quote -8% vs screen (paused)"
+2026-12-28T07:51:14+00:00,paper,EQUA,buy,2078241.079274,4.811761301e-06,10.00,2.1255,"survivor: 151m old, liq $0, quote +27% vs screen (testing)"
