@@ -206,3 +206,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T20:58:28+00:00,paper,Burt,sell,210150.949485,1.297405511e-06,0.27,0.0000,time limit 360 min (-98.2%)
 2026-12-27T21:09:09+00:00,paper,RUSHPAD,buy,54011.132930,0.000266176449,14.38,0.2526,"1.26x after 10 min, sell at +50%"
 2026-12-27T21:48:46+00:00,paper,RUSHPAD,sell,54011.132930,0.000415716738,22.45,0.0000,target (+56.2%)
+2026-12-28T00:30:57+00:00,paper,minecat,sell,71318.900564,0.0002105971893,15.02,0.0000,time limit 360 min (+1.6%)
