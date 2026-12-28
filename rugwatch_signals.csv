@@ -862,3 +862,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T10:20:30+00:00,PAIR,9epi3LyDsMuyRfXUUHEc7JCPbos68h3dK9N2jFdrpump,1798452620,9.209e-06,0,,veto,not a rug creator
 2026-12-28T10:23:30+00:00,VOID,14DSg5KWcRSrihZpWtAA3poaupuJDxtEFFRLMhpRpump,1798452798,5.426e-06,0,,veto,not a rug creator
 2026-12-28T10:36:50+00:00,PERCPAD,BjwJXS9ahXpxqQngFD2eQwPmy4AZXavh52xm3bmkpump,1798453600,1.019e-05,0,,veto,not a rug creator
+2026-12-28T11:53:08+00:00,FINAL,BkExmomCbEeAwUGDGvU1zUAPv9UhNivAr51RSNPrpump,1798457858,6.55e-06,0,,missed,6 min late
+2026-12-28T11:53:08+00:00,CUBA,E9TE8TAoYE6ndYjLnasgFVyCcF6BkJDahoS7F9vqpump,1798457858,5.11e-06,0,,missed,6 min late
+2026-12-28T12:06:43+00:00,Grug,H6SnRX8e6ay36dhhdkt6csugXT7gWvHa6z1oXndPpump,1798458820,7.053e-06,0,,veto,not a rug creator
+2026-12-28T12:06:58+00:00,WORK,3Cs9b3os6ZMTz79TdUTFyzb69UqxRXm6yirPXqhfv3ai,1798458820,2.126e-05,8394,,veto,FAIL: error: The read operation timed out

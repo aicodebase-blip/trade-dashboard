@@ -951,3 +951,12 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T09:51:24+00:00,paper,GOGE,sell,331076.508785,1.145109333e-05,3.79,0.0000,runner: stop -30% (-54%)
 2026-12-28T10:10:43+00:00,paper,PAIR,buy,1219493.368213,8.200126594e-06,10.00,0.0000,"fresh: 8m old, liq $0, quote -11% vs screen (paused)"
 2026-12-28T10:21:26+00:00,paper,PAIR,sell,1219493.368213,6.945346503e-06,8.47,0.0000,fresh: time limit 10m (-13%)
+2026-12-28T11:37:49+00:00,paper,FINAL,buy,4138650.825364,2.416246362e-06,10.00,0.0000,"runner: 8m old, liq $0, quote -63% vs screen (paused)"
+2026-12-28T11:37:58+00:00,paper,CUBA,buy,1800773.764682,5.553168419e-06,10.00,0.7980,"survivor: 61m old, liq $0, quote +9% vs screen (testing)"
+2026-12-28T11:53:10+00:00,paper,CUBA,sell,1800773.764682,5.47942623e-06,9.87,0.0000,survivor: time limit 15m (+0%)
+2026-12-28T12:07:12+00:00,paper,Peace,buy,782477.307406,1.277992333e-05,10.00,0.2347,"runner: 15m old, liq $0, quote +2% vs screen (paused)"
+2026-12-28T12:07:18+00:00,paper,GRUG,buy,1364151.554947,7.330563795e-06,10.00,0.3391,"survivor: 34m old, liq $0, quote +4% vs screen (testing)"
+2026-12-28T12:07:24+00:00,paper,QAUTH,buy,645507.722317,1.549168144e-05,10.00,0.3690,"survivor: 83m old, liq $0, quote +4% vs screen (testing)"
+2026-12-28T12:07:35+00:00,paper,SONA,buy,694535.528537,1.439811153e-05,10.00,0.6863,"survivor: 322m old, liq $0, quote +7% vs screen (testing)"
+2026-12-28T12:09:59+00:00,paper,QAUTH,sell,645507.722317,1.322399827e-05,8.54,0.0000,survivor: stop -10% (-11%)
+2026-12-28T12:10:59+00:00,paper,Peace,sell,782477.307406,7.212114583e-06,5.64,0.0000,runner: stop -30% (-31%)
