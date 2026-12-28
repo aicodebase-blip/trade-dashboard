@@ -399,3 +399,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T18:20:54+00:00,paper,QUCARD,buy,2386659.440307,6.582596773e-06,15.71,0.0000,"7/7 gates, half size: no creator history"
 2026-12-28T18:24:56+00:00,paper,Hero,buy,379176.872207,4.206788462e-05,15.95,0.0674,"7/7 gates, half size: no creator history"
 2026-12-28T18:25:00+00:00,paper,WAR,buy,102224.168555,0.0001560410726,15.95,0.9651,"7/7 gates, half size: no creator history"
+2026-12-28T18:28:54+00:00,paper,swarmd,sell,973600.272566,5.190308736e-06,5.05,0.0000,stop (-68%)
+2026-12-28T18:29:53+00:00,paper,Hero,sell,379176.872207,2.011480277e-05,7.63,0.0000,stop (-52%)
+2026-12-28T18:31:52+00:00,paper,QUCARD,sell,2386659.440307,2.173946945e-06,5.19,0.0000,stop (-67%)
+2026-12-28T18:34:51+00:00,paper,WAR,sell,102224.168555,0.0002046349244,20.92,0.0000,target (+31%)

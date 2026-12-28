@@ -1035,3 +1035,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T18:24:45+00:00,paper,Hero,buy,252143.106936,3.966001737e-05,10.00,0.0000,"deep_pool: 12m old, liq $13,531, quote -5% vs screen (testing)"
 2026-12-28T18:24:51+00:00,paper,WAR,buy,64320.929444,0.0001554703902,10.00,0.5706,"deep_pool: 9m old, liq $24,256, quote +4% vs screen (testing)"
 2026-12-28T18:25:39+00:00,paper,PQPAY,sell,518775.749047,1.40179201e-05,7.27,0.0000,runner: stop -30% (-32%)
+2026-12-28T18:29:39+00:00,paper,swarmd,sell,633696.518698,4.428809244e-06,2.81,0.0000,fresh: stop -30% (-73%)
+2026-12-28T18:30:40+00:00,paper,Hero,sell,252143.106936,2.246521854e-05,5.66,0.0000,deep_pool: stop -30% (-38%)
