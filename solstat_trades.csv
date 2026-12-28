@@ -914,3 +914,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T01:54:16+00:00,paper,Quant,sell,119079.458836,9.092496813e-05,10.83,0.0000,"runner: target +100% (+157%), sold 50%"
 2026-12-28T01:56:43+00:00,paper,Quant,sell,119079.458836,6.947851528e-05,8.27,0.0000,runner: trail -30% from peak (+77%)
 2026-12-28T02:48:13+00:00,paper,SIF,buy,1729323.087029,5.782609435e-06,10.00,3.2401,"surge: 13m old, liq $0, quote +57% vs screen (paused)"
+2026-12-28T03:04:15+00:00,paper,SIF,sell,1729323.087029,6.579176029e-06,11.38,0.0000,surge: time limit 15m (+6%)
