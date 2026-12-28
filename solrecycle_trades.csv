@@ -386,3 +386,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T15:26:44+00:00,paper,Peace ,buy,1263444.692612,1.296177701e-05,16.38,1.8469,"7/7 gates, half size: no creator history"
 2026-12-28T15:28:37+00:00,paper,Peace ,sell,1263444.692612,3.303551018e-06,4.17,0.0000,stop (-75%)
 2026-12-28T15:30:40+00:00,paper,SWARM,buy,476459.678877,3.374129233e-05,16.08,1.3538,"7/7 gates, half size: no creator history"
+2026-12-28T15:32:38+00:00,paper,SWARM,sell,476459.678877,1.407724157e-05,6.71,0.0000,stop (-58%)
+2026-12-28T15:36:37+00:00,paper,WSS,sell,1366601.366079,8.386033619e-06,11.46,0.0000,stop (-30%)

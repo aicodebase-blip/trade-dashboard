@@ -989,3 +989,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T15:25:21+00:00,paper,WSS,sell,830612.894846,1.056012741e-05,8.77,0.0000,survivor: stop -10% (-11%)
 2026-12-28T15:26:20+00:00,paper,HOPE,sell,635402.734827,1.495847197e-05,9.50,0.0000,survivor: time limit 15m (-5%)
 2026-12-28T15:30:25+00:00,paper,SWARM,buy,300630.521907,3.326342228e-05,10.00,0.7105,"deep_pool: 2m old, liq $10,426, quote +8% vs screen (testing)"
+2026-12-28T15:33:21+00:00,paper,SWARM,sell,300630.521907,1.565332412e-05,4.71,0.0000,deep_pool: stop -30% (-53%)
