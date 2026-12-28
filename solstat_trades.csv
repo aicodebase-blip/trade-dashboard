@@ -990,3 +990,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T15:26:20+00:00,paper,HOPE,sell,635402.734827,1.495847197e-05,9.50,0.0000,survivor: time limit 15m (-5%)
 2026-12-28T15:30:25+00:00,paper,SWARM,buy,300630.521907,3.326342228e-05,10.00,0.7105,"deep_pool: 2m old, liq $10,426, quote +8% vs screen (testing)"
 2026-12-28T15:33:21+00:00,paper,SWARM,sell,300630.521907,1.565332412e-05,4.71,0.0000,deep_pool: stop -30% (-53%)
+2026-12-28T15:50:30+00:00,paper,Cigar,buy,162335.988697,6.160063508e-05,10.00,0.5959,"deep_pool: 16m old, liq $14,748, quote +6% vs screen (testing)"
+2026-12-28T16:01:31+00:00,paper,DEPTH,buy,1784794.929063,5.602884588e-06,10.00,1.8274,"runner: 7m old, liq $0, quote +22% vs screen (paused)"
+2026-12-28T16:01:38+00:00,paper,NUKE,buy,42127.425360,0.0002373750571,10.00,0.2517,"fresh: 5m old, liq $30,366, quote +2% vs screen (paused)"
+2026-12-28T16:01:38+00:00,paper,NUKE,buy,42125.743022,0.0002373845369,10.00,0.2521,"deep_pool: 5m old, liq $30,366, quote +2% vs screen (testing)"

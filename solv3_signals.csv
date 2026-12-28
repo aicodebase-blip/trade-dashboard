@@ -1022,3 +1022,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T15:30:34+00:00,WSS,2zBi1HJ8ZEWku9byzpvn54tqGJqoJQw4bp4pRPsHpump,1798471230,1.25e-05,0,,skip,pool $0 at first sight
 2026-12-28T15:36:36+00:00,Peace ,HZpG7zL7PiEc2J3wJoXQUGDxErYrT6acWQFezbGkpump,1798471594,1.15e-05,5982,,skip,"pool $5,982 at first sight"
 2026-12-28T15:40:38+00:00,SWARM,3VoWcdBsK8iymPXQ8W9ooTVaPbdKUBqcvtbtYMnapump,1798471831,3.08e-05,10410,0.763,skip,"price 0.76x, needs 1.0x"
+2026-12-28T16:00:48+00:00,Cigar,A8BtCfFrQmKZeh4ADGX3dPitn5jB7FEQ9snC4t59pump,1798473033,5.215e-05,13921,1.154,bought,"$15.18, round trip -3.2%"
