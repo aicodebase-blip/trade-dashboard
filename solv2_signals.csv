@@ -999,3 +999,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T11:21:40+00:00,PERCPAD,BjwJXS9ahXpxqQngFD2eQwPmy4AZXavh52xm3bmkpump,1798453600,1.019e-05,0,,missed,25 min late
 2026-12-28T12:07:46+00:00,FINAL,BkExmomCbEeAwUGDGvU1zUAPv9UhNivAr51RSNPrpump,1798457858,6.55e-06,0,,veto,FAIL: round trip loses 10.7%
 2026-12-28T12:07:46+00:00,CUBA,E9TE8TAoYE6ndYjLnasgFVyCcF6BkJDahoS7F9vqpump,1798457858,5.11e-06,0,1.142,skip,"price 1.14x, needs 1.5x"
+2026-12-28T12:23:50+00:00,Grug,H6SnRX8e6ay36dhhdkt6csugXT7gWvHa6z1oXndPpump,1798458820,7.053e-06,0,0.371,skip,"price 0.37x, needs 1.5x"
+2026-12-28T12:23:50+00:00,WORK,3Cs9b3os6ZMTz79TdUTFyzb69UqxRXm6yirPXqhfv3ai,1798458820,2.126e-05,8394,,veto,FAIL: error: The read operation timed out
