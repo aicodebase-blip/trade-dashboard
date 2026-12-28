@@ -1055,3 +1055,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T19:36:09+00:00,paper,GPROINU,buy,39753.425668,0.0002515506483,10.00,0.0000,"deep_pool: 20m old, liq $33,090, quote -2% vs screen (testing)"
 2026-12-28T19:36:10+00:00,paper,GPROINU,buy,39528.803105,0.0002529800858,10.00,0.0000,"runner: 20m old, liq $33,090, quote -2% vs screen (paused)"
 2026-12-28T19:39:02+00:00,paper,PEAR,sell,1920073.875038,2.170268579e-06,4.17,0.0000,fresh: stop -30% (-60%)
+2026-12-28T19:49:02+00:00,paper,EDGER,sell,418465.348354,2.79992096e-05,11.72,0.0000,surge: time limit 15m (+28%)
+2026-12-28T19:54:08+00:00,paper,FIRM,buy,788278.229427,1.268587616e-05,10.00,0.0000,"runner: 7m old, liq $0, quote -9% vs screen (paused)"
+2026-12-28T19:59:09+00:00,paper,PUPPYBOWL,buy,501356.761315,1.994587641e-05,10.00,0.0000,"fresh: 5m old, liq $8,244, quote -4% vs screen (paused)"
+2026-12-28T20:00:04+00:00,paper,FIRM,sell,788278.229427,6.543051435e-06,5.16,0.0000,runner: stop -30% (-45%)
