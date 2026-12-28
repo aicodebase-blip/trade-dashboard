@@ -1013,3 +1013,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T17:21:40+00:00,paper,MARVIN,buy,298246.195527,3.352934639e-05,10.00,0.2086,"deep_pool: 17m old, liq $10,862, quote +2% vs screen (testing)"
 2026-12-28T17:21:40+00:00,paper,MARVIN,buy,297902.210742,3.35680624e-05,10.00,0.2199,"runner: 17m old, liq $10,862, quote +2% vs screen (paused)"
 2026-12-28T17:23:32+00:00,paper,FORMULA,sell,996070.536442,4.945900737e-06,4.93,0.0000,fresh: stop -30% (-47%)
+2026-12-28T17:28:39+00:00,paper,BULLY,buy,97008.453175,0.0001030838002,10.00,0.0000,"deep_pool: 4m old, liq $21,707, quote -14% vs screen (testing)"
+2026-12-28T17:29:34+00:00,paper,MARVIN,sell,298246.195527,2.211642629e-05,6.60,0.0000,deep_pool: stop -30% (-38%)
+2026-12-28T17:29:34+00:00,paper,MARVIN,sell,297902.210742,2.157381103e-05,6.43,0.0000,runner: stop -30% (-38%)
+2026-12-28T17:38:34+00:00,paper,FINAL,sell,4138650.825364,1.818155316e-06,7.52,0.0000,runner: time limit 360m (-23%)
