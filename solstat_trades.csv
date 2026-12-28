@@ -940,3 +940,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T09:01:18+00:00,paper,PARENT,buy,909964.325680,1.09894418e-05,10.00,0.0000,"fresh: 9m old, liq $0, quote -22% vs screen (paused)"
 2026-12-28T09:05:17+00:00,paper,BAMBI,buy,612936.678427,1.6314899e-05,10.00,0.0000,"runner: 7m old, liq $8,241, quote -17% vs screen (paused)"
 2026-12-28T09:12:32+00:00,paper,PARENT,sell,909964.325680,1.448643384e-05,13.18,0.0000,fresh: time limit 10m (+22%)
+2026-12-28T09:25:21+00:00,paper,BAMBI,sell,612936.678427,9.166534159e-06,5.62,0.0000,runner: stop -30% (-38%)
+2026-12-28T09:27:27+00:00,paper,Miguel,buy,868886.702625,1.150898037e-05,10.00,0.0000,"survivor: 36m old, liq $6,008, quote -3% vs screen (testing)"
+2026-12-28T09:33:28+00:00,paper,WRAW,buy,410074.045554,2.438583985e-05,10.00,1.7862,"surge: 3m old, liq $8,213, quote +22% vs screen (paused)"
+2026-12-28T09:35:22+00:00,paper,WRAW,sell,410074.045554,1.305453017e-05,5.35,0.0000,surge: stop -30% (-51%)

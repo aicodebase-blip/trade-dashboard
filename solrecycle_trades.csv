@@ -356,3 +356,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T09:01:26+00:00,paper,PARENT,buy,1539263.140159,1.081896675e-05,16.65,0.0000,"7/7 gates, half size: no creator history"
 2026-12-28T09:03:22+00:00,paper,PARENT,sell,1539263.140159,1.666065296e-05,25.65,0.0000,target (+54%)
 2026-12-28T09:24:23+00:00,paper,EVK,buy,1472974.177313,1.145847246e-05,16.88,0.2040,"7/7 gates, half size: no creator history"
+2026-12-28T09:30:20+00:00,paper,EVK,sell,1472974.177313,1.510844341e-05,22.25,0.0000,target (+32%)

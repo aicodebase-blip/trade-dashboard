@@ -1,6 +1,6 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,3543,5.23,3.95,0.77,2.00,waiting for 2x,,0.0,0,0,10.0,
-open,PULLEY,DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump,entry,2026-12-25T22:21:34Z,3543,5.23,3.64,0.71,1.56,waiting for 2x,,0.0,0,0,7.0,
+open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,3558,5.23,3.94,0.77,2.00,waiting for 2x,,0.0,0,0,10.0,
+closed,PULLEY,,entry,,3554,5.23,3.64,0.70,1.56,,,,,,,stop: 5-min close -30% after first hour (-30%)
 closed,TVEIL,,entry,,2843,5.23,3.53,0.67,1.93,,,,,,,stop: 5-min close -30% after first hour (-32%)
 closed,GOAT,,entry,,181,9.50,23.78,2.50,1.12,,,,,,,stale: never reached 1.5x in 3h (+12%)
 closed,ZC,,entry,,122,9.92,6.64,0.67,1.72,,,,,,,stop: 5-min close -30% after first hour (-33%)
@@ -40,4 +40,3 @@ closed,NICHOLAS,,entry,,55,5.39,8.95,1.66,2.88,,,,,,,trail -30% on 5-min close f
 closed,GOAT,,entry,,64,5.48,2.97,0.54,1.18,,,,,,,stop: 5-min close -30% after first hour (-45%)
 closed,KIN,,entry,,31,5.43,2.04,0.38,1.19,,,,,,,floor -60% (-62%)
 closed,bruh,,entry,,3,5.41,2.76,0.51,1.00,,,,,,,floor -60% (-64%)
-closed,SELFWARE,,entry,,144,5.25,3.03,0.58,1.83,,,,,,,stop: 5-min close -30% after first hour (-42%)
