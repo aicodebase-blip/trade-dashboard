@@ -1071,3 +1071,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T20:32:18+00:00,paper,PEACET,sell,1122743.371381,4.305618829e-06,4.83,0.0000,fresh: stop -30% (-39%)
 2026-12-28T20:34:25+00:00,paper,divvy,buy,1579816.886290,6.32984752e-06,10.00,0.0000,"runner: 7m old, liq $0, quote -0% vs screen (paused)"
 2026-12-28T20:36:35+00:00,paper,divvy,sell,1579816.886290,4.154975211e-06,6.56,0.0000,runner: stop -30% (-38%)
+2026-12-28T20:46:19+00:00,paper,MASK001,buy,537335.766708,1.861033756e-05,10.00,0.0000,"survivor: 68m old, liq $0, quote -7% vs screen (testing)"
+2026-12-28T20:47:13+00:00,paper,SI,sell,86648.562555,0.0001089056266,9.44,0.0000,deep_pool: time limit 30m (-5%)

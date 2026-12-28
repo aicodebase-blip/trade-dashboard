@@ -1029,3 +1029,30 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T16:35:44+00:00,Trump,Atx11QcfwoApAnSfrTRyXX7th8oe9aiLSoEYHz9Lpump,1798475136,6.192e-05,15728,0.874,skip,"price 0.87x, needs 1.0x"
 2026-12-28T16:47:47+00:00,warcoin,2ApUb5JLkwJWrLLguz4EuyRrubhmE93DAwmHt4cypump,1798475857,7.544e-06,0,,skip,pool $0 at first sight
 2026-12-28T16:49:47+00:00,MAINNET,7EgrfhWP1poKP9rAQjKTGJL1KdaMYAhudrtSj2hT8MEN,1798475978,2.44e-05,10045,0.094,skip,"price 0.09x, needs 1.0x"
+2026-12-28T20:53:25+00:00,divvy,GBSN8SG6VbxzMFVF1nEu1dfwVfVVQTtTUVdrJWFapump,1798490604,6.76e-06,0,,skip,pool $0 at first sight
+2026-12-28T20:53:25+00:00,SWARM,9yLrHRJj3UTztorG2FEPHsTQWH75erXkPAJZrrWLpump,1798490604,1.404e-05,0,,skip,pool $0 at first sight
+2026-12-28T20:53:25+00:00,CLOUD,Azy7ibJ9ubP98rn7ioq1GGVhT6w7buTnyzhe4VvHpump,1798490604,2.338e-06,0,,skip,pool $0 at first sight
+2026-12-28T20:53:25+00:00,PEACET,EzpRqXhYwH4kbpmnKfoFhTDZv3ZMSVPuoA9FYkvpeace,1798490604,2.892e-06,0,,skip,pool $0 at first sight
+2026-12-28T20:53:25+00:00,STASH,gMWNBxkE41TessbGX2XdxecTVxZdg2SHxDWJsdgstsh,1798490604,1.015e-05,8001,,veto,FAIL: round trip loses 10.3%
+2026-12-28T20:53:27+00:00,SI,36HBSRQjXLGuoc413AMn4oSYxT6cbyLV3M2X1vwxpump,1798490604,0.0001125,21090,1.037,bought,"$14.83, round trip -2.5%"
+2026-12-28T20:53:27+00:00,SCRIP,5XmTBMgpVMgTW2ceAVc5d2N16Xcy5Dw89ALsJzR9pump,1798490604,1.68e-05,7499,,skip,"pool $7,499 at first sight"
+2026-12-28T20:53:27+00:00,Qubnet,AHTEnoCNGQ31EKSt8ZaGx41g4bnr4ve4qYJkSweSpump,1798490604,1.666e-06,1615,,skip,"pool $1,615 at first sight"
+2026-12-28T20:53:27+00:00,TRYRIGS,FSNVtWuWNVjapkbBmhoMRokZVNvyYpjPJHMqEdexpump,1798490604,2.564e-06,0,,skip,pool $0 at first sight
+2026-12-28T20:53:30+00:00,PUPPYBOWL,4C1jo59g5AUQuVig4tukwyHWL5kyszbYsD7h9CYEpump,1798490604,4.119e-05,12132,1.136,bought,"$14.81, round trip -2.8%"
+2026-12-28T20:53:30+00:00,2027,9JL4ES7ptDc9GFkuXxHuyreTMGvdBgZDyANuk9vPpump,1798490604,4.563e-06,0,,skip,pool $0 at first sight
+2026-12-28T20:53:30+00:00,FIRM,224dMzoWsPmV5rgZnjJQZaY9LxihVQvq2PN4ppvq3byi,1798490604,1.882e-06,0,,skip,pool $0 at first sight
+2026-12-28T20:53:30+00:00,CYBERDOT,7ATTRezUhs61ha2Tsknk7trayHD4HR3zA6HK7KZGpump,1798490604,1.658e-06,0,,skip,pool $0 at first sight
+2026-12-28T20:53:30+00:00,VERSTAND,A3UNUhTT8U7aiqtgKRvSxYi879q4TwvchWtvcyEfpump,1798490604,1.517e-06,1481,,skip,"pool $1,481 at first sight"
+2026-12-28T20:53:30+00:00,NERD,4pHX7g31phNDoen5k9qB9wqA97q8rNPfhRdWG7Qxpump,1798490604,2.243e-06,0,,skip,pool $0 at first sight
+2026-12-28T20:53:30+00:00,Screwed,8wVVkb35T3EjHUe3GtEVfSbfmpkusTL1vQM68kPm77aG,1798490604,2.633e-06,0,,skip,pool $0 at first sight
+2026-12-28T20:53:32+00:00,GPROINU,EdBMQiQxegqZNSLsFQPHUdgQuxddeLRJ2CExPbLCpump,1798490604,9.956e-05,20005,1.447,bought,"$14.79, round trip -6.6%"
+2026-12-28T20:53:32+00:00,PEAR,F8kLmBtisWhyTZ1nN4UF8ckn1LSv9ASpneT9rW2Ypump,1798490604,1.781e-06,0,,skip,pool $0 at first sight
+2026-12-28T20:53:32+00:00,EDGER,8Pm76xQ49QZJLmFeLtQkpbicnwHvjb9LkKr4acgdpump,1798490604,9.472e-06,5304,,skip,"pool $5,304 at first sight"
+2026-12-28T20:53:32+00:00,Hero,Cm5BQL7hv12e7mkpHjbfgvL8Xh4CBbFP4C4BFHncageZ,1798490604,1.091e-05,7011,,skip,"pool $7,011 at first sight"
+2026-12-28T20:53:32+00:00,PHASM,6NoodZAZMNnRQdXnsRrGT9N56Drb4Wmho8fv47kzpump,1798490604,1.84e-06,0,,skip,pool $0 at first sight
+2026-12-28T20:53:32+00:00,Pokémon,C4AvwVyGvDbC3XovuL4yEd2crkSupAwFL9f6RC7jpump,1798490604,1.14e-05,5858,,skip,"pool $5,858 at first sight"
+2026-12-28T20:53:32+00:00,2027BULL ,7G3j2xZ7rNGgZeHvoTTgpN6yFZNaUPaGzpre25gPpump,1798490604,1.749e-06,0,,skip,pool $0 at first sight
+2026-12-28T20:53:32+00:00,NEFAS,7EbQAerwkvRtRy6fYpjwbVQaHcByY5L1a8WGqevqpump,1798490604,1.031e-05,0,,skip,pool $0 at first sight
+2026-12-28T20:53:32+00:00,feebert,95EEUZZWwruz8UjwJPf3TUosWr5vcHEDRN8Q62MApump,1798490604,2.406e-06,0,,skip,pool $0 at first sight
+2026-12-28T20:53:32+00:00,ASC,J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC,1798490604,0.00012,0,,skip,pool $0 at first sight
+2026-12-28T20:55:41+00:00,MASK001,7fmahnkzJNG9b9pxAmwWMBX9QzkzAAixt1f6KRpXzqZp,1798490729,2.003e-05,0,,skip,pool $0 at first sight
