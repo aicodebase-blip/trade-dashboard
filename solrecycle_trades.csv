@@ -348,3 +348,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T02:10:49+00:00,paper,QUOTED,buy,2065402.748748,8.228712683e-06,17.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-28T02:10:53+00:00,paper,SPERM,buy,1180461.152400,1.439742914e-05,17.00,0.0000,"7/7 gates, half size: no creator history"
 2026-12-28T02:15:45+00:00,paper,QUOTED,sell,2065402.748748,5.126500391e-06,10.59,0.0000,stop (-38%)
+2026-12-28T02:17:10+00:00,paper,SPERM,sell,1180461.152400,5.958961873e-06,7.03,0.0000,stop (-59%)
+2026-12-28T02:22:20+00:00,paper,BLOOD,buy,681389.787395,2.434200084e-05,16.59,0.3012,"7/7 gates, half size: no creator history"
