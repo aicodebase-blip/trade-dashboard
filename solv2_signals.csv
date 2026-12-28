@@ -1066,3 +1066,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T21:47:33+00:00,TOMATO,2oqw8YjLJwsC7Y6pA5VKfZGLKRMQAs3yjbv9F4Ks7zeF,1798492652,7.117e-06,260,,veto,FAIL: round trip loses 43.2%
 2026-12-28T21:54:49+00:00,PMM,AhDtM7WDdLgHEjTNXXVeX5Cya21upCoBEihyiCh3PERC,1798493075,6.571e-06,0,0.265,skip,"price 0.27x, needs 1.5x"
 2026-12-28T21:54:49+00:00,CHAD,9uVRDzZdMmytiFToavtnYNyyYJVMRSzWS8Yfxo66pump,1798493075,5.061e-06,3869,0.617,skip,"price 0.62x, needs 1.5x"
+2026-12-28T22:18:44+00:00,warcoin,65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump,1798494516,0.0002033,28882,3.628,bought,"$64.81, round trip -0.1%"
+2026-12-28T22:18:46+00:00,CHIP,9q1DJkjeGkJU9HZzZWF6mu8MfVYbQy6JsvcjiJe6pump,1798494516,4.119e-06,0,1.917,skip,"too costly to trade: impact 3.3%, round trip -5.8%"
+2026-12-28T22:26:43+00:00,manifest,29KPZbuuzbS8n4ve5esyugJwzEFXbq4nsBKtUGThpump,1798494996,1.8e-05,0,0.887,skip,"price 0.89x, needs 1.5x"
+2026-12-28T22:27:44+00:00,Neat,62j4hTUNWYJLi3JTVanJuE9KYHJcpd7wrk3oYf5L9mMX,1798495057,2.356e-05,0,1.000,skip,"price 1.00x, needs 1.5x"

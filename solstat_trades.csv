@@ -1092,3 +1092,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T22:05:30+00:00,paper,Alpha,buy,763331.128534,1.310047452e-05,10.00,0.0000,"runner: 4m old, liq $0, quote -5% vs screen (paused)"
 2026-12-28T22:07:23+00:00,paper,warcoin,sell,43942.222891,0.0003734360012,16.41,0.0000,deep_pool: target +50% (+55%)
 2026-12-28T22:09:23+00:00,paper,Alpha,sell,763331.128534,6.842722384e-06,5.22,0.0000,runner: stop -30% (-35%)
+2026-12-28T22:27:26+00:00,paper,CHIP,sell,1111934.212649,9.030260861e-06,10.04,0.0000,"runner: target +100% (+106%), sold 50%"
+2026-12-28T22:30:25+00:00,paper,CHIP,sell,1111934.212649,6.159296047e-06,6.85,0.0000,runner: trail -30% from peak (+34%)
