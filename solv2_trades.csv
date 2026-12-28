@@ -127,3 +127,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T20:50:54+00:00,paper,minecat,sell,654505.434165,7.920496499e-05,51.84,0.0000,time limit 120 min (-39.0%)
 2026-12-27T22:12:57+00:00,paper,FABU,buy,3924635.937726,2.081906431e-05,81.71,8.4343,"1.63x after 30 min, sell at +10%"
 2026-12-28T00:21:06+00:00,paper,FABU,sell,3924635.937726,4.743115106e-06,18.61,0.0000,time limit 120 min (-77.2%)
+2026-12-28T14:29:27+00:00,paper,Trumpler,buy,564459.513993,0.0001335756087,75.40,0.0000,"2.83x after 30 min, sell at +10%"

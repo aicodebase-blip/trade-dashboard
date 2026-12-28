@@ -978,3 +978,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T14:12:10+00:00,paper,Trumpler,sell,220389.396205,5.930224968e-05,13.07,0.0000,deep_pool: target +50% (+54%)
 2026-12-28T14:22:10+00:00,paper,Trumpler,sell,110939.962071,9.948003221e-05,11.04,0.0000,"runner: target +100% (+137%), sold 50%"
 2026-12-28T14:25:11+00:00,paper,NORA,sell,161263.914419,0.0001005050203,16.21,0.0000,deep_pool: target +50% (+59%)
+2026-12-28T14:32:17+00:00,paper,TRUMPO,buy,156813.741102,6.376992175e-05,10.00,0.7762,"deep_pool: 14m old, liq $14,778, quote +8% vs screen (testing)"
+2026-12-28T14:37:13+00:00,paper,Trumpler,sell,110939.962072,9.927111741e-05,11.01,0.0000,runner: trail -30% from peak (+116%)
+2026-12-28T14:43:14+00:00,paper,TRUMPO,sell,156813.741102,9.218898738e-05,14.46,0.0000,deep_pool: target +50% (+54%)
