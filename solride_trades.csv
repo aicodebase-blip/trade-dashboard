@@ -457,3 +457,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-27T21:45:13+00:00,paper,TVEIL,sell,744179.701801,4.743491379e-06,3.53,0.0000,stop: 5-min close -30% after first hour (-32%)
 2026-12-28T09:35:41+00:00,paper,PULLEY,sell,2600911.654606,1.399130183e-06,3.64,0.0000,stop: 5-min close -30% after first hour (-30%)
 2026-12-28T10:27:27+00:00,paper,PERCPAD,buy,2236757.880228,4.393089396e-06,9.83,0.0000,"7/7 gates, 10m old, liq $0, top-10 20%"
+2026-12-28T10:36:46+00:00,paper,PERCPAD,sell,1118378.940114,1.237371208e-05,13.84,0.0000,half at 2x (+109%): rest is house money

@@ -994,3 +994,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T10:03:20+00:00,WRAW,8AvMromeCgQpXP4nR1WNmH47xEa5rtPy2YFvzyFWpump,1798450392,2.031e-05,8275,0.817,skip,"price 0.82x, needs 1.5x"
 2026-12-28T10:16:13+00:00,GOGE,Do5xP7NWkMeWifN3kFyyAyjLhBDuT1YeyP54RHxnpump,1798451170,2.704e-05,9751,0.214,skip,"price 0.21x, needs 1.5x"
 2026-12-28T10:26:27+00:00,BeeLLM,BeeEdJyoE32fkeDZk1tn74GTwzfbVnoNMGKzBc6hJkUg,1798451772,1.876e-05,0,0.080,skip,"price 0.08x, needs 1.5x"
+2026-12-28T10:40:33+00:00,PAIR,9epi3LyDsMuyRfXUUHEc7JCPbos68h3dK9N2jFdrpump,1798452620,9.209e-06,0,0.632,skip,"price 0.63x, needs 1.5x"
+2026-12-28T10:43:19+00:00,VOID,14DSg5KWcRSrihZpWtAA3poaupuJDxtEFFRLMhpRpump,1798452798,5.426e-06,0,1.136,skip,"price 1.14x, needs 1.5x"

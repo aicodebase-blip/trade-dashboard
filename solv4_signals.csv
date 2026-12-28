@@ -104,3 +104,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T10:01:25+00:00,BeeLLM,BeeEdJyoE32fkeDZk1tn74GTwzfbVnoNMGKzBc6hJkUg,1798451772,1.876e-05,0,0.143,skip,"price 0.14x, needs 1.0-3.0x"
 2026-12-28T10:15:28+00:00,PAIR,9epi3LyDsMuyRfXUUHEc7JCPbos68h3dK9N2jFdrpump,1798452620,9.209e-06,0,1.000,skip,"pool $0, needs $20,000"
 2026-12-28T10:18:28+00:00,VOID,14DSg5KWcRSrihZpWtAA3poaupuJDxtEFFRLMhpRpump,1798452798,5.426e-06,0,1.134,skip,"pool $0, needs $20,000"
+2026-12-28T10:31:46+00:00,PERCPAD,BjwJXS9ahXpxqQngFD2eQwPmy4AZXavh52xm3bmkpump,1798453600,1.019e-05,0,0.678,skip,"price 0.68x, needs 1.0-3.0x"
