@@ -963,3 +963,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T12:23:00+00:00,paper,GRUG,sell,1364151.554947,7.856045731e-06,10.72,0.0000,survivor: time limit 15m (+16%)
 2026-12-28T12:23:00+00:00,paper,SONA,sell,694535.528537,1.366897388e-05,9.49,0.0000,survivor: time limit 15m (-4%)
 2026-12-28T12:30:06+00:00,paper,Beez,buy,1342644.177811,7.447989695e-06,10.00,0.2739,"runner: 29m old, liq $0, quote +5% vs screen (paused)"
+2026-12-28T12:45:16+00:00,paper,Beez,sell,1342644.177811,5.117886119e-06,6.87,0.0000,runner: stop -30% (-31%)

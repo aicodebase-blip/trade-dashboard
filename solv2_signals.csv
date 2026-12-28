@@ -1001,3 +1001,9 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T12:07:46+00:00,CUBA,E9TE8TAoYE6ndYjLnasgFVyCcF6BkJDahoS7F9vqpump,1798457858,5.11e-06,0,1.142,skip,"price 1.14x, needs 1.5x"
 2026-12-28T12:23:50+00:00,Grug,H6SnRX8e6ay36dhhdkt6csugXT7gWvHa6z1oXndPpump,1798458820,7.053e-06,0,0.371,skip,"price 0.37x, needs 1.5x"
 2026-12-28T12:23:50+00:00,WORK,3Cs9b3os6ZMTz79TdUTFyzb69UqxRXm6yirPXqhfv3ai,1798458820,2.126e-05,8394,,veto,FAIL: error: The read operation timed out
+2026-12-28T12:38:31+00:00,MINIME,Bww1qHmdwiy3ZgHo56CPnvwzVtqFBGWkRATTgopCpump,1798459674,8.487e-06,0,0.737,skip,"price 0.74x, needs 1.5x"
+2026-12-28T12:38:31+00:00,Peace,5QoYoGboVbJuiXdqKJ7V1FaxY817LcfJ6YoHTQiDpump,1798459674,1.272e-05,0,0.174,skip,"price 0.17x, needs 1.5x"
+2026-12-28T12:38:31+00:00,GRUG,GxW9QEtBgv52mxQgtNoa5aoF3UpPANb6C3JJRqxfpump,1798459674,7.214e-06,0,0.257,skip,"price 0.26x, needs 1.5x"
+2026-12-28T12:38:31+00:00,QAUTH,fyHRw8dd2yav5VUzf4UAciw4eQ1kRE7CrKcq34apump,1798459674,1.441e-05,0,0.606,skip,"price 0.61x, needs 1.5x"
+2026-12-28T12:38:31+00:00,comcat,GLDVQDWKZAGQLrC3xKtzGdchbE65bTsQ7NHqd4ixpump,1798459674,4.158e-06,0,0.939,skip,"price 0.94x, needs 1.5x"
+2026-12-28T12:38:31+00:00,SONA,E8iGQ6kw93kP3UBCRiD7EkqQ5p2MTR7E5JKJJvjhpump,1798459674,1.446e-05,0,0.882,skip,"price 0.88x, needs 1.5x"

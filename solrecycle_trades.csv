@@ -372,3 +372,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T12:13:50+00:00,paper,QAUTH,sell,976050.154566,1.178803563e-05,11.51,0.0000,stop (-31%)
 2026-12-28T12:14:49+00:00,paper,comcat,sell,3833196.363621,2.832146066e-06,10.86,0.0000,stop (-35%)
 2026-12-28T12:30:52+00:00,paper,Beez,buy,2325961.051459,6.947100714e-06,16.16,0.0000,"7/7 gates, half size: no creator history"
+2026-12-28T12:38:52+00:00,paper,MINIME,sell,1937218.077623,5.997970561e-06,11.62,0.0000,stop (-31%)
