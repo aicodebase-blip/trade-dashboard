@@ -1037,3 +1037,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T18:25:39+00:00,paper,PQPAY,sell,518775.749047,1.40179201e-05,7.27,0.0000,runner: stop -30% (-32%)
 2026-12-28T18:29:39+00:00,paper,swarmd,sell,633696.518698,4.428809244e-06,2.81,0.0000,fresh: stop -30% (-73%)
 2026-12-28T18:30:40+00:00,paper,Hero,sell,252143.106936,2.246521854e-05,5.66,0.0000,deep_pool: stop -30% (-38%)
+2026-12-28T18:42:55+00:00,paper,WAGMI,buy,129391.839204,7.728462677e-05,10.00,0.1999,"deep_pool: 9m old, liq $16,763, quote +1% vs screen (testing)"
+2026-12-28T18:42:57+00:00,paper,WAGMI,buy,127790.852834,7.825286222e-05,10.00,0.3211,"runner: 9m old, liq $16,763, quote +1% vs screen (paused)"
+2026-12-28T18:47:42+00:00,paper,WAR,sell,64320.929444,0.0002626680794,16.90,0.0000,deep_pool: target +50% (+62%)
