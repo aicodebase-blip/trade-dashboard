@@ -930,3 +930,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T06:11:36+00:00,paper,SI,buy,174621.577903,5.726669132e-05,10.00,0.9790,"deep_pool: 41m old, liq $19,741, quote +15% vs screen (testing)"
 2026-12-28T06:16:44+00:00,paper,UNREDACTED,sell,465100.508285,1.290384313e-05,6.00,0.0000,survivor: stop -10% (-42%)
 2026-12-28T06:16:47+00:00,paper,SI,sell,174621.577903,8.475806471e-05,14.80,0.0000,deep_pool: target +50% (+51%)
+2026-12-28T06:26:48+00:00,paper,SI,sell,168940.802398,6.333922207e-05,10.70,0.0000,survivor: time limit 15m (+7%)
