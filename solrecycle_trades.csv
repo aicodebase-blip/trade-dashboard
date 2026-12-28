@@ -405,3 +405,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T18:34:51+00:00,paper,WAR,sell,102224.168555,0.0002046349244,20.92,0.0000,target (+31%)
 2026-12-28T18:48:54+00:00,paper,Hentai,buy,1184903.512134,1.280175777e-05,15.17,0.0000,"7/7 gates, half size: no creator history"
 2026-12-28T18:52:53+00:00,paper,Hentai,sell,1184903.512134,1.716601714e-05,20.34,0.0000,target (+34%)
+2026-12-28T19:00:56+00:00,paper,PEACE,buy,88354.485300,0.0001731448986,15.30,0.8522,"7/7 gates, half size: no creator history"
+2026-12-28T19:07:09+00:00,paper,feebert,buy,2556151.654526,6.005300061e-06,15.35,0.0000,"7/7 gates, half size: no creator history"
+2026-12-28T19:11:59+00:00,paper,2027BULL ,buy,1008148.680426,1.523576549e-05,15.36,0.0000,"7/7 gates, half size: no creator history"

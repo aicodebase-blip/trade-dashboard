@@ -1040,3 +1040,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T18:42:55+00:00,paper,WAGMI,buy,129391.839204,7.728462677e-05,10.00,0.1999,"deep_pool: 9m old, liq $16,763, quote +1% vs screen (testing)"
 2026-12-28T18:42:57+00:00,paper,WAGMI,buy,127790.852834,7.825286222e-05,10.00,0.3211,"runner: 9m old, liq $16,763, quote +1% vs screen (paused)"
 2026-12-28T18:47:42+00:00,paper,WAR,sell,64320.929444,0.0002626680794,16.90,0.0000,deep_pool: target +50% (+62%)
+2026-12-28T19:01:04+00:00,paper,PEACE,buy,57992.901743,0.0001724348963,10.00,0.3036,"deep_pool: 10m old, liq $25,865, quote +3% vs screen (testing)"
+2026-12-28T19:01:10+00:00,paper,HS,buy,214209.738653,4.668321834e-05,10.00,0.9432,"deep_pool: 1m old, liq $12,314, quote +12% vs screen (testing)"
+2026-12-28T19:03:58+00:00,paper,HS,sell,214209.738653,7.789186946e-05,16.69,0.0000,deep_pool: target +50% (+92%)
+2026-12-28T19:07:11+00:00,paper,NEFAS,buy,849515.194799,1.177141982e-05,10.00,0.0000,"fresh: 6m old, liq $0, quote -7% vs screen (paused)"
+2026-12-28T19:07:23+00:00,paper,feebert,buy,1582272.284398,6.320024751e-06,10.00,0.0000,"runner: 6m old, liq $0, quote -29% vs screen (paused)"
+2026-12-28T19:12:59+00:00,paper,WAGMI,sell,129391.839204,0.0001158045986,14.98,0.0000,deep_pool: time limit 30m (+48%)
