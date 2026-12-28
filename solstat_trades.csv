@@ -912,3 +912,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T01:29:18+00:00,paper,Quant,buy,238158.917672,4.198876993e-05,10.00,1.8955,"runner: 17m old, liq $11,218, quote +20% vs screen (paused)"
 2026-12-28T01:33:25+00:00,paper,Quant,sell,239740.764124,5.195999122e-05,12.46,0.0000,deep_pool: target +50% (+58%)
 2026-12-28T01:54:16+00:00,paper,Quant,sell,119079.458836,9.092496813e-05,10.83,0.0000,"runner: target +100% (+157%), sold 50%"
+2026-12-28T01:56:43+00:00,paper,Quant,sell,119079.458836,6.947851528e-05,8.27,0.0000,runner: trail -30% from peak (+77%)
