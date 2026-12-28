@@ -1028,3 +1028,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T16:53:48+00:00,FGOAT,zukBq8SuLnHiJwqj4151ZMGBUaiAsQgiuWwCYVAo9FP,1798475017,4.875e-05,0,1.000,skip,"price 1.00x, needs 1.5x"
 2026-12-28T16:55:51+00:00,Trump,Atx11QcfwoApAnSfrTRyXX7th8oe9aiLSoEYHz9Lpump,1798475136,6.192e-05,15728,1.550,bought,"$68.06, round trip -3.8%"
 2026-12-28T17:07:51+00:00,warcoin,2ApUb5JLkwJWrLLguz4EuyRrubhmE93DAwmHt4cypump,1798475857,7.544e-06,0,0.722,skip,"price 0.72x, needs 1.5x"
+2026-12-28T17:09:52+00:00,MAINNET,7EgrfhWP1poKP9rAQjKTGJL1KdaMYAhudrtSj2hT8MEN,1798475978,2.44e-05,10045,0.073,skip,"price 0.07x, needs 1.5x"

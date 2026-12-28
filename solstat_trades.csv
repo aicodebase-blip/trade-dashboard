@@ -1008,3 +1008,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T16:54:31+00:00,paper,ORC,sell,353938.251452,4.407067599e-05,15.60,0.0000,"runner: target +100% (+216%), sold 50%"
 2026-12-28T17:01:43+00:00,paper,SYM,buy,599935.253386,1.666846538e-05,10.00,0.5570,"survivor: 40m old, liq $0, quote +6% vs screen (testing)"
 2026-12-28T17:05:32+00:00,paper,ORC,sell,353938.251452,2.891995131e-05,10.24,0.0000,runner: trail -30% from peak (+159%)
+2026-12-28T17:17:32+00:00,paper,SYM,sell,599935.253386,2.424794995e-05,14.55,0.0000,survivor: time limit 15m (+63%)
+2026-12-28T17:19:44+00:00,paper,FORMULA,buy,996070.536442,1.003944965e-05,10.00,2.5603,"fresh: 3m old, liq $0, quote +34% vs screen (paused)"
+2026-12-28T17:21:40+00:00,paper,MARVIN,buy,298246.195527,3.352934639e-05,10.00,0.2086,"deep_pool: 17m old, liq $10,862, quote +2% vs screen (testing)"
+2026-12-28T17:21:40+00:00,paper,MARVIN,buy,297902.210742,3.35680624e-05,10.00,0.2199,"runner: 17m old, liq $10,862, quote +2% vs screen (paused)"
+2026-12-28T17:23:32+00:00,paper,FORMULA,sell,996070.536442,4.945900737e-06,4.93,0.0000,fresh: stop -30% (-47%)

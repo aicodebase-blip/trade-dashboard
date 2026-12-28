@@ -391,3 +391,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T16:10:40+00:00,paper,HOPE,sell,1024544.448884,1.846985655e-05,18.92,0.0000,time limit 60 min (+17%)
 2026-12-28T16:43:47+00:00,paper,ORC,buy,1165037.136707,1.359886134e-05,15.84,0.0000,"7/7 gates, half size: no creator history"
 2026-12-28T16:48:43+00:00,paper,ORC,sell,1165037.136707,1.894638317e-05,22.07,0.0000,target (+39%)
+2026-12-28T17:21:48+00:00,paper,MARVIN,buy,489935.710914,3.265516201e-05,16.00,0.0000,"7/7 gates, half size: no creator history"
