@@ -123,3 +123,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T14:04:21+00:00,Trumpler,C44MhqpiZercrFN5j9KBHHgBwn3W4phgHTM1pvZmpump,1798466361,4.846e-05,13331,0.902,skip,"price 0.90x, needs 1.0-3.0x"
 2026-12-28T14:15:26+00:00,NORA,J86dCfsxyVZgYQCPTZuaSvxsdDw5QjTi7qnjSw98pump,1798467022,6.02e-05,15553,0.934,skip,"price 0.93x, needs 1.0-3.0x"
 2026-12-28T14:37:34+00:00,TRUMPO,ASpBTYGwnujiRKsQVfnBHYw6pygeojNwEJmjkr1upump,1798468347,6.226e-05,15242,1.320,skip,"pool $17,971, needs $20,000"
+2026-12-28T15:14:34+00:00,STOCKMAKER,BkVhorUjwva6NtA5rz9Vwt95tPR1Yn7hNSPUEdmFpump,1798470569,6.265e-06,0,2.327,skip,"pool $0, needs $20,000"
+2026-12-28T15:15:34+00:00,HOPE,CbDBSxjzxeXBLAD7y4j8pz2HdQZkrmpKKAKow7Chpump,1798470629,1.589e-05,0,0.968,skip,"price 0.97x, needs 1.0-3.0x"

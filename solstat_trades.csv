@@ -981,3 +981,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T14:32:17+00:00,paper,TRUMPO,buy,156813.741102,6.376992175e-05,10.00,0.7762,"deep_pool: 14m old, liq $14,778, quote +8% vs screen (testing)"
 2026-12-28T14:37:13+00:00,paper,Trumpler,sell,110939.962072,9.927111741e-05,11.01,0.0000,runner: trail -30% from peak (+116%)
 2026-12-28T14:43:14+00:00,paper,TRUMPO,sell,156813.741102,9.218898738e-05,14.46,0.0000,deep_pool: target +50% (+54%)
+2026-12-28T15:10:23+00:00,paper,HOPE,buy,635402.734827,1.573804998e-05,10.00,0.0000,"survivor: 53m old, liq $0, quote -1% vs screen (testing)"
+2026-12-28T15:14:24+00:00,paper,TESTHASH,buy,622130.786776,1.607379061e-05,10.00,0.8360,"runner: 5m old, liq $6,864, quote +3% vs screen (paused)"
