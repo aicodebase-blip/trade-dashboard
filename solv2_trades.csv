@@ -130,3 +130,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T14:29:27+00:00,paper,Trumpler,buy,564459.513993,0.0001335756087,75.40,0.0000,"2.83x after 30 min, sell at +10%"
 2026-12-28T15:02:43+00:00,paper,TRUMPO,buy,405502.841621,0.0001811149598,73.44,9.2110,"2.54x after 30 min, sell at +10%"
 2026-12-28T15:40:24+00:00,paper,Trumpler,sell,564459.513993,0.000141706227,79.99,0.0000,target (+6.1%)
+2026-12-28T16:20:42+00:00,paper,Cigar,buy,451808.149280,0.0001517641074,68.57,0.3452,"2.90x after 30 min, sell at +10%"

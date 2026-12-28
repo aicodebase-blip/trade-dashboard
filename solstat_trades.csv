@@ -996,3 +996,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T16:01:38+00:00,paper,NUKE,buy,42125.743022,0.0002373845369,10.00,0.2521,"deep_pool: 5m old, liq $30,366, quote +2% vs screen (testing)"
 2026-12-28T16:04:25+00:00,paper,Cigar,sell,162335.988697,8.583740495e-05,13.93,0.0000,deep_pool: target +50% (+59%)
 2026-12-28T16:12:27+00:00,paper,NUKE,sell,42127.425360,0.0003330753275,14.03,0.0000,fresh: time limit 10m (+40%)
+2026-12-28T16:23:28+00:00,paper,DEPTH,sell,1784794.929063,2.172706756e-06,3.88,0.0000,runner: stop -30% (-60%)
+2026-12-28T16:23:34+00:00,paper,FGOAT,buy,268950.108906,3.718161722e-05,10.00,0.0000,"survivor: 83m old, liq $0, quote -24% vs screen (testing)"
+2026-12-28T16:25:34+00:00,paper,Trump,buy,153642.111755,6.508632227e-05,10.00,1.3592,"deep_pool: 20m old, liq $14,959, quote +15% vs screen (testing)"
+2026-12-28T16:32:30+00:00,paper,NUKE,sell,42125.743022,0.0002518690292,10.61,0.0000,deep_pool: time limit 30m (+6%)

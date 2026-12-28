@@ -133,3 +133,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T15:55:36+00:00,Cigar,A8BtCfFrQmKZeh4ADGX3dPitn5jB7FEQ9snC4t59pump,1798473033,5.215e-05,13921,1.162,skip,"pool $15,342, needs $20,000"
 2026-12-28T16:06:40+00:00,DEPTH,7TX9F2iA5qcpj9MEJvLAesQJN6evHbgvYgH1tiFZFdep,1798473694,6.424e-06,0,0.959,skip,"price 0.96x, needs 1.0-3.0x"
 2026-12-28T16:06:40+00:00,NUKE,AAtofrY3UA3YDqPJtdgUJPzbLFW31kexAY6dtuo5pump,1798473694,0.0002143,29358,1.351,standby,"would buy, but the rule failed its latest test"
+2026-12-28T16:28:49+00:00,FGOAT,zukBq8SuLnHiJwqj4151ZMGBUaiAsQgiuWwCYVAo9FP,1798475017,4.875e-05,0,1.000,skip,"pool $0, needs $20,000"
+2026-12-28T16:30:49+00:00,Trump,Atx11QcfwoApAnSfrTRyXX7th8oe9aiLSoEYHz9Lpump,1798475136,6.192e-05,15728,0.824,skip,"price 0.82x, needs 1.0-3.0x"
