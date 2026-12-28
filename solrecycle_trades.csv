@@ -410,3 +410,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T19:11:59+00:00,paper,2027BULL ,buy,1008148.680426,1.523576549e-05,15.36,0.0000,"7/7 gates, half size: no creator history"
 2026-12-28T19:16:57+00:00,paper,feebert,sell,2556151.654526,9.046810646e-06,23.13,0.0000,target (+51%)
 2026-12-28T19:19:57+00:00,paper,2027BULL ,sell,1008148.680426,8.5371614e-06,8.61,0.0000,stop (-44%)
+2026-12-28T19:35:04+00:00,paper,PEAR,buy,2745428.666850,5.588199853e-06,15.34,0.0000,"7/7 gates, half size: no creator history"
+2026-12-28T19:36:57+00:00,paper,PEAR,sell,2745428.666850,3.874701655e-06,10.64,0.0000,stop (-31%)
+2026-12-28T19:42:00+00:00,paper,CYBERDOT,buy,1837565.627256,8.26292955e-06,15.18,0.9113,"7/7 gates, half size: no creator history"
+2026-12-28T19:42:03+00:00,paper,VERSTAND,buy,770302.019200,1.971132743e-05,15.18,0.9254,"7/7 gates, half size: no creator history"
+2026-12-28T19:46:01+00:00,paper,VERSTAND,sell,770302.019200,2.715073631e-05,20.91,0.0000,target (+38%)

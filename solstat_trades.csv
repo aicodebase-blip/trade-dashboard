@@ -1049,3 +1049,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T19:17:59+00:00,paper,NEFAS,sell,849515.194799,1.128689523e-05,9.59,0.0000,fresh: time limit 10m (+12%)
 2026-12-28T19:21:01+00:00,paper,feebert,sell,791136.142199,1.51051208e-05,11.95,0.0000,"runner: target +100% (+106%), sold 50%"
 2026-12-28T19:26:03+00:00,paper,feebert,sell,791136.142199,1.094624748e-05,8.66,0.0000,runner: trail -30% from peak (+42%)
+2026-12-28T19:32:05+00:00,paper,PEACE,sell,57992.901743,0.0001995483008,11.57,0.0000,deep_pool: time limit 30m (+7%)
+2026-12-28T19:33:11+00:00,paper,EDGER,buy,418465.348354,2.389684125e-05,10.00,2.1036,"surge: 5m old, liq $0, quote +27% vs screen (paused)"
+2026-12-28T19:35:09+00:00,paper,PEAR,buy,1920073.875038,5.208132942e-06,10.00,0.0000,"fresh: 4m old, liq $0, quote -32% vs screen (paused)"
+2026-12-28T19:36:09+00:00,paper,GPROINU,buy,39753.425668,0.0002515506483,10.00,0.0000,"deep_pool: 20m old, liq $33,090, quote -2% vs screen (testing)"
+2026-12-28T19:36:10+00:00,paper,GPROINU,buy,39528.803105,0.0002529800858,10.00,0.0000,"runner: 20m old, liq $33,090, quote -2% vs screen (paused)"
+2026-12-28T19:39:02+00:00,paper,PEAR,sell,1920073.875038,2.170268579e-06,4.17,0.0000,fresh: stop -30% (-60%)
