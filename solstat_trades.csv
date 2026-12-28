@@ -1065,3 +1065,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T20:16:58+00:00,paper,SI,buy,86648.562555,0.0001154087235,10.00,0.1307,"deep_pool: 7m old, liq $21,182, quote +1% vs screen (testing)"
 2026-12-28T20:16:59+00:00,paper,SI,buy,86551.117049,0.000115538659,10.00,0.1418,"runner: 7m old, liq $21,182, quote +1% vs screen (paused)"
 2026-12-28T20:21:28+00:00,paper,STASH,buy,621473.648595,1.609078683e-05,10.00,0.0000,"deep_pool: 9m old, liq $11,366, quote -23% vs screen (testing)"
+2026-12-28T20:22:15+00:00,paper,STASH,sell,621473.648595,1.052445428e-05,6.54,0.0000,deep_pool: stop -30% (-36%)
+2026-12-28T20:22:22+00:00,paper,PEACET,buy,1122743.371381,8.906754878e-06,10.00,1.5907,"fresh: 7m old, liq $0, quote +9% vs screen (paused)"
+2026-12-28T20:29:03+00:00,paper,WAGMI,sell,127790.852834,1.367429641e-06,0.17,0.0000,runner: stop -30% (-98%)
+2026-12-28T20:32:18+00:00,paper,PEACET,sell,1122743.371381,4.305618829e-06,4.83,0.0000,fresh: stop -30% (-39%)
+2026-12-28T20:34:25+00:00,paper,divvy,buy,1579816.886290,6.32984752e-06,10.00,0.0000,"runner: 7m old, liq $0, quote -0% vs screen (paused)"
+2026-12-28T20:36:35+00:00,paper,divvy,sell,1579816.886290,4.154975211e-06,6.56,0.0000,runner: stop -30% (-38%)

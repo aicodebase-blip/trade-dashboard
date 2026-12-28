@@ -1,5 +1,6 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,4200,5.23,3.82,0.73,2.00,waiting for 2x,,0.0,0,0,8.0,
+open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,4216,5.23,3.81,0.73,2.00,waiting for 2x,,0.0,0,0,,
+open,divvy,GBSN8SG6VbxzMFVF1nEu1dfwVfVVQTtTUVdrJWFapump,entry,2026-12-28T20:33:54Z,5,9.77,7.42,0.69,1.00,first hour,,0.7,833,593,21.0,
 closed,FIRM,,entry,,8,9.97,2.07,0.21,1.19,,,,,,,floor -60% (-66%)
 closed,PERCPAD,,entry,,70,9.83,15.57,1.58,4.12,,,,,,,floor -60% (-62%)
 closed,PULLEY,,entry,,3554,5.23,3.64,0.70,1.56,,,,,,,stop: 5-min close -30% after first hour (-30%)
