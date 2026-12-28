@@ -992,3 +992,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T09:37:57+00:00,2027,8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump,1798450059,0.0002262,33557,,veto,FAIL: Creator history of rugged tokens
 2026-12-28T09:37:57+00:00,VOUCH,3kVus756VCrmwBV3grikConRnuuD8zUicbCgiV7dZVCH,1798450059,1.379e-06,1355,,skip,"pool $1,355 at first sight"
 2026-12-28T09:43:24+00:00,WRAW,8AvMromeCgQpXP4nR1WNmH47xEa5rtPy2YFvzyFWpump,1798450392,2.031e-05,8275,,skip,"pool $8,275 at first sight"
+2026-12-28T09:56:16+00:00,GOGE,Do5xP7NWkMeWifN3kFyyAyjLhBDuT1YeyP54RHxnpump,1798451170,2.704e-05,9751,,skip,"pool $9,751 at first sight"
+2026-12-28T10:06:19+00:00,BeeLLM,BeeEdJyoE32fkeDZk1tn74GTwzfbVnoNMGKzBc6hJkUg,1798451772,1.876e-05,0,,skip,pool $0 at first sight

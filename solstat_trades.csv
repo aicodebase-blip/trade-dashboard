@@ -949,3 +949,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T09:46:31+00:00,paper,GOGE,buy,331076.508785,3.020449876e-05,10.00,0.1141,"runner: 3m old, liq $10,273, quote +1% vs screen (paused)"
 2026-12-28T09:51:24+00:00,paper,GOGE,sell,335265.173593,1.168812125e-05,3.92,0.0000,deep_pool: stop -30% (-53%)
 2026-12-28T09:51:24+00:00,paper,GOGE,sell,331076.508785,1.145109333e-05,3.79,0.0000,runner: stop -30% (-54%)
+2026-12-28T10:10:43+00:00,paper,PAIR,buy,1219493.368213,8.200126594e-06,10.00,0.0000,"fresh: 8m old, liq $0, quote -11% vs screen (paused)"
