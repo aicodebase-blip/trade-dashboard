@@ -1027,3 +1027,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T17:46:41+00:00,paper,FOX,buy,195382.254467,5.118172081e-05,10.00,0.0000,"deep_pool: 163m old, liq $16,139, quote -0% vs screen (testing)"
 2026-12-28T17:49:38+00:00,paper,FNDR,sell,1771140.468873,2.046298452e-06,3.62,0.0000,surge: stop -30% (-31%)
 2026-12-28T17:53:35+00:00,paper,CUBA,sell,182579.897755,1.151725916e-06,0.21,0.0000,deep_pool: stop -30% (-98%)
+2026-12-28T17:59:38+00:00,paper,BULLY,sell,97008.453175,9.327409833e-05,9.05,0.0000,deep_pool: time limit 30m (-8%)
+2026-12-28T18:02:36+00:00,paper,FOX,sell,195385.505906,4.733787165e-05,9.25,0.0000,survivor: time limit 15m (-6%)
+2026-12-28T18:08:44+00:00,paper,PQPAY,buy,518775.749047,1.927615163e-05,10.00,2.7060,"runner: 6m old, liq $0, quote +38% vs screen (paused)"
