@@ -437,3 +437,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T21:24:38+00:00,paper,CHAD,buy,2779471.841109,5.076233185e-06,14.11,0.0000,"7/7 gates, half size: no creator history"
 2026-12-28T21:25:33+00:00,paper,CHAD,sell,2779471.841109,6.760951027e-06,18.79,0.0000,target (+33%)
 2026-12-28T21:26:31+00:00,paper,PMM,sell,1942898.391427,1.1100563e-05,21.57,0.0000,target (+53%)
+2026-12-28T21:48:37+00:00,paper,warcoin,buy,64894.413430,0.0002220955942,14.41,1.4144,"7/7 gates, half size: no creator history"
+2026-12-28T21:48:42+00:00,paper,CHIP,buy,3180166.844477,4.532077724e-06,14.41,0.0000,"7/7 gates, half size: no creator history"
+2026-12-28T21:56:39+00:00,paper,manifest,buy,810401.086749,1.768318825e-05,14.33,0.0000,"7/7 gates, half size: no creator history"
+2026-12-28T21:57:39+00:00,paper,manifest,sell,810401.086749,2.637430076e-05,21.37,0.0000,target (+49%)
+2026-12-28T21:57:44+00:00,paper,Neat,buy,540401.650892,2.682169609e-05,14.49,1.7626,"7/7 gates, half size: no creator history"

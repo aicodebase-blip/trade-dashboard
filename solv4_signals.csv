@@ -174,3 +174,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T21:22:39+00:00,TOMATO,2oqw8YjLJwsC7Y6pA5VKfZGLKRMQAs3yjbv9F4Ks7zeF,1798492652,7.117e-06,260,,veto,FAIL: round trip loses 43.2%
 2026-12-28T21:29:41+00:00,PMM,AhDtM7WDdLgHEjTNXXVeX5Cya21upCoBEihyiCh3PERC,1798493075,6.571e-06,0,1.518,skip,"pool $0, needs $20,000"
 2026-12-28T21:29:41+00:00,CHAD,9uVRDzZdMmytiFToavtnYNyyYJVMRSzWS8Yfxo66pump,1798493075,5.061e-06,3869,1.239,skip,"pool $4,110, needs $20,000"
+2026-12-28T21:53:36+00:00,warcoin,65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump,1798494516,0.0002033,28882,1.290,standby,"would buy, but the rule failed its latest test"
+2026-12-28T21:53:36+00:00,CHIP,9q1DJkjeGkJU9HZzZWF6mu8MfVYbQy6JsvcjiJe6pump,1798494516,4.119e-06,0,0.910,skip,"price 0.91x, needs 1.0-3.0x"

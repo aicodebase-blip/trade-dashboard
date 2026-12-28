@@ -931,3 +931,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T21:27:46+00:00,TOMATO,2oqw8YjLJwsC7Y6pA5VKfZGLKRMQAs3yjbv9F4Ks7zeF,1798492652,7.117e-06,260,,veto,FAIL: round trip loses 43.2%
 2026-12-28T21:34:46+00:00,PMM,AhDtM7WDdLgHEjTNXXVeX5Cya21upCoBEihyiCh3PERC,1798493075,6.571e-06,0,,veto,not a rug creator
 2026-12-28T21:34:46+00:00,CHAD,9uVRDzZdMmytiFToavtnYNyyYJVMRSzWS8Yfxo66pump,1798493075,5.061e-06,3869,,veto,not a rug creator
+2026-12-28T21:58:38+00:00,warcoin,65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump,1798494516,0.0002033,28882,,veto,not a rug creator
+2026-12-28T21:58:38+00:00,CHIP,9q1DJkjeGkJU9HZzZWF6mu8MfVYbQy6JsvcjiJe6pump,1798494516,4.119e-06,0,,veto,not a rug creator

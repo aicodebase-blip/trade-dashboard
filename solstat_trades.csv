@@ -1085,3 +1085,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T21:24:29+00:00,paper,CHAD,buy,1977154.438363,5.057773842e-06,10.00,0.0000,"fresh: 5m old, liq $4,353, quote -18% vs screen (paused)"
 2026-12-28T21:35:20+00:00,paper,CHAD,sell,1977154.438363,6.925812033e-06,13.69,0.0000,fresh: time limit 10m (+42%)
 2026-12-28T21:38:19+00:00,paper,PQC,sell,82437.932213,0.0001435033204,11.83,0.0000,deep_pool: time limit 30m (+25%)
+2026-12-28T21:48:28+00:00,paper,warcoin,buy,43942.222891,0.0002275715551,10.00,1.1984,"deep_pool: 13m old, liq $28,654, quote +12% vs screen (testing)"
+2026-12-28T21:48:37+00:00,paper,CHIP,buy,2223868.425298,4.496668906e-06,10.00,0.0000,"runner: 11m old, liq $0, quote -1% vs screen (paused)"
+2026-12-28T21:57:28+00:00,paper,Neat,buy,377137.148338,2.651555288e-05,10.00,1.1146,"survivor: 52m old, liq $0, quote +13% vs screen (testing)"
+2026-12-28T21:58:23+00:00,paper,Neat,sell,377137.148338,2.602931597e-05,9.82,0.0000,survivor: stop -10% (-11%)
