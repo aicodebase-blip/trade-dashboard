@@ -225,3 +225,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T20:53:27+00:00,paper,SI,buy,121376.707330,0.0001221574619,14.83,0.6624,"1.04x after 10 min, sell at +50%"
 2026-12-28T20:53:30+00:00,paper,PUPPYBOWL,buy,311805.604751,4.749320379e-05,14.81,0.2161,"1.14x after 10 min, sell at +50%"
 2026-12-28T20:53:32+00:00,paper,GPROINU,buy,95990.309307,0.0001540576437,14.79,0.9558,"1.45x after 10 min, sell at +50%"
+2026-12-28T21:16:38+00:00,paper,PQC,buy,95179.529248,0.0001431080169,13.62,0.6099,"1.09x after 10 min, sell at +50%"

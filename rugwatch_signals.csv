@@ -924,3 +924,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T21:02:31+00:00,EGGS,GMkt4PbGVtLvnJZjZvFxwh3xW7aZ2H4u9TCreTnMpump,1798491149,6.518e-06,0,,veto,not a rug creator
 2026-12-28T21:07:36+00:00,FRENS,HwU5B5N9zDGpBQoqY76rmWQJb6KpnVsXuoMrxohbpump,1798491450,5.401e-06,0,1.342,bought,"$46.32, round trip -4.8%"
 2026-12-28T21:11:41+00:00,RENN,GS9M6t7wkd6XyqWQr1WQdL8K5QCaosdQ6BmviTNJpump,1798491689,1.377e-05,0,,veto,not a rug creator
+2026-12-28T21:16:38+00:00,PQC,EE9tNsaUG7R1puWzM928yh243Tb34ySQNSag4r7tpump,1798491991,0.0001258,22078,,veto,not a rug creator
+2026-12-28T21:17:38+00:00,LONG,42PyovzSdSnj1i9s1RPBe64PGaGPJ2XG2ZWuc7Whpump,1798492051,4.024e-05,12092,,veto,not a rug creator
+2026-12-28T21:24:11+00:00,ORLO,5YckbQVwnzH7AFevxtE14mYkCRhhx4BZT6L44a2qpump,1798492445,8.937e-06,0,,veto,not a rug creator
+2026-12-28T21:26:44+00:00,Pumpyear,4DSs8JEGjqkuwMoCCASiRQsBB5iDsAuJ7DmAYxCUpump,1798492592,9.469e-06,0,1.137,bought,"$45.07, round trip -4.5%"
+2026-12-28T21:27:46+00:00,TOMATO,2oqw8YjLJwsC7Y6pA5VKfZGLKRMQAs3yjbv9F4Ks7zeF,1798492652,7.117e-06,260,,veto,FAIL: round trip loses 43.2%

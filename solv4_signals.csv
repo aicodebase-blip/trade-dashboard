@@ -169,3 +169,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T21:06:31+00:00,RENN,GS9M6t7wkd6XyqWQr1WQdL8K5QCaosdQ6BmviTNJpump,1798491689,1.377e-05,0,0.823,skip,"price 0.82x, needs 1.0-3.0x"
 2026-12-28T21:11:34+00:00,PQC,EE9tNsaUG7R1puWzM928yh243Tb34ySQNSag4r7tpump,1798491991,0.0001258,22078,1.046,standby,"would buy, but the rule failed its latest test"
 2026-12-28T21:12:34+00:00,LONG,42PyovzSdSnj1i9s1RPBe64PGaGPJ2XG2ZWuc7Whpump,1798492051,4.024e-05,12092,0.117,skip,"price 0.12x, needs 1.0-3.0x"
+2026-12-28T21:19:07+00:00,ORLO,5YckbQVwnzH7AFevxtE14mYkCRhhx4BZT6L44a2qpump,1798492445,8.937e-06,0,0.650,skip,"price 0.65x, needs 1.0-3.0x"
+2026-12-28T21:21:38+00:00,Pumpyear,4DSs8JEGjqkuwMoCCASiRQsBB5iDsAuJ7DmAYxCUpump,1798492592,9.469e-06,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-28T21:22:39+00:00,TOMATO,2oqw8YjLJwsC7Y6pA5VKfZGLKRMQAs3yjbv9F4Ks7zeF,1798492652,7.117e-06,260,,veto,FAIL: round trip loses 43.2%
