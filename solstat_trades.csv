@@ -968,3 +968,11 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T13:12:24+00:00,paper,RATCHY,buy,776866.985896,1.287221646e-05,10.00,0.0000,"survivor: 40m old, liq $0, quote -3% vs screen (testing)"
 2026-12-28T13:14:33+00:00,paper,RATCHY,sell,776866.985896,1.346215014e-05,10.46,0.0000,survivor: stop -10% (-17%)
 2026-12-28T13:17:02+00:00,paper,BUNK,sell,162182.096976,9.948136879e-05,16.13,0.0000,deep_pool: target +50% (+55%)
+2026-12-28T13:59:15+00:00,paper,Trumpler,buy,215394.281122,4.642648796e-05,10.00,2.2889,"surge: 2m old, liq $11,282, quote +29% vs screen (paused)"
+2026-12-28T13:59:15+00:00,paper,Trumpler,buy,218115.755731,4.584721524e-05,10.00,2.1915,"fresh: 2m old, liq $11,282, quote +29% vs screen (paused)"
+2026-12-28T13:59:16+00:00,paper,Trumpler,buy,220389.396205,4.537423384e-05,10.00,2.1101,"deep_pool: 2m old, liq $11,282, quote +29% vs screen (testing)"
+2026-12-28T13:59:16+00:00,paper,Trumpler,buy,221879.924143,4.50694223e-05,10.00,2.0567,"runner: 2m old, liq $11,282, quote +29% vs screen (paused)"
+2026-12-28T14:10:09+00:00,paper,Trumpler,sell,218115.755731,4.685184234e-05,10.22,0.0000,fresh: time limit 10m (+1%)
+2026-12-28T14:10:14+00:00,paper,NORA,buy,161263.914419,6.201015296e-05,10.00,0.1581,"deep_pool: 19m old, liq $15,652, quote +2% vs screen (testing)"
+2026-12-28T14:12:09+00:00,paper,Trumpler,sell,215394.281122,5.804209348e-05,12.50,0.0000,surge: target +50% (+51%)
+2026-12-28T14:12:10+00:00,paper,Trumpler,sell,220389.396205,5.930224968e-05,13.07,0.0000,deep_pool: target +50% (+54%)
