@@ -919,3 +919,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T03:31:45+00:00,paper,VOUCH,buy,1543072.270802,6.480577864e-06,10.00,0.0000,"runner: 4m old, liq $0, quote -3% vs screen (paused)"
 2026-12-28T03:40:03+00:00,paper,VOUCH,sell,1543039.315314,4.769312698e-06,7.36,0.0000,fresh: stop -30% (-32%)
 2026-12-28T03:40:03+00:00,paper,VOUCH,sell,1543072.270802,4.768981427e-06,7.36,0.0000,runner: stop -30% (-32%)
+2026-12-28T04:26:54+00:00,paper,eCash 2.0,buy,36541.131223,0.0002736642152,10.00,0.1777,"deep_pool: 5m old, liq $32,451, quote +3% vs screen (testing)"
