@@ -1004,3 +1004,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T16:43:36+00:00,paper,ORC,buy,707876.502904,1.412675793e-05,10.00,0.0000,"runner: 7m old, liq $0, quote -3% vs screen (paused)"
 2026-12-28T16:45:33+00:00,paper,Trump,sell,153642.111755,5.233116694e-05,8.04,0.0000,deep_pool: stop -30% (-31%)
 2026-12-28T16:46:34+00:00,paper,GEMBER,buy,119362.836567,8.377816989e-05,10.00,0.4164,"deep_pool: 9m old, liq $20,114, quote +4% vs screen (testing)"
+2026-12-28T16:53:30+00:00,paper,GEMBER,sell,119362.836567,5.657428387e-05,6.75,0.0000,deep_pool: stop -30% (-41%)
+2026-12-28T16:54:31+00:00,paper,ORC,sell,353938.251452,4.407067599e-05,15.60,0.0000,"runner: target +100% (+216%), sold 50%"
+2026-12-28T17:01:43+00:00,paper,SYM,buy,599935.253386,1.666846538e-05,10.00,0.5570,"survivor: 40m old, liq $0, quote +6% vs screen (testing)"
+2026-12-28T17:05:32+00:00,paper,ORC,sell,353938.251452,2.891995131e-05,10.24,0.0000,runner: trail -30% from peak (+159%)
