@@ -915,3 +915,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T01:56:43+00:00,paper,Quant,sell,119079.458836,6.947851528e-05,8.27,0.0000,runner: trail -30% from peak (+77%)
 2026-12-28T02:48:13+00:00,paper,SIF,buy,1729323.087029,5.782609435e-06,10.00,3.2401,"surge: 13m old, liq $0, quote +57% vs screen (paused)"
 2026-12-28T03:04:15+00:00,paper,SIF,sell,1729323.087029,6.579176029e-06,11.38,0.0000,surge: time limit 15m (+6%)
+2026-12-28T03:31:44+00:00,paper,VOUCH,buy,1543039.315314,6.480716273e-06,10.00,0.0000,"fresh: 4m old, liq $0, quote -3% vs screen (paused)"
+2026-12-28T03:31:45+00:00,paper,VOUCH,buy,1543072.270802,6.480577864e-06,10.00,0.0000,"runner: 4m old, liq $0, quote -3% vs screen (paused)"
+2026-12-28T03:40:03+00:00,paper,VOUCH,sell,1543039.315314,4.769312698e-06,7.36,0.0000,fresh: stop -30% (-32%)
+2026-12-28T03:40:03+00:00,paper,VOUCH,sell,1543072.270802,4.768981427e-06,7.36,0.0000,runner: stop -30% (-32%)
