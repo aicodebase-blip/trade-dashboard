@@ -1026,3 +1026,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T16:11:36+00:00,DEPTH,7TX9F2iA5qcpj9MEJvLAesQJN6evHbgvYgH1tiFZFdep,1798473694,6.424e-06,0,,skip,pool $0 at first sight
 2026-12-28T16:11:39+00:00,NUKE,AAtofrY3UA3YDqPJtdgUJPzbLFW31kexAY6dtuo5pump,1798473694,0.0002143,29358,1.594,bought,"$15.60, round trip -2.1%"
 2026-12-28T16:33:44+00:00,FGOAT,zukBq8SuLnHiJwqj4151ZMGBUaiAsQgiuWwCYVAo9FP,1798475017,4.875e-05,0,,skip,pool $0 at first sight
+2026-12-28T16:35:44+00:00,Trump,Atx11QcfwoApAnSfrTRyXX7th8oe9aiLSoEYHz9Lpump,1798475136,6.192e-05,15728,0.874,skip,"price 0.87x, needs 1.0x"
+2026-12-28T16:47:47+00:00,warcoin,2ApUb5JLkwJWrLLguz4EuyRrubhmE93DAwmHt4cypump,1798475857,7.544e-06,0,,skip,pool $0 at first sight
+2026-12-28T16:49:47+00:00,MAINNET,7EgrfhWP1poKP9rAQjKTGJL1KdaMYAhudrtSj2hT8MEN,1798475978,2.44e-05,10045,0.094,skip,"price 0.09x, needs 1.0x"

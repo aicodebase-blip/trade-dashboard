@@ -1000,3 +1000,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T16:23:34+00:00,paper,FGOAT,buy,268950.108906,3.718161722e-05,10.00,0.0000,"survivor: 83m old, liq $0, quote -24% vs screen (testing)"
 2026-12-28T16:25:34+00:00,paper,Trump,buy,153642.111755,6.508632227e-05,10.00,1.3592,"deep_pool: 20m old, liq $14,959, quote +15% vs screen (testing)"
 2026-12-28T16:32:30+00:00,paper,NUKE,sell,42125.743022,0.0002518690292,10.61,0.0000,deep_pool: time limit 30m (+6%)
+2026-12-28T16:39:30+00:00,paper,FGOAT,sell,268950.108906,3.314942699e-05,8.92,0.0000,survivor: time limit 15m (+31%)
+2026-12-28T16:43:36+00:00,paper,ORC,buy,707876.502904,1.412675793e-05,10.00,0.0000,"runner: 7m old, liq $0, quote -3% vs screen (paused)"
+2026-12-28T16:45:33+00:00,paper,Trump,sell,153642.111755,5.233116694e-05,8.04,0.0000,deep_pool: stop -30% (-31%)
+2026-12-28T16:46:34+00:00,paper,GEMBER,buy,119362.836567,8.377816989e-05,10.00,0.4164,"deep_pool: 9m old, liq $20,114, quote +4% vs screen (testing)"
