@@ -994,3 +994,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T09:43:24+00:00,WRAW,8AvMromeCgQpXP4nR1WNmH47xEa5rtPy2YFvzyFWpump,1798450392,2.031e-05,8275,,skip,"pool $8,275 at first sight"
 2026-12-28T09:56:16+00:00,GOGE,Do5xP7NWkMeWifN3kFyyAyjLhBDuT1YeyP54RHxnpump,1798451170,2.704e-05,9751,,skip,"pool $9,751 at first sight"
 2026-12-28T10:06:19+00:00,BeeLLM,BeeEdJyoE32fkeDZk1tn74GTwzfbVnoNMGKzBc6hJkUg,1798451772,1.876e-05,0,,skip,pool $0 at first sight
+2026-12-28T10:20:29+00:00,PAIR,9epi3LyDsMuyRfXUUHEc7JCPbos68h3dK9N2jFdrpump,1798452620,9.209e-06,0,,skip,pool $0 at first sight
+2026-12-28T10:23:30+00:00,VOID,14DSg5KWcRSrihZpWtAA3poaupuJDxtEFFRLMhpRpump,1798452798,5.426e-06,0,,skip,pool $0 at first sight
