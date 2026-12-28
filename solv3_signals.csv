@@ -1013,3 +1013,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T13:25:46+00:00,RATCHY,U7nZcL5eC5TAhbLrTMf1ZPqk7ZwV8nLhVh8KPDZVdi5,1798463734,1.365e-05,0,,skip,pool $0 at first sight
 2026-12-28T13:35:19+00:00,GIGA,ZBaJmdF5Ct7vm51FDfVG3vVPTSNUnPenXNrQBTygiga,1798464318,2.841e-05,10941,0.509,skip,"price 0.51x, needs 1.0x"
 2026-12-28T14:09:34+00:00,Trumpler,C44MhqpiZercrFN5j9KBHHgBwn3W4phgHTM1pvZmpump,1798466361,4.846e-05,13331,1.032,bought,"$14.28, round trip -2.5%"
+2026-12-28T14:20:40+00:00,NORA,J86dCfsxyVZgYQCPTZuaSvxsdDw5QjTi7qnjSw98pump,1798467022,6.02e-05,15553,1.176,bought,"$14.58, round trip -2.3%"
