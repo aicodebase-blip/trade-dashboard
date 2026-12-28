@@ -922,3 +922,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T04:26:54+00:00,paper,eCash 2.0,buy,36541.131223,0.0002736642152,10.00,0.1777,"deep_pool: 5m old, liq $32,451, quote +3% vs screen (testing)"
 2026-12-28T04:43:14+00:00,paper,leo,buy,903281.893243,1.107074112e-05,10.00,1.5570,"runner: 13m old, liq $0, quote +18% vs screen (paused)"
 2026-12-28T04:57:36+00:00,paper,eCash 2.0,sell,36541.131223,0.0002734343373,9.99,0.0000,deep_pool: time limit 30m (-0%)
+2026-12-28T05:04:00+00:00,paper,leo,sell,903281.893243,2.487561211e-06,2.25,0.0000,runner: stop -30% (-77%)
+2026-12-28T05:10:55+00:00,paper,GOAT,buy,303315.656732,3.296895422e-05,10.00,0.1604,"deep_pool: 6m old, liq $10,524, quote +6% vs screen (testing)"
+2026-12-28T05:21:12+00:00,paper,GOAT,sell,303315.656732,1.894218407e-05,5.75,0.0000,deep_pool: stop -30% (-50%)
