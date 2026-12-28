@@ -937,3 +937,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T08:40:25+00:00,paper,BAMBI,buy,505961.925976,1.976433302e-05,10.00,1.0394,"survivor: 30m old, liq $0, quote +11% vs screen (testing)"
 2026-12-28T08:46:09+00:00,paper,CIGARS,sell,1298310.462263,4.731737268e-06,6.14,0.0000,runner: stop -30% (-36%)
 2026-12-28T08:48:09+00:00,paper,BAMBI,sell,505961.925976,4.43794006e-05,22.45,0.0000,survivor: target +100% (+127%)
+2026-12-28T09:01:18+00:00,paper,PARENT,buy,909964.325680,1.09894418e-05,10.00,0.0000,"fresh: 9m old, liq $0, quote -22% vs screen (paused)"
+2026-12-28T09:05:17+00:00,paper,BAMBI,buy,612936.678427,1.6314899e-05,10.00,0.0000,"runner: 7m old, liq $8,241, quote -17% vs screen (paused)"
