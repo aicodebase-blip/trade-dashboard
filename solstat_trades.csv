@@ -1083,3 +1083,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T21:09:15+00:00,paper,LONG,sell,278745.587351,2.076009545e-05,5.79,0.0000,runner: stop -30% (-30%)
 2026-12-28T21:11:21+00:00,paper,LONG,sell,282663.405433,6.826929001e-06,1.93,0.0000,deep_pool: stop -30% (-78%)
 2026-12-28T21:24:29+00:00,paper,CHAD,buy,1977154.438363,5.057773842e-06,10.00,0.0000,"fresh: 5m old, liq $4,353, quote -18% vs screen (paused)"
+2026-12-28T21:35:20+00:00,paper,CHAD,sell,1977154.438363,6.925812033e-06,13.69,0.0000,fresh: time limit 10m (+42%)
+2026-12-28T21:38:19+00:00,paper,PQC,sell,82437.932213,0.0001435033204,11.83,0.0000,deep_pool: time limit 30m (+25%)

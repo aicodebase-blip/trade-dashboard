@@ -1064,3 +1064,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T21:24:07+00:00,ORLO,5YckbQVwnzH7AFevxtE14mYkCRhhx4BZT6L44a2qpump,1798492445,8.937e-06,0,,skip,pool $0 at first sight
 2026-12-28T21:26:38+00:00,Pumpyear,4DSs8JEGjqkuwMoCCASiRQsBB5iDsAuJ7DmAYxCUpump,1798492592,9.469e-06,0,,veto,FAIL: Creator history of rugged tokens
 2026-12-28T21:27:39+00:00,TOMATO,2oqw8YjLJwsC7Y6pA5VKfZGLKRMQAs3yjbv9F4Ks7zeF,1798492652,7.117e-06,260,,veto,FAIL: round trip loses 43.2%
+2026-12-28T21:34:42+00:00,PMM,AhDtM7WDdLgHEjTNXXVeX5Cya21upCoBEihyiCh3PERC,1798493075,6.571e-06,0,,skip,pool $0 at first sight
+2026-12-28T21:34:42+00:00,CHAD,9uVRDzZdMmytiFToavtnYNyyYJVMRSzWS8Yfxo66pump,1798493075,5.061e-06,3869,,skip,"pool $3,869 at first sight"
