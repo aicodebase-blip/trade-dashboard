@@ -422,3 +422,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T20:00:10+00:00,paper,TRYRIGS,buy,1932043.829898,7.583309328e-06,14.65,0.0000,"7/7 gates, half size: no creator history"
 2026-12-28T20:00:59+00:00,paper,PEACE,sell,88354.485300,0.0001685408154,14.89,0.0000,time limit 60 min (-3%)
 2026-12-28T20:00:59+00:00,paper,PUPPYBOWL,sell,765880.674748,2.574407039e-05,19.72,0.0000,target (+31%)
+2026-12-28T20:05:01+00:00,paper,Qubnet,buy,819138.756423,1.797481179e-05,14.72,0.0121,"7/7 gates, half size: no creator history"
+2026-12-28T20:09:02+00:00,paper,Qubnet,sell,819138.756423,8.702296093e-06,7.13,0.0000,stop (-52%)
+2026-12-28T20:09:58+00:00,paper,TRYRIGS,sell,1932043.829898,5.30739357e-06,10.25,0.0000,stop (-30%)

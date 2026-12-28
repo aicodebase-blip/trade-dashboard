@@ -1059,3 +1059,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T19:54:08+00:00,paper,FIRM,buy,788278.229427,1.268587616e-05,10.00,0.0000,"runner: 7m old, liq $0, quote -9% vs screen (paused)"
 2026-12-28T19:59:09+00:00,paper,PUPPYBOWL,buy,501356.761315,1.994587641e-05,10.00,0.0000,"fresh: 5m old, liq $8,244, quote -4% vs screen (paused)"
 2026-12-28T20:00:04+00:00,paper,FIRM,sell,788278.229427,6.543051435e-06,5.16,0.0000,runner: stop -30% (-45%)
+2026-12-28T20:05:03+00:00,paper,GPROINU,sell,39753.425668,0.0001694708792,6.74,0.0000,deep_pool: stop -30% (-31%)
+2026-12-28T20:05:04+00:00,paper,GPROINU,sell,39528.803105,0.0001698818449,6.72,0.0000,runner: stop -30% (-32%)
+2026-12-28T20:10:03+00:00,paper,PUPPYBOWL,sell,501356.761315,2.380055665e-05,11.93,0.0000,fresh: time limit 10m (+20%)
+2026-12-28T20:16:58+00:00,paper,SI,buy,86648.562555,0.0001154087235,10.00,0.1307,"deep_pool: 7m old, liq $21,182, quote +1% vs screen (testing)"
+2026-12-28T20:16:59+00:00,paper,SI,buy,86551.117049,0.000115538659,10.00,0.1418,"runner: 7m old, liq $21,182, quote +1% vs screen (paused)"
+2026-12-28T20:21:28+00:00,paper,STASH,buy,621473.648595,1.609078683e-05,10.00,0.0000,"deep_pool: 9m old, liq $11,366, quote -23% vs screen (testing)"
