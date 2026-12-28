@@ -964,3 +964,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T12:23:00+00:00,paper,SONA,sell,694535.528537,1.366897388e-05,9.49,0.0000,survivor: time limit 15m (-4%)
 2026-12-28T12:30:06+00:00,paper,Beez,buy,1342644.177811,7.447989695e-06,10.00,0.2739,"runner: 29m old, liq $0, quote +5% vs screen (paused)"
 2026-12-28T12:45:16+00:00,paper,Beez,sell,1342644.177811,5.117886119e-06,6.87,0.0000,runner: stop -30% (-31%)
+2026-12-28T13:10:18+00:00,paper,BUNK,buy,162182.096976,6.165908683e-05,10.00,0.3923,"deep_pool: 22m old, liq $15,304, quote +4% vs screen (testing)"
+2026-12-28T13:12:24+00:00,paper,RATCHY,buy,776866.985896,1.287221646e-05,10.00,0.0000,"survivor: 40m old, liq $0, quote -3% vs screen (testing)"
+2026-12-28T13:14:33+00:00,paper,RATCHY,sell,776866.985896,1.346215014e-05,10.46,0.0000,survivor: stop -10% (-17%)
+2026-12-28T13:17:02+00:00,paper,BUNK,sell,162182.096976,9.948136879e-05,16.13,0.0000,deep_pool: target +50% (+55%)
