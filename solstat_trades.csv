@@ -944,3 +944,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T09:27:27+00:00,paper,Miguel,buy,868886.702625,1.150898037e-05,10.00,0.0000,"survivor: 36m old, liq $6,008, quote -3% vs screen (testing)"
 2026-12-28T09:33:28+00:00,paper,WRAW,buy,410074.045554,2.438583985e-05,10.00,1.7862,"surge: 3m old, liq $8,213, quote +22% vs screen (paused)"
 2026-12-28T09:35:22+00:00,paper,WRAW,sell,410074.045554,1.305453017e-05,5.35,0.0000,surge: stop -30% (-51%)
+2026-12-28T09:43:23+00:00,paper,Miguel,sell,868886.702625,1.577399902e-05,13.71,0.0000,survivor: time limit 15m (+36%)
+2026-12-28T09:46:30+00:00,paper,GOGE,buy,335265.173593,2.982713621e-05,10.00,0.0000,"deep_pool: 3m old, liq $10,273, quote +1% vs screen (testing)"
+2026-12-28T09:46:31+00:00,paper,GOGE,buy,331076.508785,3.020449876e-05,10.00,0.1141,"runner: 3m old, liq $10,273, quote +1% vs screen (paused)"
+2026-12-28T09:51:24+00:00,paper,GOGE,sell,335265.173593,1.168812125e-05,3.92,0.0000,deep_pool: stop -30% (-53%)
+2026-12-28T09:51:24+00:00,paper,GOGE,sell,331076.508785,1.145109333e-05,3.79,0.0000,runner: stop -30% (-54%)
