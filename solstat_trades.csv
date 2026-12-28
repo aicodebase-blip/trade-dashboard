@@ -983,3 +983,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T14:43:14+00:00,paper,TRUMPO,sell,156813.741102,9.218898738e-05,14.46,0.0000,deep_pool: target +50% (+54%)
 2026-12-28T15:10:23+00:00,paper,HOPE,buy,635402.734827,1.573804998e-05,10.00,0.0000,"survivor: 53m old, liq $0, quote -1% vs screen (testing)"
 2026-12-28T15:14:24+00:00,paper,TESTHASH,buy,622130.786776,1.607379061e-05,10.00,0.8360,"runner: 5m old, liq $6,864, quote +3% vs screen (paused)"
+2026-12-28T15:20:19+00:00,paper,TESTHASH,sell,311065.393388,3.253013744e-05,10.12,0.0000,"runner: target +100% (+117%), sold 50%"
+2026-12-28T15:20:25+00:00,paper,WSS,buy,830612.894846,1.203930262e-05,10.00,0.0000,"survivor: 135m old, liq $0, quote -4% vs screen (testing)"
+2026-12-28T15:21:19+00:00,paper,TESTHASH,sell,311065.393388,1.498314534e-05,4.66,0.0000,runner: trail -30% from peak (+13%)
+2026-12-28T15:25:21+00:00,paper,WSS,sell,830612.894846,1.056012741e-05,8.77,0.0000,survivor: stop -10% (-11%)
+2026-12-28T15:26:20+00:00,paper,HOPE,sell,635402.734827,1.495847197e-05,9.50,0.0000,survivor: time limit 15m (-5%)
+2026-12-28T15:30:25+00:00,paper,SWARM,buy,300630.521907,3.326342228e-05,10.00,0.7105,"deep_pool: 2m old, liq $10,426, quote +8% vs screen (testing)"

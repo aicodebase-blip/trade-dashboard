@@ -381,3 +381,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T15:10:37+00:00,paper,HOPE,buy,1024544.448884,1.577868583e-05,16.17,0.0000,"7/7 gates, half size: no creator history"
 2026-12-28T15:11:34+00:00,paper,STOCKMAKER,sell,2294681.294953,4.782098074e-06,10.97,0.0000,stop (-32%)
 2026-12-28T15:14:37+00:00,paper,TESTHASH,buy,1081877.347326,1.483018777e-05,16.04,0.0000,"7/7 gates, half size: no creator history"
+2026-12-28T15:18:35+00:00,paper,TESTHASH,sell,1081877.347326,2.868994907e-05,31.04,0.0000,target (+93%)
+2026-12-28T15:20:38+00:00,paper,WSS,buy,1366601.366079,1.20175273e-05,16.42,0.0000,"7/7 gates, half size: no creator history"
+2026-12-28T15:26:44+00:00,paper,Peace ,buy,1263444.692612,1.296177701e-05,16.38,1.8469,"7/7 gates, half size: no creator history"
+2026-12-28T15:28:37+00:00,paper,Peace ,sell,1263444.692612,3.303551018e-06,4.17,0.0000,stop (-75%)
+2026-12-28T15:30:40+00:00,paper,SWARM,buy,476459.678877,3.374129233e-05,16.08,1.3538,"7/7 gates, half size: no creator history"
