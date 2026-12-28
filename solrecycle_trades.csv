@@ -395,3 +395,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T17:29:46+00:00,paper,MARVIN,sell,489935.710914,2.169072342e-05,10.63,0.0000,stop (-34%)
 2026-12-28T17:40:53+00:00,paper,STACKS,buy,3089528.047627,5.134969814e-06,15.86,0.0000,"7/7 gates, half size: no creator history"
 2026-12-28T17:41:46+00:00,paper,STACKS,sell,3089528.047627,4.092077756e-06,12.64,0.0000,stop (-20%)
+2026-12-28T18:18:54+00:00,paper,swarmd,buy,973600.272566,1.621207656e-05,15.78,1.0340,"7/7 gates, half size: no creator history"
+2026-12-28T18:20:54+00:00,paper,QUCARD,buy,2386659.440307,6.582596773e-06,15.71,0.0000,"7/7 gates, half size: no creator history"
+2026-12-28T18:24:56+00:00,paper,Hero,buy,379176.872207,4.206788462e-05,15.95,0.0674,"7/7 gates, half size: no creator history"
+2026-12-28T18:25:00+00:00,paper,WAR,buy,102224.168555,0.0001560410726,15.95,0.9651,"7/7 gates, half size: no creator history"
