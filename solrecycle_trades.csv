@@ -449,3 +449,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T22:16:36+00:00,paper,Neat,sell,540401.650892,1.868719495e-05,10.10,0.0000,stop (-30%)
 2026-12-28T22:28:40+00:00,paper,VETO,buy,1113565.709707,1.309069629e-05,14.58,0.0000,"7/7 gates, half size: no creator history"
 2026-12-28T22:30:37+00:00,paper,VETO,sell,1113565.709707,1.95578939e-05,21.78,0.0000,target (+49%)
+2026-12-28T22:35:40+00:00,paper,Alive,buy,986187.362537,1.496408522e-05,14.76,0.0000,"7/7 gates, half size: no creator history"
+2026-12-28T22:40:38+00:00,paper,Alive,sell,986187.362537,8.251209972e-06,8.14,0.0000,stop (-45%)
+2026-12-28T22:41:41+00:00,paper,Liberator,buy,126940.916624,0.0001149502328,14.59,0.7299,"7/7 gates, half size: no creator history"
+2026-12-28T22:43:42+00:00,paper,INBOUND,buy,2065974.166188,7.062267433e-06,14.59,0.8889,"7/7 gates, half size: no creator history"

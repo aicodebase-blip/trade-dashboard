@@ -181,3 +181,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-28T22:07:41+00:00,UNRESTRICTED,J5FdtLgXQGs8vBQN9RojwtZbj3GWyNDu1VongQ1tpump,1798495357,1.298e-05,0,0.892,skip,"price 0.89x, needs 1.0-3.0x"
 2026-12-28T22:09:42+00:00,ORBIT,DwAMqTxDGgPMSy9uGFq12Hpz3pF7frZKy3tmzQmDEs5i,1798495478,2.501e-05,0,1.000,skip,"pool $0, needs $20,000"
 2026-12-28T22:10:42+00:00,Alpha,QF2DpGfrYQ8QCPsy4cMQjkUwmDJiAFbMoyvfCJDpump,1798495540,1.502e-05,0,0.515,skip,"price 0.52x, needs 1.0-3.0x"
+2026-12-28T22:33:48+00:00,VETO,BZZQEGic41EBG1KFERV2jz3H6nYmZnWP8Qo9gqGcpump,1798496919,1.754e-05,0,1.152,skip,"pool $0, needs $20,000"
+2026-12-28T22:40:51+00:00,Alive,CCh5tWSTzNNtXo6uuiScXGSwRvxrTExdPypzk2Nqpump,1798497339,1.631e-05,0,0.820,skip,"price 0.82x, needs 1.0-3.0x"
+2026-12-28T22:41:52+00:00,POWER,dRqdH1U8jctmAL9EzxFJRhJ5eLP8nDqFxcW4Dijpump,1798497401,6.653e-06,0,1.090,skip,"pool $0, needs $20,000"
+2026-12-28T22:41:52+00:00,EVERGO,HuVPid2nseKhpTUxa2SZUxdDYGsqnsmpuzdjVKbapump,1798497401,0.00272,105677,1.011,skip,"buyers 4/10 in 5 min, needs 55%"
+2026-12-28T22:46:53+00:00,Liberator,DsMShNXCkb9LTiEqBsZ3n4M4mesh7w6BTvBaXrLgpump,1798497701,0.0001113,20960,1.106,standby,"would buy, but the rule failed its latest test"
