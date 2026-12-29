@@ -1211,3 +1211,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T19:24:38+00:00,2029,27NA8f2ddDL5aqcYARgEV2MeaztE4SE2xJqH3W77pump,1798570464,1.938e-05,8023,0.106,skip,"price 0.11x, needs 1.5x"
 2026-12-29T19:26:38+00:00,Lucky,7DpksZ6znU1t8BkwUWpovTVaiFRxKPA7CEfGRdFTpump,1798570585,3.057e-05,10751,1.497,skip,"price 1.50x, needs 1.5x"
 2026-12-29T19:47:34+00:00,Craylo,FaB48KfEQYbmFuFQma7QXjVjcJ7gBr7cFpDApZiwpHGn,1798571848,9.081e-06,0,0.728,skip,"price 0.73x, needs 1.5x"
+2026-12-29T19:53:35+00:00,CCM,F3PWGvhWwqMwA6LvWFiNr7uB5swXCw4n1ijLiZMupump,1798572213,2.114e-05,8390,0.072,skip,"price 0.07x, needs 1.5x"
+2026-12-29T20:02:41+00:00,HUB,F7Mbbbw273FgypXPsHcyAnSprxVpdhW2ikboAFUVpump,1798572750,8.125e-06,0,0.246,skip,"price 0.25x, needs 1.5x"
