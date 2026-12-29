@@ -261,3 +261,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T11:01:47+00:00,WEIRD,fPDbXeW4X6sfAgdiJRsSVt1oa333LRGmxS6jbKGpump,1798541805,5.169e-06,0,1.618,skip,"pool $0, needs $20,000"
 2026-12-29T11:28:53+00:00,LOOK,6g6f1k2AGXGGwXfwVugZ5DqzKqP2Dimpa4zPXzQP1yNb,1798543425,3.814e-06,0,0.805,skip,"price 0.81x, needs 1.0-3.0x"
 2026-12-29T12:01:50+00:00,PENGUINS,8imdYLYrBWwxMQK1NzHw2nwUAC6FfvUSbRMaRJ2Tpump,1798545407,1.849e-05,0,2.214,skip,"pool $12,464, needs $20,000"
+2026-12-29T12:44:08+00:00,OPTION,9CnqJXctuu1mdr8uLu6tFtFZcezmyePATV3EjJT4pump,1798547933,4.616e-06,0,1.651,skip,"pool $0, needs $20,000"
