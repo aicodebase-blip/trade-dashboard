@@ -1318,3 +1318,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T21:37:46+00:00,paper,ETCHD,sell,253560.568002,2.634795328e-05,6.68,0.0000,deep_pool: stop -30% (-31%)
 2026-12-29T21:37:47+00:00,paper,ETCHD,sell,253560.568002,2.633179146e-05,6.68,0.0000,runner: stop -30% (-31%)
 2026-12-29T21:38:53+00:00,paper,BRIAN,buy,108327.475880,9.231268354e-05,10.00,0.0000,"deep_pool: 10m old, liq $18,572, quote -1% vs screen (testing)"
+2026-12-29T21:43:47+00:00,paper,BRIAN,sell,108327.475880,0.0001720924525,18.64,0.0000,deep_pool: target +50% (+63%)
+2026-12-29T21:53:53+00:00,paper,MAX,buy,1235165.202970,8.096082998e-06,10.00,0.1446,"survivor: 72m old, liq $4,770, quote +1% vs screen (testing)"
+2026-12-29T21:53:54+00:00,paper,MAX,buy,1235165.202970,8.096082998e-06,10.00,0.1446,"runner: 72m old, liq $4,770, quote +1% vs screen (paused)"
