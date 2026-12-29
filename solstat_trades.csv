@@ -1271,3 +1271,10 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T17:38:37+00:00,paper,BLUE,buy,197204.252022,5.070884577e-05,10.00,1.6070,"runner: 12m old, liq $12,534, quote +20% vs screen (paused)"
 2026-12-29T17:38:43+00:00,paper,100m,buy,226766.934175,4.409813995e-05,10.00,0.6776,"deep_pool: 6m old, liq $12,341, quote +9% vs screen (testing)"
 2026-12-29T17:40:19+00:00,paper,100m,sell,226766.934175,3.378632792e-05,7.66,0.0000,deep_pool: stop -30% (-37%)
+2026-12-29T17:43:38+00:00,paper,SHOW,buy,77695.885463,0.0001287069443,10.00,0.7620,"survivor: 109m old, liq $21,504, quote +8% vs screen (testing)"
+2026-12-29T17:46:24+00:00,paper,1B,buy,344560.640064,2.902246756e-05,10.00,2.3921,"surge: 5m old, liq $8,604, quote +29% vs screen (paused)"
+2026-12-29T17:46:25+00:00,paper,1B,buy,344584.932415,2.902042155e-05,10.00,2.3916,"fresh: 5m old, liq $8,604, quote +29% vs screen (paused)"
+2026-12-29T17:48:20+00:00,paper,SHOW,sell,77695.885463,0.0001142168076,8.87,0.0000,survivor: stop -10% (-11%)
+2026-12-29T17:48:20+00:00,paper,1B,sell,344560.640064,6.519998917e-06,2.25,0.0000,surge: stop -30% (-61%)
+2026-12-29T17:48:21+00:00,paper,1B,sell,344584.932415,6.617555747e-06,2.28,0.0000,fresh: stop -30% (-61%)
+2026-12-29T17:52:20+00:00,paper,BLUE,sell,197963.837988,9.717076207e-05,19.24,0.0000,deep_pool: target +50% (+52%)
