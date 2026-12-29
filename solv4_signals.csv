@@ -257,3 +257,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T09:57:17+00:00,펌펀코인 ,4E1mXBasMMVByWQE1rnLy8tZ3mSpKtWxQJ6ondRXpump,1798537930,1.445e-05,0,0.767,skip,"price 0.77x, needs 1.0-3.0x"
 2026-12-29T10:26:39+00:00,BOOP,2j4khg1VDiThKnGyyR9LdZfuFsk35B7heQdyCAzWpump,1798539692,1.404e-05,0,1.637,skip,"pool $8,789, needs $20,000"
 2026-12-29T10:46:15+00:00,HEDGE,2csPS1eq1fr6fYfdqA1h3uSHEKte62KZU9UCfsqFpump,1798540108,1.15e-05,0,,missed,13 min late
+2026-12-29T11:01:47+00:00,UNFOLLOW,2c8WvitkAT2LNHJnK6LWyw332WWcejQHqw7Lq3FPpump,1798541799,2.218e-06,0,1.396,skip,"pool $0, needs $20,000"
+2026-12-29T11:01:47+00:00,WEIRD,fPDbXeW4X6sfAgdiJRsSVt1oa333LRGmxS6jbKGpump,1798541805,5.169e-06,0,1.618,skip,"pool $0, needs $20,000"
