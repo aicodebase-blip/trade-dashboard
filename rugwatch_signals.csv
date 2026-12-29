@@ -1045,3 +1045,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T15:38:19+00:00,bSOL,5giMLruBJggkw9FocEk6Y9H5YsvU1YHDb5Jnids5pump,1798558086,1.974e-05,8649,,veto,not a rug creator
 2026-12-29T15:42:20+00:00,OWM,5sbYHFJSS8jqEy9YnSJm5wiyxod67XXkGuqA9W6mTLor,1798558327,2.845e-05,10956,,veto,FAIL: transfer tax can be changed
 2026-12-29T15:55:08+00:00,ARTEX,CRwoVTvPRJ4yxEdh8A3b4y6cxS6YjyiFt2GwhU9yNJsh,1798559107,1.594e-05,6325,,veto,not a rug creator
+2026-12-29T16:10:27+00:00,Gyurareru,12RqRKxcKd1WodVF6NNkYJBJPRKj1G9n5iErecqWpump,1798560020,6.011e-05,14996,,veto,not a rug creator
+2026-12-29T16:14:13+00:00,ZEC,BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq,1798560250,4.245e-05,13872,,veto,not a rug creator
+2026-12-29T16:15:15+00:00,ZOE,5pbdDuWqwkYP162YLAL8zfyx1vRh72teC7jXeccEpump,1798560309,7.184e-05,16579,,veto,not a rug creator
