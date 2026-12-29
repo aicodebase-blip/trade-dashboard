@@ -1334,3 +1334,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T22:14:51+00:00,paper,PERSONA,sell,190552.238487,1.999708337e-05,3.81,0.0000,runner: stop -30% (-52%)
 2026-12-29T22:24:57+00:00,paper,Moat,buy,583554.947404,1.713634688e-05,10.00,0.7098,"survivor: 43m old, liq $8,249, quote +8% vs screen (testing)"
 2026-12-29T22:40:54+00:00,paper,Moat,sell,583554.947404,2.462143636e-05,14.37,0.0000,survivor: time limit 15m (+46%)
+2026-12-29T23:11:03+00:00,paper,WORDY,buy,436434.932068,2.291292302e-05,10.00,0.0000,"runner: 1m old, liq $9,620, quote -22% vs screen (paused)"
+2026-12-29T23:11:10+00:00,paper,OBL,buy,73648.197448,0.0001246906689,9.18,0.0000,"deep_pool: 4m old, liq $26,020, quote -13% vs screen (testing)"
+2026-12-29T23:15:59+00:00,paper,OBL,sell,73648.197448,0.0001726239126,12.71,0.0000,deep_pool: target +50% (+59%)

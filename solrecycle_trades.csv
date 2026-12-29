@@ -583,3 +583,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T22:34:07+00:00,paper,Moat,sell,676325.256812,2.545736512e-05,17.22,0.0000,target (+51%)
 2026-12-29T22:40:13+00:00,paper,PERPY,buy,1273355.999970,9.066621087e-06,11.55,0.0000,"7/7 gates, half size: no creator history"
 2026-12-29T22:50:08+00:00,paper,PERPY,sell,1273355.999970,4.609827103e-06,5.87,0.0000,stop (-49%)
+2026-12-29T23:10:18+00:00,paper,OBL,buy,78659.462591,0.0001449686897,11.40,0.5718,"7/7 gates, half size: no creator history"
+2026-12-29T23:14:16+00:00,paper,GHZ,buy,314945.558622,3.632543024e-05,11.44,0.5340,"7/7 gates, half size: no creator history"
+2026-12-29T23:16:14+00:00,paper,OBL,sell,78659.462591,0.0001948017377,15.32,0.0000,target (+34%)
