@@ -529,3 +529,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T11:57:07+00:00,paper,UNFOLLOW,sell,4806349.366305,2.731257343e-06,13.13,0.0000,time limit 60 min (-3%)
 2026-12-29T11:57:12+00:00,paper,PENGUINS,buy,730610.906794,1.90323758e-05,13.91,0.3963,"7/7 gates, half size: no creator history"
 2026-12-29T11:58:08+00:00,paper,PENGUINS,sell,730610.906794,2.893234799e-05,21.14,0.0000,target (+52%)
+2026-12-29T12:51:17+00:00,paper,WHOLE,buy,232766.918056,6.051584629e-05,14.09,0.0000,"7/7 gates, half size: no creator history"
+2026-12-29T12:53:17+00:00,paper,gwoat,buy,1553919.930184,9.094759942e-06,14.13,0.3788,"7/7 gates, half size: no creator history"
+2026-12-29T12:57:14+00:00,paper,WHOLE,sell,232766.918056,3.647920448e-05,8.49,0.0000,stop (-40%)
+2026-12-29T12:57:15+00:00,paper,gwoat,sell,1553919.930184,5.966158758e-06,9.27,0.0000,stop (-34%)

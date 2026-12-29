@@ -1224,3 +1224,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T11:36:30+00:00,paper,LOOK,sell,3726231.373448,5.084984023e-06,18.95,0.0000,survivor: target +100% (+102%)
 2026-12-29T11:57:48+00:00,paper,PENGUINS,buy,370951.259793,2.695771947e-05,10.00,2.9927,"runner: 9m old, liq $0, quote +38% vs screen (paused)"
 2026-12-29T12:22:36+00:00,paper,PENGUINS,sell,370951.259793,1.635028549e-05,6.07,0.0000,runner: stop -30% (-52%)
+2026-12-29T12:51:48+00:00,paper,WHOLE,buy,159192.709920,6.281694686e-05,10.00,0.2017,"deep_pool: 17m old, liq $15,438, quote +1% vs screen (testing)"
+2026-12-29T12:57:42+00:00,paper,WHOLE,sell,159192.709920,3.881704133e-05,6.18,0.0000,deep_pool: stop -30% (-35%)
+2026-12-29T12:58:47+00:00,paper,LUNARLINK,buy,168080.146302,5.949542656e-05,10.00,0.0000,"deep_pool: 13m old, liq $15,211, quote -1% vs screen (testing)"
+2026-12-29T13:05:45+00:00,paper,LUNARLINK,sell,168080.146302,1.250528421e-06,0.21,0.0000,deep_pool: stop -30% (-98%)
