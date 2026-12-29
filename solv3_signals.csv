@@ -1143,3 +1143,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T08:22:27+00:00,PUMP,6qJbeUWc3g8pyG85c4YFXo5AgEYRNQi4P78oWQxEpump,1798531607,4.594e-06,0,,missed,6 min late
 2026-12-29T08:36:01+00:00,MEMEPACKS,717ydTUNUsCTjksiLBdFS7G28ibtx2QqdcKSNUsJpump,1798532757,1.395e-05,0,,skip,pool $0 at first sight
 2026-12-29T08:36:01+00:00,NET,4dwthgR6YLWcNLTN8xSWfdJ1gEbLrDKgyrJjBmee3v5G,1798532757,0.003497,323,,veto,FAIL: round trip loses 38.4%
+2026-12-29T09:20:06+00:00,PERCORTEX,GDevpNvy8AC4Mg4uuSpNtks51dUxZkfF7iUyhKZDpump,1798535405,2.331e-06,0,,skip,pool $0 at first sight
+2026-12-29T09:22:21+00:00,PAMP,48M84hTFiYj1PUUTrWHjLz1uWm5BTSMEWqBN1gxDpump,1798535530,2.559e-05,9425,,skip,"pool $9,425 at first sight"

@@ -512,3 +512,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T08:23:05+00:00,paper,MEMEPACKS,buy,1252419.307627,1.08037794e-05,13.53,0.0000,"7/7 gates, half size: no creator history"
 2026-12-29T08:26:32+00:00,paper,MEMEPACKS,sell,1252419.307627,6.711299442e-06,8.41,0.0000,stop (-38%)
 2026-12-29T08:31:31+00:00,paper,PACKDROP,sell,1551227.320012,1.184742285e-05,18.38,0.0000,target (+33%)
+2026-12-29T09:12:40+00:00,paper,PAMP,buy,539923.788433,2.481720532e-05,13.40,0.0000,"7/7 gates, half size: no creator history"
+2026-12-29T09:13:36+00:00,paper,PAMP,sell,539923.788433,3.503270537e-05,18.91,0.0000,target (+41%)
+2026-12-29T09:23:36+00:00,paper,Stint,sell,3772886.839323,3.897175724e-06,14.70,0.0000,time limit 60 min (+10%)
