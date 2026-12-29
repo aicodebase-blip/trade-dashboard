@@ -1303,3 +1303,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T19:50:36+00:00,paper,GEN,sell,129193.028903,0.0001081076442,13.97,0.0000,deep_pool: target +50% (+65%)
 2026-12-29T19:50:39+00:00,paper,LIVEWORK,sell,1110597.071603,3.485848377e-06,3.87,0.0000,runner: stop -30% (-60%)
 2026-12-29T19:55:40+00:00,paper,GEN,sell,124621.688354,5.806171538e-05,7.24,0.0000,fresh: time limit 10m (+19%)
+2026-12-29T20:30:48+00:00,paper,Wifyear,buy,89304.908442,0.000111975928,10.00,1.0695,"deep_pool: 5m old, liq $19,648, quote +13% vs screen (testing)"
+2026-12-29T20:31:03+00:00,paper,FLAPPY,buy,913132.033724,1.095131879e-05,10.00,6.6378,"survivor: 286m old, liq $0, quote +197% vs screen (testing)"
+2026-12-29T20:31:38+00:00,paper,FLAPPY,sell,913132.033724,1.057316975e-05,9.65,0.0000,survivor: stop -10% (-68%)
