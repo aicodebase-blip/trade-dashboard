@@ -538,3 +538,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T14:35:29+00:00,paper,Soly,buy,348607.314721,4.0003944e-05,13.95,0.0000,"7/7 gates, half size: no creator history"
 2026-12-29T14:42:24+00:00,paper,Soly,sell,348607.314721,2.536036574e-05,8.84,0.0000,stop (-37%)
 2026-12-29T14:44:28+00:00,paper,EYE,buy,333423.951428,4.144287168e-05,13.82,0.7978,"7/7 gates, half size: no creator history"
+2026-12-29T15:02:25+00:00,paper,EYE,sell,333423.951428,2.048479112e-06,0.68,0.0000,stop (-95%)

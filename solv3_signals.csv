@@ -1173,3 +1173,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T14:48:11+00:00,WOFL,EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX,1798555084,0.0001646,26646,1.050,bought,"$13.02, round trip -2.8%"
 2026-12-29T14:54:11+00:00,EYE,7dFAcjh6tZuJSo7ovUAuY73X7GvMt2aV1CnCMpMGpump,1798555449,4.246e-05,12669,0.961,skip,"price 0.96x, needs 1.0x"
 2026-12-29T14:54:13+00:00,DCAY,3DcrnFTuYgit8K5jut7Gc17N15i85hUeD8VBgMHcg1ZQ,1798555449,0.001126,14036,1.033,bought,"$13.04, round trip -6.2%"
+2026-12-29T14:59:12+00:00,GR00T,HcX221wdCxbDEBbJJMD6NtLmQAv6snWmL2Vjx8Jrpump,1798555751,9.156e-06,5209,,skip,"pool $5,209 at first sight"
