@@ -265,3 +265,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T12:55:58+00:00,WHOLE,2G5NerMZFH7egEMz3vnSrvmhPt3dUMUcC6zUqdA3pump,1798548654,6.649e-05,16076,0.866,skip,"price 0.87x, needs 1.0-3.0x"
 2026-12-29T12:57:59+00:00,gwoat,29Lwyf8F3P6jaLPKVXxWAMkk2xWnuFUNNCa78QuJpump,1798548775,8.851e-06,0,0.734,skip,"price 0.73x, needs 1.0-3.0x"
 2026-12-29T13:03:01+00:00,LUNARLINK,FLiZADJ7hLJ71TX2E8LNN5tikbHQ3EHcrecPNfySpump,1798549074,5.241e-05,14160,1.078,skip,"pool $14,633, needs $20,000"
+2026-12-29T13:20:10+00:00,Max,3vpFiVmhBYLTE2KfoARmWQqzZoMUZ4BvUqJ24dqFpump,1798550096,3.808e-05,11963,1.226,skip,"pool $13,662, needs $20,000"
