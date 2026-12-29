@@ -370,3 +370,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T23:19:59+00:00,GHZ,BnkUuR8V3rqyDdvEfptLxRWfaipmUYGVym6URLWz4Tm9,1798586092,3.403e-05,10980,1.055,skip,"pool $11,324, needs $20,000"
 2026-12-29T23:22:00+00:00,Sleepover,6rjhs7CcePisUMsx15AjsytfPMdLrNz9F8NGN2HsLeep,1798586212,1.231e-05,0,0.502,skip,"price 0.50x, needs 1.0-3.0x"
 2026-12-29T23:22:00+00:00,VRAM,8XpyXJt2gSvsunwWbQxRRfUbrj4RLFVsJwqAR57Qpump,1798586212,1.472e-05,0,1.556,skip,"pool $8,816, needs $20,000"
+2026-12-29T23:39:08+00:00,Par,29YBtdQhUKMSQEJ6QDEcY4RtmE7UW3PLwxA3kznZpump,1798587237,8.511e-06,0,0.229,skip,"price 0.23x, needs 1.0-3.0x"
+2026-12-29T23:39:10+00:00,Claudinator,GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump,1798587237,0.0009016,62132,1.141,skip,"too costly to trade: impact 4.0%, round trip -5.1%"
+2026-12-29T23:40:08+00:00,FEE,4uraqLajEmREGJwtaA4QW4FuwzowR413wc5zJJB8crau,1798587294,6.211e-06,0,1.226,skip,"pool $0, needs $20,000"

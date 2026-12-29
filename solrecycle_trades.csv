@@ -590,3 +590,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T23:16:22+00:00,paper,VRAM,buy,765307.186317,1.506190844e-05,11.53,0.0000,"7/7 gates, half size: no creator history"
 2026-12-29T23:17:13+00:00,paper,VRAM,sell,765307.186317,2.226947206e-05,17.04,0.0000,target (+48%)
 2026-12-29T23:19:12+00:00,paper,Sleepover,sell,921851.843467,8.030740571e-06,7.40,0.0000,stop (-36%)
+2026-12-29T23:33:19+00:00,paper,Par,buy,1314542.400632,8.751121419e-06,11.50,0.0000,"7/7 gates, half size: no creator history"
+2026-12-29T23:34:14+00:00,paper,Par,sell,1314542.400632,1.970996903e-06,2.59,0.0000,stop (-77%)
+2026-12-29T23:34:20+00:00,paper,FEE,buy,1700679.742091,6.629483362e-06,11.27,0.2491,"7/7 gates, half size: no creator history"
+2026-12-29T23:41:15+00:00,paper,FEE,sell,1700679.742091,8.870387308e-06,15.09,0.0000,target (+34%)
+2026-12-29T23:45:24+00:00,paper,ZECCA,buy,511180.022109,2.221355151e-05,11.36,0.0000,"7/7 gates, half size: no creator history"
