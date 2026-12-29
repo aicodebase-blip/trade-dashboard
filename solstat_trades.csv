@@ -1231,3 +1231,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T13:16:01+00:00,paper,Max,buy,225888.768893,4.42695759e-05,10.00,0.0000,"deep_pool: 14m old, liq $13,634, quote -4% vs screen (paused)"
 2026-12-29T13:16:02+00:00,paper,Max,buy,225846.537331,4.427785397e-05,10.00,0.0000,"runner: 14m old, liq $13,634, quote -4% vs screen (paused)"
 2026-12-29T13:23:52+00:00,paper,Lunarlink,buy,457469.508770,2.185938037e-05,10.00,2.1178,"survivor: 192m old, liq $0, quote +27% vs screen (testing)"
+2026-12-29T13:24:46+00:00,paper,Lunarlink,sell,457469.508770,2.383509675e-05,10.90,0.0000,survivor: stop -10% (-21%)
+2026-12-29T13:24:53+00:00,paper,AGENT,buy,529441.298329,1.888783522e-05,10.00,0.3589,"fresh: 4m old, liq $8,079, quote +3% vs screen (paused)"
+2026-12-29T13:29:49+00:00,paper,AGENT,sell,529441.298329,7.385226676e-06,3.91,0.0000,fresh: stop -30% (-40%)
+2026-12-29T13:31:47+00:00,paper,Max,sell,225888.768893,8.251231388e-05,18.64,0.0000,deep_pool: target +50% (+74%)
+2026-12-29T13:32:47+00:00,paper,Max,sell,112923.268665,8.232992288e-05,9.30,0.0000,"runner: target +100% (+105%), sold 50%"
+2026-12-29T13:37:59+00:00,paper,RIVALS,buy,2302654.317374,4.342814258e-06,10.00,0.7664,"runner: 14m old, liq $0, quote +8% vs screen (paused)"
