@@ -1146,3 +1146,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T09:40:14+00:00,PERCORTEX,GDevpNvy8AC4Mg4uuSpNtks51dUxZkfF7iUyhKZDpump,1798535405,2.331e-06,0,0.768,skip,"price 0.77x, needs 1.5x"
 2026-12-29T09:42:15+00:00,PAMP,48M84hTFiYj1PUUTrWHjLz1uWm5BTSMEWqBN1gxDpump,1798535530,2.559e-05,9425,0.224,skip,"price 0.22x, needs 1.5x"
 2026-12-29T09:55:21+00:00,Ripple,4Dt735TWZuCvXj6vTr51DGmTb7aeAip1P64RTNG5pump,1798536307,1.61e-05,0,0.114,skip,"price 0.11x, needs 1.5x"
+2026-12-29T10:22:13+00:00,펌펀코인 ,4E1mXBasMMVByWQE1rnLy8tZ3mSpKtWxQJ6ondRXpump,1798537930,1.445e-05,0,0.153,skip,"price 0.15x, needs 1.5x"
+2026-12-29T10:56:06+00:00,BOOP,2j4khg1VDiThKnGyyR9LdZfuFsk35B7heQdyCAzWpump,1798539692,1.404e-05,0,1.469,skip,"price 1.47x, needs 1.5x"

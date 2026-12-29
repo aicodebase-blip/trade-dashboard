@@ -517,3 +517,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T09:23:36+00:00,paper,Stint,sell,3772886.839323,3.897175724e-06,14.70,0.0000,time limit 60 min (+10%)
 2026-12-29T09:25:38+00:00,paper,Ripple,buy,948584.918499,1.435118397e-05,13.61,0.0000,"7/7 gates, half size: no creator history"
 2026-12-29T09:27:36+00:00,paper,Ripple,sell,948584.918499,1.871668172e-05,17.75,0.0000,target (+30%)
+2026-12-29T10:20:52+00:00,paper,BOOP,buy,890215.369921,1.540845426e-05,13.72,1.2538,"7/7 gates, half size: no creator history"
+2026-12-29T10:25:10+00:00,paper,BOOP,sell,890215.369921,2.050270038e-05,18.25,0.0000,target (+33%)
+2026-12-29T10:27:44+00:00,paper,HEDGE,buy,1186836.978521,1.165300497e-05,13.83,1.3803,"7/7 gates, half size: no creator history"
+2026-12-29T10:56:05+00:00,paper,HEDGE,sell,1186836.978521,2.608107142e-06,3.10,0.0000,stop (-78%)
+2026-12-29T10:56:12+00:00,paper,WEIRD,buy,2775196.474420,4.886805983e-06,13.56,0.0000,"7/7 gates, half size: no creator history"
+2026-12-29T10:56:16+00:00,paper,UNFOLLOW,buy,4806349.366305,2.821652298e-06,13.56,0.2531,"7/7 gates, half size: no creator history"
