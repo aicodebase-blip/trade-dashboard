@@ -1309,3 +1309,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T20:41:39+00:00,paper,Wifyear,sell,89304.908442,0.0001609921028,14.38,0.0000,deep_pool: target +50% (+54%)
 2026-12-29T20:47:47+00:00,paper,mimbo,buy,140024.772732,7.141593452e-05,10.00,0.0000,"deep_pool: 15m old, liq $17,436, quote -3% vs screen (testing)"
 2026-12-29T21:00:41+00:00,paper,mimbo,sell,140024.772732,6.473022468e-05,9.06,0.0000,deep_pool: stop -30% (-33%)
+2026-12-29T21:21:49+00:00,paper,ETCHD,buy,253560.568002,3.943830888e-05,10.00,0.0000,"deep_pool: 11m old, liq $17,443, quote -17% vs screen (testing)"
+2026-12-29T21:21:50+00:00,paper,ETCHD,buy,253560.568002,3.943830888e-05,10.00,0.0000,"runner: 11m old, liq $17,443, quote -17% vs screen (paused)"
+2026-12-29T21:23:50+00:00,paper,ANT500,buy,694303.840467,1.440291615e-05,10.00,1.0088,"fresh: 6m old, liq $0, quote +12% vs screen (paused)"

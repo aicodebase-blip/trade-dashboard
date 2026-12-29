@@ -560,3 +560,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T19:44:52+00:00,paper,GEN,buy,145482.167570,8.711708388e-05,12.67,0.0000,"7/7 gates, half size: no creator history"
 2026-12-29T19:56:50+00:00,paper,GEN,sell,145482.167570,5.779919381e-05,8.41,0.0000,stop (-34%)
 2026-12-29T20:47:56+00:00,paper,mimbo,buy,188877.506193,6.653704665e-05,12.57,0.0000,"7/7 gates, half size: no creator history"
+2026-12-29T21:11:01+00:00,paper,mimbo,sell,188877.506193,4.502019945e-05,8.50,0.0000,stop (-32%)
+2026-12-29T21:17:03+00:00,paper,GAPS,buy,1539997.671086,8.094655248e-06,12.47,0.0000,"7/7 gates, half size: no creator history"
+2026-12-29T21:17:59+00:00,paper,GAPS,sell,1539997.671086,3.3781142e-06,5.20,0.0000,stop (-58%)
+2026-12-29T21:22:05+00:00,paper,YARD,buy,1086591.750577,1.130522449e-05,12.28,0.0000,"7/7 gates, half size: no creator history"
+2026-12-29T21:24:05+00:00,paper,ANT500,buy,1794909.588264,1.360580478e-05,24.42,3.0438,7/7 gates

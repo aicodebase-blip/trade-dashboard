@@ -1228,3 +1228,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T21:00:50+00:00,MEME2027,6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump,1798576234,0.0001721,26278,,veto,FAIL: Creator history of rugged tokens
 2026-12-29T21:00:52+00:00,FLAPPY,Aaf3yN9xpn15NzPwh9QQedixnakL8pL6qX21PjSvpump,1798576234,3.682e-06,0,2.027,bought,"$58.57, round trip -6.1%"
 2026-12-29T21:06:37+00:00,SPAWN,DLHRcQDsnNonDpLKWvrQUyy6RaGnM4MzS66nCqUMpump,1798576594,3.678e-06,0,0.450,skip,"price 0.45x, needs 1.5x"
+2026-12-29T21:13:40+00:00,TEST,4x4m7uecVP5MvUDfiChT1osWGDbYNSYGCUKjPWqApump,1798577017,9.215e-06,0,0.183,skip,"price 0.18x, needs 1.5x"
+2026-12-29T21:17:41+00:00,mimbo,4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump,1798577258,7.95e-05,18025,0.695,skip,"price 0.70x, needs 1.5x"
+2026-12-29T21:20:42+00:00,BAGWORK,HyxjDznvRsiyomFK2tW7hu9RxtNeEB3LAcyAboWjpump,1798577436,6.786e-06,0,0.249,skip,"price 0.25x, needs 1.5x"
+2026-12-29T21:23:43+00:00,SIGMA,PrLcsNbBTsLuj2qz6PiEQJyHkK4sposPDD3cdb9pump,1798577616,1.12e-05,0,0.553,skip,"price 0.55x, needs 1.5x"

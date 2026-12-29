@@ -341,3 +341,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T20:55:43+00:00,BAGWORK,HyxjDznvRsiyomFK2tW7hu9RxtNeEB3LAcyAboWjpump,1798577436,6.786e-06,0,0.269,skip,"price 0.27x, needs 1.0-3.0x"
 2026-12-29T20:58:44+00:00,SIGMA,PrLcsNbBTsLuj2qz6PiEQJyHkK4sposPDD3cdb9pump,1798577616,1.12e-05,0,0.818,skip,"price 0.82x, needs 1.0-3.0x"
 2026-12-29T21:05:47+00:00,SPUT,kAtDEKPwGrXX8TjDGgAjkgKKLrR1LQY2nCC7P5ipump,1798578037,1.648e-05,0,0.100,skip,"price 0.10x, needs 1.0-3.0x"
+2026-12-29T21:14:51+00:00,STRMR,AkrgEtKZ9NGzG5nNesGwZLzxJuRcRauEczzJ1uoQSTRM,1798578578,1.04e-05,0,0.174,skip,"price 0.17x, needs 1.0-3.0x"
+2026-12-29T21:22:24+00:00,GAPS,BeXastreHh4KkM1zhAm8stVgdyj4AogoRu3318iBpump,1798579032,1.071e-05,0,0.508,skip,"price 0.51x, needs 1.0-3.0x"
