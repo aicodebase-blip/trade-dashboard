@@ -1278,3 +1278,10 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T17:48:20+00:00,paper,1B,sell,344560.640064,6.519998917e-06,2.25,0.0000,surge: stop -30% (-61%)
 2026-12-29T17:48:21+00:00,paper,1B,sell,344584.932415,6.617555747e-06,2.28,0.0000,fresh: stop -30% (-61%)
 2026-12-29T17:52:20+00:00,paper,BLUE,sell,197963.837988,9.717076207e-05,19.24,0.0000,deep_pool: target +50% (+52%)
+2026-12-29T17:57:20+00:00,paper,BLUE,sell,98602.126011,0.0001154662629,11.39,0.0000,"runner: target +100% (+104%), sold 50%"
+2026-12-29T18:00:32+00:00,paper,gln,buy,203495.464694,4.914114432e-05,10.00,0.0000,"survivor: 202m old, liq $13,949, quote -3% vs screen (testing)"
+2026-12-29T18:00:33+00:00,paper,gln,buy,203506.656799,4.913844175e-05,10.00,0.0000,"deep_pool: 202m old, liq $13,949, quote -3% vs screen (testing)"
+2026-12-29T18:06:25+00:00,paper,FUDEL,buy,60216.320627,0.0001660679347,10.00,0.7749,"deep_pool: 19m old, liq $24,925, quote +8% vs screen (testing)"
+2026-12-29T18:06:26+00:00,paper,FUDEL,buy,59914.954724,0.0001669032389,10.00,0.8210,"runner: 19m old, liq $24,925, quote +8% vs screen (paused)"
+2026-12-29T18:08:21+00:00,paper,FUDEL,sell,60216.320627,1.17740505e-06,0.07,0.0000,deep_pool: stop -30% (-99%)
+2026-12-29T18:08:27+00:00,paper,FUDEL,sell,59914.954724,1.177068402e-06,0.07,0.0000,runner: stop -30% (-99%)

@@ -1193,3 +1193,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T17:22:19+00:00,LOYALTY,8WDjyNWs3YmhDgs16ZLb2rdMycPTwRE6f6q6Pu47pump,1798563133,8.045e-06,0,0.225,skip,"price 0.22x, needs 1.5x"
 2026-12-29T17:33:21+00:00,CALDER,BU6SptLauDyYPkWu6fm4S6yBm7Ur3s984taQ5jktqfr2,1798563794,1.955e-05,9125,0.227,skip,"price 0.23x, needs 1.5x"
 2026-12-29T17:53:27+00:00,DEATH,HNNCGfwRFWKi8J5UjwZxdcEWr2GuW9ZWLZ1WAqe7pump,1798564998,2.255e-05,8707,0.550,skip,"price 0.55x, needs 1.5x"
+2026-12-29T18:08:21+00:00,BLUE,71KSxytHwFC5XAsNFe3VNjEaHKJ5QuShGUPwquE7pump,1798565897,4.613e-05,13094,2.809,skip,"too costly to trade: impact 3.0%, round trip -3.8%"
+2026-12-29T18:08:21+00:00,100m,DzgheiUqbTPyT1HAH8m3Qc4wdSVtW3bPAa3Sv4Qhpump,1798565897,4.733e-05,13370,0.197,skip,"price 0.20x, needs 1.5x"
+2026-12-29T18:10:28+00:00,Extract,69mqDbeHneCcKjL9XNVHptuD6haaztGexgDAbzaZpump,1798566017,5.25e-06,0,0.324,skip,"price 0.32x, needs 1.5x"
