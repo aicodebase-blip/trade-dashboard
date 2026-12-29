@@ -1141,3 +1141,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T08:37:02+00:00,WUF,7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump,1798531607,1.757e-05,0,,veto,FAIL: Creator history of rugged tokens
 2026-12-29T08:37:02+00:00,Stint,8Da6e9tdmAwx6oMP31J67tYSgTkHE9nxKQbGFBtipump,1798531607,5.676e-06,0,0.638,skip,"price 0.64x, needs 1.5x"
 2026-12-29T08:37:02+00:00,PUMP,6qJbeUWc3g8pyG85c4YFXo5AgEYRNQi4P78oWQxEpump,1798531607,4.594e-06,0,0.961,skip,"price 0.96x, needs 1.5x"
+2026-12-29T08:56:10+00:00,MEMEPACKS,717ydTUNUsCTjksiLBdFS7G28ibtx2QqdcKSNUsJpump,1798532757,1.395e-05,0,0.799,skip,"price 0.80x, needs 1.5x"
+2026-12-29T08:56:10+00:00,NET,4dwthgR6YLWcNLTN8xSWfdJ1gEbLrDKgyrJjBmee3v5G,1798532757,0.003497,323,,veto,FAIL: round trip loses 38.4%
