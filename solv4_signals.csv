@@ -354,3 +354,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T21:35:44+00:00,Max,DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump,1798579844,0.0005692,48995,1.378,standby,"would buy, but the rule failed its latest test"
 2026-12-29T21:40:47+00:00,CIV,C1VDzq69QYzNvzbDipsA4ofCeFbenXarbnT6thgW7siP,1798580141,1.193e-05,0,,veto,FAIL: Creator history of rugged tokens
 2026-12-29T21:43:47+00:00,BRIAN,GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump,1798580326,9.375e-05,18572,1.569,skip,"buyers 156/463 in 5 min, needs 55%"
+2026-12-29T21:58:53+00:00,MAX,ByLM3eZ8Kfbrwy9oCBQVTRic6NdDNXbKrVNizkSpump,1798581225,8.23e-06,4859,1.114,skip,"pool $5,220, needs $20,000"
+2026-12-29T22:05:56+00:00,WAR,6o6HtCgw24haraF6sBj6e8MoFuYrMATNQkuM3o6Ppump,1798581643,6.119e-06,0,0.531,skip,"price 0.53x, needs 1.0-3.0x"
+2026-12-29T22:05:56+00:00,SolanaOS,4z8Y6MbTiEkco6zZnwCyeMZKSCjwTYJt59Uz6jQKpump,1798581643,1.639e-05,0,0.418,skip,"price 0.42x, needs 1.0-3.0x"
+2026-12-29T22:10:58+00:00,FW,6d8zdZWpYDwP1R6mBGJFqWx32DLi5KvQjHvcWH86FRWK,1798581943,9.971e-06,0,0.303,skip,"price 0.30x, needs 1.0-3.0x"

@@ -1321,3 +1321,12 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T21:43:47+00:00,paper,BRIAN,sell,108327.475880,0.0001720924525,18.64,0.0000,deep_pool: target +50% (+63%)
 2026-12-29T21:53:53+00:00,paper,MAX,buy,1235165.202970,8.096082998e-06,10.00,0.1446,"survivor: 72m old, liq $4,770, quote +1% vs screen (testing)"
 2026-12-29T21:53:54+00:00,paper,MAX,buy,1235165.202970,8.096082998e-06,10.00,0.1446,"runner: 72m old, liq $4,770, quote +1% vs screen (paused)"
+2026-12-29T21:55:48+00:00,paper,2027,sell,29362.060580,0.0004775413484,14.02,0.0000,deep_pool: time limit 30m (+42%)
+2026-12-29T21:55:48+00:00,paper,MAX,sell,1235165.202970,6.263711916e-06,7.74,0.0000,survivor: stop -10% (-22%)
+2026-12-29T22:00:55+00:00,paper,WAR,buy,1691493.445277,5.911935413e-06,10.00,0.0000,"fresh: 6m old, liq $0, quote -1% vs screen (paused)"
+2026-12-29T22:01:02+00:00,paper,SolanaOS,buy,437399.476286,2.286239592e-05,10.00,2.8310,"surge: 5m old, liq $0, quote +37% vs screen (paused)"
+2026-12-29T22:03:49+00:00,paper,MAX,sell,1235165.202970,5.656237711e-06,6.99,0.0000,runner: stop -30% (-34%)
+2026-12-29T22:03:50+00:00,paper,SolanaOS,sell,437399.476286,1.4137214e-05,6.18,0.0000,surge: stop -30% (-36%)
+2026-12-29T22:04:49+00:00,paper,WAR,sell,1691493.445277,3.223780154e-06,5.45,0.0000,fresh: stop -30% (-44%)
+2026-12-29T22:11:59+00:00,paper,PERSONA,buy,194350.130027,5.145352874e-05,10.00,0.5351,"deep_pool: 3m old, liq $13,745, quote +9% vs screen (testing)"
+2026-12-29T22:12:00+00:00,paper,PERSONA,buy,190552.238487,5.247904763e-05,10.00,0.7201,"runner: 3m old, liq $13,745, quote +9% vs screen (paused)"
