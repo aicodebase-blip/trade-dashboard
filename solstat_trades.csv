@@ -1308,3 +1308,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T20:31:38+00:00,paper,FLAPPY,sell,913132.033724,1.057316975e-05,9.65,0.0000,survivor: stop -10% (-68%)
 2026-12-29T20:41:39+00:00,paper,Wifyear,sell,89304.908442,0.0001609921028,14.38,0.0000,deep_pool: target +50% (+54%)
 2026-12-29T20:47:47+00:00,paper,mimbo,buy,140024.772732,7.141593452e-05,10.00,0.0000,"deep_pool: 15m old, liq $17,436, quote -3% vs screen (testing)"
+2026-12-29T21:00:41+00:00,paper,mimbo,sell,140024.772732,6.473022468e-05,9.06,0.0000,deep_pool: stop -30% (-33%)

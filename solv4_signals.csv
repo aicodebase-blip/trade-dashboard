@@ -337,3 +337,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T20:35:37+00:00,FLAPPY,Aaf3yN9xpn15NzPwh9QQedixnakL8pL6qX21PjSvpump,1798576234,3.682e-06,0,0.933,skip,"price 0.93x, needs 1.0-3.0x"
 2026-12-29T20:41:38+00:00,SPAWN,DLHRcQDsnNonDpLKWvrQUyy6RaGnM4MzS66nCqUMpump,1798576594,3.678e-06,0,2.156,skip,"pool $0, needs $20,000"
 2026-12-29T20:48:40+00:00,TEST,4x4m7uecVP5MvUDfiChT1osWGDbYNSYGCUKjPWqApump,1798577017,9.215e-06,0,0.209,skip,"price 0.21x, needs 1.0-3.0x"
+2026-12-29T20:52:41+00:00,mimbo,4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump,1798577258,7.95e-05,18025,0.891,skip,"price 0.89x, needs 1.0-3.0x"
+2026-12-29T20:55:43+00:00,BAGWORK,HyxjDznvRsiyomFK2tW7hu9RxtNeEB3LAcyAboWjpump,1798577436,6.786e-06,0,0.269,skip,"price 0.27x, needs 1.0-3.0x"
+2026-12-29T20:58:44+00:00,SIGMA,PrLcsNbBTsLuj2qz6PiEQJyHkK4sposPDD3cdb9pump,1798577616,1.12e-05,0,0.818,skip,"price 0.82x, needs 1.0-3.0x"
+2026-12-29T21:05:47+00:00,SPUT,kAtDEKPwGrXX8TjDGgAjkgKKLrR1LQY2nCC7P5ipump,1798578037,1.648e-05,0,0.100,skip,"price 0.10x, needs 1.0-3.0x"

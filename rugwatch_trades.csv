@@ -100,3 +100,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T18:59:37+00:00,paper,Burn,buy,482537.672122,9.409926133e-05,45.41,5.6984,"3.19x after 10 min, sell at +30%"
 2026-12-29T20:03:41+00:00,paper,ST,buy,1040552.115527,4.149547975e-05,43.18,7.7578,"1.30x after 10 min, sell at +30%"
 2026-12-29T20:08:12+00:00,paper,ST,sell,1040552.115527,2.287713863e-05,23.80,0.0000,creator sold 100% of their coins (-44.9%)
+2026-12-29T20:59:38+00:00,paper,Burn,sell,482537.672122,1.74466171e-06,0.84,0.0000,time limit 120 min (-98.1%)
