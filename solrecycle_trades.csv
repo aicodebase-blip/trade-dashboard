@@ -586,3 +586,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T23:10:18+00:00,paper,OBL,buy,78659.462591,0.0001449686897,11.40,0.5718,"7/7 gates, half size: no creator history"
 2026-12-29T23:14:16+00:00,paper,GHZ,buy,314945.558622,3.632543024e-05,11.44,0.5340,"7/7 gates, half size: no creator history"
 2026-12-29T23:16:14+00:00,paper,OBL,sell,78659.462591,0.0001948017377,15.32,0.0000,target (+34%)
+2026-12-29T23:16:18+00:00,paper,Sleepover,buy,921851.843467,1.250416415e-05,11.53,0.0000,"7/7 gates, half size: no creator history"
+2026-12-29T23:16:22+00:00,paper,VRAM,buy,765307.186317,1.506190844e-05,11.53,0.0000,"7/7 gates, half size: no creator history"
+2026-12-29T23:17:13+00:00,paper,VRAM,sell,765307.186317,2.226947206e-05,17.04,0.0000,target (+48%)
+2026-12-29T23:19:12+00:00,paper,Sleepover,sell,921851.843467,8.030740571e-06,7.40,0.0000,stop (-36%)

@@ -367,3 +367,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T22:46:59+00:00,PETS,4q1GoqNx1L6JW4P36va252YvvJGgAq1EU6RP6RUZpets,1798584110,6.483e-06,0,,veto,FAIL: Creator history of rugged tokens
 2026-12-29T23:15:57+00:00,WORDY,8AsSsQVYMdGg3pkjLG1ibuYMmyjya5991bCabgjwordy,1798585855,2.437e-05,9072,0.690,skip,"price 0.69x, needs 1.0-3.0x"
 2026-12-29T23:15:57+00:00,OBL,Hfx5frT7yYfnvkK66tPPenL7ngm5jv48jCdR1RJkpump,1798585855,0.000133,25347,1.501,skip,"buyers 1245/2382 in 5 min, needs 55%"
+2026-12-29T23:19:59+00:00,GHZ,BnkUuR8V3rqyDdvEfptLxRWfaipmUYGVym6URLWz4Tm9,1798586092,3.403e-05,10980,1.055,skip,"pool $11,324, needs $20,000"
+2026-12-29T23:22:00+00:00,Sleepover,6rjhs7CcePisUMsx15AjsytfPMdLrNz9F8NGN2HsLeep,1798586212,1.231e-05,0,0.502,skip,"price 0.50x, needs 1.0-3.0x"
+2026-12-29T23:22:00+00:00,VRAM,8XpyXJt2gSvsunwWbQxRRfUbrj4RLFVsJwqAR57Qpump,1798586212,1.472e-05,0,1.556,skip,"pool $8,816, needs $20,000"

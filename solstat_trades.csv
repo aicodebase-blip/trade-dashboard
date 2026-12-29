@@ -1337,3 +1337,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T23:11:03+00:00,paper,WORDY,buy,436434.932068,2.291292302e-05,10.00,0.0000,"runner: 1m old, liq $9,620, quote -22% vs screen (paused)"
 2026-12-29T23:11:10+00:00,paper,OBL,buy,73648.197448,0.0001246906689,9.18,0.0000,"deep_pool: 4m old, liq $26,020, quote -13% vs screen (testing)"
 2026-12-29T23:15:59+00:00,paper,OBL,sell,73648.197448,0.0001726239126,12.71,0.0000,deep_pool: target +50% (+59%)
+2026-12-29T23:21:00+00:00,paper,WORDY,sell,436434.932068,1.523149389e-05,6.65,0.0000,runner: stop -30% (-33%)

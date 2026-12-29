@@ -1257,3 +1257,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T22:40:01+00:00,baskt,6k1CKD3xSFoWm2hGAEpXt1VFvmsDaMwSKZNWVVQEbskt,1798583390,1.576e-05,0,,skip,pool $0 at first sight
 2026-12-29T22:50:57+00:00,PERPY,73Gmk5Cwby9SGEL8KcMGiLZ1QFacsvGNYRsCHhn4pump,1798584048,9.522e-06,0,,skip,pool $0 at first sight
 2026-12-29T22:51:58+00:00,PETS,4q1GoqNx1L6JW4P36va252YvvJGgAq1EU6RP6RUZpets,1798584110,6.483e-06,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-29T23:20:55+00:00,WORDY,8AsSsQVYMdGg3pkjLG1ibuYMmyjya5991bCabgjwordy,1798585855,2.437e-05,9072,,skip,"pool $9,072 at first sight"
+2026-12-29T23:20:58+00:00,OBL,Hfx5frT7yYfnvkK66tPPenL7ngm5jv48jCdR1RJkpump,1798585855,0.000133,25347,1.244,bought,"$12.01, round trip -2.2%"
+2026-12-29T23:25:00+00:00,GHZ,BnkUuR8V3rqyDdvEfptLxRWfaipmUYGVym6URLWz4Tm9,1798586092,3.403e-05,10980,1.046,bought,"$11.92, round trip -2.8%"
+2026-12-29T23:26:58+00:00,Sleepover,6rjhs7CcePisUMsx15AjsytfPMdLrNz9F8NGN2HsLeep,1798586212,1.231e-05,0,,skip,pool $0 at first sight
+2026-12-29T23:26:58+00:00,VRAM,8XpyXJt2gSvsunwWbQxRRfUbrj4RLFVsJwqAR57Qpump,1798586212,1.472e-05,0,,skip,pool $0 at first sight
