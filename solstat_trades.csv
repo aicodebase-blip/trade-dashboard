@@ -1220,3 +1220,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T09:56:05+00:00,paper,펌펀코인 ,sell,552055.628288,1.268944404e-05,7.01,0.0000,fresh: stop -30% (-39%)
 2026-12-29T09:56:06+00:00,paper,펌펀코인 ,sell,562381.828979,1.268798107e-05,7.14,0.0000,runner: stop -30% (-38%)
 2026-12-29T10:56:29+00:00,paper,ADPT,sell,136442.926843,8.054441703e-05,10.99,0.0000,runner: time limit 360m (+13%)
+2026-12-29T11:24:36+00:00,paper,LOOK,buy,3726231.373448,2.683676615e-06,10.00,0.0000,"survivor: 31m old, liq $0, quote -44% vs screen (testing)"

@@ -524,3 +524,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T10:56:12+00:00,paper,WEIRD,buy,2775196.474420,4.886805983e-06,13.56,0.0000,"7/7 gates, half size: no creator history"
 2026-12-29T10:56:16+00:00,paper,UNFOLLOW,buy,4806349.366305,2.821652298e-06,13.56,0.2531,"7/7 gates, half size: no creator history"
 2026-12-29T10:59:10+00:00,paper,WEIRD,sell,2775196.474420,7.247267422e-06,20.11,0.0000,target (+48%)
+2026-12-29T11:24:06+00:00,paper,LOOK,buy,4979694.402282,2.754671886e-06,13.72,0.0000,"7/7 gates, half size: no creator history"
+2026-12-29T11:31:04+00:00,paper,LOOK,sell,4979694.402282,4.284948488e-06,21.34,0.0000,target (+56%)

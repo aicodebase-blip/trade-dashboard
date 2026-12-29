@@ -259,3 +259,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T10:46:15+00:00,HEDGE,2csPS1eq1fr6fYfdqA1h3uSHEKte62KZU9UCfsqFpump,1798540108,1.15e-05,0,,missed,13 min late
 2026-12-29T11:01:47+00:00,UNFOLLOW,2c8WvitkAT2LNHJnK6LWyw332WWcejQHqw7Lq3FPpump,1798541799,2.218e-06,0,1.396,skip,"pool $0, needs $20,000"
 2026-12-29T11:01:47+00:00,WEIRD,fPDbXeW4X6sfAgdiJRsSVt1oa333LRGmxS6jbKGpump,1798541805,5.169e-06,0,1.618,skip,"pool $0, needs $20,000"
+2026-12-29T11:28:53+00:00,LOOK,6g6f1k2AGXGGwXfwVugZ5DqzKqP2Dimpa4zPXzQP1yNb,1798543425,3.814e-06,0,0.805,skip,"price 0.81x, needs 1.0-3.0x"
