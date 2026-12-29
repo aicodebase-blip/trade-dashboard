@@ -247,3 +247,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T16:10:26+00:00,paper,Gyurareru,buy,184709.065881,6.87623722e-05,12.70,0.0000,"1.22x after 10 min, sell at +50%"
 2026-12-29T16:14:35+00:00,paper,ZEC,buy,184213.300813,6.973784821e-05,12.85,2.2857,"1.35x after 10 min, sell at +50%"
 2026-12-29T16:15:23+00:00,paper,ZOE,buy,134503.504201,9.543548346e-05,12.84,0.8683,"1.24x after 10 min, sell at +50%"
+2026-12-29T16:24:05+00:00,paper,Gyurareru,sell,184709.065881,0.0001065365736,19.68,0.0000,target (+54.9%)

@@ -1263,3 +1263,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T16:00:29+00:00,paper,Gyurareru,buy,151424.277506,6.603960847e-05,10.00,0.8979,"runner: 12m old, liq $14,996, quote +11% vs screen (paused)"
 2026-12-29T16:07:08+00:00,paper,Gyurareru,sell,150578.703617,4.571522954e-05,6.88,0.0000,deep_pool: stop -30% (-31%)
 2026-12-29T16:07:09+00:00,paper,Gyurareru,sell,151424.277506,4.597832735e-05,6.96,0.0000,runner: stop -30% (-31%)
+2026-12-29T16:25:12+00:00,paper,gln,sell,112374.370195,0.0001039300953,11.68,0.0000,"runner: target +100% (+132%), sold 50%"
+2026-12-29T16:30:41+00:00,paper,PBob ,buy,1575121.748872,6.348715588e-06,10.00,7.2231,"survivor: 120m old, liq $0, quote +260% vs screen (testing)"
+2026-12-29T16:31:14+00:00,paper,PBob ,sell,1575121.748872,6.1124602e-06,9.63,0.0000,survivor: stop -10% (-72%)
