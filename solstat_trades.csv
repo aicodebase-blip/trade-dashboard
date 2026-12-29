@@ -1333,3 +1333,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T22:14:51+00:00,paper,PERSONA,sell,194350.130027,2.068652076e-05,4.02,0.0000,deep_pool: stop -30% (-51%)
 2026-12-29T22:14:51+00:00,paper,PERSONA,sell,190552.238487,1.999708337e-05,3.81,0.0000,runner: stop -30% (-52%)
 2026-12-29T22:24:57+00:00,paper,Moat,buy,583554.947404,1.713634688e-05,10.00,0.7098,"survivor: 43m old, liq $8,249, quote +8% vs screen (testing)"
+2026-12-29T22:40:54+00:00,paper,Moat,sell,583554.947404,2.462143636e-05,14.37,0.0000,survivor: time limit 15m (+46%)
