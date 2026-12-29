@@ -1167,3 +1167,9 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T13:58:08+00:00,H4,CoWZzziWqHT3bRryNGH7NGiYiatFgCj347SjHB9fuyf9,1798552080,2.008e-05,1339,,veto,FAIL: mint authority live
 2026-12-29T14:17:14+00:00,DODGY,GmNMPCzcEM5gbDHRRDUxiYGmrRoqB3uU1AanV29Bpump,1798553221,5.137e-06,0,,skip,pool $0 at first sight
 2026-12-29T14:20:15+00:00,Mushroom,AHUkskcntpfnrh7sPHkrX6vfLPZDeQWyd9KzJGSJpump,1798553402,1.655e-05,7302,,skip,"pool $7,302 at first sight"
+2026-12-29T14:43:38+00:00,BUIDL,9qdJGuM5snXiHd4KTV6d675AbM8eJpzzMWHS1Ur6pump,1798554817,1.073e-05,0,,skip,pool $0 at first sight
+2026-12-29T14:45:09+00:00,Trending,Dni98WjpdT4Z1RL2aDvRMtbQWVrLwewtdJ1oEWAbpump,1798554904,6.605e-06,0,,skip,pool $0 at first sight
+2026-12-29T14:45:09+00:00,Soly,DYDjKUnLxEfUqoewecjhTdbK1xZQprBYRs95TvuLvdp,1798554904,4.225e-05,12663,0.660,skip,"price 0.66x, needs 1.0x"
+2026-12-29T14:48:11+00:00,WOFL,EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX,1798555084,0.0001646,26646,1.050,bought,"$13.02, round trip -2.8%"
+2026-12-29T14:54:11+00:00,EYE,7dFAcjh6tZuJSo7ovUAuY73X7GvMt2aV1CnCMpMGpump,1798555449,4.246e-05,12669,0.961,skip,"price 0.96x, needs 1.0x"
+2026-12-29T14:54:13+00:00,DCAY,3DcrnFTuYgit8K5jut7Gc17N15i85hUeD8VBgMHcg1ZQ,1798555449,0.001126,14036,1.033,bought,"$13.04, round trip -6.2%"
