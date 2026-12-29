@@ -1101,3 +1101,34 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T22:41:27+00:00,paper,Alive,sell,570602.920602,5.305757981e-06,3.03,0.0000,fresh: stop -30% (-53%)
 2026-12-28T22:41:34+00:00,paper,Liberator,buy,86566.939455,0.0001155175413,10.00,0.7200,"deep_pool: 8m old, liq $20,551, quote +8% vs screen (testing)"
 2026-12-28T22:41:35+00:00,paper,Liberator,buy,86447.662396,0.0001156769278,10.00,0.7328,"runner: 8m old, liq $20,551, quote +8% vs screen (paused)"
+2026-12-28T22:52:29+00:00,paper,POWER,sell,1338347.313309,8.342579605e-06,11.17,0.0000,surge: time limit 15m (+19%)
+2026-12-28T22:52:29+00:00,paper,EVERGO,sell,3627.892666,0.0027287847,9.90,0.0000,survivor: time limit 15m (-1%)
+2026-12-28T22:54:34+00:00,paper,YE,buy,132837.524048,7.527993368e-05,10.00,0.0000,"survivor: 43m old, liq $21,412, quote -17% vs screen (testing)"
+2026-12-28T22:54:35+00:00,paper,YE,buy,135232.503772,7.394671932e-05,10.00,0.0000,"deep_pool: 43m old, liq $21,412, quote -17% vs screen (testing)"
+2026-12-28T22:55:29+00:00,paper,YE,sell,132837.524048,6.624593512e-05,8.80,0.0000,survivor: stop -10% (-11%)
+2026-12-28T22:58:36+00:00,paper,M&S,buy,179786.028601,5.562167471e-05,10.00,0.3095,"deep_pool: 21m old, liq $14,569, quote +4% vs screen (testing)"
+2026-12-28T22:58:47+00:00,paper,SB,buy,106470.237766,9.39229611e-05,10.00,0.0951,"survivor: 108m old, liq $25,081, quote +1% vs screen (testing)"
+2026-12-28T22:58:50+00:00,paper,SB,buy,106480.741504,9.391369612e-05,10.00,0.0941,"deep_pool: 108m old, liq $25,081, quote +1% vs screen (testing)"
+2026-12-28T22:58:52+00:00,paper,SB,buy,106449.230285,9.394149655e-05,10.00,0.0970,"runner: 108m old, liq $25,081, quote +1% vs screen (paused)"
+2026-12-28T23:16:11+00:00,paper,EVERGO,sell,3627.861179,0.002588079184,9.39,0.0000,deep_pool: time limit 30m (-5%)
+2026-12-28T23:16:12+00:00,paper,Liberator,sell,86566.939455,0.0001353143714,11.71,0.0000,deep_pool: time limit 30m (+19%)
+2026-12-28T23:16:12+00:00,paper,YE,sell,135232.503772,3.640655066e-05,4.92,0.0000,deep_pool: stop -30% (-50%)
+2026-12-28T23:16:13+00:00,paper,SB,sell,106470.237766,7.844738751e-05,8.35,0.0000,survivor: stop -10% (-16%)
+2026-12-28T23:16:18+00:00,paper,CI,buy,57147.053499,0.0001749871496,10.00,0.3536,"deep_pool: 21m old, liq $26,008, quote +4% vs screen (testing)"
+2026-12-28T23:32:13+00:00,paper,M&S,sell,179786.028601,1.21537809e-06,0.22,0.0000,deep_pool: stop -30% (-98%)
+2026-12-28T23:32:13+00:00,paper,SB,sell,106480.741504,7.761309588e-05,8.26,0.0000,deep_pool: time limit 30m (-17%)
+2026-12-28T23:32:25+00:00,paper,CASHBACK,buy,720717.987633,1.387505262e-05,10.00,0.3856,"fresh: 8m old, liq $6,565, quote +4% vs screen (paused)"
+2026-12-28T23:47:35+00:00,paper,XCOL,buy,82276.591458,0.0001215412528,10.00,0.0000,"survivor: 51m old, liq $36,812, quote -35% vs screen (testing)"
+2026-12-28T23:47:36+00:00,paper,XCOL,buy,82046.485233,0.0001218821254,10.00,0.0000,"deep_pool: 51m old, liq $36,812, quote -35% vs screen (testing)"
+2026-12-28T23:47:49+00:00,paper,CI,sell,57147.053499,0.0001936723824,11.07,0.0000,deep_pool: time limit 30m (+16%)
+2026-12-28T23:47:49+00:00,paper,CASHBACK,sell,720717.987633,1.156115588e-05,8.33,0.0000,fresh: time limit 10m (-14%)
+2026-12-28T23:47:56+00:00,paper,BIDBRICK,buy,899200.704420,1.112098773e-05,10.00,4.4052,"runner: 6m old, liq $0, quote +83% vs screen (paused)"
+2026-12-29T00:03:32+00:00,paper,XCOL,sell,82276.591458,7.420336565e-05,6.11,0.0000,survivor: stop -10% (-40%)
+2026-12-29T00:03:33+00:00,paper,XCOL,sell,82046.485233,7.41995953e-05,6.09,0.0000,deep_pool: stop -30% (-40%)
+2026-12-29T00:03:33+00:00,paper,BIDBRICK,sell,899200.704420,5.228973884e-06,4.70,0.0000,runner: stop -30% (-47%)
+2026-12-29T00:19:40+00:00,paper,MMTerminal,buy,274365.601996,3.644771767e-05,10.00,0.0000,"deep_pool: 6m old, liq $16,045, quote -9% vs screen (testing)"
+2026-12-29T00:19:45+00:00,paper,SCANOOR,buy,5041178.511259,1.983663141e-06,10.00,0.0000,"runner: 12m old, liq $0, quote -49% vs screen (paused)"
+2026-12-29T00:35:01+00:00,paper,MMTerminal,sell,274365.601996,2.402074441e-05,6.59,0.0000,deep_pool: stop -30% (-34%)
+2026-12-29T00:35:11+00:00,paper,SUCHIR,buy,118373.171505,8.447860164e-05,10.00,0.0000,"survivor: 34m old, liq $18,839, quote -4% vs screen (testing)"
+2026-12-29T00:35:12+00:00,paper,SUCHIR,buy,119385.244883,8.376244493e-05,10.00,0.0000,"deep_pool: 34m old, liq $18,839, quote -4% vs screen (testing)"
+2026-12-29T00:51:03+00:00,paper,SUCHIR,sell,118373.171505,9.561954669e-05,11.32,0.0000,survivor: time limit 15m (+18%)

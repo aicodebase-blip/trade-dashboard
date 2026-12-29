@@ -92,3 +92,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T21:07:36+00:00,paper,FRENS,buy,6048806.676328,7.657196618e-06,46.32,2.4691,"1.34x after 10 min, sell at +30%"
 2026-12-28T21:26:44+00:00,paper,Pumpyear,buy,4718130.675084,9.551989067e-06,45.07,0.0000,"1.14x after 10 min, sell at +30%"
 2026-12-28T21:29:45+00:00,paper,Pumpyear,sell,4718130.675084,1.056145589e-05,49.83,0.0000,target (+10.6%)
+2026-12-28T23:16:10+00:00,paper,FRENS,sell,6048806.676328,2.39427738e-06,14.48,0.0000,time limit 120 min (-68.7%)

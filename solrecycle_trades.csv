@@ -453,3 +453,15 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-28T22:40:38+00:00,paper,Alive,sell,986187.362537,8.251209972e-06,8.14,0.0000,stop (-45%)
 2026-12-28T22:41:41+00:00,paper,Liberator,buy,126940.916624,0.0001149502328,14.59,0.7299,"7/7 gates, half size: no creator history"
 2026-12-28T22:43:42+00:00,paper,INBOUND,buy,2065974.166188,7.062267433e-06,14.59,0.8889,"7/7 gates, half size: no creator history"
+2026-12-28T22:48:40+00:00,paper,INBOUND,sell,2065974.166188,1.010750102e-05,20.88,0.0000,target (+43%)
+2026-12-28T22:54:43+00:00,paper,YE,buy,231022.279847,6.380879185e-05,14.74,0.0000,"7/7 gates, half size: no creator history"
+2026-12-28T22:58:48+00:00,paper,shithead,buy,1818587.679864,8.109346496e-06,14.75,0.0000,"7/7 gates, half size: no creator history"
+2026-12-28T23:16:25+00:00,paper,YE,sell,231022.279847,3.42393037e-05,7.91,0.0000,stop (-46%)
+2026-12-28T23:16:25+00:00,paper,shithead,sell,1818587.679864,1.66711511e-06,3.03,0.0000,stop (-79%)
+2026-12-28T23:16:29+00:00,paper,CI,buy,83836.819713,0.0001711949104,14.35,0.0000,"7/7 gates, half size: no creator history"
+2026-12-28T23:32:25+00:00,paper,Liberator,sell,126940.916624,0.0001505602016,19.11,0.0000,target (+31%)
+2026-12-28T23:47:36+00:00,paper,CASHBACK,buy,1193254.180057,1.211210496e-05,14.45,0.0000,"7/7 gates, half size: no creator history"
+2026-12-28T23:48:02+00:00,paper,AWE,buy,1981625.273847,7.281211317e-06,14.43,0.8188,"7/7 gates, half size: no creator history"
+2026-12-29T00:03:50+00:00,paper,CASHBACK,sell,1193254.180057,1.578515652e-05,18.84,0.0000,target (+30%)
+2026-12-29T00:19:51+00:00,paper,CI,sell,83836.819713,0.0003022346158,25.34,0.0000,target (+77%)
+2026-12-29T00:35:20+00:00,paper,AFFIRM,buy,1706519.405826,8.69008195e-06,14.83,0.1520,"7/7 gates, half size: no creator history"
