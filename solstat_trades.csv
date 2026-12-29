@@ -1266,3 +1266,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T16:25:12+00:00,paper,gln,sell,112374.370195,0.0001039300953,11.68,0.0000,"runner: target +100% (+132%), sold 50%"
 2026-12-29T16:30:41+00:00,paper,PBob ,buy,1575121.748872,6.348715588e-06,10.00,7.2231,"survivor: 120m old, liq $0, quote +260% vs screen (testing)"
 2026-12-29T16:31:14+00:00,paper,PBob ,sell,1575121.748872,6.1124602e-06,9.63,0.0000,survivor: stop -10% (-72%)
+2026-12-29T16:39:15+00:00,paper,gln,sell,112374.370196,7.927058443e-05,8.91,0.0000,runner: trail -30% from peak (+70%)

@@ -1185,3 +1185,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T16:15:23+00:00,ZOE,5pbdDuWqwkYP162YLAL8zfyx1vRh72teC7jXeccEpump,1798560309,7.184e-05,16579,1.239,bought,"$12.84, round trip -2.6%"
 2026-12-29T16:31:14+00:00,dank,BkSTySGLm7QmaPPRWZoghdgAfrrSBjiWULrdb7zzDC2c,1798561271,2.176e-05,8527,,skip,"pool $8,527 at first sight"
 2026-12-29T16:36:17+00:00,RUNPAD,3xZaNVhGjYST2RHkZ7ViVxbkF8xwtUGB1HKfHeEZVrun,1798561571,7.225e-06,4748,,veto,FAIL: Creator history of rugged tokens
+2026-12-29T16:40:17+00:00,2050,HktpFJxGoeCadBSkdnREi6rZmMsBcfhdz4JBro2qpump,1798561813,4.219e-05,12313,,veto,FAIL: Creator history of rugged tokens
+2026-12-29T16:40:17+00:00,PBob ,2rnfcW8NUXe6ZQ7u4CVfyusTnBtQzwWvRA3Yj4XFpump,1798561813,1.763e-06,0,,skip,pool $0 at first sight

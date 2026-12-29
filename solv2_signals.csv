@@ -1183,3 +1183,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T16:30:28+00:00,Gyurareru,12RqRKxcKd1WodVF6NNkYJBJPRKj1G9n5iErecqWpump,1798560020,6.011e-05,14996,2.632,bought,"$63.37, round trip -2.7%"
 2026-12-29T16:34:14+00:00,ZEC,BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq,1798560250,4.245e-05,13872,0.833,skip,"price 0.83x, needs 1.5x"
 2026-12-29T16:35:15+00:00,ZOE,5pbdDuWqwkYP162YLAL8zfyx1vRh72teC7jXeccEpump,1798560309,7.184e-05,16579,1.137,skip,"price 1.14x, needs 1.5x"
+2026-12-29T16:51:22+00:00,dank,BkSTySGLm7QmaPPRWZoghdgAfrrSBjiWULrdb7zzDC2c,1798561271,2.176e-05,8527,1.050,skip,"price 1.05x, needs 1.5x"
