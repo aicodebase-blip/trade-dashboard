@@ -1085,3 +1085,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T19:55:35+00:00,PUMPATHON,5PsVcf2LoHSqjpmiU2cu6K1pA8UVPa1EoRhtfyjqpump,1798573530,2.826e-05,9797,0.772,skip,"price 0.77x, needs 1.0x"
 2026-12-29T19:56:49+00:00,LIVEWORK,3syNzHvsPCnRrjB4XAe9s8JvtmLigfJHvfe9zG3Gpump,1798573594,1.181e-05,6136,,veto,not a rug creator
 2026-12-29T20:03:41+00:00,ST,B9VJUGNEDH6TXtbWY9mmimjUPoVD338YVF651LSDpump,1798574012,2.62e-05,9447,1.299,bought,"$43.18, round trip -0.4%"
+2026-12-29T20:07:39+00:00,EMBER,DN2qqwZaR7LPhLPCbNv28nH5sQNB1DyczfeDE2URpump,1798574252,4.635e-06,0,,veto,not a rug creator
