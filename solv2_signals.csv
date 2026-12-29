@@ -1252,3 +1252,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T22:35:45+00:00,FW,6d8zdZWpYDwP1R6mBGJFqWx32DLi5KvQjHvcWH86FRWK,1798581943,9.971e-06,0,0.175,skip,"price 0.18x, needs 1.5x"
 2026-12-29T22:40:47+00:00,EMM,4cx9EUydy1mzUs5UnGi7gj329dWBj3yJmk8ph6Akpump,1798582244,1.171e-05,0,,veto,FAIL: round trip loses 14.7%
 2026-12-29T22:41:48+00:00,PERSONA,HCeT45qzi4XTgH22jJQg7Xobg9QG1nAX2WL9kCQqiMga,1798582306,4.041e-05,12570,0.166,skip,"price 0.17x, needs 1.5x"
+2026-12-29T22:54:59+00:00,Moat,Crf3xffxTUd47btqhvYfsLHxedFFpP4DPb6Y6gA6CvNW,1798583090,1.662e-05,8436,0.313,skip,"price 0.31x, needs 1.5x"
+2026-12-29T22:57:00+00:00,KUDOS,12TaWQQ3q7LqCPgEn8zcCwL8NGuuFS9FBuEgtjBkudos,1798583206,1.417e-05,7816,0.331,skip,"price 0.33x, needs 1.5x"
