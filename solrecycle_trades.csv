@@ -554,3 +554,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T18:42:50+00:00,paper,droplet,buy,920801.908601,1.377180128e-05,12.68,0.0000,"7/7 gates, half size: no creator history"
 2026-12-29T18:47:45+00:00,paper,droplet,sell,920801.908601,7.836829977e-06,7.22,0.0000,stop (-43%)
 2026-12-29T19:01:47+00:00,paper,gln,sell,260471.287893,4.117712968e-05,10.73,0.0000,time limit 60 min (-18%)
+2026-12-29T19:22:47+00:00,paper,THANKFUL,sell,601409.678948,2.200829229e-05,13.24,0.0000,time limit 60 min (+5%)

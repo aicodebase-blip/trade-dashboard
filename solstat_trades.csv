@@ -1293,3 +1293,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T18:31:26+00:00,paper,gln,sell,203506.656799,3.72699602e-05,7.58,0.0000,deep_pool: time limit 30m (-24%)
 2026-12-29T18:35:24+00:00,paper,20267,sell,137301.061296,3.160735947e-05,4.34,0.0000,deep_pool: stop -30% (-56%)
 2026-12-29T18:56:31+00:00,paper,Lucky,buy,397515.651037,2.515624221e-05,10.00,0.0000,"runner: 4m old, liq $11,274, quote -24% vs screen (paused)"
+2026-12-29T19:24:35+00:00,paper,Lucky,sell,198757.825518,5.452607449e-05,10.84,0.0000,"runner: target +100% (+106%), sold 50%"
