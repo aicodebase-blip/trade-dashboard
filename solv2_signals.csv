@@ -1160,3 +1160,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T13:45:12+00:00,Max,3vpFiVmhBYLTE2KfoARmWQqzZoMUZ4BvUqJ24dqFpump,1798550096,3.808e-05,11963,2.512,bought,"$68.52, round trip -3.8%"
 2026-12-29T13:50:10+00:00,Kumchi,8iSboT6LZKizLaF73Fzct94VwZQS2fUoSmVCB6rRpump,1798550397,4.913e-05,13632,0.878,skip,"price 0.88x, needs 1.5x"
 2026-12-29T13:54:09+00:00,Lunarlink,ETmQAgEd9TVi64sHkMBecoPMtRNUKsNdn1qm7bUdpump,1798550638,1.723e-05,0,1.376,skip,"price 1.38x, needs 1.5x"
+2026-12-29T13:55:08+00:00,AGENT,5MbNjaqrgY3jZHjBPYBtAMeXwGfFs79mkhKiDWkqpump,1798550698,1.769e-05,7955,0.111,skip,"price 0.11x, needs 1.5x"
+2026-12-29T13:59:10+00:00,Max,C9e5f4Y3sybh3wde2BW3NQUs5TK1JRyvcZAS32Gxpump,1798550939,5.797e-05,14633,1.504,bought,"$65.40, round trip -3.5%"
+2026-12-29T14:08:12+00:00,RIVALS,Djj3jKvb6aGMPLGrgtN6t3cnuiXhFXBSnWDRBZ1qrD93,1798551479,3.292e-06,0,2.524,bought,"$65.23, round trip -5.7%"
