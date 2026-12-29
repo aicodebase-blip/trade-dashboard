@@ -1198,3 +1198,18 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T06:36:20+00:00,paper,MOLLOP,sell,91961.597087,6.79095644e-05,6.25,0.0000,deep_pool: stop -30% (-35%)
 2026-12-29T06:36:26+00:00,paper,FIDEL,buy,45367.857624,0.0002204203708,10.00,0.5090,"survivor: 153m old, liq $33,623, quote +5% vs screen (testing)"
 2026-12-29T06:36:27+00:00,paper,FIDEL,buy,46710.196054,0.0002140860207,10.00,0.2282,"deep_pool: 153m old, liq $33,623, quote +5% vs screen (testing)"
+2026-12-29T06:52:22+00:00,paper,FIDEL,sell,45367.857624,0.000135400178,6.14,0.0000,survivor: stop -10% (-36%)
+2026-12-29T06:52:23+00:00,paper,FIDEL,sell,46710.196054,0.0001339159654,6.26,0.0000,deep_pool: stop -30% (-35%)
+2026-12-29T06:52:28+00:00,paper,SN,buy,448836.504205,2.227982775e-05,10.00,0.0000,"deep_pool: 3m old, liq $10,374, quote -12% vs screen (testing)"
+2026-12-29T06:52:29+00:00,paper,SN,buy,448563.626031,2.229338141e-05,10.00,0.0000,"runner: 3m old, liq $10,374, quote -12% vs screen (paused)"
+2026-12-29T07:05:42+00:00,paper,SN,sell,448836.504205,8.594550496e-06,3.86,0.0000,deep_pool: stop -30% (-64%)
+2026-12-29T07:05:43+00:00,paper,SN,sell,448563.626031,8.594560005e-06,3.86,0.0000,runner: stop -30% (-64%)
+2026-12-29T07:21:42+00:00,paper,WOJAK27,sell,54518.901008,9.706340191e-05,5.29,0.0000,runner: stop -30% (-46%)
+2026-12-29T07:21:49+00:00,paper,LIQ,buy,3274663.882409,3.053748525e-06,10.00,0.9947,"survivor: 74m old, liq $0, quote +11% vs screen (testing)"
+2026-12-29T07:21:55+00:00,paper,QUANT,buy,35650.767410,0.0002804988708,10.00,0.1461,"survivor: 57m old, liq $36,537, quote +1% vs screen (testing)"
+2026-12-29T07:21:56+00:00,paper,QUANT,buy,35048.383204,0.000285319866,10.00,0.3126,"deep_pool: 57m old, liq $36,537, quote +1% vs screen (testing)"
+2026-12-29T07:37:44+00:00,paper,LIQ,sell,3274663.882409,2.596924846e-06,8.50,0.0000,survivor: stop -10% (-14%)
+2026-12-29T07:37:44+00:00,paper,QUANT,sell,35650.767410,0.0003072402586,10.95,0.0000,survivor: time limit 15m (+11%)
+2026-12-29T07:53:06+00:00,paper,QUANT,sell,35048.383204,0.0002785557594,9.76,0.0000,deep_pool: time limit 30m (+0%)
+2026-12-29T07:53:12+00:00,paper,PUMP,buy,1103693.697137,9.06048483e-06,10.00,0.0877,"runner: 27m old, liq $0, quote +1% vs screen (paused)"
+2026-12-29T08:06:56+00:00,paper,PUMP,sell,1103693.697137,4.644504189e-06,5.13,0.0000,runner: stop -30% (-48%)
