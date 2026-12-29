@@ -308,3 +308,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T17:51:24+00:00,1B,GTBFUV7gVB2Egxt5kaFgtSX27tffB5p1gHjD8mHppump,1798566378,2.237e-05,8666,0.385,skip,"price 0.39x, needs 1.0-3.0x"
 2026-12-29T18:05:45+00:00,gln,EJ5vQemFoSWAhSDLM3xMTcKwJWPuB4YyoFQJgWjcUHdK,1798567227,5.043e-05,13949,1.253,skip,"pool $15,761, needs $20,000"
 2026-12-29T18:11:28+00:00,FUDEL,55tsEehhVC4c8EZBkJCDFemejiWuvkKqBhug2hh8pump,1798567581,0.0001532,24925,0.007,skip,"price 0.01x, needs 1.0-3.0x"
+2026-12-29T18:20:31+00:00,20267,BDb5cvDZhuVd4PMnUk8KU9wGqc3DR2xhy4NTmAgSo6io,1798568120,6.126e-05,18477,1.308,standby,"would buy, but the rule failed its latest test"
+2026-12-29T18:21:32+00:00,CORNCAT,7JaYHGUA36Khh3ZvRGu6zgLMwANvHdGWsNXc6JQbpump,1798568187,3.839e-06,0,1.000,skip,"pool $0, needs $20,000"
+2026-12-29T18:21:32+00:00,RMM,52RzGQ4U7pmFyyDHNSEiYC6UGsTbDcAq4piGixiQpump,1798568187,5.833e-06,0,1.501,skip,"pool $0, needs $20,000"
+2026-12-29T18:26:34+00:00,THANKFUL,4hwfp4DSSBY6td6goZbuXdjwizvaFhYGdCBwBumwpump,1798568486,2.12e-05,8376,1.127,skip,"pool $8,953, needs $20,000"
