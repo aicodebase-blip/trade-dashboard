@@ -1187,3 +1187,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T16:56:25+00:00,RUNPAD,3xZaNVhGjYST2RHkZ7ViVxbkF8xwtUGB1HKfHeEZVrun,1798561571,7.225e-06,4748,,veto,FAIL: Creator history of rugged tokens
 2026-12-29T17:00:26+00:00,2050,HktpFJxGoeCadBSkdnREi6rZmMsBcfhdz4JBro2qpump,1798561813,4.219e-05,12313,,veto,FAIL: Creator history of rugged tokens
 2026-12-29T17:00:26+00:00,PBob ,2rnfcW8NUXe6ZQ7u4CVfyusTnBtQzwWvRA3Yj4XFpump,1798561813,1.763e-06,0,1.123,skip,"price 1.12x, needs 1.5x"
+2026-12-29T17:16:18+00:00,2028,DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump,1798562773,6.083e-05,15387,,veto,FAIL: Creator history of rugged tokens
+2026-12-29T17:16:18+00:00,BOPZOP,8EMvv5vb2eaTbPVpj5BGVyhQwdqe5eoyCSHGkEkNbond,1798562773,2.558e-05,0,1.000,skip,"price 1.00x, needs 1.5x"
+2026-12-29T17:19:19+00:00,KOLs,2z526Apdo1QhydgUWq7uYhUx8LYqLhbgkYmNgastpump,1798562957,9.082e-06,0,0.247,skip,"price 0.25x, needs 1.5x"
+2026-12-29T17:22:19+00:00,LOYALTY,8WDjyNWs3YmhDgs16ZLb2rdMycPTwRE6f6q6Pu47pump,1798563133,8.045e-06,0,0.225,skip,"price 0.22x, needs 1.5x"
