@@ -1144,3 +1144,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T08:56:10+00:00,MEMEPACKS,717ydTUNUsCTjksiLBdFS7G28ibtx2QqdcKSNUsJpump,1798532757,1.395e-05,0,0.799,skip,"price 0.80x, needs 1.5x"
 2026-12-29T08:56:10+00:00,NET,4dwthgR6YLWcNLTN8xSWfdJ1gEbLrDKgyrJjBmee3v5G,1798532757,0.003497,323,,veto,FAIL: round trip loses 38.4%
 2026-12-29T09:40:14+00:00,PERCORTEX,GDevpNvy8AC4Mg4uuSpNtks51dUxZkfF7iUyhKZDpump,1798535405,2.331e-06,0,0.768,skip,"price 0.77x, needs 1.5x"
+2026-12-29T09:42:15+00:00,PAMP,48M84hTFiYj1PUUTrWHjLz1uWm5BTSMEWqBN1gxDpump,1798535530,2.559e-05,9425,0.224,skip,"price 0.22x, needs 1.5x"
+2026-12-29T09:55:21+00:00,Ripple,4Dt735TWZuCvXj6vTr51DGmTb7aeAip1P64RTNG5pump,1798536307,1.61e-05,0,0.114,skip,"price 0.11x, needs 1.5x"
