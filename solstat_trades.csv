@@ -1257,3 +1257,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T14:50:55+00:00,paper,GR00T,sell,1042753.033466,8.59632311e-06,8.96,0.0000,survivor: stop -10% (-11%)
 2026-12-29T15:08:57+00:00,paper,WOFL,sell,58303.334802,0.0001964009956,11.45,0.0000,deep_pool: time limit 30m (+11%)
 2026-12-29T15:11:05+00:00,paper,gln,buy,224748.740391,4.449413146e-05,10.00,0.0000,"runner: 19m old, liq $13,601, quote +2% vs screen (paused)"
+2026-12-29T15:28:11+00:00,paper,bSOL,buy,498216.248840,2.00716055e-05,10.00,0.0000,"survivor: 89m old, liq $8,862, quote -3% vs screen (testing)"
+2026-12-29T15:30:05+00:00,paper,bSOL,sell,498216.248840,1.622907125e-05,8.09,0.0000,survivor: stop -10% (-23%)
