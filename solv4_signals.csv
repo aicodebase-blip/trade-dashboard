@@ -312,3 +312,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T18:21:32+00:00,CORNCAT,7JaYHGUA36Khh3ZvRGu6zgLMwANvHdGWsNXc6JQbpump,1798568187,3.839e-06,0,1.000,skip,"pool $0, needs $20,000"
 2026-12-29T18:21:32+00:00,RMM,52RzGQ4U7pmFyyDHNSEiYC6UGsTbDcAq4piGixiQpump,1798568187,5.833e-06,0,1.501,skip,"pool $0, needs $20,000"
 2026-12-29T18:26:34+00:00,THANKFUL,4hwfp4DSSBY6td6goZbuXdjwizvaFhYGdCBwBumwpump,1798568486,2.12e-05,8376,1.127,skip,"pool $8,953, needs $20,000"
+2026-12-29T18:32:37+00:00,BILLY,aDMZjExA8TzVa3icbNCVDu9pnYKAxLcxwrgyywppump,1798568842,2.436e-05,9052,0.911,skip,"price 0.91x, needs 1.0-3.0x"

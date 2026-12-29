@@ -551,3 +551,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T18:07:46+00:00,paper,FUDEL,sell,79434.121637,1.204885231e-06,0.10,0.0000,stop (-99%)
 2026-12-29T18:21:47+00:00,paper,THANKFUL,buy,601409.678948,2.101280492e-05,12.64,0.0000,"7/7 gates, half size: no creator history"
 2026-12-29T18:26:44+00:00,paper,SHOW,sell,102114.544966,8.503374326e-05,8.68,0.0000,stop (-34%)
+2026-12-29T18:42:50+00:00,paper,droplet,buy,920801.908601,1.377180128e-05,12.68,0.0000,"7/7 gates, half size: no creator history"

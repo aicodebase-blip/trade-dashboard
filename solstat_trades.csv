@@ -1290,3 +1290,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T18:16:25+00:00,paper,gln,sell,203495.464694,4.844284866e-05,9.86,0.0000,survivor: time limit 15m (-0%)
 2026-12-29T18:16:31+00:00,paper,CORNCAT,buy,1951044.607076,5.12545944e-06,10.00,2.5099,"survivor: 194m old, liq $0, quote +34% vs screen (testing)"
 2026-12-29T18:17:28+00:00,paper,CORNCAT,sell,1951044.607076,4.758374035e-06,9.28,0.0000,survivor: stop -10% (-25%)
+2026-12-29T18:31:26+00:00,paper,gln,sell,203506.656799,3.72699602e-05,7.58,0.0000,deep_pool: time limit 30m (-24%)
+2026-12-29T18:35:24+00:00,paper,20267,sell,137301.061296,3.160735947e-05,4.34,0.0000,deep_pool: stop -30% (-56%)
