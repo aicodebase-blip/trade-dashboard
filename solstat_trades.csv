@@ -1241,3 +1241,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T13:48:49+00:00,paper,Max,sell,112923.268666,7.535032505e-05,8.51,0.0000,runner: trail -30% from peak (+76%)
 2026-12-29T13:51:49+00:00,paper,RIVALS,sell,1151327.158687,1.121788269e-05,12.92,0.0000,"runner: target +100% (+160%), sold 50%"
 2026-12-29T14:03:50+00:00,paper,RIVALS,sell,1151327.158687,7.856891876e-06,9.05,0.0000,runner: trail -30% from peak (+52%)
+2026-12-29T14:12:51+00:00,paper,新藤加菜,sell,150050.980147,0.0001089742965,16.35,0.0000,deep_pool: target +50% (+58%)

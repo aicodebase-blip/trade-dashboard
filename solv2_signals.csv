@@ -1163,3 +1163,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T13:55:08+00:00,AGENT,5MbNjaqrgY3jZHjBPYBtAMeXwGfFs79mkhKiDWkqpump,1798550698,1.769e-05,7955,0.111,skip,"price 0.11x, needs 1.5x"
 2026-12-29T13:59:10+00:00,Max,C9e5f4Y3sybh3wde2BW3NQUs5TK1JRyvcZAS32Gxpump,1798550939,5.797e-05,14633,1.504,bought,"$65.40, round trip -3.5%"
 2026-12-29T14:08:12+00:00,RIVALS,Djj3jKvb6aGMPLGrgtN6t3cnuiXhFXBSnWDRBZ1qrD93,1798551479,3.292e-06,0,2.524,bought,"$65.23, round trip -5.7%"
+2026-12-29T14:17:14+00:00,新藤加菜,2gAY7N8ebZ4oFqpHYRLXvuQ4os31D3dLNHN4Myompump,1798552028,6.737e-05,15905,1.446,skip,"price 1.45x, needs 1.5x"
+2026-12-29T14:18:14+00:00,H4,CoWZzziWqHT3bRryNGH7NGiYiatFgCj347SjHB9fuyf9,1798552080,2.008e-05,1339,,veto,FAIL: mint authority live
