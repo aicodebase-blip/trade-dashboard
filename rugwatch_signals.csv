@@ -1052,3 +1052,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T16:36:23+00:00,RUNPAD,3xZaNVhGjYST2RHkZ7ViVxbkF8xwtUGB1HKfHeEZVrun,1798561571,7.225e-06,4748,0.234,skip,"price 0.23x, needs 1.0x"
 2026-12-29T16:40:26+00:00,2050,HktpFJxGoeCadBSkdnREi6rZmMsBcfhdz4JBro2qpump,1798561813,4.219e-05,12313,1.151,bought,"$44.96, round trip -3.6%"
 2026-12-29T16:40:30+00:00,PBob ,2rnfcW8NUXe6ZQ7u4CVfyusTnBtQzwWvRA3Yj4XFpump,1798561813,1.763e-06,0,,veto,not a rug creator
+2026-12-29T16:56:21+00:00,2028,DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump,1798562773,6.083e-05,15387,2.270,bought,"$45.07, round trip -4.4%"
+2026-12-29T16:56:23+00:00,BOPZOP,8EMvv5vb2eaTbPVpj5BGVyhQwdqe5eoyCSHGkEkNbond,1798562773,2.558e-05,0,,veto,not a rug creator
+2026-12-29T16:59:21+00:00,KOLs,2z526Apdo1QhydgUWq7uYhUx8LYqLhbgkYmNgastpump,1798562957,9.082e-06,0,,veto,not a rug creator
+2026-12-29T17:02:22+00:00,LOYALTY,8WDjyNWs3YmhDgs16ZLb2rdMycPTwRE6f6q6Pu47pump,1798563133,8.045e-06,0,,veto,not a rug creator
