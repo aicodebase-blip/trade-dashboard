@@ -1175,3 +1175,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T15:14:21+00:00,DCAY,3DcrnFTuYgit8K5jut7Gc17N15i85hUeD8VBgMHcg1ZQ,1798555449,0.001126,14036,0.581,skip,"price 0.58x, needs 1.5x"
 2026-12-29T15:19:21+00:00,GR00T,HcX221wdCxbDEBbJJMD6NtLmQAv6snWmL2Vjx8Jrpump,1798555751,9.156e-06,5209,0.920,skip,"price 0.92x, needs 1.5x"
 2026-12-29T15:41:14+00:00,gln,6spaaNia33sUnzhgN5ixfW6zCE7w8DysaRjxdTbRpump,1798557066,4.965e-05,13844,1.050,skip,"price 1.05x, needs 1.5x"
+2026-12-29T15:46:16+00:00,REKT,vBEW55jbAQo4oh25MeD6giM2KCFAik9Ks39dHUCpump,1798557366,5.44e-05,14421,0.305,skip,"price 0.30x, needs 1.5x"
+2026-12-29T15:56:19+00:00,2027,5UijSTWBtz22DXft3KHkeocZQgjkm9nkpv28CANPpump,1798557966,1.232e-06,1355,,veto,FAIL: round trip loses 10.4%
+2026-12-29T15:58:20+00:00,bSOL,5giMLruBJggkw9FocEk6Y9H5YsvU1YHDb5Jnids5pump,1798558086,1.974e-05,8649,0.361,skip,"price 0.36x, needs 1.5x"
+2026-12-29T16:02:22+00:00,OWM,5sbYHFJSS8jqEy9YnSJm5wiyxod67XXkGuqA9W6mTLor,1798558327,2.845e-05,10956,,veto,FAIL: transfer tax can be changed

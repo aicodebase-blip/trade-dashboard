@@ -1259,3 +1259,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T15:11:05+00:00,paper,gln,buy,224748.740391,4.449413146e-05,10.00,0.0000,"runner: 19m old, liq $13,601, quote +2% vs screen (paused)"
 2026-12-29T15:28:11+00:00,paper,bSOL,buy,498216.248840,2.00716055e-05,10.00,0.0000,"survivor: 89m old, liq $8,862, quote -3% vs screen (testing)"
 2026-12-29T15:30:05+00:00,paper,bSOL,sell,498216.248840,1.622907125e-05,8.09,0.0000,survivor: stop -10% (-23%)
+2026-12-29T16:00:28+00:00,paper,Gyurareru,buy,150578.703617,6.641045354e-05,10.00,0.9487,"deep_pool: 12m old, liq $14,996, quote +11% vs screen (paused)"
+2026-12-29T16:00:29+00:00,paper,Gyurareru,buy,151424.277506,6.603960847e-05,10.00,0.8979,"runner: 12m old, liq $14,996, quote +11% vs screen (paused)"
