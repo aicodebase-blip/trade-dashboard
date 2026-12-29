@@ -275,3 +275,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T13:53:28+00:00,H4,CoWZzziWqHT3bRryNGH7NGiYiatFgCj347SjHB9fuyf9,1798552080,2.008e-05,1339,,veto,FAIL: mint authority live
 2026-12-29T14:12:03+00:00,DODGY,GmNMPCzcEM5gbDHRRDUxiYGmrRoqB3uU1AanV29Bpump,1798553221,5.137e-06,0,1.108,skip,"pool $0, needs $20,000"
 2026-12-29T14:15:05+00:00,Mushroom,AHUkskcntpfnrh7sPHkrX6vfLPZDeQWyd9KzJGSJpump,1798553402,1.655e-05,7302,1.182,skip,"pool $8,016, needs $20,000"
+2026-12-29T14:38:45+00:00,BUIDL,9qdJGuM5snXiHd4KTV6d675AbM8eJpzzMWHS1Ur6pump,1798554817,1.073e-05,0,1.359,skip,"pool $0, needs $20,000"
+2026-12-29T14:40:14+00:00,Trending,Dni98WjpdT4Z1RL2aDvRMtbQWVrLwewtdJ1oEWAbpump,1798554904,6.605e-06,0,0.932,skip,"price 0.93x, needs 1.0-3.0x"
+2026-12-29T14:40:14+00:00,Soly,DYDjKUnLxEfUqoewecjhTdbK1xZQprBYRs95TvuLvdp,1798554904,4.225e-05,12663,0.810,skip,"price 0.81x, needs 1.0-3.0x"

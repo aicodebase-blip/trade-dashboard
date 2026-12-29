@@ -535,3 +535,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T12:57:15+00:00,paper,gwoat,sell,1553919.930184,5.966158758e-06,9.27,0.0000,stop (-34%)
 2026-12-29T14:10:22+00:00,paper,Mushroom,buy,900686.076559,1.534904794e-05,13.82,0.0000,"7/7 gates, half size: no creator history"
 2026-12-29T14:18:22+00:00,paper,Mushroom,sell,900686.076559,2.07224509e-05,18.66,0.0000,target (+35%)
+2026-12-29T14:35:29+00:00,paper,Soly,buy,348607.314721,4.0003944e-05,13.95,0.0000,"7/7 gates, half size: no creator history"
+2026-12-29T14:42:24+00:00,paper,Soly,sell,348607.314721,2.536036574e-05,8.84,0.0000,stop (-37%)

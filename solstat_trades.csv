@@ -1242,3 +1242,10 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T13:51:49+00:00,paper,RIVALS,sell,1151327.158687,1.121788269e-05,12.92,0.0000,"runner: target +100% (+160%), sold 50%"
 2026-12-29T14:03:50+00:00,paper,RIVALS,sell,1151327.158687,7.856891876e-06,9.05,0.0000,runner: trail -30% from peak (+52%)
 2026-12-29T14:12:51+00:00,paper,新藤加菜,sell,150050.980147,0.0001089742965,16.35,0.0000,deep_pool: target +50% (+58%)
+2026-12-29T14:32:59+00:00,paper,BUIDL,buy,695104.238709,1.438633149e-05,10.00,4.0464,"surge: 10m old, liq $0, quote +68% vs screen (paused)"
+2026-12-29T14:34:59+00:00,paper,Trending,buy,1138990.070353,8.779707796e-06,10.00,2.6273,"runner: 8m old, liq $0, quote +36% vs screen (paused)"
+2026-12-29T14:35:05+00:00,paper,Soly,buy,238067.490657,4.200489522e-05,10.00,0.0000,"deep_pool: 9m old, liq $12,902, quote -3% vs screen (testing)"
+2026-12-29T14:35:54+00:00,paper,Trending,sell,1138990.070353,1.001064741e-05,11.40,0.0000,runner: stop -30% (-31%)
+2026-12-29T14:37:59+00:00,paper,WOFL,buy,58293.516199,0.000171545665,10.00,0.2825,"fresh: 6m old, liq $26,812, quote +3% vs screen (paused)"
+2026-12-29T14:38:00+00:00,paper,WOFL,buy,58303.334802,0.0001715167757,10.00,0.2808,"deep_pool: 6m old, liq $26,812, quote +3% vs screen (testing)"
+2026-12-29T14:41:54+00:00,paper,Soly,sell,238067.490657,2.318331237e-05,5.52,0.0000,deep_pool: stop -30% (-41%)
