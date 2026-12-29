@@ -358,3 +358,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T22:05:56+00:00,WAR,6o6HtCgw24haraF6sBj6e8MoFuYrMATNQkuM3o6Ppump,1798581643,6.119e-06,0,0.531,skip,"price 0.53x, needs 1.0-3.0x"
 2026-12-29T22:05:56+00:00,SolanaOS,4z8Y6MbTiEkco6zZnwCyeMZKSCjwTYJt59Uz6jQKpump,1798581643,1.639e-05,0,0.418,skip,"price 0.42x, needs 1.0-3.0x"
 2026-12-29T22:10:58+00:00,FW,6d8zdZWpYDwP1R6mBGJFqWx32DLi5KvQjHvcWH86FRWK,1798581943,9.971e-06,0,0.303,skip,"price 0.30x, needs 1.0-3.0x"
+2026-12-29T22:15:45+00:00,EMM,4cx9EUydy1mzUs5UnGi7gj329dWBj3yJmk8ph6Akpump,1798582244,1.171e-05,0,,veto,FAIL: round trip loses 14.7%
+2026-12-29T22:17:01+00:00,PERSONA,HCeT45qzi4XTgH22jJQg7Xobg9QG1nAX2WL9kCQqiMga,1798582306,4.041e-05,12570,0.149,skip,"price 0.15x, needs 1.0-3.0x"

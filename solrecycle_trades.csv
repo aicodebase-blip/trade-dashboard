@@ -579,3 +579,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T22:09:04+00:00,paper,FW,sell,1506197.159062,4.91034587e-06,7.40,0.0000,stop (-37%)
 2026-12-29T22:10:08+00:00,paper,EMM,buy,1080575.428126,1.066219521e-05,11.52,1.4028,"7/7 gates, half size: no creator history"
 2026-12-29T22:11:04+00:00,paper,EMM,sell,1080575.428126,6.156576234e-06,6.65,0.0000,stop (-42%)
+2026-12-29T22:24:09+00:00,paper,Moat,buy,676325.256812,1.68551884e-05,11.40,0.0000,"7/7 gates, half size: no creator history"
