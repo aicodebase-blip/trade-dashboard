@@ -1223,3 +1223,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T11:24:36+00:00,paper,LOOK,buy,3726231.373448,2.683676615e-06,10.00,0.0000,"survivor: 31m old, liq $0, quote -44% vs screen (testing)"
 2026-12-29T11:36:30+00:00,paper,LOOK,sell,3726231.373448,5.084984023e-06,18.95,0.0000,survivor: target +100% (+102%)
 2026-12-29T11:57:48+00:00,paper,PENGUINS,buy,370951.259793,2.695771947e-05,10.00,2.9927,"runner: 9m old, liq $0, quote +38% vs screen (paused)"
+2026-12-29T12:22:36+00:00,paper,PENGUINS,sell,370951.259793,1.635028549e-05,6.07,0.0000,runner: stop -30% (-52%)
