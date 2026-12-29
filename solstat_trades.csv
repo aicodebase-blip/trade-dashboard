@@ -1132,3 +1132,69 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T00:35:11+00:00,paper,SUCHIR,buy,118373.171505,8.447860164e-05,10.00,0.0000,"survivor: 34m old, liq $18,839, quote -4% vs screen (testing)"
 2026-12-29T00:35:12+00:00,paper,SUCHIR,buy,119385.244883,8.376244493e-05,10.00,0.0000,"deep_pool: 34m old, liq $18,839, quote -4% vs screen (testing)"
 2026-12-29T00:51:03+00:00,paper,SUCHIR,sell,118373.171505,9.561954669e-05,11.32,0.0000,survivor: time limit 15m (+18%)
+2026-12-29T01:15:06+00:00,paper,Liberator,sell,86447.662396,1.221340139e-06,0.11,0.0000,runner: stop -30% (-99%)
+2026-12-29T01:15:07+00:00,paper,SUCHIR,sell,119385.244883,8.171326373e-05,9.76,0.0000,deep_pool: time limit 30m (-1%)
+2026-12-29T01:15:22+00:00,paper,Consol,buy,822044.346606,1.216479384e-05,10.00,1.4836,"runner: 17m old, liq $0, quote +17% vs screen (paused)"
+2026-12-29T01:15:33+00:00,paper,CLANK,buy,211120.634248,4.736628438e-05,10.00,0.0000,"fresh: 8m old, liq $13,380, quote -3% vs screen (paused)"
+2026-12-29T01:15:33+00:00,paper,CLANK,buy,212508.405963,4.705696207e-05,10.00,0.0000,"deep_pool: 8m old, liq $13,380, quote -3% vs screen (testing)"
+2026-12-29T01:15:39+00:00,paper,BERTCOIN,buy,180289.848105,5.546624009e-05,10.00,0.1490,"survivor: 42m old, liq $19,004, quote +2% vs screen (testing)"
+2026-12-29T01:15:39+00:00,paper,BERTCOIN,buy,180272.052310,5.547171551e-05,10.00,0.1499,"deep_pool: 42m old, liq $19,004, quote +2% vs screen (testing)"
+2026-12-29T01:15:45+00:00,paper,AFFIRM,buy,1264869.109054,7.905956378e-06,10.00,0.0000,"survivor: 57m old, liq $5,076, quote -4% vs screen (testing)"
+2026-12-29T01:31:02+00:00,paper,Consol,sell,822044.346606,2.731262625e-06,2.25,0.0000,runner: stop -30% (-78%)
+2026-12-29T01:31:03+00:00,paper,CLANK,sell,211120.634248,5.118066758e-05,10.81,0.0000,fresh: time limit 10m (+2%)
+2026-12-29T01:31:03+00:00,paper,BERTCOIN,sell,180289.848105,5.280732165e-05,9.52,0.0000,survivor: time limit 15m (-5%)
+2026-12-29T01:31:04+00:00,paper,AFFIRM,sell,1264869.109054,6.185963389e-06,7.82,0.0000,survivor: stop -10% (-18%)
+2026-12-29T01:31:10+00:00,paper,WINU,buy,109347.605496,9.145147673e-05,10.00,0.1379,"deep_pool: 13m old, liq $18,788, quote +1% vs screen (testing)"
+2026-12-29T01:31:11+00:00,paper,WINU,buy,109235.624663,9.154522648e-05,10.00,0.1480,"runner: 13m old, liq $18,788, quote +1% vs screen (paused)"
+2026-12-29T01:31:16+00:00,paper,POV,buy,937242.172794,1.066960097e-05,10.00,1.7373,"surge: 20m old, liq $6,190, quote +21% vs screen (paused)"
+2026-12-29T01:46:38+00:00,paper,CLANK,sell,212508.405963,8.253921496e-05,17.54,0.0000,deep_pool: target +50% (+76%)
+2026-12-29T01:46:39+00:00,paper,BERTCOIN,sell,180272.052310,4.281857282e-05,7.72,0.0000,deep_pool: time limit 30m (-23%)
+2026-12-29T01:46:40+00:00,paper,POV,sell,937242.172794,1.076516326e-05,10.09,0.0000,surge: time limit 15m (-4%)
+2026-12-29T01:46:45+00:00,paper,ONE,buy,1583786.891797,6.313980784e-06,10.00,0.0000,"survivor: 31m old, liq $0, quote -22% vs screen (testing)"
+2026-12-29T02:01:02+00:00,paper,WINU,sell,109347.605496,1.147926371e-06,0.13,0.0000,deep_pool: stop -30% (-99%)
+2026-12-29T02:01:02+00:00,paper,WINU,sell,109235.624663,1.147931368e-06,0.13,0.0000,runner: stop -30% (-99%)
+2026-12-29T02:01:03+00:00,paper,ONE,sell,1583786.891797,1.715304006e-06,2.72,0.0000,survivor: stop -10% (-72%)
+2026-12-29T03:17:24+00:00,paper,WOJAK27,buy,54531.924579,0.0001833788203,10.00,0.1188,"survivor: 36m old, liq $27,274, quote +1% vs screen (testing)"
+2026-12-29T03:17:24+00:00,paper,WOJAK27,buy,54521.372079,0.0001834143129,10.00,0.1207,"deep_pool: 36m old, liq $27,274, quote +1% vs screen (testing)"
+2026-12-29T03:17:25+00:00,paper,WOJAK27,buy,54518.901008,0.0001834226262,10.00,0.1212,"runner: 36m old, liq $27,274, quote +1% vs screen (paused)"
+2026-12-29T03:17:30+00:00,paper,BABAR,buy,2078890.915923,4.810257202e-06,10.00,0.0000,"survivor: 41m old, liq $0, quote -1% vs screen (testing)"
+2026-12-29T03:17:35+00:00,paper,Orangutan,buy,911188.545644,1.097467703e-05,10.00,0.0000,"survivor: 76m old, liq $0, quote -17% vs screen (testing)"
+2026-12-29T03:17:41+00:00,paper,EPOTTER,buy,7642046.082252,1.308550078e-06,10.00,0.2105,"survivor: 50m old, liq $1,329, quote +2% vs screen (testing)"
+2026-12-29T03:17:50+00:00,paper,HOLDBACK,buy,5296362.479959,1.888088294e-06,10.00,0.9167,"survivor: 58m old, liq $0, quote +10% vs screen (testing)"
+2026-12-29T03:33:37+00:00,paper,WOJAK27,sell,54531.924579,0.0002139577704,11.67,0.0000,survivor: time limit 15m (+18%)
+2026-12-29T03:33:37+00:00,paper,BABAR,sell,2078890.915923,4.159360135e-06,8.65,0.0000,survivor: stop -10% (-12%)
+2026-12-29T03:33:38+00:00,paper,Orangutan,sell,911188.545644,1.133936335e-05,10.33,0.0000,survivor: time limit 15m (+0%)
+2026-12-29T03:33:38+00:00,paper,EPOTTER,sell,7642046.082252,1.256613595e-06,9.60,0.0000,survivor: time limit 15m (-3%)
+2026-12-29T03:33:39+00:00,paper,HOLDBACK,sell,5296362.479959,1.824416859e-06,9.66,0.0000,survivor: time limit 15m (-2%)
+2026-12-29T03:33:48+00:00,paper,areola,buy,226727.106311,4.410588642e-05,10.00,0.0000,"survivor: 168m old, liq $12,834, quote -2% vs screen (testing)"
+2026-12-29T03:33:50+00:00,paper,areola,buy,226689.626679,4.411317865e-05,10.00,0.0000,"deep_pool: 168m old, liq $12,834, quote -2% vs screen (testing)"
+2026-12-29T03:33:50+00:00,paper,areola,buy,236307.392920,4.231776195e-05,10.00,0.0000,"runner: 168m old, liq $12,834, quote -2% vs screen (paused)"
+2026-12-29T03:48:58+00:00,paper,AGI,buy,106673.538106,9.374396104e-05,10.00,3.7052,"deep_pool: 20m old, liq $14,926, quote +59% vs screen (testing)"
+2026-12-29T03:49:12+00:00,paper,WOJAK27,sell,54521.372079,0.0001931266327,10.53,0.0000,deep_pool: time limit 30m (+9%)
+2026-12-29T03:49:13+00:00,paper,areola,sell,226727.106311,3.378097628e-05,7.66,0.0000,survivor: stop -10% (-23%)
+2026-12-29T04:03:04+00:00,paper,areola,sell,226689.626679,1.999040303e-05,4.53,0.0000,deep_pool: stop -30% (-55%)
+2026-12-29T04:03:05+00:00,paper,areola,sell,236307.392920,1.998946771e-05,4.72,0.0000,runner: stop -30% (-53%)
+2026-12-29T04:03:10+00:00,paper,PINU,buy,31066.199472,0.0003218932528,10.00,0.1986,"deep_pool: 11m old, liq $35,483, quote +2% vs screen (testing)"
+2026-12-29T04:03:17+00:00,paper,2026,buy,33537.761159,0.0002981713643,10.00,0.1902,"survivor: 113m old, liq $38,949, quote +2% vs screen (testing)"
+2026-12-29T04:03:17+00:00,paper,2026,buy,33538.881193,0.0002981614068,10.00,0.1899,"deep_pool: 113m old, liq $38,949, quote +2% vs screen (testing)"
+2026-12-29T04:18:46+00:00,paper,AGI,sell,106673.538106,4.46729628e-05,4.77,0.0000,deep_pool: stop -30% (-50%)
+2026-12-29T04:18:47+00:00,paper,2026,sell,33537.761159,0.0004226516473,14.17,0.0000,survivor: time limit 15m (+46%)
+2026-12-29T04:18:54+00:00,paper,FUDEL,buy,64192.333732,0.0001557818421,10.00,0.4353,"survivor: 40m old, liq $26,227, quote +5% vs screen (testing)"
+2026-12-29T04:18:54+00:00,paper,FUDEL,buy,65097.770603,0.0001536150917,10.00,0.3004,"deep_pool: 40m old, liq $26,227, quote +5% vs screen (testing)"
+2026-12-29T04:34:40+00:00,paper,PINU,sell,31066.199472,0.0003123227548,9.70,0.0000,deep_pool: time limit 30m (-3%)
+2026-12-29T04:34:40+00:00,paper,2026,sell,33538.881193,0.0005694892412,19.10,0.0000,deep_pool: target +50% (+95%)
+2026-12-29T04:34:41+00:00,paper,FUDEL,sell,64192.333732,0.0001612367303,10.35,0.0000,survivor: time limit 15m (+4%)
+2026-12-29T04:50:42+00:00,paper,FUDEL,sell,65097.770603,3.791799592e-05,2.47,0.0000,deep_pool: stop -30% (-74%)
+2026-12-29T04:50:59+00:00,paper,ADPT,buy,136449.186394,7.328735527e-05,10.00,0.2493,"survivor: 338m old, liq $16,391, quote +3% vs screen (testing)"
+2026-12-29T04:51:00+00:00,paper,ADPT,buy,136452.659585,7.328548986e-05,10.00,0.2491,"deep_pool: 338m old, liq $16,391, quote +3% vs screen (testing)"
+2026-12-29T04:51:01+00:00,paper,ADPT,buy,136442.926843,7.329071746e-05,10.00,0.2498,"runner: 338m old, liq $16,391, quote +3% vs screen (paused)"
+2026-12-29T05:03:36+00:00,paper,SB,sell,106449.230285,0.0001105585073,11.77,0.0000,runner: time limit 360m (+20%)
+2026-12-29T05:19:38+00:00,paper,ADPT,sell,136449.186394,6.99971561e-05,9.55,0.0000,survivor: time limit 15m (-2%)
+2026-12-29T05:35:40+00:00,paper,ADPT,sell,136452.659585,7.07944501e-05,9.66,0.0000,deep_pool: time limit 30m (-3%)
+2026-12-29T06:04:38+00:00,paper,MOLLOP,buy,91961.851232,0.0001087407427,10.00,0.0000,"survivor: 107m old, liq $21,939, quote -0% vs screen (testing)"
+2026-12-29T06:04:39+00:00,paper,MOLLOP,buy,91961.597087,0.0001087410432,10.00,0.0000,"deep_pool: 107m old, liq $21,939, quote -0% vs screen (testing)"
+2026-12-29T06:20:53+00:00,paper,SCANOOR,sell,5041178.511259,1.677326241e-06,8.46,0.0000,runner: time limit 360m (-14%)
+2026-12-29T06:20:53+00:00,paper,MOLLOP,sell,91961.851232,8.567982152e-05,7.88,0.0000,survivor: stop -10% (-22%)
+2026-12-29T06:36:20+00:00,paper,MOLLOP,sell,91961.597087,6.79095644e-05,6.25,0.0000,deep_pool: stop -30% (-35%)
+2026-12-29T06:36:26+00:00,paper,FIDEL,buy,45367.857624,0.0002204203708,10.00,0.5090,"survivor: 153m old, liq $33,623, quote +5% vs screen (testing)"
+2026-12-29T06:36:27+00:00,paper,FIDEL,buy,46710.196054,0.0002140860207,10.00,0.2282,"deep_pool: 153m old, liq $33,623, quote +5% vs screen (testing)"
