@@ -300,3 +300,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T16:54:22+00:00,KOLs,2z526Apdo1QhydgUWq7uYhUx8LYqLhbgkYmNgastpump,1798562957,9.082e-06,0,0.947,skip,"price 0.95x, needs 1.0-3.0x"
 2026-12-29T16:57:23+00:00,LOYALTY,8WDjyNWs3YmhDgs16ZLb2rdMycPTwRE6f6q6Pu47pump,1798563133,8.045e-06,0,0.626,skip,"price 0.63x, needs 1.0-3.0x"
 2026-12-29T17:08:27+00:00,CALDER,BU6SptLauDyYPkWu6fm4S6yBm7Ur3s984taQ5jktqfr2,1798563794,1.955e-05,9125,1.080,skip,"pool $9,625, needs $20,000"
+2026-12-29T17:28:18+00:00,DEATH,HNNCGfwRFWKi8J5UjwZxdcEWr2GuW9ZWLZ1WAqe7pump,1798564998,2.255e-05,8707,1.320,skip,"pool $10,346, needs $20,000"
