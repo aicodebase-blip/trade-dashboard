@@ -504,3 +504,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T17:18:39+00:00,TRETCH,HcQoSYkyopKyighenoeqZtL7CJnz1iQrTpjEvpCYpump,1798650810,1.265e-05,0,0.571,skip,"price 0.57x, needs 1.0-2.0x"
 2026-12-30T17:23:41+00:00,ARENA,6yg5MrVixLLJYGUMxqwHwFsLWEaSRw1xUrG8Dmtpump,1798651111,6.868e-06,0,1.803,skip,"pool $0, needs $20,000"
 2026-12-30T17:31:45+00:00,ZONK,qpJib53eojEvDFbMLKrVDcVEXXpcNVaXNfgHVWxCeKH,1798651593,2.208e-05,9770,0.481,skip,"price 0.48x, needs 1.0-2.0x"
+2026-12-30T17:36:33+00:00,Neinhorn,DNMgZfE8MZCGqkubfEDDsxD9MXHL6Y7ed4j9P4jopump,1798651892,5.863e-05,14791,1.007,skip,"pool $14,979, needs $20,000"
+2026-12-30T17:37:48+00:00,ZOOBI,SX3dPngQRcAU3hzz1oNjrB33eDTQaVipke4HXRipump,1798651958,3.296e-06,0,0.887,skip,"price 0.89x, needs 1.0-2.0x"
