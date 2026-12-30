@@ -695,3 +695,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T11:59:40+00:00,paper,PENGUIN,sell,780349.502918,1.770838188e-05,13.82,0.0000,target (+33%)
 2026-12-30T13:44:44+00:00,paper,STOCKS,buy,1843644.816069,5.666584831e-06,10.45,0.0000,"7/7 gates, half size: no creator history"
 2026-12-30T13:52:41+00:00,paper,STOCKS,sell,1843644.816069,3.75815067e-06,6.93,0.0000,stop (-34%)
+2026-12-30T14:03:44+00:00,paper,FIBONACCI,buy,882833.702693,1.173404215e-05,10.36,0.0000,"7/7 gates, half size: no creator history"
+2026-12-30T14:07:41+00:00,paper,FIBONACCI,sell,882833.702693,8.069207121e-06,7.12,0.0000,stop (-31%)
