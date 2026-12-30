@@ -500,3 +500,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T16:50:27+00:00,山羊,BfvgoUF1NQxkf3dDezLdjwfh7THXm2YsWgj8WeN7pump,1798649127,6.703e-06,0,1.438,skip,"pool $0, needs $20,000"
 2026-12-30T16:54:29+00:00,Spawn,3juCG7qrXqK1EyRpPNL2XmymJbDWQgh4xrsi9pJqpump,1798649369,9.42e-06,0,0.959,skip,"price 0.96x, needs 1.0-2.0x"
 2026-12-30T17:08:35+00:00,丁未,2nFsF46SsCDf63b6ZBQmG5RpFfwCjdDdjFAqKpeppump,1798650210,1.287e-05,0,1.369,skip,"pool $7,547, needs $20,000"
+2026-12-30T17:17:39+00:00,AIK,8B264sUWsCtp4ZxX5yzxtqjYLcqW7axoiiWdgRsorion,1798650750,2.23e-06,1635,,veto,FAIL: round trip loses 11.5%
+2026-12-30T17:18:39+00:00,TRETCH,HcQoSYkyopKyighenoeqZtL7CJnz1iQrTpjEvpCYpump,1798650810,1.265e-05,0,0.571,skip,"price 0.57x, needs 1.0-2.0x"
+2026-12-30T17:23:41+00:00,ARENA,6yg5MrVixLLJYGUMxqwHwFsLWEaSRw1xUrG8Dmtpump,1798651111,6.868e-06,0,1.803,skip,"pool $0, needs $20,000"
+2026-12-30T17:31:45+00:00,ZONK,qpJib53eojEvDFbMLKrVDcVEXXpcNVaXNfgHVWxCeKH,1798651593,2.208e-05,9770,0.481,skip,"price 0.48x, needs 1.0-2.0x"
