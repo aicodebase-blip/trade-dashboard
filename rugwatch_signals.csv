@@ -1169,3 +1169,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T03:45:28+00:00,one,A4dQPUGuP8w7VyHrdS6EFPLckAMzi6cKCxWexapSpump,1798601716,2.207e-05,8614,0.329,skip,"price 0.33x, needs 1.0x"
 2026-12-30T03:48:02+00:00,Skunk,FGE7BMjkGMpTCFCxdgy89SUiy3EDivforSjQ8L4Cpump,1798601876,6.608e-05,15896,,veto,not a rug creator
 2026-12-30T03:48:04+00:00,MAX,54XPNsstD7vv8TozX6cJQAnZMNyo36GpJy382ngapump,1798601876,0.0001836,26678,1.014,bought,"$40.53, round trip -2.7%"
+2026-12-30T03:53:09+00:00,NEBULA,GpckvAwYQwhaDDiFV2T6LzMdnc8u77Z2bhYo5nopump,1798602181,3.513e-05,11232,,veto,not a rug creator
+2026-12-30T07:45:19+00:00,100M,9LoPCdBqHtujn6KqwmEomYPvVkr98eJTT5wrHeXTpump,1798602425,6.303e-05,14950,,missed,228 min late
+2026-12-30T07:45:19+00:00,0,A8R5jv7vewX14uSsqsK3scRdDpVxSkNntvdv9NjWpump,1798602674,2.379e-05,8957,,missed,224 min late

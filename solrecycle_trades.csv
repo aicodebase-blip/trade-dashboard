@@ -641,3 +641,18 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T03:38:17+00:00,paper,Bill,sell,3685862.957446,2.058632154e-06,7.59,0.0000,time limit 60 min (-23%)
 2026-12-30T03:43:28+00:00,paper,NEBULA,buy,494975.507898,4.057543082e-05,20.08,2.0816,7/7 gates
 2026-12-30T03:47:28+00:00,paper,GLORP,sell,240551.428889,5.58730541e-05,13.44,0.0000,target (+34%)
+2026-12-30T07:45:20+00:00,paper,KLEBER,sell,318967.851273,2.92686895e-05,9.34,0.0000,time limit 60 min (-7%)
+2026-12-30T07:45:20+00:00,paper,NEBULA,sell,494975.507898,4.052424752e-05,20.06,0.0000,time limit 60 min (-0%)
+2026-12-30T07:45:30+00:00,paper,RUSH,buy,740857.909349,1.363664041e-05,10.10,0.0938,"7/7 gates, half size: no creator history"
+2026-12-30T07:45:34+00:00,paper,Dittmann,buy,4180418.668078,2.416698829e-06,10.10,0.0000,"7/7 gates, half size: no creator history"
+2026-12-30T07:45:38+00:00,paper,LR,buy,5743850.901228,1.758891913e-06,10.10,0.1832,"7/7 gates, half size: no creator history"
+2026-12-30T07:45:44+00:00,paper,LEMMA,buy,5383823.146238,1.876512773e-06,10.10,0.1643,"7/7 gates, half size: no creator history"
+2026-12-30T07:45:50+00:00,paper,STF,buy,347523.601728,2.907086843e-05,10.10,0.8483,"7/7 gates, half size: no creator history"
+2026-12-30T07:45:55+00:00,paper,Leedsichthys,buy,3719879.653237,2.715897783e-06,10.10,0.2228,"7/7 gates, half size: no creator history"
+2026-12-30T07:45:59+00:00,paper,NOCAP,buy,4338255.583096,2.3287731e-06,10.10,0.1899,"7/7 gates, half size: no creator history"
+2026-12-30T07:46:03+00:00,paper,POOLS,buy,4026346.091433,2.509176477e-06,10.10,0.0329,"7/7 gates, half size: no creator history"
+2026-12-30T07:46:23+00:00,paper,Catholic,buy,1915177.770845,5.27513062e-06,10.10,0.4752,"7/7 gates, half size: no creator history"
+2026-12-30T07:46:38+00:00,paper,ACRT,buy,5025917.256111,2.010143102e-06,10.10,0.2118,"7/7 gates, half size: no creator history"
+2026-12-30T07:46:50+00:00,paper,KABUTOSHI,buy,5416807.156248,1.865086316e-06,10.10,0.2117,"7/7 gates, half size: no creator history"
+2026-12-30T07:46:54+00:00,paper,AINN,buy,47447.238296,0.0004258546236,20.21,0.8899,7/7 gates
+2026-12-30T07:46:58+00:00,paper,½,buy,5634393.645491,1.793061248e-06,10.10,0.1919,"7/7 gates, half size: no creator history"

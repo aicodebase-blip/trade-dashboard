@@ -413,3 +413,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T03:43:01+00:00,Skunk,FGE7BMjkGMpTCFCxdgy89SUiy3EDivforSjQ8L4Cpump,1798601876,6.608e-05,15896,1.287,skip,"pool $18,365, needs $20,000"
 2026-12-30T03:43:01+00:00,MAX,54XPNsstD7vv8TozX6cJQAnZMNyo36GpJy382ngapump,1798601876,0.0001836,26678,,veto,FAIL: Creator history of rugged tokens
 2026-12-30T03:48:08+00:00,NEBULA,GpckvAwYQwhaDDiFV2T6LzMdnc8u77Z2bhYo5nopump,1798602181,3.513e-05,11232,1.178,skip,"pool $12,238, needs $20,000"
+2026-12-30T03:52:14+00:00,100M,9LoPCdBqHtujn6KqwmEomYPvVkr98eJTT5wrHeXTpump,1798602425,6.303e-05,14950,,veto,FAIL: Creator history of rugged tokens
+2026-12-30T07:45:15+00:00,0,A8R5jv7vewX14uSsqsK3scRdDpVxSkNntvdv9NjWpump,1798602674,2.379e-05,8957,,missed,229 min late

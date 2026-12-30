@@ -104,3 +104,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T00:00:13+00:00,paper,localgoat,buy,5106632.772040,8.265630996e-06,42.21,1.5352,"1.21x after 10 min, sell at +30%"
 2026-12-30T00:38:51+00:00,paper,localgoat,sell,5106632.772040,1.70075104e-06,8.69,0.0000,creator sold 100% of their coins (-79.4%)
 2026-12-30T03:48:04+00:00,paper,MAX,buy,214722.288478,0.0001887709043,40.53,0.5520,"1.01x after 10 min, sell at +30%"
+2026-12-30T07:45:19+00:00,paper,MAX,sell,214722.288478,0.0001654609601,35.53,0.0000,creator sold 3% of their coins (-12.3%)
