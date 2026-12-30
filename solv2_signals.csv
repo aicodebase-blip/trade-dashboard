@@ -1351,3 +1351,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T10:47:55+00:00,RETIRE,6mEXx4pSrxwnCM9RkRXHgiXvPMBpwdfxxNzm8FjTGokX,1798625870,2.08e-05,8343,0.189,skip,"price 0.19x, needs 1.5x"
 2026-12-30T10:57:59+00:00,Terminus,7qNAoEu94xZmE9TyRm2Hvv9BJXBAZ9fwVj86r24VoBpi,1798626472,4.237e-06,0,0.432,skip,"price 0.43x, needs 1.5x"
 2026-12-30T11:03:01+00:00,VAGINA,4paiVkouq9dksPP9SoigGfvQvYAp2iL3oNWfxBALpump,1798626771,7.104e-06,0,0.291,skip,"price 0.29x, needs 1.5x"
+2026-12-30T11:26:53+00:00,QPERPS,AbKYzHHys2UE6QgjL4ZpbPMgRT7Tt91ta3B8Ajdipump,1798628212,1.162e-05,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-30T11:26:53+00:00,testosterone,AhXUagGEMQcpVSjtVKesLEGyognRhAA37tBAYrfspump,1798628212,1.597e-05,0,1.095,skip,"price 1.09x, needs 1.5x"
