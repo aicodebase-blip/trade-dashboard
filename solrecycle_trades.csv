@@ -699,3 +699,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T14:07:41+00:00,paper,FIBONACCI,sell,882833.702693,8.069207121e-06,7.12,0.0000,stop (-31%)
 2026-12-30T14:25:45+00:00,paper,RTC,buy,4423916.791615,2.323353347e-06,10.28,0.0000,"7/7 gates, half size: no creator history"
 2026-12-30T14:40:50+00:00,paper,TENSUM,buy,2087613.722183,4.895811772e-06,10.22,0.5507,"7/7 gates, half size: no creator history"
+2026-12-30T15:38:28+00:00,paper,RTC,sell,4423916.791615,1.709732429e-06,7.56,0.0000,time limit 60 min (-26%)
+2026-12-30T15:38:32+00:00,paper,TENSUM,sell,2087613.722183,1.686086349e-06,3.52,0.0000,stop (-66%)
+2026-12-30T15:39:40+00:00,paper,IQE,buy,167671.650449,5.989647021e-05,10.04,0.1403,"7/7 gates, half size: no creator history"
+2026-12-30T15:39:47+00:00,paper,KIM,buy,5450725.386882,1.842496054e-06,10.04,0.1553,"7/7 gates, half size: no creator history"
+2026-12-30T15:39:51+00:00,paper,SCROLL,buy,4092217.306942,2.454156088e-06,10.04,0.0000,"7/7 gates, half size: no creator history"
+2026-12-30T15:52:02+00:00,paper,IQE,sell,167671.650449,4.036795118e-05,6.77,0.0000,stop (-33%)

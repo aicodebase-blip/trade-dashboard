@@ -470,3 +470,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T07:46:54+00:00,paper,AINN,buy,22161.774496,0.0004242370599,9.40,0.3798,"7/7 gates, 179m old, liq $45,265, top-10 18%"
 2026-12-30T11:00:42+00:00,paper,AINN,sell,11080.887248,0.0008540924376,9.46,0.0000,half at 2x (+102%): rest is house money
 2026-12-30T11:29:57+00:00,paper,AINN,sell,11080.887248,0.0009171305305,10.16,0.0000,rug guard: LP 0% locked (+118%)
+2026-12-30T15:39:48+00:00,paper,$RTB,buy,3597892.537593,2.684738643e-06,9.66,0.0000,"7/7 gates, 30m old, liq $0, top-10 20%"

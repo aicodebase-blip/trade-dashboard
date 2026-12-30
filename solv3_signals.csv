@@ -1372,3 +1372,10 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T14:38:35+00:00,RooWif,DLBTvHwQp9674fdpAxHDehauEXFdEgoGKbWbTRyorion,1798640914,2.644e-05,1810,,veto,FAIL: transfer tax can be changed; round trip loses 10.0%
 2026-12-30T15:38:09+00:00,inuflated,7q1wRGJtYUxVe3jNykwztU2xPMxeWADipWfPUdKCw53P,1798641633,0.0001354,3923,,missed,48 min late
 2026-12-30T15:38:09+00:00,TENSUM,DAVccfw63KDHDiWkAUNXwRhetWpZoU4s4f9kncqbpump,1798641633,6.308e-06,0,,missed,48 min late
+2026-12-30T15:49:59+00:00,PONSCAT,SwnpU4ztANka8exzF9p1eBz397hDjybsRefGakFxNGU,1798645194,4.483e-05,13180,0.811,skip,"price 0.81x, needs 1.0x"
+2026-12-30T15:49:59+00:00,LAYERED,7AUhpGBtAh6zUhaXh7E4C4yGvkPnGsnfhAiiEzUFpump,1798645194,6.473e-06,0,,skip,pool $0 at first sight
+2026-12-30T15:49:59+00:00,IQE,DLQhStV95umDfWV9byJw4wAzQPzR8VD4fbq7MhDLpump,1798645194,5.724e-05,14686,0.834,skip,"price 0.83x, needs 1.0x"
+2026-12-30T15:49:59+00:00,KIM,4LUJh3He8q7SoRnYj8AcPe5vmojqRSnGzfw9aKTppump,1798645194,1.814e-06,0,,skip,pool $0 at first sight
+2026-12-30T15:49:59+00:00,SCROLL,H1kLrWMoZ8xsE4F6eAs91CowioL2n4nCwfyEcPNwpump,1798645194,2.668e-06,0,,skip,pool $0 at first sight
+2026-12-30T15:49:59+00:00,$RTB,VjQMCgthmA9wjuSkGSGaahTQKtqPDzhtEFaofSspump,1798645194,2.735e-06,0,,skip,pool $0 at first sight
+2026-12-30T15:52:15+00:00,48,8yHwDSaJR8H2Y8ugoXQUWqBJ1nRucanVZfYvra5cpump,1798645325,7.347e-05,16858,0.017,skip,"price 0.02x, needs 1.0x"
