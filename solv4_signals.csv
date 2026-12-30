@@ -457,3 +457,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T09:46:54+00:00,bSOL,HaqXzCfeyUma4QZdXdGoWNGvW73jY7R47nvotJ3Epump,1798623709,2.193e-05,8914,1.011,skip,"pool $8,694, needs $20,000"
 2026-12-30T10:17:01+00:00,CARROT,C9HrwpGby3EPcKqU6FbAhgso7emMF1dgdjBZQ9Ytpump,1798625509,1.134e-05,0,0.975,skip,"price 0.98x, needs 1.0-3.0x"
 2026-12-30T10:23:03+00:00,RETIRE,6mEXx4pSrxwnCM9RkRXHgiXvPMBpwdfxxNzm8FjTGokX,1798625870,2.08e-05,8343,1.113,skip,"pool $9,048, needs $20,000"
+2026-12-30T10:33:05+00:00,Terminus,7qNAoEu94xZmE9TyRm2Hvv9BJXBAZ9fwVj86r24VoBpi,1798626472,4.237e-06,0,1.288,skip,"pool $0, needs $20,000"
+2026-12-30T10:37:52+00:00,VAGINA,4paiVkouq9dksPP9SoigGfvQvYAp2iL3oNWfxBALpump,1798626771,7.104e-06,0,1.782,skip,"pool $0, needs $20,000"
