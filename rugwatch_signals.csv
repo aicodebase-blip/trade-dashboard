@@ -1162,3 +1162,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T03:14:49+00:00,10M,C29tJH12Szo6bCCeRvbXecsk9wNofcAsQW1As6Rspump,1798599881,2.26e-06,2068,0.931,skip,"price 0.93x, needs 1.0x"
 2026-12-30T03:14:49+00:00,BALL,8z55XXNPSr6XDAuEyDgaVYgqvMmeVAgpTexAXLGzpump,1798599881,1.528e-05,7923,,veto,not a rug creator
 2026-12-30T03:14:49+00:00,STREAM,6khVD5sUsCn4n7VFgyQGtBkfKVj4QmXPC8qXtRrhpump,1798599881,1.813e-06,0,,veto,not a rug creator
+2026-12-30T03:31:36+00:00,GLORP,8qBhCNYKGMriCcdjqjezggMMR22YrytV7mX4oPadpump,1798600887,4.303e-05,16603,,veto,not a rug creator
+2026-12-30T03:31:36+00:00,KLEBER,2mMFKQaqhCeSUAuAksmx6RBJDFSxqtjzo57GSAu6pump,1798600887,3.101e-05,10381,,veto,not a rug creator

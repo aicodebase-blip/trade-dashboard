@@ -634,3 +634,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T02:50:16+00:00,paper,SLOPLESS,sell,746664.691881,6.243478566e-06,4.66,0.0000,stop (-53%)
 2026-12-30T02:50:17+00:00,paper,AGENTS,sell,2092598.120905,1.806276113e-06,3.78,0.0000,stop (-62%)
 2026-12-30T02:58:23+00:00,paper,ZMASK,sell,360030.846418,2.61868673e-05,9.43,0.0000,time limit 60 min (-4%)
+2026-12-30T03:21:57+00:00,paper,GLORP,buy,240551.428889,4.164314462e-05,10.02,0.0000,"7/7 gates, half size: no creator history"
+2026-12-30T03:22:02+00:00,paper,KLEBER,buy,318967.851273,3.140541563e-05,10.02,0.1261,"7/7 gates, half size: no creator history"
+2026-12-30T03:33:17+00:00,paper,bottomcoin,buy,1128092.424287,8.845679666e-06,9.98,0.0000,"7/7 gates, half size: no creator history"
