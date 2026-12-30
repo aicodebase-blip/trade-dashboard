@@ -1398,3 +1398,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T17:36:48+00:00,ZONK,qpJib53eojEvDFbMLKrVDcVEXXpcNVaXNfgHVWxCeKH,1798651593,2.208e-05,9770,,skip,"pool $9,770 at first sight"
 2026-12-30T17:41:37+00:00,Neinhorn,DNMgZfE8MZCGqkubfEDDsxD9MXHL6Y7ed4j9P4jopump,1798651892,5.863e-05,14791,1.312,bought,"$11.53, round trip -2.7%"
 2026-12-30T17:42:50+00:00,ZOOBI,SX3dPngQRcAU3hzz1oNjrB33eDTQaVipke4HXRipump,1798651958,3.296e-06,0,,skip,pool $0 at first sight
+2026-12-30T17:53:25+00:00,GUEST,nextsQZMaZHiJaWFPLCdSLVnw78JSPfLyMGQ7gJC2RX,1798652592,5.857e-06,0,,skip,pool $0 at first sight
+2026-12-30T17:55:41+00:00,HORNYJAIL,D9rhYGSF3bcJ7bbgBTtw1qNBUzs2Gw5twctk2AJNwmhh,1798652735,2.731e-05,10688,,veto,FAIL: transfer tax can be changed
+2026-12-30T18:01:43+00:00,memecat,3TgCtBsChAMQ5XrjoZt5YDdMBni7qwV7yoZuFVxPpump,1798653095,8.116e-06,0,,skip,pool $0 at first sight
+2026-12-30T18:01:43+00:00,RATMM,9pzDNjm3MDJLkTSBPbUHh75g3G58G3GyNwyjJHfHnRAT,1798653095,4.748e-06,0,,skip,pool $0 at first sight

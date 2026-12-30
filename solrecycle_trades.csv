@@ -728,3 +728,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T17:19:35+00:00,paper,ARENA,sell,1783533.510492,3.645572097e-06,6.50,0.0000,stop (-35%)
 2026-12-30T17:26:40+00:00,paper,ZONK,buy,590614.901735,1.679099605e-05,9.92,0.0000,"7/7 gates, half size: no creator history"
 2026-12-30T17:27:36+00:00,paper,ZONK,sell,590614.901735,1.124551545e-05,6.64,0.0000,stop (-33%)
+2026-12-30T17:49:38+00:00,paper,Spawn,sell,1069598.306507,9.093507292e-06,9.73,0.0000,time limit 60 min (-4%)
+2026-12-30T17:50:46+00:00,paper,RATMM,buy,1610249.302589,6.110713417e-06,9.84,0.0000,"7/7 gates, half size: no creator history"
+2026-12-30T18:01:44+00:00,paper,Bagwork,buy,837964.656089,1.166191157e-05,9.77,0.6301,"7/7 gates, half size: no creator history"
+2026-12-30T18:02:42+00:00,paper,RATMM,sell,1610249.302589,3.986331178e-06,6.42,0.0000,stop (-35%)
+2026-12-30T18:02:42+00:00,paper,Bagwork,sell,837964.656089,5.630291165e-06,4.72,0.0000,stop (-52%)
