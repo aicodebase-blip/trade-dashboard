@@ -711,3 +711,9 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T16:19:07+00:00,paper,CASINO,buy,2163724.944334,4.648073849e-06,10.06,0.0000,"7/7 gates, half size: no creator history"
 2026-12-30T16:27:11+00:00,paper,PREDIT,buy,1646388.189839,6.046027758e-06,9.95,0.0000,"7/7 gates, half size: no creator history"
 2026-12-30T16:28:10+00:00,paper,Mort,buy,449678.485911,2.203168661e-05,9.91,0.0000,"7/7 gates, half size: no creator history"
+2026-12-30T16:29:08+00:00,paper,Mort,sell,449678.485911,2.855940723e-05,12.84,0.0000,target (+30%)
+2026-12-30T16:30:08+00:00,paper,PREDIT,sell,1646388.189839,8.755581514e-06,14.42,0.0000,target (+45%)
+2026-12-30T16:33:15+00:00,paper,LIQ,buy,2110377.540880,4.804352146e-06,10.14,0.0000,"7/7 gates, half size: no creator history"
+2026-12-30T16:39:06+00:00,paper,LIQ,sell,2110377.540880,1.872604747e-06,3.95,0.0000,stop (-61%)
+2026-12-30T16:40:06+00:00,paper,KIM,sell,5450725.386882,1.789295792e-06,9.75,0.0000,time limit 60 min (-3%)
+2026-12-30T16:40:07+00:00,paper,SCROLL,sell,4092217.306942,1.912308026e-06,7.83,0.0000,time limit 60 min (-22%)
