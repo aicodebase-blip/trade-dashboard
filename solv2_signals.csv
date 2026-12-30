@@ -1404,3 +1404,9 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T18:21:36+00:00,RATMM,9pzDNjm3MDJLkTSBPbUHh75g3G58G3GyNwyjJHfHnRAT,1798653095,4.748e-06,0,0.981,skip,"price 0.98x, needs 1.5x"
 2026-12-30T18:32:41+00:00,Bagwork,7HmABE4jpRPL4qaiHvorT4kGBAj8XYJoXgXKDPPKpump,1798653757,1.066e-05,0,0.673,skip,"price 0.67x, needs 1.5x"
 2026-12-30T19:03:54+00:00,GTAI,4JwKskEdnsS6cEUYDhsaRSENCtnnEkMhYfZ5b6Dfpump,1798655621,5.137e-06,0,0.356,skip,"price 0.36x, needs 1.5x"
+2026-12-30T19:25:49+00:00,SATP,8fFuArcnhVPFcqF5tZkh3rMvfZwMbwQsj54xRFA1pump,1798656948,2.595e-05,0,1.139,skip,"price 1.14x, needs 1.5x"
+2026-12-30T19:26:50+00:00,LUNA,2kpHm8AdDzFQyGviL5DqjiVCnquJoe4YjPAKHm7Hpump,1798657004,1.572e-05,0,0.547,skip,"price 0.55x, needs 1.5x"
+2026-12-30T19:27:50+00:00,PNN,2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump,1798657063,1.519e-05,7072,1.113,skip,"price 1.11x, needs 1.5x"
+2026-12-30T19:33:53+00:00,Max,HXr6iwnikUyytSBQHEJftyrnuAGjm79D5Qg3Hyc8pump,1798657424,0.0003059,35527,0.004,skip,"price 0.00x, needs 1.5x"
+2026-12-30T19:33:53+00:00,TREMP,6kB76iKMyvJq9zgUarevRVcWzLsE1ek6WQ37StfRpump,1798657424,1.518e-05,0,,veto,FAIL: round trip loses 13.4%
+2026-12-30T19:35:54+00:00,PROMPT,7ryZp1vfTepTQHL5CDrPxQhGYnzGjXgtC1wMgf8xpump,1798657550,8.543e-06,0,0.212,skip,"price 0.21x, needs 1.5x"
