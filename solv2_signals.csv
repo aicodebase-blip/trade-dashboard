@@ -1410,3 +1410,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T19:33:53+00:00,Max,HXr6iwnikUyytSBQHEJftyrnuAGjm79D5Qg3Hyc8pump,1798657424,0.0003059,35527,0.004,skip,"price 0.00x, needs 1.5x"
 2026-12-30T19:33:53+00:00,TREMP,6kB76iKMyvJq9zgUarevRVcWzLsE1ek6WQ37StfRpump,1798657424,1.518e-05,0,,veto,FAIL: round trip loses 13.4%
 2026-12-30T19:35:54+00:00,PROMPT,7ryZp1vfTepTQHL5CDrPxQhGYnzGjXgtC1wMgf8xpump,1798657550,8.543e-06,0,0.212,skip,"price 0.21x, needs 1.5x"
+2026-12-30T19:59:58+00:00,ISLANDERS,2JnCY9AYLXELdQufLeda2NCubNed5TbMEnUxugVipump,1798658986,8.905e-06,0,3.595,bought,"$64.12, round trip -4.4%"
+2026-12-30T20:05:57+00:00,Anydoor,AibgU6SfkcS1A6ifL93JgbrAkY3UJsnFA4QQFFFtpump,1798659347,9.527e-06,0,1.179,skip,"price 1.18x, needs 1.5x"
