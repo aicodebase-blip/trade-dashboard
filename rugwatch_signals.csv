@@ -1254,3 +1254,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T16:37:12+00:00,PREDIT,AoqHRGvXJrV8qa2Z7dKnCb1FXvSBYYEQj1dDvbAPpump,1798648022,6.113e-06,0,,veto,not a rug creator
 2026-12-30T16:38:12+00:00,Mort,55NALjggRCXTETKTq1q2nmeZFt3vacoAQW7Cxumhpump,1798648083,2.805e-05,10226,,veto,FAIL: round trip loses 28.0%
 2026-12-30T16:44:23+00:00,LIQ,3qNR6KzsyqNXJruDGKbm471sctVYNbwDor1tguhupump,1798648384,5.829e-06,0,,veto,not a rug creator
+2026-12-30T16:55:29+00:00,山羊,BfvgoUF1NQxkf3dDezLdjwfh7THXm2YsWgj8WeN7pump,1798649127,6.703e-06,0,,veto,not a rug creator
+2026-12-30T16:59:30+00:00,Spawn,3juCG7qrXqK1EyRpPNL2XmymJbDWQgh4xrsi9pJqpump,1798649369,9.42e-06,0,,veto,not a rug creator

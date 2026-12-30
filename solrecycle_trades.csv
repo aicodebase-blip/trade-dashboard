@@ -717,3 +717,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T16:39:06+00:00,paper,LIQ,sell,2110377.540880,1.872604747e-06,3.95,0.0000,stop (-61%)
 2026-12-30T16:40:06+00:00,paper,KIM,sell,5450725.386882,1.789295792e-06,9.75,0.0000,time limit 60 min (-3%)
 2026-12-30T16:40:07+00:00,paper,SCROLL,sell,4092217.306942,1.912308026e-06,7.83,0.0000,time limit 60 min (-22%)
+2026-12-30T16:49:37+00:00,paper,Spawn,buy,1069598.306507,9.448841924e-06,10.11,0.0308,"7/7 gates, half size: no creator history"

@@ -1383,3 +1383,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T16:41:13+00:00,PENNY,ARwX6ZxDiocE1FnxMLdExfQ2JM4fsv1Mmu3pXQajpump,1798647068,1.09e-05,0,0.633,skip,"price 0.63x, needs 1.5x"
 2026-12-30T16:41:13+00:00,FELON,HEdo4BvLKkM9SspavYVnc3piYgY6SfFBgarqBnDQpump,1798647068,6.114e-05,15384,1.195,skip,"price 1.20x, needs 1.5x"
 2026-12-30T16:42:14+00:00,NEO,8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump,1798647122,1.901e-05,8042,1.100,skip,"price 1.10x, needs 1.5x"
+2026-12-30T16:49:14+00:00,CASINO,9tghAjCTUYKq5XjYzvme3QT6AYWaxkXUSuwuBYztpump,1798647541,5.037e-06,0,1.154,skip,"price 1.15x, needs 1.5x"
+2026-12-30T16:51:15+00:00,HANDS,13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump,1798647668,3.258e-05,10765,3.680,bought,"$63.57, round trip -4.0%"
+2026-12-30T16:55:14+00:00,Speedrun,B9ygXMiAKtAJhRqLbopqy3DTruDZYJZ9yskuvFrBpump,1798647902,8.228e-06,0,0.224,skip,"price 0.22x, needs 1.5x"
+2026-12-30T16:57:14+00:00,PREDIT,AoqHRGvXJrV8qa2Z7dKnCb1FXvSBYYEQj1dDvbAPpump,1798648022,6.113e-06,0,1.265,skip,"price 1.26x, needs 1.5x"
+2026-12-30T16:58:15+00:00,Mort,55NALjggRCXTETKTq1q2nmeZFt3vacoAQW7Cxumhpump,1798648083,2.805e-05,10226,,veto,FAIL: round trip loses 28.0%
