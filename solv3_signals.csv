@@ -1265,3 +1265,10 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-29T23:44:06+00:00,Par,29YBtdQhUKMSQEJ6QDEcY4RtmE7UW3PLwxA3kznZpump,1798587237,8.511e-06,0,,skip,pool $0 at first sight
 2026-12-29T23:44:08+00:00,Claudinator,GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump,1798587237,0.0009016,62132,1.290,bought,"$11.77, round trip -1.5%"
 2026-12-29T23:45:06+00:00,FEE,4uraqLajEmREGJwtaA4QW4FuwzowR413wc5zJJB8crau,1798587294,6.211e-06,0,,skip,pool $0 at first sight
+2026-12-29T23:53:10+00:00,SORE,8djL73pAGMmHP4oXauPBHSoVJardSEz42xACJY5jc3bm,1798587777,1.878e-05,0,,skip,pool $0 at first sight
+2026-12-29T23:54:10+00:00,Payload,CutEXvt7zGnQP3E5CJTzvPhHfopCHJKy9xjMAP1Vpump,1798587837,8.956e-06,0,,skip,pool $0 at first sight
+2026-12-29T23:55:56+00:00,ZECCA,4xT2QV6d32DfY5KmJGAZokUGBtzNH2GgA4v4dTCRpump,1798587956,2.133e-05,0,,skip,pool $0 at first sight
+2026-12-29T23:59:58+00:00,localgoat,13UqMBNgqsXKCcMcevJ8wbsMrW6Jopr1zC2kFoHFgoat,1798588196,6.608e-06,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-29T23:59:58+00:00,INTENT,3ctUi5784TQPkgncfFKYbvik8HbicYYCVYniztXX2djF,1798588196,2.057e-05,0,,skip,pool $0 at first sight
+2026-12-30T00:04:00+00:00,GROK,4Yfo9pGahNAJQ8HxFu9K5651NfuYkPRQWhHitBDHpump,1798588438,4.45e-05,12930,0.965,skip,"price 0.96x, needs 1.0x"
+2026-12-30T00:04:00+00:00,TAKESIDE,2SPtjCi3Tq9e8SweGKkHrmhpp7TGYYXDJf84A7zM9UEX,1798588438,5.801e-06,0,,skip,pool $0 at first sight

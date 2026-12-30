@@ -1343,3 +1343,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-29T23:35:02+00:00,paper,Par,sell,2504094.247237,1.804883345e-06,4.52,0.0000,fresh: stop -30% (-45%)
 2026-12-29T23:37:02+00:00,paper,Par,sell,3692783.145578,2.533815724e-06,9.36,0.0000,runner: stop -30% (-30%)
 2026-12-29T23:46:12+00:00,paper,ZECCA,buy,471302.302616,2.121780425e-05,10.00,0.0000,"survivor: 46m old, liq $0, quote -4% vs screen (testing)"
+2026-12-30T00:00:05+00:00,paper,ZECCA,sell,471302.302616,3.488964494e-06,1.64,0.0000,survivor: stop -10% (-83%)
