@@ -718,3 +718,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T16:40:06+00:00,paper,KIM,sell,5450725.386882,1.789295792e-06,9.75,0.0000,time limit 60 min (-3%)
 2026-12-30T16:40:07+00:00,paper,SCROLL,sell,4092217.306942,1.912308026e-06,7.83,0.0000,time limit 60 min (-22%)
 2026-12-30T16:49:37+00:00,paper,Spawn,buy,1069598.306507,9.448841924e-06,10.11,0.0308,"7/7 gates, half size: no creator history"
+2026-12-30T17:03:39+00:00,paper,丁未,buy,800124.995327,1.255417159e-05,10.04,0.0000,"7/7 gates, half size: no creator history"
+2026-12-30T17:06:36+00:00,paper,丁未,sell,800124.995327,1.788891996e-05,14.31,0.0000,target (+42%)
+2026-12-30T17:07:36+00:00,paper,CASINO,sell,2163724.944334,6.281606188e-06,13.59,0.0000,target (+35%)
+2026-12-30T17:11:36+00:00,paper,PENNY,sell,2467476.662846,6.113277676e-06,15.08,0.0000,time limit 60 min (-24%)
+2026-12-30T17:13:37+00:00,paper,TRETCH,buy,891805.749976,1.137776951e-05,10.15,0.0000,"7/7 gates, half size: no creator history"
