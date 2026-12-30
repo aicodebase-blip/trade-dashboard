@@ -1207,3 +1207,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T08:22:39+00:00,BOOTH,booth3Ut5g5Bxxg7JQZbjXPNDtYTxygAuJ5kuiaP7X9,1798618359,4.761e-06,0,0.714,skip,"price 0.71x, needs 1.0x"
 2026-12-30T08:37:45+00:00,PERMA,3SN4WNZpvir4jSEXu3vJcgvwFDvRCRRnKvZxaYqipump,1798619265,1.038e-05,0,,veto,not a rug creator
 2026-12-30T08:50:51+00:00,Swan,BfyMzjaAxYLRu4nnxtP9EuPN9kkCJ7GB1Xxh4PShpump,1798620042,9.291e-06,0,,veto,not a rug creator
+2026-12-30T09:12:59+00:00,WORTHLESS,9jW23gDKP1SD77bcymbp9eYiea16fvSCDS1AWQyipump,1798621365,4.046e-05,12370,,veto,not a rug creator
+2026-12-30T09:13:59+00:00,VERITY,6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump,1798621428,1.243e-05,0,,veto,not a rug creator
