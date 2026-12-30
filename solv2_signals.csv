@@ -1372,3 +1372,10 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T15:38:09+00:00,RooWif,DLBTvHwQp9674fdpAxHDehauEXFdEgoGKbWbTRyorion,1798640914,2.644e-05,1810,,missed,40 min late
 2026-12-30T15:38:09+00:00,inuflated,7q1wRGJtYUxVe3jNykwztU2xPMxeWADipWfPUdKCw53P,1798641633,0.0001354,3923,,missed,28 min late
 2026-12-30T15:38:09+00:00,TENSUM,DAVccfw63KDHDiWkAUNXwRhetWpZoU4s4f9kncqbpump,1798641633,6.308e-06,0,,missed,28 min late
+2026-12-30T16:10:05+00:00,PONSCAT,SwnpU4ztANka8exzF9p1eBz397hDjybsRefGakFxNGU,1798645194,4.483e-05,13180,0.684,skip,"price 0.68x, needs 1.5x"
+2026-12-30T16:10:09+00:00,LAYERED,7AUhpGBtAh6zUhaXh7E4C4yGvkPnGsnfhAiiEzUFpump,1798645194,6.473e-06,0,3.065,bought,"$64.23, round trip -6.7%"
+2026-12-30T16:10:09+00:00,IQE,DLQhStV95umDfWV9byJw4wAzQPzR8VD4fbq7MhDLpump,1798645194,5.724e-05,14686,0.703,skip,"price 0.70x, needs 1.5x"
+2026-12-30T16:10:09+00:00,KIM,4LUJh3He8q7SoRnYj8AcPe5vmojqRSnGzfw9aKTppump,1798645194,1.814e-06,0,1.022,skip,"price 1.02x, needs 1.5x"
+2026-12-30T16:10:09+00:00,SCROLL,H1kLrWMoZ8xsE4F6eAs91CowioL2n4nCwfyEcPNwpump,1798645194,2.668e-06,0,0.737,skip,"price 0.74x, needs 1.5x"
+2026-12-30T16:10:09+00:00,$RTB,VjQMCgthmA9wjuSkGSGaahTQKtqPDzhtEFaofSspump,1798645194,2.735e-06,0,0.756,skip,"price 0.76x, needs 1.5x"
+2026-12-30T16:12:07+00:00,48,8yHwDSaJR8H2Y8ugoXQUWqBJ1nRucanVZfYvra5cpump,1798645325,7.347e-05,16858,0.028,skip,"price 0.03x, needs 1.5x"
