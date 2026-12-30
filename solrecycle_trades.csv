@@ -733,3 +733,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T18:01:44+00:00,paper,Bagwork,buy,837964.656089,1.166191157e-05,9.77,0.6301,"7/7 gates, half size: no creator history"
 2026-12-30T18:02:42+00:00,paper,RATMM,sell,1610249.302589,3.986331178e-06,6.42,0.0000,stop (-35%)
 2026-12-30T18:02:42+00:00,paper,Bagwork,sell,837964.656089,5.630291165e-06,4.72,0.0000,stop (-52%)
+2026-12-30T18:56:48+00:00,paper,LUNA,buy,624608.058950,1.541429883e-05,9.63,0.0000,"7/7 gates, half size: no creator history"
+2026-12-30T19:00:46+00:00,paper,LUNA,sell,624608.058950,9.56125992e-06,5.97,0.0000,stop (-38%)
+2026-12-30T19:03:49+00:00,paper,Max,buy,30764.177847,0.0003099871201,9.54,0.0396,"7/7 gates, half size: no creator history"
