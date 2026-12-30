@@ -443,3 +443,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T07:51:15+00:00,CRAZY,D4zExDYya22LjuoAimdsmRLKGNGqJXd7SCAqQe3apump,1798616769,2.035e-06,0,1.000,skip,"pool $0, needs $20,000"
 2026-12-30T07:53:45+00:00,BOGD,4KDt9Yx3dMiZn8hUuXmKuRpDxgfX5DJtymW8VGKvpump,1798616917,1.248e-05,0,1.291,skip,"pool $0, needs $20,000"
 2026-12-30T08:01:47+00:00,Coin,8XpdzjgPoSvE2Hn9DHk1eVsWv76utEzh37WijHfapump,1798617402,1.339e-05,0,0.230,skip,"price 0.23x, needs 1.0-3.0x"
+2026-12-30T08:04:48+00:00,Chunke,4KLzDc4Ra3DPnVziWXs1yHxdXQmWGb95s3jn7uxMpump,1798617577,9.79e-06,0,0.894,skip,"price 0.89x, needs 1.0-3.0x"
+2026-12-30T08:10:50+00:00,USEDGTR,DKBEScwn2op1k1PvLH8ZdMGdE5awUmNcmxy2WLCNpump,1798617939,5.223e-05,14300,0.906,skip,"price 0.91x, needs 1.0-3.0x"
+2026-12-30T08:13:51+00:00,SNIBBU,7tXVvKQwCC147u7WSdJ1qAce3x8v8ffTosBG5Jaspump,1798618119,8.831e-06,0,1.218,skip,"pool $0, needs $20,000"
+2026-12-30T08:14:51+00:00,MM,HKs5jHYyjDejdkt9G539hhdJCb6NPN4Ve5GRVHnMpump,1798618180,8.321e-06,0,1.966,skip,"pool $0, needs $20,000"
+2026-12-30T08:17:52+00:00,BOOTH,booth3Ut5g5Bxxg7JQZbjXPNDtYTxygAuJ5kuiaP7X9,1798618359,4.761e-06,0,,veto,FAIL: Creator history of rugged tokens
