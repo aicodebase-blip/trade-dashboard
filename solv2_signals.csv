@@ -1336,3 +1336,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T08:18:38+00:00,BOGD,4KDt9Yx3dMiZn8hUuXmKuRpDxgfX5DJtymW8VGKvpump,1798616917,1.248e-05,0,0.305,skip,"price 0.30x, needs 1.5x"
 2026-12-30T08:26:56+00:00,Coin,8XpdzjgPoSvE2Hn9DHk1eVsWv76utEzh37WijHfapump,1798617402,1.339e-05,0,0.189,skip,"price 0.19x, needs 1.5x"
 2026-12-30T08:29:42+00:00,Chunke,4KLzDc4Ra3DPnVziWXs1yHxdXQmWGb95s3jn7uxMpump,1798617577,9.79e-06,0,0.180,skip,"price 0.18x, needs 1.5x"
+2026-12-30T08:35:46+00:00,USEDGTR,DKBEScwn2op1k1PvLH8ZdMGdE5awUmNcmxy2WLCNpump,1798617939,5.223e-05,14300,2.700,bought,"$61.01, round trip -3.2%"
+2026-12-30T08:38:47+00:00,SNIBBU,7tXVvKQwCC147u7WSdJ1qAce3x8v8ffTosBG5Jaspump,1798618119,8.831e-06,0,2.719,skip,"too costly to trade: impact 3.9%, round trip -4.7%"
+2026-12-30T08:39:45+00:00,MM,HKs5jHYyjDejdkt9G539hhdJCb6NPN4Ve5GRVHnMpump,1798618180,8.321e-06,0,0.285,skip,"price 0.29x, needs 1.5x"
+2026-12-30T08:42:47+00:00,BOOTH,booth3Ut5g5Bxxg7JQZbjXPNDtYTxygAuJ5kuiaP7X9,1798618359,4.761e-06,0,,veto,FAIL: Creator history of rugged tokens
