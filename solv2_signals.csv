@@ -1398,3 +1398,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T17:56:41+00:00,ZONK,qpJib53eojEvDFbMLKrVDcVEXXpcNVaXNfgHVWxCeKH,1798651593,2.208e-05,9770,0.603,skip,"price 0.60x, needs 1.5x"
 2026-12-30T18:01:43+00:00,Neinhorn,DNMgZfE8MZCGqkubfEDDsxD9MXHL6Y7ed4j9P4jopump,1798651892,5.863e-05,14791,1.066,skip,"price 1.07x, needs 1.5x"
 2026-12-30T18:02:44+00:00,ZOOBI,SX3dPngQRcAU3hzz1oNjrB33eDTQaVipke4HXRipump,1798651958,3.296e-06,0,0.892,skip,"price 0.89x, needs 1.5x"
+2026-12-30T18:13:18+00:00,GUEST,nextsQZMaZHiJaWFPLCdSLVnw78JSPfLyMGQ7gJC2RX,1798652592,5.857e-06,0,0.780,skip,"price 0.78x, needs 1.5x"
+2026-12-30T18:15:49+00:00,HORNYJAIL,D9rhYGSF3bcJ7bbgBTtw1qNBUzs2Gw5twctk2AJNwmhh,1798652735,2.731e-05,10688,,veto,FAIL: transfer tax can be changed

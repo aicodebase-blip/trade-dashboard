@@ -510,3 +510,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T17:50:38+00:00,HORNYJAIL,D9rhYGSF3bcJ7bbgBTtw1qNBUzs2Gw5twctk2AJNwmhh,1798652735,2.731e-05,10688,,veto,FAIL: transfer tax can be changed
 2026-12-30T17:56:41+00:00,memecat,3TgCtBsChAMQ5XrjoZt5YDdMBni7qwV7yoZuFVxPpump,1798653095,8.116e-06,0,1.142,skip,"pool $0, needs $20,000"
 2026-12-30T17:56:41+00:00,RATMM,9pzDNjm3MDJLkTSBPbUHh75g3G58G3GyNwyjJHfHnRAT,1798653095,4.748e-06,0,1.262,skip,"pool $0, needs $20,000"
+2026-12-30T18:07:46+00:00,Bagwork,7HmABE4jpRPL4qaiHvorT4kGBAj8XYJoXgXKDPPKpump,1798653757,1.066e-05,0,0.452,skip,"price 0.45x, needs 1.0-2.0x"
