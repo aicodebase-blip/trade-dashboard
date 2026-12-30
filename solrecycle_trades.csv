@@ -637,3 +637,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T03:21:57+00:00,paper,GLORP,buy,240551.428889,4.164314462e-05,10.02,0.0000,"7/7 gates, half size: no creator history"
 2026-12-30T03:22:02+00:00,paper,KLEBER,buy,318967.851273,3.140541563e-05,10.02,0.1261,"7/7 gates, half size: no creator history"
 2026-12-30T03:33:17+00:00,paper,bottomcoin,buy,1128092.424287,8.845679666e-06,9.98,0.0000,"7/7 gates, half size: no creator history"
+2026-12-30T03:37:19+00:00,paper,bottomcoin,sell,1128092.424287,1.284475162e-05,14.49,0.0000,target (+45%)
+2026-12-30T03:38:17+00:00,paper,Bill,sell,3685862.957446,2.058632154e-06,7.59,0.0000,time limit 60 min (-23%)
+2026-12-30T03:43:28+00:00,paper,NEBULA,buy,494975.507898,4.057543082e-05,20.08,2.0816,7/7 gates
+2026-12-30T03:47:28+00:00,paper,GLORP,sell,240551.428889,5.58730541e-05,13.44,0.0000,target (+34%)
