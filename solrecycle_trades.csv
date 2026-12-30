@@ -685,3 +685,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T09:07:33+00:00,paper,VERITY,sell,844833.983726,1.985765881e-05,16.78,0.0000,target (+66%)
 2026-12-30T09:26:38+00:00,paper,FEAR,buy,543425.557976,1.905755956e-05,10.36,0.2052,"7/7 gates, half size: no creator history"
 2026-12-30T09:31:35+00:00,paper,FEAR,sell,543425.557976,1.069198884e-05,5.81,0.0000,stop (-44%)
+2026-12-30T09:41:43+00:00,paper,bSOL,buy,425086.330609,2.409560735e-05,10.24,0.0534,"7/7 gates, half size: no creator history"
+2026-12-30T09:53:36+00:00,paper,bSOL,sell,425086.330609,1.620895923e-05,6.89,0.0000,stop (-33%)

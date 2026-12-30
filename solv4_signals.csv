@@ -454,3 +454,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T09:08:56+00:00,VERITY,6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump,1798621428,1.243e-05,0,0.719,skip,"price 0.72x, needs 1.0-3.0x"
 2026-12-30T09:31:50+00:00,FEAR,CZ5RVnkMzysvSoZ9iZoxNrkgCkeZAEWsAfLwb8XTpump,1798622807,1.91e-05,8405,0.561,skip,"price 0.56x, needs 1.0-3.0x"
 2026-12-30T09:31:50+00:00,INGOT,7Maqdhr9Qg1vP7caC7VghPA99UVQZWtDkK4X2yXspump,1798622807,1.175e-05,0,1.113,skip,"pool $6,487, needs $20,000"
+2026-12-30T09:46:54+00:00,bSOL,HaqXzCfeyUma4QZdXdGoWNGvW73jY7R47nvotJ3Epump,1798623709,2.193e-05,8914,1.011,skip,"pool $8,694, needs $20,000"
