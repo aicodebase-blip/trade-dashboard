@@ -691,3 +691,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T10:22:38+00:00,paper,CARROT,sell,803214.512127,1.843347795e-05,14.81,0.0000,target (+46%)
 2026-12-30T10:56:46+00:00,paper,testosterone,buy,646724.194278,1.588788413e-05,10.28,0.1732,"7/7 gates, half size: no creator history"
 2026-12-30T11:06:42+00:00,paper,testosterone,sell,646724.194278,2.118476334e-05,13.70,0.0000,target (+33%)
+2026-12-30T11:57:28+00:00,paper,PENGUIN,buy,780349.502918,1.327702462e-05,10.36,0.0000,"7/7 gates, half size: no creator history"
+2026-12-30T11:59:40+00:00,paper,PENGUIN,sell,780349.502918,1.770838188e-05,13.82,0.0000,target (+33%)
