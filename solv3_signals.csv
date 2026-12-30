@@ -1368,3 +1368,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T13:38:41+00:00,2027,FXhVEjoFuVjhdhM5DkqQNcUAHuarq9CrSfiTfLPPpump,1798637310,1.997e-05,8141,,skip,"pool $8,141 at first sight"
 2026-12-30T13:54:43+00:00,STOCKS,6bpShPaq1KK4eQh5nwhBcq9dB1k5CTmPhUkeZFrApump,1798638271,5.945e-06,0,,skip,pool $0 at first sight
 2026-12-30T14:13:47+00:00,FIBONACCI,HTVtxu6BHtqUC4Pssq9BcancUohrrqEvHMESL67Ypump,1798639419,1.488e-05,0,,skip,pool $0 at first sight
+2026-12-30T14:35:38+00:00,RTC,9HVKyiu1qaJaZwcyM77gHpPUKstfHJRbcVAtGQwgpump,1798640733,2.848e-06,0,,skip,pool $0 at first sight
+2026-12-30T14:38:35+00:00,RooWif,DLBTvHwQp9674fdpAxHDehauEXFdEgoGKbWbTRyorion,1798640914,2.644e-05,1810,,veto,FAIL: transfer tax can be changed; round trip loses 10.0%
+2026-12-30T15:38:09+00:00,inuflated,7q1wRGJtYUxVe3jNykwztU2xPMxeWADipWfPUdKCw53P,1798641633,0.0001354,3923,,missed,48 min late
+2026-12-30T15:38:09+00:00,TENSUM,DAVccfw63KDHDiWkAUNXwRhetWpZoU4s4f9kncqbpump,1798641633,6.308e-06,0,,missed,48 min late
