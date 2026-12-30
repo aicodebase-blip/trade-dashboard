@@ -289,3 +289,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T09:53:13+00:00,paper,NEBULA,sell,249989.539106,3.512073358e-05,8.78,0.0000,time limit 360 min (-19.7%)
 2026-12-30T10:44:25+00:00,paper,AINN,sell,22504.910526,0.000723364751,16.28,0.0000,target (+50.0%)
 2026-12-30T15:38:09+00:00,paper,WORTHLESS,sell,174393.208505,1.193860712e-05,2.08,0.0000,time limit 360 min (-81.2%)
+2026-12-30T16:21:25+00:00,paper,FELON,buy,157560.915523,6.897585877e-05,10.87,1.1826,"1.01x after 10 min, sell at +50%"

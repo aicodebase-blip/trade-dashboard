@@ -707,3 +707,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T15:52:02+00:00,paper,IQE,sell,167671.650449,4.036795118e-05,6.77,0.0000,stop (-33%)
 2026-12-30T16:11:07+00:00,paper,PENNY,buy,2467476.662846,8.031954882e-06,19.82,0.0000,7/7 gates
 2026-12-30T16:12:10+00:00,paper,NEO,buy,546902.718692,1.810331677e-05,9.90,0.0000,"7/7 gates, half size: no creator history"
+2026-12-30T16:17:05+00:00,paper,NEO,sell,546902.718692,2.931727975e-05,16.03,0.0000,target (+62%)
+2026-12-30T16:19:07+00:00,paper,CASINO,buy,2163724.944334,4.648073849e-06,10.06,0.0000,"7/7 gates, half size: no creator history"
+2026-12-30T16:27:11+00:00,paper,PREDIT,buy,1646388.189839,6.046027758e-06,9.95,0.0000,"7/7 gates, half size: no creator history"
+2026-12-30T16:28:10+00:00,paper,Mort,buy,449678.485911,2.203168661e-05,9.91,0.0000,"7/7 gates, half size: no creator history"
