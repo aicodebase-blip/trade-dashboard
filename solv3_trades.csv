@@ -282,3 +282,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T07:45:19+00:00,paper,OBL,sell,73156.518064,2.024891341e-06,0.15,0.0000,time limit 360 min (-98.8%)
 2026-12-30T07:45:19+00:00,paper,GHZ,sell,339466.415405,1.406087844e-05,4.77,0.0000,time limit 360 min (-60.0%)
 2026-12-30T07:45:20+00:00,paper,Claudinator,sell,10105.218268,0.0004484217837,4.53,0.0000,time limit 360 min (-61.5%)
+2026-12-30T07:56:18+00:00,paper,AINN,buy,22504.910526,0.0004822609299,10.85,0.1139,"1.17x after 10 min, sell at +50%"

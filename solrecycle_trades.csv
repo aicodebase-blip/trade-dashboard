@@ -656,3 +656,10 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T07:46:50+00:00,paper,KABUTOSHI,buy,5416807.156248,1.865086316e-06,10.10,0.2117,"7/7 gates, half size: no creator history"
 2026-12-30T07:46:54+00:00,paper,AINN,buy,47447.238296,0.0004258546236,20.21,0.8899,7/7 gates
 2026-12-30T07:46:58+00:00,paper,½,buy,5634393.645491,1.793061248e-06,10.10,0.1919,"7/7 gates, half size: no creator history"
+2026-12-30T07:47:18+00:00,paper,CRAZY,buy,4865878.558907,2.076256688e-06,10.10,0.2008,"7/7 gates, half size: no creator history"
+2026-12-30T07:48:40+00:00,paper,BOGD,buy,859806.652890,1.156358163e-05,9.94,0.0000,"7/7 gates, half size: no creator history"
+2026-12-30T07:51:41+00:00,paper,BOGD,sell,859806.652890,1.624628508e-05,13.97,0.0000,target (+40%)
+2026-12-30T07:53:39+00:00,paper,STF,sell,347523.601728,1.626000356e-05,5.65,0.0000,stop (-44%)
+2026-12-30T07:54:37+00:00,paper,Dittmann,sell,4180418.668078,3.186331814e-06,13.32,0.0000,target (+32%)
+2026-12-30T07:55:36+00:00,paper,RUSH,sell,740857.909349,2.303101416e-05,17.06,0.0000,target (+69%)
+2026-12-30T07:59:39+00:00,paper,Chunke,buy,1125390.588517,9.140553363e-06,10.29,0.0000,"7/7 gates, half size: no creator history"
