@@ -679,3 +679,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T08:47:35+00:00,paper,½,sell,5634393.645491,1.742130497e-06,9.82,0.0000,time limit 60 min (-3%)
 2026-12-30T08:47:36+00:00,paper,CRAZY,sell,4865878.558907,2.017471641e-06,9.82,0.0000,time limit 60 min (-3%)
 2026-12-30T08:47:36+00:00,paper,Swan,sell,938127.578608,6.025264718e-06,5.65,0.0000,stop (-44%)
+2026-12-30T09:02:38+00:00,paper,WORTHLESS,buy,253319.584769,3.981513078e-05,10.09,0.0000,"7/7 gates, half size: no creator history"
+2026-12-30T09:03:40+00:00,paper,VERITY,buy,844833.983726,1.194205271e-05,10.09,0.0000,"7/7 gates, half size: no creator history"
+2026-12-30T09:05:33+00:00,paper,WORTHLESS,sell,253319.584769,5.611520725e-05,14.22,0.0000,target (+41%)
+2026-12-30T09:07:33+00:00,paper,VERITY,sell,844833.983726,1.985765881e-05,16.78,0.0000,target (+66%)
