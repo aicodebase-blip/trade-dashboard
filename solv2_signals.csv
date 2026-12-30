@@ -1348,3 +1348,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T09:57:02+00:00,INGOT,7Maqdhr9Qg1vP7caC7VghPA99UVQZWtDkK4X2yXspump,1798622807,1.175e-05,0,1.820,skip,"too costly to trade: impact 3.3%, round trip -6.5%"
 2026-12-30T10:12:02+00:00,bSOL,HaqXzCfeyUma4QZdXdGoWNGvW73jY7R47nvotJ3Epump,1798623709,2.193e-05,8914,0.819,skip,"price 0.82x, needs 1.5x"
 2026-12-30T10:41:58+00:00,CARROT,C9HrwpGby3EPcKqU6FbAhgso7emMF1dgdjBZQ9Ytpump,1798625509,1.134e-05,0,2.183,skip,"too costly to trade: impact 6.8%, round trip -11.4%"
+2026-12-30T10:47:55+00:00,RETIRE,6mEXx4pSrxwnCM9RkRXHgiXvPMBpwdfxxNzm8FjTGokX,1798625870,2.08e-05,8343,0.189,skip,"price 0.19x, needs 1.5x"
+2026-12-30T10:57:59+00:00,Terminus,7qNAoEu94xZmE9TyRm2Hvv9BJXBAZ9fwVj86r24VoBpi,1798626472,4.237e-06,0,0.432,skip,"price 0.43x, needs 1.5x"
