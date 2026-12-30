@@ -1,6 +1,6 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,6357,5.23,3.86,,2.00,waiting for 2x,,,,,8.0,
-open,AINN,kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump,entry,2026-12-30T07:46:54Z,33,9.40,9.15,0.98,1.20,first hour,,0.3,2137,1957,18.0,
+open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,6372,5.23,3.87,,2.00,waiting for 2x,,,,,8.0,
+open,AINN,kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump,entry,2026-12-30T07:46:54Z,48,9.40,10.01,1.07,1.20,first hour,,0.2,1623,1517,18.0,
 closed,NEBULA,,entry,,242,9.41,9.26,0.98,1.19,,,,,,,stale: never reached 1.5x in 3h (-0%)
 closed,LONG,,entry,,4,9.62,1.14,0.12,1.00,,,,,,,floor -60% (-83%)
 closed,divvy,,entry,,18,9.77,3.72,0.38,1.00,,,,,,,floor -60% (-72%)

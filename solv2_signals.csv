@@ -1334,3 +1334,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T08:16:27+00:00,BLOCK,9TagDwKS89Rmg5kmB2oqo6SRn5FpH4d7ThyEjKGq3SYT,1798616769,4.596e-06,0,,veto,FAIL: round trip loses 63.7%
 2026-12-30T08:16:27+00:00,CRAZY,D4zExDYya22LjuoAimdsmRLKGNGqJXd7SCAqQe3apump,1798616769,2.035e-06,0,1.000,skip,"price 1.00x, needs 1.5x"
 2026-12-30T08:18:38+00:00,BOGD,4KDt9Yx3dMiZn8hUuXmKuRpDxgfX5DJtymW8VGKvpump,1798616917,1.248e-05,0,0.305,skip,"price 0.30x, needs 1.5x"
+2026-12-30T08:26:56+00:00,Coin,8XpdzjgPoSvE2Hn9DHk1eVsWv76utEzh37WijHfapump,1798617402,1.339e-05,0,0.189,skip,"price 0.19x, needs 1.5x"
+2026-12-30T08:29:42+00:00,Chunke,4KLzDc4Ra3DPnVziWXs1yHxdXQmWGb95s3jn7uxMpump,1798617577,9.79e-06,0,0.180,skip,"price 0.18x, needs 1.5x"
