@@ -1,6 +1,6 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,7006,5.23,3.77,,2.00,waiting for 2x,,,,,8.0,
-open,PENNY,ARwX6ZxDiocE1FnxMLdExfQ2JM4fsv1Mmu3pXQajpump,entry,2026-12-30T16:11:09Z,177,9.60,8.34,0.88,1.21,waiting for 2x,,0.1,51,49,16.0,
+open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,7021,5.23,3.76,,2.00,waiting for 2x,,,,,8.0,
+closed,PENNY,,entry,,184,9.60,8.28,0.86,1.21,,,,,,,stale: never reached 1.5x in 3h (-13%)
 closed,$RTB,,entry,,180,9.66,9.40,0.97,1.03,,,,,,,stale: never reached 1.5x in 3h (-1%)
 closed,GTAI,,entry,,5,9.62,2.91,0.30,1.00,,,,,,,floor -60% (-66%)
 closed,AINN,,entry,,223,9.40,19.63,2.09,2.44,,,,,,,rug guard: LP 0% locked (+118%)
@@ -40,4 +40,3 @@ closed,STABLEHOUSE,,entry,,18,5.33,1.29,0.24,1.68,,,,,,,floor -60% (-76%)
 closed,SNOWBAG,,entry,,165,5.49,3.72,0.68,1.27,,,,,,,stop: 5-min close -30% after first hour (-32%)
 closed,с/Grok,,entry,,64,5.46,2.25,0.41,1.00,,,,,,,stop: 5-min close -30% after first hour (-58%)
 closed,REC,,entry,,5,5.36,2.16,0.40,1.01,,,,,,,floor -60% (-67%)
-closed,GIANTH,,entry,,55,5.48,2.35,0.43,1.05,,,,,,,floor -60% (-62%)

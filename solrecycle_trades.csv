@@ -736,3 +736,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T18:56:48+00:00,paper,LUNA,buy,624608.058950,1.541429883e-05,9.63,0.0000,"7/7 gates, half size: no creator history"
 2026-12-30T19:00:46+00:00,paper,LUNA,sell,624608.058950,9.56125992e-06,5.97,0.0000,stop (-38%)
 2026-12-30T19:03:49+00:00,paper,Max,buy,30764.177847,0.0003099871201,9.54,0.0396,"7/7 gates, half size: no creator history"
+2026-12-30T19:08:50+00:00,paper,Max,sell,30764.177847,1.192978411e-06,0.04,0.0000,stop (-100%)

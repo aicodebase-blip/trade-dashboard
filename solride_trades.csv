@@ -475,3 +475,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T18:34:04+00:00,paper,GTAI,buy,1278132.490335,7.525366932e-06,9.62,0.9603,"7/7 gates, 17m old, liq $0, top-10 28%"
 2026-12-30T18:39:02+00:00,paper,GTAI,sell,1278132.490335,2.277080054e-06,2.91,0.0000,floor -60% (-66%)
 2026-12-30T18:40:02+00:00,paper,$RTB,sell,3597892.537593,2.611531029e-06,9.40,0.0000,stale: never reached 1.5x in 3h (-1%)
+2026-12-30T19:15:06+00:00,paper,PENNY,sell,1200190.441060,6.901607209e-06,8.28,0.0000,stale: never reached 1.5x in 3h (-13%)
