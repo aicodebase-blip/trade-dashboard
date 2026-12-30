@@ -687,3 +687,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T09:31:35+00:00,paper,FEAR,sell,543425.557976,1.069198884e-05,5.81,0.0000,stop (-44%)
 2026-12-30T09:41:43+00:00,paper,bSOL,buy,425086.330609,2.409560735e-05,10.24,0.0534,"7/7 gates, half size: no creator history"
 2026-12-30T09:53:36+00:00,paper,bSOL,sell,425086.330609,1.620895923e-05,6.89,0.0000,stop (-33%)
+2026-12-30T10:11:47+00:00,paper,CARROT,buy,803214.512127,1.264780517e-05,10.16,1.0504,"7/7 gates, half size: no creator history"
