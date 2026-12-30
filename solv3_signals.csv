@@ -1351,3 +1351,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T10:28:05+00:00,RETIRE,6mEXx4pSrxwnCM9RkRXHgiXvPMBpwdfxxNzm8FjTGokX,1798625870,2.08e-05,8343,,skip,"pool $8,343 at first sight"
 2026-12-30T10:37:53+00:00,Terminus,7qNAoEu94xZmE9TyRm2Hvv9BJXBAZ9fwVj86r24VoBpi,1798626472,4.237e-06,0,,skip,pool $0 at first sight
 2026-12-30T10:42:54+00:00,VAGINA,4paiVkouq9dksPP9SoigGfvQvYAp2iL3oNWfxBALpump,1798626771,7.104e-06,0,,skip,pool $0 at first sight
+2026-12-30T11:07:03+00:00,QPERPS,AbKYzHHys2UE6QgjL4ZpbPMgRT7Tt91ta3B8Ajdipump,1798628212,1.162e-05,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-30T11:07:03+00:00,testosterone,AhXUagGEMQcpVSjtVKesLEGyognRhAA37tBAYrfspump,1798628212,1.597e-05,0,,skip,pool $0 at first sight

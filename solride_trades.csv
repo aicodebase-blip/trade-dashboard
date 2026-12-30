@@ -468,3 +468,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-30T03:43:39+00:00,paper,NEBULA,buy,228054.079686,4.124429257e-05,9.41,0.5802,"7/7 gates, 58m old, liq $11,784, top-10 28%"
 2026-12-30T07:45:24+00:00,paper,NEBULA,sell,228054.079686,4.059112213e-05,9.26,0.0000,stale: never reached 1.5x in 3h (-0%)
 2026-12-30T07:46:54+00:00,paper,AINN,buy,22161.774496,0.0004242370599,9.40,0.3798,"7/7 gates, 179m old, liq $45,265, top-10 18%"
+2026-12-30T11:00:42+00:00,paper,AINN,sell,11080.887248,0.0008540924376,9.46,0.0000,half at 2x (+102%): rest is house money
