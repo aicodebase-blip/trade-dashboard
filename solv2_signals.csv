@@ -1355,3 +1355,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-30T11:26:53+00:00,testosterone,AhXUagGEMQcpVSjtVKesLEGyognRhAA37tBAYrfspump,1798628212,1.597e-05,0,1.095,skip,"price 1.09x, needs 1.5x"
 2026-12-30T12:05:24+00:00,HASTE,orr5KU654EFv7RuykHMPBKgSG7XyEVsZMXTeGi4pump,1798630512,1.24e-05,0,0.207,skip,"price 0.21x, needs 1.5x"
 2026-12-30T12:09:34+00:00,Lucky,7x1moYe83xR7ShFrbJNkiZNyh1eNGvszRKskMXPqfXMN,1798630757,1.261e-05,0,0.199,skip,"price 0.20x, needs 1.5x"
+2026-12-30T12:27:45+00:00,PENGUIN,Cek3nCGzp74zvH45VAHxP1HU7Tfvwpm2waQaRFuPpump,1798631853,1.369e-05,0,0.455,skip,"price 0.45x, needs 1.5x"
+2026-12-30T12:29:55+00:00,Pussy,DjogZNkPkirfXWRwdi1MJk1hkKAe2yo6FihAheMspump,1798631971,1.288e-05,0,0.246,skip,"price 0.25x, needs 1.5x"
