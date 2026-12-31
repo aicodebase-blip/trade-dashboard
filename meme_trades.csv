@@ -1,2 +1,3 @@
 time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-31T09:10:47+00:00,paper,TURBO,buy,162972.62059974,0.00061360,100.00,0.4000,entry_+19% vol10.0x buyers68%
+2026-12-31T09:31:49+00:00,paper,TURBO,sell,162972.62059974,0.00057210,93.24,0.3729,sell_pressure (-6.8%)

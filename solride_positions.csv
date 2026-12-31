@@ -1,5 +1,5 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,7859,5.23,3.88,,2.00,waiting for 2x,,,,,8.0,
+open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,7874,5.23,3.88,,2.00,waiting for 2x,,,,,8.0,
 closed,FLAPITO,,entry,,235,9.45,7.44,0.79,1.93,,,,,,,stop: 5-min close -30% after first hour (-29%)
 closed,Max,,entry,,88,9.45,3.64,0.39,1.41,,,,,,,floor -60% (-62%)
 closed,VLX,,entry,,61,9.48,5.18,0.55,1.00,,,,,,,stop: 5-min close -30% after first hour (-45%)
