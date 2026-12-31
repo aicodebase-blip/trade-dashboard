@@ -845,3 +845,36 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-31T08:01:23+00:00,paper,火羊,sell,5238053.224611,1.633037435e-06,8.55,0.0000,time limit 60 min (-2%)
 2026-12-31T11:01:49+00:00,paper,2027,buy,1224754.909579,7.362276922e-06,9.02,0.7830,"7/7 gates, half size: no creator history"
 2026-12-31T11:26:38+00:00,paper,2027,sell,1224754.909579,4.963312212e-06,6.08,0.0000,stop (-33%)
+2026-12-31T12:00:46+00:00,paper,faucat,buy,1393824.042674,6.416542503e-06,8.94,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T12:00:50+00:00,paper,liquititty,buy,855420.089512,1.045513347e-05,8.94,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T13:29:13+00:00,paper,faucat,sell,1393824.042674,4.61264464e-06,6.43,0.0000,time limit 60 min (-28%)
+2026-12-31T13:29:14+00:00,paper,liquititty,sell,855420.089512,3.652674327e-06,3.12,0.0000,stop (-65%)
+2026-12-31T13:29:22+00:00,paper,COUNCIL,buy,656869.637689,1.329822357e-05,8.74,0.8659,"7/7 gates, half size: no creator history"
+2026-12-31T13:29:31+00:00,paper,1,buy,683900.449488,1.277261816e-05,8.74,0.0223,"7/7 gates, half size: no creator history"
+2026-12-31T13:31:00+00:00,paper,1,buy,3066920.872358,2.848198458e-06,8.74,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T13:31:15+00:00,paper,365,buy,4256554.798204,2.05217593e-06,8.74,0.1242,"7/7 gates, half size: no creator history"
+2026-12-31T13:46:48+00:00,paper,Katniss,buy,56932.862587,0.0001534298278,8.74,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T13:46:54+00:00,paper,GABL,buy,71150.247048,0.0001227711732,8.74,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T13:46:58+00:00,paper,HODL,buy,4150651.386857,2.104536972e-06,8.74,0.3218,"7/7 gates, half size: no creator history"
+2026-12-31T14:02:31+00:00,paper,COUNCIL,sell,656869.637689,2.210220897e-06,1.45,0.0000,stop (-83%)
+2026-12-31T14:02:32+00:00,paper,1,sell,683900.449488,4.995768028e-05,34.17,0.0000,target (+291%)
+2026-12-31T14:02:33+00:00,paper,1,sell,3066920.872358,2.308195514e-06,7.08,0.0000,target (-19%)
+2026-12-31T14:02:55+00:00,paper,Axon,buy,964581.785872,9.406826959e-06,9.07,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T14:18:22+00:00,paper,WAGMI,buy,751903.144709,1.210649522e-05,9.10,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T14:32:11+00:00,paper,365,sell,4256554.798204,1.794373704e-06,7.64,0.0000,time limit 60 min (-13%)
+2026-12-31T14:32:14+00:00,paper,PEPE,buy,4012440.683603,2.270093111e-06,9.11,0.2772,"7/7 gates, half size: no creator history"
+2026-12-31T14:48:12+00:00,paper,Katniss,sell,56932.862587,0.0001862393443,10.60,0.0000,time limit 60 min (+21%)
+2026-12-31T14:48:13+00:00,paper,GABL,sell,71150.247048,5.59102767e-05,3.98,0.0000,stop (-54%)
+2026-12-31T15:03:17+00:00,paper,Axon,sell,964581.785872,9.328595182e-06,9.00,0.0000,time limit 60 min (-1%)
+2026-12-31T15:03:24+00:00,paper,Retire,buy,2330383.913319,3.869274856e-06,9.02,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T15:03:43+00:00,paper,HODL,sell,4150651.386857,1.671732784e-06,6.94,0.0000,time limit 60 min (-21%)
+2026-12-31T15:03:51+00:00,paper,LASTCOIN,buy,573784.669911,1.572878434e-05,9.02,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T15:04:00+00:00,paper,ATTOP,buy,880370.996431,1.025128653e-05,9.02,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T15:24:18+00:00,paper,KEK,buy,2135761.144644,4.225629516e-06,9.02,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T15:24:23+00:00,paper,LAMBS,buy,2346332.380110,3.846401051e-06,9.02,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T15:24:40+00:00,paper,WAGMI,sell,751903.144709,1.608411946e-05,12.09,0.0000,target (+33%)
+2026-12-31T15:24:48+00:00,paper,Colony,buy,1463954.410938,6.187267689e-06,9.06,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T15:24:52+00:00,paper,SETI,buy,2833147.182045,3.197108107e-06,9.06,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T15:25:00+00:00,paper,FOG,buy,154364.096489,5.86786567e-05,9.06,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T15:25:06+00:00,paper,LIVE,buy,4756059.503667,1.904492115e-06,9.06,0.1783,"7/7 gates, half size: no creator history"
+2026-12-31T15:28:43+00:00,paper,$LEANBOY,buy,52934.205689,0.000168758889,8.93,0.9930,"7/7 gates, half size: no creator history"
