@@ -1402,3 +1402,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-31T10:15:39+00:00,FIRST,Bfs3SF5ECNo9pydUKXFer2DxDzi95ehrYBbSDLPhpump,1798711531,1.874e-05,0,,veto,not a rug creator
 2026-12-31T10:16:40+00:00,TRENCHIES,BKirAEGwnrH6w2n5xbZZN7H6MFQrp3x2JnpTDAYBtrnh,1798711588,1.648e-05,0,,veto,not a rug creator
 2026-12-31T10:38:48+00:00,Kiribati,35a7pW3nCriqGhGMFT8hePjTJyRY3tcTvbHoFmsHpump,1798712914,1.027e-05,0,,veto,not a rug creator
+2026-12-31T10:46:36+00:00,10M,6cz7V6oZuLoTneSG4o7pBoKPdHU681dmfDoPvGtEpump,1798713393,0.0001287,22879,0.831,skip,"price 0.83x, needs 1.0x"
