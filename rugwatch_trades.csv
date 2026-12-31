@@ -108,3 +108,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-31T18:40:17+00:00,paper,1st,buy,615093.335451,6.549097514e-05,40.28,25.2994,"1.00x after 10 min, sell at +30%"
 2026-12-31T18:40:22+00:00,paper,SPEEDRUN,buy,988648.810150,4.06781297e-05,40.22,5.9300,"2.38x after 10 min, sell at +30%"
 2026-12-31T18:57:45+00:00,paper,SPEEDRUN,sell,988648.810150,5.706073726e-06,5.64,0.0000,pool depth fell 46% in one check (-86.0%)
+2026-12-31T19:29:24+00:00,paper,1st,sell,615093.335451,5.497864804e-06,3.38,0.0000,creator sold 100% of their coins (-91.6%)

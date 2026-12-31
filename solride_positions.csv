@@ -1,5 +1,6 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,8420,5.23,3.80,,2.00,waiting for 2x,,,,,8.0,
+open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,8527,5.23,3.81,,2.00,waiting for 2x,,,,,8.0,
+closed,10M,,entry,,32,9.15,0.67,0.07,1.00,,,,,,,floor -60% (-93%)
 closed,FLAPITO,,entry,,235,9.45,7.44,0.79,1.93,,,,,,,stop: 5-min close -30% after first hour (-29%)
 closed,Max,,entry,,88,9.45,3.64,0.39,1.41,,,,,,,floor -60% (-62%)
 closed,VLX,,entry,,61,9.48,5.18,0.55,1.00,,,,,,,stop: 5-min close -30% after first hour (-45%)
@@ -39,4 +40,3 @@ closed,MACHINE,,entry,,18,5.23,4.92,0.94,1.01,,,,,,,end of test
 closed,LASTMINUTE,,entry,,59,10.65,8.70,0.82,1.09,,,,,,,end of test
 closed,ZCAT,,entry,,121,5.38,4.91,0.91,1.01,,,,,,,end of test
 closed,Pingu,,entry,,778,5.82,7.62,1.31,1.86,,,,,,,end of test
-closed,STABLEHOUSE,,entry,,18,5.33,1.29,0.24,1.68,,,,,,,floor -60% (-76%)
