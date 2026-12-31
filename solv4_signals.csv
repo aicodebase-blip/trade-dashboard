@@ -631,3 +631,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-31T07:51:33+00:00,GENUARY,7cxEvmdGfpNPiwDnGzAxikfE9S9EAmUHtMzL2Qijpump,1798703179,9.279e-06,0,0.429,skip,"price 0.43x, needs 1.0-2.0x"
 2026-12-31T07:57:20+00:00,Pusheen,4xSBZBeVvAeBAcPDzBqooRL2EGNixM9twDnRPRQSpump,1798703535,8.186e-06,0,0.869,skip,"price 0.87x, needs 1.0-2.0x"
 2026-12-31T08:04:23+00:00,BOOP,AHGNz4U9zW75fxHgVmxQ6hxakCLCMmEGtHpfi4ebpump,1798703955,4.447e-06,0,1.658,skip,"pool $0, needs $20,000"
+2026-12-31T08:05:24+00:00,bob,C2gnMi4ZEhRmgtwvMvmZ1FVDtpmZAV1TxX9jR1C2pump,1798704016,2.229e-05,0,2.310,skip,"price 2.31x, needs 1.0-2.0x"
+2026-12-31T08:18:30+00:00,Enero,9E8v4Wctqb8o2ihH1bsnKPF7d43rbB6ZxBdcfQKrpump,1798704798,1.061e-05,0,0.756,skip,"price 0.76x, needs 1.0-2.0x"
