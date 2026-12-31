@@ -843,3 +843,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-31T07:58:25+00:00,paper,Pusheen,sell,1106764.739928,4.624881707e-06,5.12,0.0000,stop (-44%)
 2026-12-31T08:00:24+00:00,paper,L A T Ξ N T,sell,4932300.157117,1.676260717e-06,8.27,0.0000,time limit 60 min (-5%)
 2026-12-31T08:01:23+00:00,paper,火羊,sell,5238053.224611,1.633037435e-06,8.55,0.0000,time limit 60 min (-2%)
+2026-12-31T11:01:49+00:00,paper,2027,buy,1224754.909579,7.362276922e-06,9.02,0.7830,"7/7 gates, half size: no creator history"

@@ -646,3 +646,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-31T10:11:38+00:00,TRENCHIES,BKirAEGwnrH6w2n5xbZZN7H6MFQrp3x2JnpTDAYBtrnh,1798711588,1.648e-05,0,0.963,skip,"price 0.96x, needs 1.0-2.0x"
 2026-12-31T10:33:47+00:00,Kiribati,35a7pW3nCriqGhGMFT8hePjTJyRY3tcTvbHoFmsHpump,1798712914,1.027e-05,0,0.781,skip,"price 0.78x, needs 1.0-2.0x"
 2026-12-31T10:41:35+00:00,10M,6cz7V6oZuLoTneSG4o7pBoKPdHU681dmfDoPvGtEpump,1798713393,0.0001287,22879,,veto,FAIL: Creator history of rugged tokens
+2026-12-31T11:06:44+00:00,2027,J33b5uCL98eKCkyQnXkbEtkDfViPsE1e5UHcRdtGtN9Y,1798714897,8.283e-06,4965,0.828,skip,"price 0.83x, needs 1.0-2.0x"
