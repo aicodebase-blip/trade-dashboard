@@ -878,3 +878,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-31T15:25:00+00:00,paper,FOG,buy,154364.096489,5.86786567e-05,9.06,0.0000,"7/7 gates, half size: no creator history"
 2026-12-31T15:25:06+00:00,paper,LIVE,buy,4756059.503667,1.904492115e-06,9.06,0.1783,"7/7 gates, half size: no creator history"
 2026-12-31T15:28:43+00:00,paper,$LEANBOY,buy,52934.205689,0.000168758889,8.93,0.9930,"7/7 gates, half size: no creator history"
+2026-12-31T15:32:42+00:00,paper,PEPE,sell,4012440.683603,1.823868707e-06,7.32,0.0000,time limit 60 min (-20%)
+2026-12-31T15:32:43+00:00,paper,Colony,sell,1463954.410938,2.187153491e-06,3.20,0.0000,stop (-65%)
+2026-12-31T15:34:38+00:00,paper,$LEANBOY,sell,52934.205689,0.0001164282324,6.16,0.0000,stop (-31%)
+2026-12-31T15:40:38+00:00,paper,FOG,sell,154364.096489,2.411646934e-05,3.72,0.0000,stop (-59%)

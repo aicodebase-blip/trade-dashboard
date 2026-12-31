@@ -1562,3 +1562,10 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-31T14:48:12+00:00,SOLTUBE,54fi1369ADjygAFZ8isizfSqYGNQxts4mEh6Tm3wpump,1798726682,3.813e-05,12103,0.302,skip,"price 0.30x, needs 1.5x"
 2026-12-31T14:48:12+00:00,WAGMI,DvxggX3Te4r1NN2JuUHd9B8sURK2CDGajZaAWLBGpump,1798726686,1.241e-05,0,1.251,skip,"price 1.25x, needs 1.5x"
 2026-12-31T15:03:29+00:00,PEPE,4Unvs78wuEXrgZdazg7WMuP4weeQcbccWBiZGLfBpump,1798727523,2.201e-06,0,1.010,skip,"price 1.01x, needs 1.5x"
+2026-12-31T15:33:44+00:00,Retire,D275Mx7qRY46gFZDVcHFBjwzaetyXdRgQyY1AxY9KjKt,1798729421,9.893e-06,0,0.312,skip,"price 0.31x, needs 1.5x"
+2026-12-31T15:33:44+00:00,ドパガキ,56HJzYegrcf9urnn3xUA4JToe58bq1VB9rwBkva8pump,1798729421,6.658e-05,16290,,veto,FAIL: round trip loses 10.1%
+2026-12-31T15:33:59+00:00,LASTCOIN,F7ZMmoVdxeGWg1ont2MW6WggMtHyM4RgzjjufLS8pump,1798729425,1.569e-05,0,1.048,skip,"price 1.05x, needs 1.5x"
+2026-12-31T15:33:59+00:00,ATTOP,De7FNJfwPnWECwDhfBG4GzNVdA6i1p4Zvh2whr3pump,1798729425,1.056e-05,0,1.190,skip,"price 1.19x, needs 1.5x"
+2026-12-31T15:33:59+00:00,Council,AdTNAdnJ1fwsWm2xbVxkszSJHqYvcj9VMY7UDuqppump,1798729425,5.636e-06,0,0.669,skip,"price 0.67x, needs 1.5x"
+2026-12-31T15:33:59+00:00,KEK,362qscz6Si95jiFBU4Y68bUbtUecX3mdgntdhGj7pump,1798729425,1.687e-05,0,0.237,skip,"price 0.24x, needs 1.5x"
+2026-12-31T15:33:59+00:00,LAMBS,4nGxR8trhmpHZ4miZ7t9rdcuuHMivyBQnQWRVBWZpump,1798729425,5.026e-06,0,0.705,skip,"price 0.70x, needs 1.5x"
