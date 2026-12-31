@@ -832,3 +832,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-31T07:00:18+00:00,paper,CL,buy,2184952.949459,3.987380342e-06,8.71,0.0000,"7/7 gates, half size: no creator history"
 2026-12-31T07:00:23+00:00,paper,L A T Ξ N T,buy,4932300.157117,1.766364203e-06,8.71,0.1103,"7/7 gates, half size: no creator history"
 2026-12-31T07:00:27+00:00,paper,火羊,buy,5238053.224611,1.663258861e-06,8.71,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T07:16:21+00:00,paper,goat,sell,2655623.858377,2.831376505e-06,7.52,0.0000,time limit 60 min (-12%)
+2026-12-31T07:16:22+00:00,paper,faucet,sell,86430.081643,0.0002514473964,21.73,0.0000,target (+151%)
+2026-12-31T07:19:22+00:00,paper,CL,sell,2184952.949459,5.479701063e-06,11.97,0.0000,target (+37%)
