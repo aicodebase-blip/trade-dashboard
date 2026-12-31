@@ -905,3 +905,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-31T20:01:27+00:00,paper,MMM,buy,3622645.620925,2.326833619e-06,8.43,0.0000,"7/7 gates, half size: no creator history"
 2026-12-31T20:31:14+00:00,paper,Optimi,buy,66600.582236,0.0001261916739,8.40,0.1260,"7/7 gates, half size: no creator history"
 2026-12-31T20:35:13+00:00,paper,Optimi,sell,66600.582236,0.000188792794,12.57,0.0000,target (+50%)
+2026-12-31T20:46:12+00:00,paper,Clickk,sell,4673820.907878,1.687498549e-06,7.89,0.0000,time limit 60 min (-5%)
+2026-12-31T20:48:11+00:00,paper,MMM,sell,3622645.620925,3.183441939e-06,11.53,0.0000,target (+37%)
