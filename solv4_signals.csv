@@ -637,3 +637,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-31T08:37:08+00:00,ZOLO,HcweHzJq8AHmTSqPbBNNcNPq2C1EzcTpSKdcwvPpdzjC,1798705899,4.029e-05,12708,,veto,FAIL: error: <urlopen error _ssl.c:1112: The handshake operation timed out>
 2026-12-31T08:47:57+00:00,ZNUT,vNngQRQk4A2zJYZS26G8dnga3mZzepvwUwNtwKjsMGa,1798706566,5.511e-06,4108,0.761,skip,"price 0.76x, needs 1.0-2.0x"
 2026-12-31T09:01:00+00:00,New year ,m53ZCH5qb8qScrKadRNZLRPwZm8KQBnygj94dJrpump,1798707343,2.356e-05,9019,1.627,skip,"pool $11,838, needs $20,000"
+2026-12-31T09:15:37+00:00,STORM,6gpnLT77k3kwRwsT4U1LQYpMsJxizUJNV9sBsUKCpump,1798708223,1.007e-05,0,0.312,skip,"price 0.31x, needs 1.0-2.0x"
+2026-12-31T09:15:37+00:00,VIRUS,4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ,1798708223,3.899e-05,12090,0.985,skip,"price 0.99x, needs 1.0-2.0x"
+2026-12-31T09:15:37+00:00,BRAIN,4yhgCHqYuenxHgngxn8LrzJNZR9oVNGmD5QDhCLRpump,1798708223,1.239e-05,0,1.195,skip,"pool $0, needs $20,000"

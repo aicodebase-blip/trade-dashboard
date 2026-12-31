@@ -1393,3 +1393,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-31T08:27:45+00:00,Flood,HCYaw5MJJUbTEFq3rNTccfmf5kyHwBSSHSKnUqSpump,1798705037,2.79e-05,9914,,veto,not a rug creator
 2026-12-31T08:42:08+00:00,ZOLO,HcweHzJq8AHmTSqPbBNNcNPq2C1EzcTpSKdcwvPpdzjC,1798705899,4.029e-05,12708,,veto,FAIL: error: <urlopen error _ssl.c:1112: The handshake operation timed out>
 2026-12-31T08:52:58+00:00,ZNUT,vNngQRQk4A2zJYZS26G8dnga3mZzepvwUwNtwKjsMGa,1798706566,5.511e-06,4108,,veto,not a rug creator
+2026-12-31T09:05:52+00:00,New year ,m53ZCH5qb8qScrKadRNZLRPwZm8KQBnygj94dJrpump,1798707343,2.356e-05,9019,,veto,not a rug creator
+2026-12-31T09:20:24+00:00,STORM,6gpnLT77k3kwRwsT4U1LQYpMsJxizUJNV9sBsUKCpump,1798708223,1.007e-05,0,,veto,not a rug creator
+2026-12-31T09:20:24+00:00,VIRUS,4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ,1798708223,3.899e-05,12090,,veto,not a rug creator
+2026-12-31T09:20:24+00:00,BRAIN,4yhgCHqYuenxHgngxn8LrzJNZR9oVNGmD5QDhCLRpump,1798708223,1.239e-05,0,,veto,not a rug creator
