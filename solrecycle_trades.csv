@@ -890,3 +890,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-31T16:32:48+00:00,paper,SETI,sell,2833147.182045,3.095829633e-06,8.77,0.0000,time limit 60 min (-3%)
 2026-12-31T16:32:48+00:00,paper,LIVE,sell,4756059.503667,1.746334543e-06,8.31,0.0000,time limit 60 min (-8%)
 2026-12-31T16:48:28+00:00,paper,RTM,buy,2238828.030399,3.794103559e-06,8.49,0.0181,"7/7 gates, half size: no creator history"
+2026-12-31T18:00:31+00:00,paper,RTM,sell,2238828.030399,3.220911969e-06,7.21,0.0000,time limit 60 min (-15%)
+2026-12-31T18:16:44+00:00,paper,suit,buy,132937.841888,6.365579088e-05,8.46,0.6867,"7/7 gates, half size: no creator history"
+2026-12-31T18:30:26+00:00,paper,WHITEROOM,buy,747066.575036,1.135930509e-05,8.49,0.2385,"7/7 gates, half size: no creator history"
