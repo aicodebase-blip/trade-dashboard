@@ -1,7 +1,8 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,7084,5.23,3.79,,2.00,waiting for 2x,,,,,8.0,
-open,FLAPITO,7xbEjhSgKS1gv1CAhYFBsQ91Q7cpqTnj43gB8CmHpump,entry,2026-12-30T19:50:44Z,35,9.45,15.62,1.68,1.74,first hour,,0.5,222,273,27.0,
-open,VLX,BTqDKQoHnoXhxBgLCjRkppX9Djgzdw1xodj4Vbfopump,entry,2026-12-30T20:15:42Z,10,9.48,7.68,0.85,1.00,first hour,,0.9,191,156,23.0,
+open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,7376,5.23,3.97,,2.00,waiting for 2x,,,,,8.0,
+closed,FLAPITO,,entry,,235,9.45,7.44,0.79,1.93,,,,,,,stop: 5-min close -30% after first hour (-29%)
+closed,Max,,entry,,88,9.45,3.64,0.39,1.41,,,,,,,floor -60% (-62%)
+closed,VLX,,entry,,61,9.48,5.18,0.55,1.00,,,,,,,stop: 5-min close -30% after first hour (-45%)
 closed,PENNY,,entry,,184,9.60,8.28,0.86,1.21,,,,,,,stale: never reached 1.5x in 3h (-13%)
 closed,$RTB,,entry,,180,9.66,9.40,0.97,1.03,,,,,,,stale: never reached 1.5x in 3h (-1%)
 closed,GTAI,,entry,,5,9.62,2.91,0.30,1.00,,,,,,,floor -60% (-66%)
@@ -39,6 +40,3 @@ closed,LASTMINUTE,,entry,,59,10.65,8.70,0.82,1.09,,,,,,,end of test
 closed,ZCAT,,entry,,121,5.38,4.91,0.91,1.01,,,,,,,end of test
 closed,Pingu,,entry,,778,5.82,7.62,1.31,1.86,,,,,,,end of test
 closed,STABLEHOUSE,,entry,,18,5.33,1.29,0.24,1.68,,,,,,,floor -60% (-76%)
-closed,SNOWBAG,,entry,,165,5.49,3.72,0.68,1.27,,,,,,,stop: 5-min close -30% after first hour (-32%)
-closed,с/Grok,,entry,,64,5.46,2.25,0.41,1.00,,,,,,,stop: 5-min close -30% after first hour (-58%)
-closed,REC,,entry,,5,5.36,2.16,0.40,1.01,,,,,,,floor -60% (-67%)
