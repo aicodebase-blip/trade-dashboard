@@ -642,3 +642,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-31T09:15:37+00:00,BRAIN,4yhgCHqYuenxHgngxn8LrzJNZR9oVNGmD5QDhCLRpump,1798708223,1.239e-05,0,1.195,skip,"pool $0, needs $20,000"
 2026-12-31T09:32:44+00:00,PLUTO,9Hdoy4PCdnSi2rHhdqxh9df49Zr3qu6acWZQKoPxLgaq,1798709249,8.477e-06,0,2.207,skip,"price 2.21x, needs 1.0-2.0x"
 2026-12-31T09:45:33+00:00,GOAT,4T8qxcs7bbor4J1ZiCBiNuxdkvzc6CSxsJKFsPZRpump,1798710027,1.564e-05,0,0.503,skip,"price 0.50x, needs 1.0-2.0x"
+2026-12-31T10:10:38+00:00,FIRST,Bfs3SF5ECNo9pydUKXFer2DxDzi95ehrYBbSDLPhpump,1798711531,1.874e-05,0,0.232,skip,"price 0.23x, needs 1.0-2.0x"
+2026-12-31T10:11:38+00:00,TRENCHIES,BKirAEGwnrH6w2n5xbZZN7H6MFQrp3x2JnpTDAYBtrnh,1798711588,1.648e-05,0,0.963,skip,"price 0.96x, needs 1.0-2.0x"
