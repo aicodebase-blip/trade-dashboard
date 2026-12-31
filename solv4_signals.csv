@@ -625,3 +625,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-31T07:00:18+00:00,火羊,3xQtisEp7AJCztgQzWyACy8sB8kXnYuthxmCg3uWGoaT,1798700037,3.529e-06,2974,,veto,FAIL: round trip loses 49.4%
 2026-12-31T07:21:54+00:00,Goat,EgKLkYGJs7UdzbuLuCAhY5uHc7n7a9iPRrDmYW2pump,1798701403,8.475e-06,0,0.750,skip,"price 0.75x, needs 1.0-2.0x"
 2026-12-31T07:21:54+00:00,22M,3zJJCFzhn1pYviXGCyzkRcCeCjpm3rfemmhEYLc5pump,1798701403,3.001e-06,2525,0.944,skip,"price 0.94x, needs 1.0-2.0x"
+2026-12-31T07:42:29+00:00,VIRUS,GFF3YnAKAoEAgsQQjvSrvYbqQtxFtaE2BXbeHRxepump,1798702634,1.194e-05,6201,0.615,skip,"price 0.61x, needs 1.0-2.0x"
+2026-12-31T07:42:29+00:00,BOOP,6hDKkafFCxUKZrAPBy8ZBnEPdcxh8hFrGNk5oozGpump,1798702634,9.269e-06,0,0.837,skip,"price 0.84x, needs 1.0-2.0x"
+2026-12-31T07:44:14+00:00,Bosz,28f3hcfHngoJN1KCKkYrpnKn3fyZ6q1vuMQXcyC2pump,1798702753,1.647e-05,0,0.964,skip,"price 0.96x, needs 1.0-2.0x"
