@@ -908,3 +908,13 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-31T20:46:12+00:00,paper,Clickk,sell,4673820.907878,1.687498549e-06,7.89,0.0000,time limit 60 min (-5%)
 2026-12-31T20:48:11+00:00,paper,MMM,sell,3622645.620925,3.183441939e-06,11.53,0.0000,target (+37%)
 2026-12-31T21:10:16+00:00,paper,inBRC,buy,536476.296195,1.60269515e-05,8.60,0.5831,"7/7 gates, half size: no creator history"
+2026-12-31T21:20:19+00:00,paper,NOTHING,buy,470502.015149,1.820332627e-05,8.56,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T22:23:49+00:00,paper,inBRC,sell,536476.296195,1.028975938e-05,5.52,0.0000,stop (-36%)
+2026-12-31T22:23:49+00:00,paper,NOTHING,sell,470502.015149,1.638441442e-06,0.77,0.0000,stop (-91%)
+2026-12-31T22:23:53+00:00,paper,wMEMES,buy,4130020.297037,2.016040358e-06,8.33,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T22:24:01+00:00,paper,LTERMINAL,buy,978091.919039,8.512786413e-06,8.33,0.9691,"7/7 gates, half size: no creator history"
+2026-12-31T22:24:11+00:00,paper,1M,buy,3117627.152755,2.670713075e-06,8.33,0.2018,"7/7 gates, half size: no creator history"
+2026-12-31T22:24:15+00:00,paper,AMM,buy,455182.613077,1.829219166e-05,8.33,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T22:24:19+00:00,paper,2027,buy,4084934.412221,2.038291625e-06,8.33,0.1197,"7/7 gates, half size: no creator history"
+2026-12-31T22:27:51+00:00,paper,LTERMINAL,sell,978091.919039,5.722768884e-06,5.60,0.0000,stop (-33%)
+2026-12-31T22:34:51+00:00,paper,AMM,sell,455182.613077,1.199885242e-05,5.46,0.0000,stop (-34%)

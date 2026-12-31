@@ -1614,3 +1614,16 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-31T20:58:52+00:00,papertrade,4NdhWYfNekfmYUcJrPZYW8ZGiaix29Lu6GR5ZigMpump,1798750118,3.601e-06,0,,skip,pool $0 at first sight
 2026-12-31T21:04:54+00:00,HOOD,Ebh8CqQyzB4ngZDhmHDySD4ViJJpdCLd1keuodBtpump,1798750479,2.359e-06,0,,skip,pool $0 at first sight
 2026-12-31T21:05:55+00:00,STREAM,8RuGP5UmF7JjPkKZWB9yvgVV5zr5CaA4GKrqkTG75fuS,1798750544,1.314e-05,6621,,skip,"pool $6,621 at first sight"
+2026-12-31T21:19:45+00:00,inBRC,P26io37Xxh1kDjGXKpcU67e3c6ZECKS21bWoeMNpump,1798751382,1.261e-05,0,,skip,pool $0 at first sight
+2026-12-31T22:22:49+00:00,TWOBOY,BSGwzHfZsxFKCihMK8AQszJ7WFe6humSWtRhfY4epump,1798751778,5.334e-05,14855,,missed,57 min late
+2026-12-31T22:22:49+00:00,NOTHING,EV5FEAbD9Fj1riMhoN5duyQYQdtooABoQJBCdRSfpump,1798751981,1.443e-05,0,,missed,53 min late
+2026-12-31T22:33:49+00:00,wMEMES,9c3HjKr5iUosHtwieT2LyBo7htXLJQk7ZNxCyFfapump,1798755822,2.97e-06,0,,skip,pool $0 at first sight
+2026-12-31T22:33:49+00:00,ONAIR,airtuENFvfhJLXvRuHFcCe6RKGVmdYYbUEAFDEbRrTy,1798755822,3.877e-06,3148,,veto,FAIL: Creator history of rugged tokens
+2026-12-31T22:33:49+00:00,LTERMINAL,3cBDimX2r3x1zHa36FU1WC8bZEo2rCwAsM7sYun1pump,1798755822,6.824e-06,4866,,skip,"pool $4,866 at first sight"
+2026-12-31T22:33:49+00:00,Bullyear,WWgTJudUYQPKzMWWzG66zv5WMKhpuR1CZrL5yBbpump,1798755822,3.557e-06,0,,veto,FAIL: Creator history of rugged tokens
+2026-12-31T22:33:49+00:00,FRONTIERRSI,G1Smwg87FWJRsv1XQM7T7Ko3BZSaNDc2vDUAhGhRpump,1798755822,1.188e-06,1243,,veto,FAIL: round trip loses 10.3%
+2026-12-31T22:33:49+00:00,1M,AJwkZbmcFvs1JDoC1u9B54LyiqsEpcJa6AZkSu1Npump,1798755822,2.606e-06,2270,,skip,"pool $2,270 at first sight"
+2026-12-31T22:33:49+00:00,AMM,HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump,1798755822,2.357e-05,9571,,skip,"pool $9,571 at first sight"
+2026-12-31T22:33:49+00:00,2027,DvdquAUJUri4APpdeMupzSzQADFEQybzr5sKuPXtpump,1798755822,2.009e-06,1928,,skip,"pool $1,928 at first sight"
+2026-12-31T22:35:20+00:00,DIG,9fSSM7NMemwDNZghZiMkDUjc2VEeYjsXbFvACiQGNCcp,1798755913,3.33e-06,0,,skip,pool $0 at first sight
+2026-12-31T22:36:20+00:00,SI,DfxxoThSv6CnoXwetWBp39s6XgcgcAusr2wdJaqvRWsS,1798755974,3.093e-05,11682,,veto,FAIL: transfer tax can be changed
