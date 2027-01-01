@@ -1719,3 +1719,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T14:58:27+00:00,Grandpa,4az1CQzkA3sW9TgE8Pw6Her9SZppzCDG8vMgD61Epump,1798813697,3.808e-05,12012,0.303,skip,"price 0.30x, needs 1.5x"
 2027-01-01T15:18:18+00:00,SF,6UJ1LNPveCJiw3jHrhs4327LT7BFjxGuDUCKSDKEpump,1798814898,5.48e-05,14421,1.053,skip,"price 1.05x, needs 1.5x"
 2027-01-01T15:23:20+00:00,MemeChat,GDHu7a2xozVxK9BDtBkPdzMpwGKSJ8Fyx26UAtSDpump,1798815199,1.02e-05,0,0.208,skip,"price 0.21x, needs 1.5x"
+2027-01-01T15:30:53+00:00,CASINO,7DDECbHmN3qeQaZymgzNXXtDjqRqLmANZPhkkUo5pump,1798815647,2.015e-05,0,0.507,skip,"price 0.51x, needs 1.5x"
+2027-01-01T15:32:23+00:00,Rickrolled,6noMM9Vbi5jC6fPw9xSQ9ycpPpCQD7PWD6gGz8X5pump,1798815740,1.293e-05,0,0.141,skip,"price 0.14x, needs 1.5x"
+2027-01-01T15:39:26+00:00,CHARMER,HdySXfPoN6bHArr3JcNAq3eqyb53tLjpgvaNZ6Txpump,1798816161,7.658e-05,17391,1.414,skip,"price 1.41x, needs 1.5x"
+2027-01-01T15:39:26+00:00,QUOTER,24HMGCJPkAe1FLN4MYgREmVr3YQ7odiRKXihJahZpump,1798816161,4.103e-06,0,,veto,FAIL: Creator history of rugged tokens
+2027-01-01T15:43:28+00:00,NYNM,4mqc3se2eCvDi1aodyFzniJdyR1p5VeyZysMcDCRcrow,1798816401,5.729e-06,3883,,veto,FAIL: Creator history of rugged tokens

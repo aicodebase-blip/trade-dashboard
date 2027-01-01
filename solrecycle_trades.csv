@@ -1023,3 +1023,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T15:03:57+00:00,paper,Rickrolled,sell,896456.550001,2.713016041e-06,2.43,0.0000,stop (-70%)
 2027-01-01T15:17:01+00:00,paper,TURTLE,buy,336664.158608,2.357442913e-05,7.94,0.4728,"7/7 gates, half size: no creator history"
 2027-01-01T15:20:59+00:00,paper,TURTLE,sell,336664.158608,7.861481338e-06,2.65,0.0000,stop (-67%)
+2027-01-01T15:31:02+00:00,paper,MUESLI,buy,57105.662867,0.0001366662306,7.80,0.0000,"7/7 gates, half size: no creator history"
+2027-01-01T15:31:07+00:00,paper,MITOSIS,buy,871882.405169,8.951225121e-06,7.80,0.0000,"7/7 gates, half size: no creator history"
+2027-01-01T15:37:01+00:00,paper,MUESLI,sell,57105.662867,7.552671282e-05,4.31,0.0000,stop (-45%)
+2027-01-01T15:41:01+00:00,paper,MITOSIS,sell,871882.405169,6.250720244e-06,5.45,0.0000,stop (-30%)
