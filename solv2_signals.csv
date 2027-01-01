@@ -1703,3 +1703,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T11:54:11+00:00,FOREX,DwDuuodtZnyyLJfzKNkSiQCXqnSTqM2tD7V4g44ppump,1798802644,3.337e-06,0,0.541,skip,"price 0.54x, needs 1.5x"
 2027-01-01T12:11:50+00:00,FARTYBIRD,Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump,1798803695,6.121e-05,15501,1.794,bought,"$75.09, round trip -3.8%"
 2027-01-01T12:16:51+00:00,Opium,AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump,1798803996,9.992e-05,20452,1.341,skip,"price 1.34x, needs 1.5x"
+2027-01-01T12:36:44+00:00,SSP,Avn8xi7uKaASfmeduDMCo9woZRXfNVqCMQ7iQ3n8pump,1798805199,3.902e-05,12213,1.081,skip,"price 1.08x, needs 1.5x"
+2027-01-01T12:39:48+00:00,xQc,57MQ1E3GQNiLVkCxbws6ziQESrnhozpCf7JzpPBHpump,1798805378,7.183e-06,0,2.988,bought,"$76.34, round trip --0.6%"

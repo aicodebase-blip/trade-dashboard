@@ -814,3 +814,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T12:11:50+00:00,SSP,Avn8xi7uKaASfmeduDMCo9woZRXfNVqCMQ7iQ3n8pump,1798805199,3.902e-05,12213,1.269,skip,"pool $14,008, needs $20,000"
 2027-01-01T12:14:51+00:00,xQc,57MQ1E3GQNiLVkCxbws6ziQESrnhozpCf7JzpPBHpump,1798805378,7.183e-06,0,1.508,skip,"pool $0, needs $20,000"
 2027-01-01T12:31:29+00:00,EWE,EXA7w6WrNXXmWKy7k1MSSL1GvhkMyDUfue6P2zKhpump,1798806380,1.344e-05,0,1.094,skip,"pool $0, needs $20,000"
+2027-01-01T12:46:51+00:00,COR,AkQUjQMEnSD8ninDJ1n3Gtyj2iSCJFUutaY7RaY3pump,1798807306,1.948e-05,0,,veto,FAIL: round trip loses 11.5%
+2027-01-01T12:46:51+00:00,OATHPAD,oathQXG5qStb71zDHfBmkLcjrqDzKubCzsK5pkbera1,1798807306,8.082e-06,0,1.233,skip,"pool $0, needs $20,000"
