@@ -825,3 +825,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T14:16:56+00:00,KILL,3RygPfq7DPmJCJZQtVcKKvzCaFjKw7Xi7sMuR39zpump,1798812711,7.304e-05,16911,0.754,skip,"price 0.75x, needs 1.0-2.0x"
 2027-01-01T14:22:28+00:00,Rig,FYhEZmCWvvap18dhSnSwEKc6C9AYf7wuLWovQ9QGpump,1798813036,5.826e-05,15255,0.192,skip,"price 0.19x, needs 1.0-2.0x"
 2027-01-01T14:33:31+00:00,Grandpa,4az1CQzkA3sW9TgE8Pw6Her9SZppzCDG8vMgD61Epump,1798813697,3.808e-05,12012,1.013,skip,"pool $12,487, needs $20,000"
+2027-01-01T14:53:20+00:00,SF,6UJ1LNPveCJiw3jHrhs4327LT7BFjxGuDUCKSDKEpump,1798814898,5.48e-05,14421,1.277,skip,"pool $16,548, needs $20,000"
