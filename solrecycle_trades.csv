@@ -949,3 +949,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T01:30:11+00:00,paper,LUDLOW,buy,340075.935936,2.376377964e-05,8.08,0.0557,"7/7 gates, half size: no creator history"
 2027-01-01T01:32:09+00:00,paper,LUDLOW,sell,340075.935936,1.141660315e-05,3.88,0.0000,stop (-52%)
 2027-01-01T02:30:59+00:00,paper,$NOBODY,sell,5831679.539011,2.382838067e-06,13.90,0.0000,time limit 60 min (-15%)
+2027-01-01T03:17:00+00:00,paper,DIABLO,buy,819699.403524,9.775191769e-06,8.01,0.0000,"7/7 gates, half size: no creator history"
+2027-01-01T03:25:26+00:00,paper,MMI,buy,1256939.742413,6.344905306e-06,7.98,0.0000,"7/7 gates, half size: no creator history"
+2027-01-01T03:26:25+00:00,paper,MMI,sell,1256939.742413,8.737757769e-06,10.98,0.0000,target (+38%)
+2027-01-01T03:30:35+00:00,paper,DIABLO,sell,819699.403524,5.247737136e-06,4.30,0.0000,stop (-46%)
