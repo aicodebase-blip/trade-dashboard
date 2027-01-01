@@ -1017,3 +1017,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T14:41:57+00:00,paper,Grandpa,sell,229379.845367,4.816628498e-05,11.05,0.0000,target (+35%)
 2027-01-01T14:53:59+00:00,paper,MemeChat,buy,906132.217432,9.134982349e-06,8.28,0.0000,"7/7 gates, half size: no creator history"
 2027-01-01T14:54:56+00:00,paper,MemeChat,sell,906132.217432,4.511063531e-06,4.09,0.0000,stop (-51%)
+2027-01-01T15:01:00+00:00,paper,CASINO,buy,561440.402251,1.455676281e-05,8.17,0.0000,"7/7 gates, half size: no creator history"
+2027-01-01T15:02:58+00:00,paper,CASINO,sell,561440.402251,7.792251827e-06,4.37,0.0000,stop (-46%)
+2027-01-01T15:03:02+00:00,paper,Rickrolled,buy,896456.550001,9.010819345e-06,8.08,0.0000,"7/7 gates, half size: no creator history"
+2027-01-01T15:03:57+00:00,paper,Rickrolled,sell,896456.550001,2.713016041e-06,2.43,0.0000,stop (-70%)

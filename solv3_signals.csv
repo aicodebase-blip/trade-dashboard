@@ -1717,3 +1717,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T14:22:04+00:00,KILL,3RygPfq7DPmJCJZQtVcKKvzCaFjKw7Xi7sMuR39zpump,1798812711,7.304e-05,16911,0.847,skip,"price 0.85x, needs 1.0x"
 2027-01-01T14:27:21+00:00,Rig,FYhEZmCWvvap18dhSnSwEKc6C9AYf7wuLWovQ9QGpump,1798813036,5.826e-05,15255,0.084,skip,"price 0.08x, needs 1.0x"
 2027-01-01T14:38:24+00:00,Grandpa,4az1CQzkA3sW9TgE8Pw6Her9SZppzCDG8vMgD61Epump,1798813697,3.808e-05,12012,0.940,skip,"price 0.94x, needs 1.0x"
+2027-01-01T14:58:29+00:00,SF,6UJ1LNPveCJiw3jHrhs4327LT7BFjxGuDUCKSDKEpump,1798814898,5.48e-05,14421,1.023,bought,"$7.62, round trip -2.5%"
+2027-01-01T15:03:29+00:00,MemeChat,GDHu7a2xozVxK9BDtBkPdzMpwGKSJ8Fyx26UAtSDpump,1798815199,1.02e-05,0,,skip,pool $0 at first sight
+2027-01-01T15:11:01+00:00,CASINO,7DDECbHmN3qeQaZymgzNXXtDjqRqLmANZPhkkUo5pump,1798815647,2.015e-05,0,,skip,pool $0 at first sight
+2027-01-01T15:12:31+00:00,Rickrolled,6noMM9Vbi5jC6fPw9xSQ9ycpPpCQD7PWD6gGz8X5pump,1798815740,1.293e-05,0,,skip,pool $0 at first sight
