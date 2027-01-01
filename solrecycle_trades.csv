@@ -1002,3 +1002,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T12:25:46+00:00,paper,EWE,buy,611783.645083,1.336683896e-05,8.18,0.0000,"7/7 gates, half size: no creator history"
 2027-01-01T12:39:44+00:00,paper,EWE,sell,611783.645083,2.021387969e-05,12.37,0.0000,target (+51%)
 2027-01-01T12:41:50+00:00,paper,OATHPAD,buy,998186.160858,8.297386275e-06,8.28,0.2150,"7/7 gates, half size: no creator history"
+2027-01-01T13:05:50+00:00,paper,SRF,buy,287519.094958,2.889946379e-05,8.31,0.0000,"7/7 gates, half size: no creator history"
