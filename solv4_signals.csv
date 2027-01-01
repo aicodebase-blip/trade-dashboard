@@ -852,3 +852,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T17:03:32+00:00,PADBOY,AnHroHPsMvHEKEQBwhS59p28hTyiKTr2F6CuGLfK8Ncw,1798822652,2.342e-05,9457,0.750,skip,"price 0.75x, needs 1.0-2.0x"
 2027-01-01T17:10:49+00:00,OpiumBird,417uhF4Jzijpuj6AbXMbVk9he8JzDcS3LBY41sfgpump,1798823136,2.086e-06,0,,veto,FAIL: Creator history of rugged tokens
 2027-01-01T17:38:41+00:00,Paradigm,Cb2mF664Fqza172i5Sr2kmMeDYKSu2uHNBaG2zZJpump,1798824818,1.702e-05,0,0.982,skip,"price 0.98x, needs 1.0-2.0x"
+2027-01-01T17:41:57+00:00,PERCO,YuitYfFBNiFx29bJmiAYRDuX2mD8SJbK6TFovz5Bnqe,1798825006,6.254e-05,11641,0.729,skip,"price 0.73x, needs 1.0-2.0x"
+2027-01-01T17:43:58+00:00,WE,HK2zCVerpqdraED3nJaNu2MzbdwqggcAcrb57d1Ypump,1798825129,2.044e-05,8466,1.041,skip,"pool $8,505, needs $20,000"
+2027-01-01T17:46:58+00:00,POKEMON,CNq2Cnd6TrsNUn35zHwHHENuT8PnHiUmTBTEetBPpump,1798825314,1.656e-05,7441,0.929,skip,"price 0.93x, needs 1.0-2.0x"

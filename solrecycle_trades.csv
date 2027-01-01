@@ -1047,3 +1047,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T17:23:16+00:00,paper,goatbrain,sell,319006.894512,1.468087393e-05,4.68,0.0000,stop (-37%)
 2027-01-01T17:33:21+00:00,paper,Paradigm,buy,389884.391174,1.859233258e-05,7.25,0.0000,"7/7 gates, half size: no creator history"
 2027-01-01T17:34:35+00:00,paper,Paradigm,sell,389884.391174,2.819336513e-05,10.99,0.0000,target (+52%)
+2027-01-01T17:53:22+00:00,paper,Tekius,buy,1100170.966917,6.673910517e-06,7.34,0.0000,"7/7 gates, half size: no creator history"
