@@ -937,3 +937,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T00:13:02+00:00,paper,ENDLESS,sell,3474708.278571,1.863897479e-06,6.48,0.0000,time limit 60 min (-20%)
 2027-01-01T00:19:03+00:00,paper,Depth,buy,909499.824409,8.83005717e-06,8.03,0.0000,"7/7 gates, half size: no creator history"
 2027-01-01T00:25:02+00:00,paper,Depth,sell,909499.824409,1.201011777e-05,10.92,0.0000,target (+36%)
+2027-01-01T00:35:05+00:00,paper,LARPMAXX,buy,1450825.561107,5.585262816e-06,8.10,0.1048,"7/7 gates, half size: no creator history"
+2027-01-01T00:36:04+00:00,paper,LARPMAXX,sell,1450825.561107,9.755773113e-06,14.15,0.0000,target (+75%)
