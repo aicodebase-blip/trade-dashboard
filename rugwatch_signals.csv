@@ -1574,3 +1574,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T12:51:52+00:00,COR,AkQUjQMEnSD8ninDJ1n3Gtyj2iSCJFUutaY7RaY3pump,1798807306,1.948e-05,0,,veto,FAIL: round trip loses 11.5%
 2027-01-01T12:51:52+00:00,OATHPAD,oathQXG5qStb71zDHfBmkLcjrqDzKubCzsK5pkbera1,1798807306,8.082e-06,0,,veto,not a rug creator
 2027-01-01T13:01:59+00:00,OGPT,3LCv3Hr2AwECBqTxfRFPAyHZemCvvsLgRwh3JMu9pump,1798807907,7.623e-06,0,2.269,skip,"too costly to trade: impact 3.6%, round trip -4.0%"
+2027-01-01T13:15:46+00:00,SRF,7faZHtqsLvbAzMZaHM6Yi4qXrKQEAU5eMjBt4Ftrpump,1798808744,2.921e-05,10574,,veto,not a rug creator
