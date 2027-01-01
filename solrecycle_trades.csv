@@ -1013,3 +1013,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T14:18:03+00:00,paper,Rig,buy,171722.125225,4.864310916e-05,8.35,0.0000,"7/7 gates, half size: no creator history"
 2027-01-01T14:18:55+00:00,paper,Rig,sell,171722.125225,2.099558805e-05,3.61,0.0000,stop (-57%)
 2027-01-01T14:20:54+00:00,paper,UNUM,sell,557897.813944,9.587415233e-06,5.35,0.0000,stop (-36%)
+2027-01-01T14:28:57+00:00,paper,Grandpa,buy,229379.845367,3.577669942e-05,8.21,0.3089,"7/7 gates, half size: no creator history"
+2027-01-01T14:41:57+00:00,paper,Grandpa,sell,229379.845367,4.816628498e-05,11.05,0.0000,target (+35%)
