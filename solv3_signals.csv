@@ -1733,3 +1733,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T16:21:30+00:00,ale,H1DJryjvvJuM91MeQBKiyn4bYVPr1ZWvuZSa9w4dpump,1798819886,1.408e-05,0,,skip,pool $0 at first sight
 2027-01-01T16:30:35+00:00,IVY,3KefK8WUk6X9cB8HZ9gct7DPppc2LySnCpfBZiHqpump,1798820427,6.718e-06,0,,skip,pool $0 at first sight
 2027-01-01T16:30:35+00:00,CLOAK,H2Q4i4ZBpV5DCrxPGfefWGkbvWj5om7bSLzYVxDLpump,1798820427,6.286e-06,0,,skip,pool $0 at first sight
+2027-01-01T16:39:38+00:00,CHARMER,Hd8tEA6exR8qDbVqvKWELvNTr15pUMVBpXQHoe3ypump,1798820968,5.816e-05,15033,0.737,skip,"price 0.74x, needs 1.0x"
+2027-01-01T16:44:10+00:00,ALPHA,82dJaCMmxG7zd3MKrbAQvX1yHKnTvmE1BueviX9npump,1798821246,2.776e-06,0,,skip,pool $0 at first sight
+2027-01-01T16:44:13+00:00,KERMIT,F7zuCoxhVNgKNfD1FJPmnDSKRXqvnkGFE7r72m7kR9SW,1798821246,3.845e-05,11897,1.085,bought,"$7.56, round trip -2.6%"
+2027-01-01T16:48:42+00:00,BUCKET,CVvgpaLyauK5HiEATCtEHzRsApToAGqZZHEgcMM3pump,1798821510,6.03e-06,0,,veto,FAIL: round trip loses 12.2%

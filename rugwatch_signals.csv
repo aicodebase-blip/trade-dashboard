@@ -1598,3 +1598,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T16:21:38+00:00,ale,H1DJryjvvJuM91MeQBKiyn4bYVPr1ZWvuZSa9w4dpump,1798819886,1.408e-05,0,,veto,not a rug creator
 2027-01-01T16:30:42+00:00,IVY,3KefK8WUk6X9cB8HZ9gct7DPppc2LySnCpfBZiHqpump,1798820427,6.718e-06,0,,veto,not a rug creator
 2027-01-01T16:30:42+00:00,CLOAK,H2Q4i4ZBpV5DCrxPGfefWGkbvWj5om7bSLzYVxDLpump,1798820427,6.286e-06,0,,veto,not a rug creator
+2027-01-01T16:39:30+00:00,CHARMER,Hd8tEA6exR8qDbVqvKWELvNTr15pUMVBpXQHoe3ypump,1798820968,5.816e-05,15033,,veto,not a rug creator
+2027-01-01T16:44:17+00:00,ALPHA,82dJaCMmxG7zd3MKrbAQvX1yHKnTvmE1BueviX9npump,1798821246,2.776e-06,0,,veto,not a rug creator
+2027-01-01T16:44:17+00:00,KERMIT,F7zuCoxhVNgKNfD1FJPmnDSKRXqvnkGFE7r72m7kR9SW,1798821246,3.845e-05,11897,,veto,not a rug creator
+2027-01-01T16:48:34+00:00,BUCKET,CVvgpaLyauK5HiEATCtEHzRsApToAGqZZHEgcMM3pump,1798821510,6.03e-06,0,,veto,FAIL: round trip loses 12.2%

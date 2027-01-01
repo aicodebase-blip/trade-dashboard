@@ -1730,3 +1730,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T16:08:25+00:00,HITLER,4b7GGGJdHuBXE2zPUNaAqddYZmzZxK8Yp2xMNNU1pump,1798817902,3.449e-05,11645,0.101,skip,"price 0.10x, needs 1.5x"
 2027-01-01T16:23:31+00:00,HITLER,4b9gdWKwgGEDndcgtPptxQVFNpzaDnLqB5HcW3vXpump,1798818804,2.411e-05,10046,0.334,skip,"price 0.33x, needs 1.5x"
 2027-01-01T16:25:32+00:00,ROGENT,AG9R81gZcDCWkcruoTbwa4jFKwSMuc7cqTvHh1hmpump,1798818924,4.542e-06,0,0.503,skip,"price 0.50x, needs 1.5x"
+2027-01-01T16:41:39+00:00,ale,H1DJryjvvJuM91MeQBKiyn4bYVPr1ZWvuZSa9w4dpump,1798819886,1.408e-05,0,0.593,skip,"price 0.59x, needs 1.5x"
