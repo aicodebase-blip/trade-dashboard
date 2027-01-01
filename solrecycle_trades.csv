@@ -935,3 +935,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-31T23:56:00+00:00,paper,goat1101,sell,1180351.540694,8.804440577e-06,10.39,0.0000,target (+30%)
 2027-01-01T00:13:01+00:00,paper,RESOLUTION,sell,4978156.489907,1.374906557e-06,6.84,0.0000,time limit 60 min (-15%)
 2027-01-01T00:13:02+00:00,paper,ENDLESS,sell,3474708.278571,1.863897479e-06,6.48,0.0000,time limit 60 min (-20%)
+2027-01-01T00:19:03+00:00,paper,Depth,buy,909499.824409,8.83005717e-06,8.03,0.0000,"7/7 gates, half size: no creator history"
+2027-01-01T00:25:02+00:00,paper,Depth,sell,909499.824409,1.201011777e-05,10.92,0.0000,target (+36%)
