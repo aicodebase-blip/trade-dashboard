@@ -754,3 +754,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T00:34:10+00:00,GMP,FCHZW17ckPQUnSirpC6cj4XESgcsoHBhiujWuTZFpump,1798763345,5.254e-05,13943,0.854,skip,"price 0.85x, needs 1.0-2.0x"
 2027-01-01T00:37:12+00:00,MINT,5BZ1KnQeJNfPguAmBfLzGzsstdYrGytkpRtPfXLnMiNT,1798763524,1.147e-05,0,1.047,skip,"pool $6,181, needs $20,000"
 2027-01-01T00:40:13+00:00,LARPMAXX,3jVaSA8wDRXZsTzG8zGKkCgKM6sockFeV85nPdPjpump,1798763706,6.96e-06,0,1.113,skip,"pool $0, needs $20,000"
+2027-01-01T01:00:19+00:00,Pirinolo,C4hPjcK4Bfcs5vrj5TYExkxFLvKE8wMSGgyHUbwpump,1798764908,4.602e-05,13636,0.764,skip,"price 0.76x, needs 1.0-2.0x"

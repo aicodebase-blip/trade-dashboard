@@ -939,3 +939,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T00:25:02+00:00,paper,Depth,sell,909499.824409,1.201011777e-05,10.92,0.0000,target (+36%)
 2027-01-01T00:35:05+00:00,paper,LARPMAXX,buy,1450825.561107,5.585262816e-06,8.10,0.1048,"7/7 gates, half size: no creator history"
 2027-01-01T00:36:04+00:00,paper,LARPMAXX,sell,1450825.561107,9.755773113e-06,14.15,0.0000,target (+75%)
+2027-01-01T00:55:08+00:00,paper,Pirinolo,buy,182923.151891,4.512555709e-05,8.25,0.0000,"7/7 gates, half size: no creator history"
+2027-01-01T01:00:06+00:00,paper,Pirinolo,sell,182923.151891,3.424920211e-05,6.26,0.0000,stop (-24%)
