@@ -831,3 +831,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T15:07:24+00:00,Rickrolled,6noMM9Vbi5jC6fPw9xSQ9ycpPpCQD7PWD6gGz8X5pump,1798815740,1.293e-05,0,0.187,skip,"price 0.19x, needs 1.0-2.0x"
 2027-01-01T15:14:25+00:00,CHARMER,HdySXfPoN6bHArr3JcNAq3eqyb53tLjpgvaNZ6Txpump,1798816161,7.658e-05,17391,1.004,skip,"pool $17,200, needs $20,000"
 2027-01-01T15:14:25+00:00,QUOTER,24HMGCJPkAe1FLN4MYgREmVr3YQ7odiRKXihJahZpump,1798816161,4.103e-06,0,,veto,FAIL: Creator history of rugged tokens
+2027-01-01T15:18:27+00:00,NYNM,4mqc3se2eCvDi1aodyFzniJdyR1p5VeyZysMcDCRcrow,1798816401,5.729e-06,3883,,veto,FAIL: Creator history of rugged tokens
+2027-01-01T15:21:29+00:00,TURTLE,Ghvr1fjbz2AQr8GJEa4PiwZGKQd3dUuKrZJxTECppump,1798816584,1.904e-05,0,0.337,skip,"price 0.34x, needs 1.0-2.0x"

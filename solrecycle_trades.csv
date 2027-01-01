@@ -1021,3 +1021,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T15:02:58+00:00,paper,CASINO,sell,561440.402251,7.792251827e-06,4.37,0.0000,stop (-46%)
 2027-01-01T15:03:02+00:00,paper,Rickrolled,buy,896456.550001,9.010819345e-06,8.08,0.0000,"7/7 gates, half size: no creator history"
 2027-01-01T15:03:57+00:00,paper,Rickrolled,sell,896456.550001,2.713016041e-06,2.43,0.0000,stop (-70%)
+2027-01-01T15:17:01+00:00,paper,TURTLE,buy,336664.158608,2.357442913e-05,7.94,0.4728,"7/7 gates, half size: no creator history"
+2027-01-01T15:20:59+00:00,paper,TURTLE,sell,336664.158608,7.861481338e-06,2.65,0.0000,stop (-67%)

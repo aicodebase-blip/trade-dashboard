@@ -1586,3 +1586,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T15:03:20+00:00,MemeChat,GDHu7a2xozVxK9BDtBkPdzMpwGKSJ8Fyx26UAtSDpump,1798815199,1.02e-05,0,,veto,not a rug creator
 2027-01-01T15:10:52+00:00,CASINO,7DDECbHmN3qeQaZymgzNXXtDjqRqLmANZPhkkUo5pump,1798815647,2.015e-05,0,,veto,not a rug creator
 2027-01-01T15:12:22+00:00,Rickrolled,6noMM9Vbi5jC6fPw9xSQ9ycpPpCQD7PWD6gGz8X5pump,1798815740,1.293e-05,0,,veto,not a rug creator
+2027-01-01T15:19:25+00:00,CHARMER,HdySXfPoN6bHArr3JcNAq3eqyb53tLjpgvaNZ6Txpump,1798816161,7.658e-05,17391,,veto,not a rug creator
+2027-01-01T15:19:25+00:00,QUOTER,24HMGCJPkAe1FLN4MYgREmVr3YQ7odiRKXihJahZpump,1798816161,4.103e-06,0,0.489,skip,"price 0.49x, needs 1.0x"
+2027-01-01T15:23:27+00:00,NYNM,4mqc3se2eCvDi1aodyFzniJdyR1p5VeyZysMcDCRcrow,1798816401,5.729e-06,3883,0.455,skip,"price 0.45x, needs 1.0x"
+2027-01-01T15:26:28+00:00,TURTLE,Ghvr1fjbz2AQr8GJEa4PiwZGKQd3dUuKrZJxTECppump,1798816584,1.904e-05,0,,veto,not a rug creator
