@@ -749,3 +749,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-31T23:49:09+00:00,10M,4cscPLXVBmxFQnuZgxTxXy4Vzw9nMJbzeV5xiJaZpump,1798760639,3.846e-05,11842,0.189,skip,"price 0.19x, needs 1.0-2.0x"
 2026-12-31T23:51:10+00:00,SHORT,HdQxq66QZccLEv5rzfFzGFVLzfd2nqbrXUJ5DWZmpump,1798760764,1.627e-05,0,1.218,skip,"pool $0, needs $20,000"
 2026-12-31T23:58:12+00:00,goat1101,Cpsy35463s3HpmcYMriPGZkvwnBo4iLMVHWgZ8QWpump,1798761181,1.197e-05,0,0.890,skip,"price 0.89x, needs 1.0-2.0x"
+2027-01-01T00:17:05+00:00,FINAL,2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump,1798762322,2.145e-05,8546,0.228,skip,"price 0.23x, needs 1.0-2.0x"
