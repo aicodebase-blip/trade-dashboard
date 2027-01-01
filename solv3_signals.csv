@@ -1665,3 +1665,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T03:35:25+00:00,MMI,Gu2gbDeRH5SZNL8sVAfwFqo2PAMosQkUPkSPsc5Lpump,1798773915,8.427e-06,0,,skip,pool $0 at first sight
 2027-01-01T03:48:53+00:00,WRS,GScs1fLrNMipjADXUDpHRNbMAh3xyzr6NCgtn9Gkpump,1798774731,2.224e-06,0,,skip,pool $0 at first sight
 2027-01-01T03:56:10+00:00,CAGE,3NVkafoTzpH5SU6WUM4ePzYcbdpf7dcS4HV3zbm2pump,1798775167,3.788e-06,0,,skip,pool $0 at first sight
+2027-01-01T04:16:51+00:00,AGENT4,GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump,1798776410,2.729e-05,9744,,skip,"pool $9,744 at first sight"
