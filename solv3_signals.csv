@@ -1737,3 +1737,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T16:44:10+00:00,ALPHA,82dJaCMmxG7zd3MKrbAQvX1yHKnTvmE1BueviX9npump,1798821246,2.776e-06,0,,skip,pool $0 at first sight
 2027-01-01T16:44:13+00:00,KERMIT,F7zuCoxhVNgKNfD1FJPmnDSKRXqvnkGFE7r72m7kR9SW,1798821246,3.845e-05,11897,1.085,bought,"$7.56, round trip -2.6%"
 2027-01-01T16:48:42+00:00,BUCKET,CVvgpaLyauK5HiEATCtEHzRsApToAGqZZHEgcMM3pump,1798821510,6.03e-06,0,,veto,FAIL: round trip loses 12.2%
+2027-01-01T16:51:43+00:00,Cosmo,8sK57UpDRa7Yh6oVHWqc7HajpZJmEEEiPbNpYFuvpump,1798821689,8.322e-06,0,,skip,pool $0 at first sight
+2027-01-01T16:57:46+00:00,goatbrain,FZE3KBbVbpFUUEm3XcXfi57hfaHgVHaZwHgrv2iopump,1798822051,2.401e-05,9076,,skip,"pool $9,076 at first sight"
+2027-01-01T16:57:46+00:00,ANTIDOTE,D9mJ8z4Ky4rV6yc1wUMyd2BqKKf2R5gy729rw7xspump,1798822051,6.487e-06,0,,skip,pool $0 at first sight
+2027-01-01T16:58:31+00:00,SpaceX,8N9BMyw3P6QXNFZNoSRkXseCt6vaNodASrGQS1y3pump,1798822110,1.579e-05,0,,skip,pool $0 at first sight
+2027-01-01T17:07:38+00:00,PADBOY,AnHroHPsMvHEKEQBwhS59p28hTyiKTr2F6CuGLfK8Ncw,1798822652,2.342e-05,9457,,skip,"pool $9,457 at first sight"

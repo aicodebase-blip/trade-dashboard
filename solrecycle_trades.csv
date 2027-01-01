@@ -1038,3 +1038,8 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T16:42:14+00:00,paper,Cosmo,buy,890036.220105,8.403033533e-06,7.48,0.0000,"7/7 gates, half size: no creator history"
 2027-01-01T16:48:18+00:00,paper,goatbrain,buy,319006.894512,2.346802632e-05,7.49,0.0000,"7/7 gates, half size: no creator history"
 2027-01-01T16:49:17+00:00,paper,SpaceX,buy,689214.310296,1.080945053e-05,7.45,0.0000,"7/7 gates, half size: no creator history"
+2027-01-01T16:53:14+00:00,paper,SpaceX,sell,689214.310296,5.353269578e-06,3.69,0.0000,stop (-50%)
+2027-01-01T16:55:14+00:00,paper,CHARMER,sell,138927.801478,3.672715573e-05,5.10,0.0000,stop (-32%)
+2027-01-01T16:56:13+00:00,paper,ROGENT,sell,3190750.148085,2.260244038e-06,7.21,0.0000,time limit 60 min (-5%)
+2027-01-01T16:58:12+00:00,paper,KERMIT,sell,194299.345267,2.644757754e-05,5.14,0.0000,stop (-31%)
+2027-01-01T16:59:12+00:00,paper,BUCKET,sell,1627139.592108,3.165107668e-06,5.15,0.0000,stop (-31%)
