@@ -313,3 +313,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T02:46:12+00:00,paper,Optimi,sell,44854.474210,5.212394173e-05,2.34,0.0000,time limit 360 min (-71.2%)
 2027-01-01T04:39:23+00:00,paper,Mogwarts,buy,59375.353276,0.0001310829748,7.78,0.0000,"1.08x after 10 min, sell at +50%"
 2027-01-01T10:45:17+00:00,paper,Mogwarts,sell,59375.353276,3.705569531e-05,2.20,0.0000,time limit 360 min (-71.7%)
+2027-01-01T11:51:42+00:00,paper,FARTYBIRD,buy,79881.708504,9.393831114e-05,7.50,0.0000,"1.60x after 10 min, sell at +50%"

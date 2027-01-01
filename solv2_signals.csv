@@ -1700,3 +1700,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T11:16:51+00:00,FART,EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe,1798800319,6.296e-05,15713,1.511,bought,"$74.38, round trip -3.7%"
 2027-01-01T11:16:51+00:00,LAYER,GjeZxGPSa53ReRkbQumToTcVJbWW51hWrgewrXWRpump,1798800319,7.579e-06,0,0.950,skip,"price 0.95x, needs 1.5x"
 2027-01-01T11:16:51+00:00,Bunny,5r6EheS7XrpsTdpkwiSx7H6xv7sx4Aw6S79rjCBEpump,1798800319,5.928e-06,3980,0.995,skip,"price 0.99x, needs 1.5x"
+2027-01-01T11:54:11+00:00,FOREX,DwDuuodtZnyyLJfzKNkSiQCXqnSTqM2tD7V4g44ppump,1798802644,3.337e-06,0,0.541,skip,"price 0.54x, needs 1.5x"

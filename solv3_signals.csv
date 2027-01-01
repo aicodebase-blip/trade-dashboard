@@ -1701,3 +1701,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T11:01:03+00:00,LAYER,GjeZxGPSa53ReRkbQumToTcVJbWW51hWrgewrXWRpump,1798800319,7.579e-06,0,,missed,6 min late
 2027-01-01T11:01:03+00:00,Bunny,5r6EheS7XrpsTdpkwiSx7H6xv7sx4Aw6S79rjCBEpump,1798800319,5.928e-06,3980,,missed,6 min late
 2027-01-01T11:34:04+00:00,FOREX,DwDuuodtZnyyLJfzKNkSiQCXqnSTqM2tD7V4g44ppump,1798802644,3.337e-06,0,,skip,pool $0 at first sight
+2027-01-01T11:51:42+00:00,FARTYBIRD,Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump,1798803695,6.121e-05,15501,1.595,bought,"$7.50, round trip -2.6%"
+2027-01-01T11:56:46+00:00,Opium,AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump,1798803996,9.992e-05,20452,1.954,skip,"too costly to trade: impact 3.7%, round trip -2.3%"
