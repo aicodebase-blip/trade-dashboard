@@ -1006,3 +1006,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T13:08:48+00:00,paper,SRF,sell,287519.094958,1.783272864e-05,5.13,0.0000,stop (-38%)
 2027-01-01T13:17:52+00:00,paper,PRIMETIME,buy,1314170.283384,6.229984127e-06,8.19,0.0000,"7/7 gates, half size: no creator history"
 2027-01-01T13:21:50+00:00,paper,PRIMETIME,sell,1314170.283384,1.05825601e-05,13.91,0.0000,target (+70%)
+2027-01-01T13:42:51+00:00,paper,OATHPAD,sell,998186.160858,7.409871315e-06,7.40,0.0000,time limit 60 min (-11%)
