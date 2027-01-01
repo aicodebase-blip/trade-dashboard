@@ -1636,3 +1636,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-31T23:42:02+00:00,RESOLUTION,HVoyewqzyWadb4zar1XXu4JMiBhBrBJXWXwN54m1pump,1798758712,1.784e-06,1939,0.749,skip,"price 0.75x, needs 1.5x"
 2026-12-31T23:42:02+00:00,m/m,ECQuRuYJ5QEDJTkKYmFN9zQiFdjGBDogsQgkSJanpump,1798758712,1.46e-05,0,0.216,skip,"price 0.22x, needs 1.5x"
 2026-12-31T23:42:02+00:00,2027,A8cDA7jpP7dmF7EB6pmfQWXVoLbcfESfUNwzT4gjpump,1798758712,7.58e-05,17679,,veto,FAIL: error: [Errno 54] Connection reset by peer
+2026-12-31T23:58:07+00:00,$KISS27,FpKTrY6AZGzEtZiiQx3FhvADXJurQuzoUnNsSzTApump,1798759679,2.221e-06,0,,veto,FAIL: Creator history of rugged tokens

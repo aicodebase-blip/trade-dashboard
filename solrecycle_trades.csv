@@ -929,3 +929,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-31T23:28:03+00:00,paper,m/m,sell,521440.306282,8.629559215e-06,4.50,0.0000,stop (-44%)
 2026-12-31T23:38:02+00:00,paper,clanker,buy,848986.820986,9.18877354e-06,7.80,0.0000,"7/7 gates, half size: no creator history"
 2026-12-31T23:40:00+00:00,paper,clanker,sell,848986.820986,1.352182356e-05,11.48,0.0000,target (+47%)
+2026-12-31T23:46:02+00:00,paper,SHORT,buy,530945.279073,1.485666712e-05,7.89,0.7362,"7/7 gates, half size: no creator history"
+2026-12-31T23:49:01+00:00,paper,SHORT,sell,530945.279073,2.05500311e-05,10.91,0.0000,target (+38%)
+2026-12-31T23:53:03+00:00,paper,goat1101,buy,1180351.540694,6.747409958e-06,7.96,0.0000,"7/7 gates, half size: no creator history"
+2026-12-31T23:56:00+00:00,paper,goat1101,sell,1180351.540694,8.804440577e-06,10.39,0.0000,target (+30%)

@@ -746,3 +746,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2026-12-31T23:27:30+00:00,2027,A8cDA7jpP7dmF7EB6pmfQWXVoLbcfESfUNwzT4gjpump,1798758712,7.58e-05,17679,,missed,11 min late
 2026-12-31T23:35:22+00:00,$KISS27,FpKTrY6AZGzEtZiiQx3FhvADXJurQuzoUnNsSzTApump,1798759679,2.221e-06,0,,veto,FAIL: Creator history of rugged tokens
 2026-12-31T23:43:07+00:00,clanker,Ak1vWtusFxUCt2TsLLeLj5GnJtS2ErBzBMsJWwhrpump,1798760279,8.12e-06,0,1.433,skip,"pool $0, needs $20,000"
+2026-12-31T23:49:09+00:00,10M,4cscPLXVBmxFQnuZgxTxXy4Vzw9nMJbzeV5xiJaZpump,1798760639,3.846e-05,11842,0.189,skip,"price 0.19x, needs 1.0-2.0x"
+2026-12-31T23:51:10+00:00,SHORT,HdQxq66QZccLEv5rzfFzGFVLzfd2nqbrXUJ5DWZmpump,1798760764,1.627e-05,0,1.218,skip,"pool $0, needs $20,000"
+2026-12-31T23:58:12+00:00,goat1101,Cpsy35463s3HpmcYMriPGZkvwnBo4iLMVHWgZ8QWpump,1798761181,1.197e-05,0,0.890,skip,"price 0.89x, needs 1.0-2.0x"
