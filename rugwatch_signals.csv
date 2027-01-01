@@ -1565,3 +1565,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T11:01:02+00:00,FART,EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe,1798800319,6.296e-05,15713,,missed,6 min late
 2027-01-01T11:01:02+00:00,LAYER,GjeZxGPSa53ReRkbQumToTcVJbWW51hWrgewrXWRpump,1798800319,7.579e-06,0,,missed,6 min late
 2027-01-01T11:01:02+00:00,Bunny,5r6EheS7XrpsTdpkwiSx7H6xv7sx4Aw6S79rjCBEpump,1798800319,5.928e-06,3980,,missed,6 min late
+2027-01-01T11:34:04+00:00,FOREX,DwDuuodtZnyyLJfzKNkSiQCXqnSTqM2tD7V4g44ppump,1798802644,3.337e-06,0,,veto,not a rug creator
