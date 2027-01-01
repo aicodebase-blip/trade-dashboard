@@ -839,3 +839,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T15:58:29+00:00,HITLER,4b9gdWKwgGEDndcgtPptxQVFNpzaDnLqB5HcW3vXpump,1798818804,2.411e-05,10046,0.391,skip,"price 0.39x, needs 1.0-2.0x"
 2027-01-01T16:00:29+00:00,ROGENT,AG9R81gZcDCWkcruoTbwa4jFKwSMuc7cqTvHh1hmpump,1798818924,4.542e-06,0,0.536,skip,"price 0.54x, needs 1.0-2.0x"
 2027-01-01T16:16:37+00:00,ale,H1DJryjvvJuM91MeQBKiyn4bYVPr1ZWvuZSa9w4dpump,1798819886,1.408e-05,0,0.805,skip,"price 0.80x, needs 1.0-2.0x"
+2027-01-01T16:25:41+00:00,IVY,3KefK8WUk6X9cB8HZ9gct7DPppc2LySnCpfBZiHqpump,1798820427,6.718e-06,0,0.855,skip,"price 0.86x, needs 1.0-2.0x"
+2027-01-01T16:25:41+00:00,CLOAK,H2Q4i4ZBpV5DCrxPGfefWGkbvWj5om7bSLzYVxDLpump,1798820427,6.286e-06,0,0.726,skip,"price 0.73x, needs 1.0-2.0x"

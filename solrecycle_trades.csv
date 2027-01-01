@@ -1030,3 +1030,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T15:54:04+00:00,paper,HITLER,buy,337554.946192,2.268746878e-05,7.66,0.0000,"7/7 gates, half size: no creator history"
 2027-01-01T15:55:02+00:00,paper,HITLER,sell,337554.946192,1.419034161e-05,4.79,0.0000,stop (-37%)
 2027-01-01T15:56:06+00:00,paper,ROGENT,buy,3190750.148085,2.377673202e-06,7.59,0.0000,"7/7 gates, half size: no creator history"
+2027-01-01T16:21:11+00:00,paper,CLOAK,buy,1275730.464516,5.939162761e-06,7.58,0.0000,"7/7 gates, half size: no creator history"
+2027-01-01T16:26:07+00:00,paper,CLOAK,sell,1275730.464516,4.007146605e-06,5.11,0.0000,stop (-33%)
+2027-01-01T16:30:11+00:00,paper,CHARMER,buy,138927.801478,5.41017213e-05,7.52,0.0000,"7/7 gates, half size: no creator history"
+2027-01-01T16:34:13+00:00,paper,KERMIT,buy,194299.345267,3.850356537e-05,7.48,0.1328,"7/7 gates, half size: no creator history"
