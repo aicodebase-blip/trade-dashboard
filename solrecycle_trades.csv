@@ -1027,3 +1027,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T15:31:07+00:00,paper,MITOSIS,buy,871882.405169,8.951225121e-06,7.80,0.0000,"7/7 gates, half size: no creator history"
 2027-01-01T15:37:01+00:00,paper,MUESLI,sell,57105.662867,7.552671282e-05,4.31,0.0000,stop (-45%)
 2027-01-01T15:41:01+00:00,paper,MITOSIS,sell,871882.405169,6.250720244e-06,5.45,0.0000,stop (-30%)
+2027-01-01T15:54:04+00:00,paper,HITLER,buy,337554.946192,2.268746878e-05,7.66,0.0000,"7/7 gates, half size: no creator history"
+2027-01-01T15:55:02+00:00,paper,HITLER,sell,337554.946192,1.419034161e-05,4.79,0.0000,stop (-37%)
+2027-01-01T15:56:06+00:00,paper,ROGENT,buy,3190750.148085,2.377673202e-06,7.59,0.0000,"7/7 gates, half size: no creator history"

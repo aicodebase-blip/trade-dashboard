@@ -1724,3 +1724,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T15:39:26+00:00,CHARMER,HdySXfPoN6bHArr3JcNAq3eqyb53tLjpgvaNZ6Txpump,1798816161,7.658e-05,17391,1.414,skip,"price 1.41x, needs 1.5x"
 2027-01-01T15:39:26+00:00,QUOTER,24HMGCJPkAe1FLN4MYgREmVr3YQ7odiRKXihJahZpump,1798816161,4.103e-06,0,,veto,FAIL: Creator history of rugged tokens
 2027-01-01T15:43:28+00:00,NYNM,4mqc3se2eCvDi1aodyFzniJdyR1p5VeyZysMcDCRcrow,1798816401,5.729e-06,3883,,veto,FAIL: Creator history of rugged tokens
+2027-01-01T15:46:30+00:00,TURTLE,Ghvr1fjbz2AQr8GJEa4PiwZGKQd3dUuKrZJxTECppump,1798816584,1.904e-05,0,0.460,skip,"price 0.46x, needs 1.5x"
+2027-01-01T16:00:37+00:00,MUESLI,CS4R7VAHsJFPepYEfsmS7ijhsKi3z24TjEgoJTG7pump,1798817422,0.0001357,23433,0.162,skip,"price 0.16x, needs 1.5x"
+2027-01-01T16:00:37+00:00,MITOSIS,Wut1LRwK7awNKWaz3hx9FU5RjxigEG9RPbsne4spump,1798817422,9.634e-06,0,0.739,skip,"price 0.74x, needs 1.5x"

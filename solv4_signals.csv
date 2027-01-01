@@ -836,3 +836,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T15:35:35+00:00,MUESLI,CS4R7VAHsJFPepYEfsmS7ijhsKi3z24TjEgoJTG7pump,1798817422,0.0001357,23433,0.850,skip,"price 0.85x, needs 1.0-2.0x"
 2027-01-01T15:35:35+00:00,MITOSIS,Wut1LRwK7awNKWaz3hx9FU5RjxigEG9RPbsne4spump,1798817422,9.634e-06,0,0.925,skip,"price 0.93x, needs 1.0-2.0x"
 2027-01-01T15:43:23+00:00,HITLER,4b7GGGJdHuBXE2zPUNaAqddYZmzZxK8Yp2xMNNU1pump,1798817902,3.449e-05,11645,0.193,skip,"price 0.19x, needs 1.0-2.0x"
+2027-01-01T15:58:29+00:00,HITLER,4b9gdWKwgGEDndcgtPptxQVFNpzaDnLqB5HcW3vXpump,1798818804,2.411e-05,10046,0.391,skip,"price 0.39x, needs 1.0-2.0x"
+2027-01-01T16:00:29+00:00,ROGENT,AG9R81gZcDCWkcruoTbwa4jFKwSMuc7cqTvHh1hmpump,1798818924,4.542e-06,0,0.536,skip,"price 0.54x, needs 1.0-2.0x"
