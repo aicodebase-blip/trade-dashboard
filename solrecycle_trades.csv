@@ -1045,3 +1045,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T16:59:12+00:00,paper,BUCKET,sell,1627139.592108,3.165107668e-06,5.15,0.0000,stop (-31%)
 2027-01-01T17:19:16+00:00,paper,Cosmo,sell,890036.220105,1.172595538e-05,10.44,0.0000,target (+40%)
 2027-01-01T17:23:16+00:00,paper,goatbrain,sell,319006.894512,1.468087393e-05,4.68,0.0000,stop (-37%)
+2027-01-01T17:33:21+00:00,paper,Paradigm,buy,389884.391174,1.859233258e-05,7.25,0.0000,"7/7 gates, half size: no creator history"
+2027-01-01T17:34:35+00:00,paper,Paradigm,sell,389884.391174,2.819336513e-05,10.99,0.0000,target (+52%)

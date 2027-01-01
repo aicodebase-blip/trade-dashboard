@@ -851,3 +851,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T16:53:39+00:00,SpaceX,8N9BMyw3P6QXNFZNoSRkXseCt6vaNodASrGQS1y3pump,1798822110,1.579e-05,0,0.504,skip,"price 0.50x, needs 1.0-2.0x"
 2027-01-01T17:03:32+00:00,PADBOY,AnHroHPsMvHEKEQBwhS59p28hTyiKTr2F6CuGLfK8Ncw,1798822652,2.342e-05,9457,0.750,skip,"price 0.75x, needs 1.0-2.0x"
 2027-01-01T17:10:49+00:00,OpiumBird,417uhF4Jzijpuj6AbXMbVk9he8JzDcS3LBY41sfgpump,1798823136,2.086e-06,0,,veto,FAIL: Creator history of rugged tokens
+2027-01-01T17:38:41+00:00,Paradigm,Cb2mF664Fqza172i5Sr2kmMeDYKSu2uHNBaG2zZJpump,1798824818,1.702e-05,0,0.982,skip,"price 0.98x, needs 1.0-2.0x"
