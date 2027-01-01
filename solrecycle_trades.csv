@@ -946,3 +946,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T01:13:09+00:00,paper,SEMM,buy,1319093.657109,6.269123798e-06,8.27,0.0000,"7/7 gates, half size: no creator history"
 2027-01-01T01:18:07+00:00,paper,SEMM,sell,1319093.657109,3.530759908e-06,4.66,0.0000,stop (-44%)
 2027-01-01T01:21:11+00:00,paper,$NOBODY,buy,5831679.539011,2.80511212e-06,16.36,0.0000,7/7 gates
+2027-01-01T01:30:11+00:00,paper,LUDLOW,buy,340075.935936,2.376377964e-05,8.08,0.0557,"7/7 gates, half size: no creator history"
+2027-01-01T01:32:09+00:00,paper,LUDLOW,sell,340075.935936,1.141660315e-05,3.88,0.0000,stop (-52%)
