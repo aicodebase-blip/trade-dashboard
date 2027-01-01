@@ -821,3 +821,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T13:22:51+00:00,PRIMETIME,B5oKtKyxY2b8sLRrA7MSrQSKtok5vnRPaNNGNcgpump,1798809470,6.796e-06,0,1.224,skip,"pool $0, needs $20,000"
 2027-01-01T13:48:00+00:00,ZYGOTE,AxxR73cC9uFxpFo8hB7YQYrTHGGb4UT61UnE3AmQpump,1798810968,5.561e-06,0,,veto,FAIL: Creator history of rugged tokens
 2027-01-01T14:08:53+00:00,UNUM,7ptejHoCgFzfzYrKGGdWJZYppa1hh8MGRcFK3vbWpump,1798812230,1.661e-05,0,0.880,skip,"price 0.88x, needs 1.0-2.0x"
+2027-01-01T14:13:55+00:00,TICK,2ktg6jmK1wMMytdCKRogMbyfscRZ7VrVcn7vadz8pump,1798812531,3.708e-06,0,1.315,skip,"pool $0, needs $20,000"
+2027-01-01T14:16:56+00:00,KILL,3RygPfq7DPmJCJZQtVcKKvzCaFjKw7Xi7sMuR39zpump,1798812711,7.304e-05,16911,0.754,skip,"price 0.75x, needs 1.0-2.0x"
+2027-01-01T14:22:28+00:00,Rig,FYhEZmCWvvap18dhSnSwEKc6C9AYf7wuLWovQ9QGpump,1798813036,5.826e-05,15255,0.192,skip,"price 0.19x, needs 1.0-2.0x"
