@@ -948,3 +948,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T01:21:11+00:00,paper,$NOBODY,buy,5831679.539011,2.80511212e-06,16.36,0.0000,7/7 gates
 2027-01-01T01:30:11+00:00,paper,LUDLOW,buy,340075.935936,2.376377964e-05,8.08,0.0557,"7/7 gates, half size: no creator history"
 2027-01-01T01:32:09+00:00,paper,LUDLOW,sell,340075.935936,1.141660315e-05,3.88,0.0000,stop (-52%)
+2027-01-01T02:30:59+00:00,paper,$NOBODY,sell,5831679.539011,2.382838067e-06,13.90,0.0000,time limit 60 min (-15%)

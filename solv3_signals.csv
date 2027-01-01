@@ -1653,3 +1653,10 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T01:23:23+00:00,SEMM,8sFfA33Pr1s8orCg7qgbymMR2YBwYVjrsTYEiWf7pump,1798765990,8.56e-06,0,,skip,pool $0 at first sight
 2027-01-01T01:26:24+00:00,InuYear,EPcm5qw1RoMcqAE1854rTvthkY721yLXKqwB3ReKpump,1798766174,7.625e-06,0,,veto,FAIL: Creator history of rugged tokens
 2027-01-01T01:31:25+00:00,$NOBODY,CshYmFFwSztwftsK4saBJkUxoETYs73iUaYoYLX5pump,1798766475,2.819e-06,0,,skip,pool $0 at first sight
+2027-01-01T01:59:06+00:00,LUDLOW,4Pruk7GsdQnphBgbpVTyQiWYfpE7W6hmufb1xgaeETCH,1798767011,2.255e-05,0,,missed,19 min late
+2027-01-01T01:59:06+00:00,DNA,9BRD2sCkCXzuDgwiPmvncjkX41ujRp4PK1Yms6c3pump,1798767377,1.084e-05,0,,missed,13 min late
+2027-01-01T02:30:26+00:00,RN,AyrLWJoNUCD1zA2ywKpVTx2E4gMQTBxh5nFckUN6pump,1798769709,1.807e-06,0,,missed,5 min late
+2027-01-01T02:30:26+00:00,SF,Dyh9LVDTHzvV5WLTNNGvrVQSZLZAkrCU3JPXXKpjwqKY,1798769709,4.309e-05,14355,,missed,5 min late
+2027-01-01T02:30:26+00:00,GI,D4ARDhsLtsw7DvjjgbbiP9zvQNaFzNCZ4dRgzG5fpump,1798769709,5.598e-05,19032,,missed,5 min late
+2027-01-01T02:30:26+00:00,KEN,4XmA9SrxsG9T5qSau5siTUhdYSHKesvtMxudazNHpump,1798769709,3.82e-05,11795,,missed,5 min late
+2027-01-01T03:11:58+00:00,XRS,8SoaKM5QdohF4TnmHxq2y7TiFDPPeoyq7NNNi5pwpump,1798772512,1.667e-05,7426,,skip,"pool $7,426 at first sight"
