@@ -997,3 +997,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T11:23:41+00:00,paper,FOREX,buy,2033384.590147,4.030837617e-06,8.20,0.0000,"7/7 gates, half size: no creator history"
 2027-01-01T11:24:37+00:00,paper,FOREX,sell,2033384.590147,2.077185998e-06,4.22,0.0000,stop (-48%)
 2027-01-01T11:29:37+00:00,paper,Pawson,sell,4153182.444756,1.856542568e-06,7.71,0.0000,time limit 60 min (-5%)
+2027-01-01T12:06:43+00:00,paper,SSP,buy,190965.204366,4.23994164e-05,8.10,0.5155,"7/7 gates, half size: no creator history"
+2027-01-01T12:14:41+00:00,paper,SSP,sell,190965.204366,5.932401684e-05,11.33,0.0000,target (+40%)

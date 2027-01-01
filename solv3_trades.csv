@@ -314,3 +314,5 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T04:39:23+00:00,paper,Mogwarts,buy,59375.353276,0.0001310829748,7.78,0.0000,"1.08x after 10 min, sell at +50%"
 2027-01-01T10:45:17+00:00,paper,Mogwarts,sell,59375.353276,3.705569531e-05,2.20,0.0000,time limit 360 min (-71.7%)
 2027-01-01T11:51:42+00:00,paper,FARTYBIRD,buy,79881.708504,9.393831114e-05,7.50,0.0000,"1.60x after 10 min, sell at +50%"
+2027-01-01T12:14:05+00:00,paper,FARTYBIRD,sell,79881.708504,0.0001358288049,10.85,0.0000,target (+44.6%)
+2027-01-01T12:16:53+00:00,paper,SSP,buy,108188.388861,7.090656474e-05,7.67,0.2712,"1.75x after 10 min, sell at +50%"

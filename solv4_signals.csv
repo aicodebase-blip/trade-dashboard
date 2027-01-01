@@ -811,3 +811,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-01T11:29:05+00:00,FOREX,DwDuuodtZnyyLJfzKNkSiQCXqnSTqM2tD7V4g44ppump,1798802644,3.337e-06,0,0.593,skip,"price 0.59x, needs 1.0-2.0x"
 2027-01-01T11:46:40+00:00,FARTYBIRD,Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump,1798803695,6.121e-05,15501,1.463,skip,"pool $18,847, needs $20,000"
 2027-01-01T11:51:42+00:00,Opium,AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump,1798803996,9.992e-05,20452,1.743,skip,"buyers 949/2046 in 5 min, needs 55%"
+2027-01-01T12:11:50+00:00,SSP,Avn8xi7uKaASfmeduDMCo9woZRXfNVqCMQ7iQ3n8pump,1798805199,3.902e-05,12213,1.269,skip,"pool $14,008, needs $20,000"
+2027-01-01T12:14:51+00:00,xQc,57MQ1E3GQNiLVkCxbws6ziQESrnhozpCf7JzpPBHpump,1798805378,7.183e-06,0,1.508,skip,"pool $0, needs $20,000"
