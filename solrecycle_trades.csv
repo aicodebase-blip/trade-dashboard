@@ -1204,3 +1204,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-02T11:04:58+00:00,paper,FRONTLINE,sell,768479.426504,1.023350753e-05,7.86,0.0000,target (+45%)
 2027-01-02T11:04:59+00:00,paper,SliTaz,sell,187983.437664,1.694478535e-05,3.19,0.0000,stop (-40%)
 2027-01-02T11:33:03+00:00,paper,Burpee,buy,513214.268682,1.033059128e-05,5.30,0.3241,"7/7 gates, half size: no creator history"
+2027-01-02T12:11:06+00:00,paper,Burpee,sell,513214.268682,7.132161406e-06,3.66,0.0000,stop (-31%)
