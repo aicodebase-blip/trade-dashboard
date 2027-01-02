@@ -1200,3 +1200,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-02T10:15:53+00:00,paper,FAUCET,sell,782027.948766,2.349716532e-06,1.84,0.0000,stop (-66%)
 2027-01-02T10:25:00+00:00,paper,IPO,buy,414245.888758,1.282987163e-05,5.31,0.0000,"7/7 gates, half size: no creator history"
 2027-01-02T10:31:56+00:00,paper,IPO,sell,414245.888758,8.966889234e-06,3.71,0.0000,stop (-30%)
+2027-01-02T10:54:00+00:00,paper,SliTaz,buy,187983.437664,2.808575839e-05,5.28,0.0030,"7/7 gates, half size: no creator history"
