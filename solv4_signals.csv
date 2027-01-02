@@ -1023,3 +1023,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-02T13:33:44+00:00,BASK,BpeeDo1k9eCTnp7kftrY1y1pLu3DTqv7dWGWkQ9BBwUc,1798896512,4.567e-05,12826,0.766,skip,"price 0.77x, needs 1.0-2.0x"
 2027-01-02T13:33:44+00:00,Darwin,DZpciMvLe8dtNMj5h2ymQGN1XyGXsXrfMyxta2n1pump,1798896512,3.853e-05,11590,0.399,skip,"price 0.40x, needs 1.0-2.0x"
 2027-01-02T13:39:45+00:00,SHEAF,Ghv5oENktRkD2fwvFXBCFKLM66RKxRL2f7GJoRfJpump,1798896872,3.328e-06,0,0.956,skip,"price 0.96x, needs 1.0-2.0x"
+2027-01-02T13:51:47+00:00,SIP,j1niXfGLxkMgdgRiRwC14yf66GMeiDUYBQMchDeZ46c,1798897593,2.91e-05,9988,1.053,skip,"pool $10,277, needs $20,000"
+2027-01-02T13:59:49+00:00,FRAG,HUSEj4A6HxLfBjGBqNFtVRgTjwFwj5VgDAnoc4iFfrag,1798898077,2.234e-05,9516,1.065,skip,"pool $9,844, needs $20,000"

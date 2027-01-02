@@ -1909,3 +1909,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-02T13:31:46+00:00,HASH,Eu68A4vpuoLjVpUVSDB1aTxfu92mfdD3hegUo5LGpump,1798894891,1.074e-05,0,0.202,skip,"price 0.20x, needs 1.5x"
 2027-01-02T13:36:47+00:00,SHARPS,5zLFuAJu2Ji5sbQ4Ud5o7jgsnBoqTMCJ3g8Ffi3tpump,1798895193,4.617e-06,0,0.378,skip,"price 0.38x, needs 1.5x"
 2027-01-02T13:41:33+00:00,mumunch,CxKpvJs7MvUjYWR4FFPgwm91hTNpp96gd7RuMQcnpump,1798895492,8.675e-05,17994,,veto,FAIL: Creator history of rugged tokens
+2027-01-02T13:47:34+00:00,PELICAN,CShUB9rutvbtwZL1PiDa1xDzu1PWKM7MjJJJT88ipump,1798895853,6.431e-06,0,1.051,skip,"price 1.05x, needs 1.5x"
+2027-01-02T13:54:54+00:00,XGames,2MorrwUZmQAm6Kdf9xoNuxQSWHtAQtHnAR3rEjCrpump,1798896279,1.475e-05,0,11.302,bought,"$59.89, round trip -3.1%"
+2027-01-02T13:55:36+00:00,grok,6t5KQThnYXBowTawq2TMMcbhMny3GJhSTy7yofM1pump,1798896332,7.801e-06,0,,veto,FAIL: Creator history of rugged tokens
+2027-01-02T13:58:37+00:00,BASK,BpeeDo1k9eCTnp7kftrY1y1pLu3DTqv7dWGWkQ9BBwUc,1798896512,4.567e-05,12826,0.842,skip,"price 0.84x, needs 1.5x"
+2027-01-02T13:58:37+00:00,Darwin,DZpciMvLe8dtNMj5h2ymQGN1XyGXsXrfMyxta2n1pump,1798896512,3.853e-05,11590,0.167,skip,"price 0.17x, needs 1.5x"
