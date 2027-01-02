@@ -1893,3 +1893,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-02T09:02:56+00:00,Greg,H6pRfWT57jpkKW8hmbWF4UF95ktYcmhbj11sr8r2pump,1798879970,1.222e-05,6128,,skip,"pool $6,128 at first sight"
 2027-01-02T09:23:51+00:00,DTB,8Thot6VR6JE6Yn5GwKQAvKur6Tq91yXSBKqExtgWpump,1798881227,1.144e-05,0,,veto,FAIL: round trip loses 11.1%
 2027-01-02T09:25:52+00:00,Waggle,EbrppRGUmZ3v5jidrpUM6ZYadZ4XMUq8pXC7v9Uspump,1798881347,1.06e-05,0,,skip,pool $0 at first sight
+2027-01-02T09:50:03+00:00,EVE,EVEt75XK4erhocgK6jMEkc6kFz6tHKHmXYtJJ7PJeD9P,1798882791,1.742e-05,0,,skip,pool $0 at first sight
+2027-01-02T09:53:04+00:00,AOH,EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH,1798882970,1.023e-05,0,,skip,pool $0 at first sight

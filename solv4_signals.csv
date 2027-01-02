@@ -1001,3 +1001,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-02T08:57:59+00:00,Greg,H6pRfWT57jpkKW8hmbWF4UF95ktYcmhbj11sr8r2pump,1798879970,1.222e-05,6128,3.421,skip,"price 3.42x, needs 1.0-2.0x"
 2027-01-02T09:18:53+00:00,DTB,8Thot6VR6JE6Yn5GwKQAvKur6Tq91yXSBKqExtgWpump,1798881227,1.144e-05,0,,veto,FAIL: round trip loses 11.1%
 2027-01-02T09:20:53+00:00,Waggle,EbrppRGUmZ3v5jidrpUM6ZYadZ4XMUq8pXC7v9Uspump,1798881347,1.06e-05,0,0.640,skip,"price 0.64x, needs 1.0-2.0x"
+2027-01-02T09:45:03+00:00,EVE,EVEt75XK4erhocgK6jMEkc6kFz6tHKHmXYtJJ7PJeD9P,1798882791,1.742e-05,0,1.316,skip,"pool $8,656, needs $20,000"
+2027-01-02T09:48:05+00:00,AOH,EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH,1798882970,1.023e-05,0,1.011,skip,"pool $0, needs $20,000"
