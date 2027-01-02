@@ -1195,3 +1195,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-02T09:11:48+00:00,paper,Family,sell,2249181.751111,2.250607359e-06,5.06,0.0000,time limit 60 min (-10%)
 2027-01-02T09:15:49+00:00,paper,Waggle,buy,420809.071934,1.3036762e-05,5.49,0.4615,"7/7 gates, half size: no creator history"
 2027-01-02T09:18:48+00:00,paper,Waggle,sell,420809.071934,6.986878839e-06,2.94,0.0000,stop (-46%)
+2027-01-02T10:07:54+00:00,paper,FRONTLINE,buy,768479.426504,7.055935902e-06,5.42,0.0000,"7/7 gates, half size: no creator history"

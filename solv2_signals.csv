@@ -1893,3 +1893,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-02T09:22:54+00:00,Greg,H6pRfWT57jpkKW8hmbWF4UF95ktYcmhbj11sr8r2pump,1798879970,1.222e-05,6128,4.063,skip,"too costly to trade: impact 3.1%, round trip -4.1%"
 2027-01-02T09:44:01+00:00,DTB,8Thot6VR6JE6Yn5GwKQAvKur6Tq91yXSBKqExtgWpump,1798881227,1.144e-05,0,,veto,FAIL: round trip loses 11.1%
 2027-01-02T09:46:02+00:00,Waggle,EbrppRGUmZ3v5jidrpUM6ZYadZ4XMUq8pXC7v9Uspump,1798881347,1.06e-05,0,0.295,skip,"price 0.30x, needs 1.5x"
+2027-01-02T10:09:52+00:00,EVE,EVEt75XK4erhocgK6jMEkc6kFz6tHKHmXYtJJ7PJeD9P,1798882791,1.742e-05,0,0.089,skip,"price 0.09x, needs 1.5x"
+2027-01-02T10:12:53+00:00,AOH,EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH,1798882970,1.023e-05,0,1.436,skip,"price 1.44x, needs 1.5x"
