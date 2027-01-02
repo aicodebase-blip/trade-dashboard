@@ -1005,3 +1005,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-02T09:48:05+00:00,AOH,EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH,1798882970,1.023e-05,0,1.011,skip,"pool $0, needs $20,000"
 2027-01-02T10:10:55+00:00,MONSTEAD,4hGFGaZoyJ9od88yvFg8UDSMYimbiVKqNnoSfR7zpump,1798884353,1.882e-05,7770,1.813,skip,"pool $11,060, needs $20,000"
 2027-01-02T10:12:55+00:00,FRONTLINE,7ZFj76f2F27G5YPDweCLsiFejW5f1Pyh9J56gjsEpump,1798884474,7.322e-06,0,0.869,skip,"price 0.87x, needs 1.0-2.0x"
+2027-01-02T10:20:28+00:00,FAUCET,7KX7czb6rWXVGo4kfe4eoPnmAWSkRiDSdFbm895Npump,1798884923,7.197e-06,0,0.362,skip,"price 0.36x, needs 1.0-2.0x"
+2027-01-02T10:23:58+00:00,cigcat,GX7NRjvWVeaKqFdd57UggKdBad8qiSNtVqGnuh6rHrMk,1798885134,4.816e-06,0,1.886,skip,"pool $0, needs $20,000"

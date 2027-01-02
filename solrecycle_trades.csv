@@ -1196,3 +1196,6 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-02T09:15:49+00:00,paper,Waggle,buy,420809.071934,1.3036762e-05,5.49,0.4615,"7/7 gates, half size: no creator history"
 2027-01-02T09:18:48+00:00,paper,Waggle,sell,420809.071934,6.986878839e-06,2.94,0.0000,stop (-46%)
 2027-01-02T10:07:54+00:00,paper,FRONTLINE,buy,768479.426504,7.055935902e-06,5.42,0.0000,"7/7 gates, half size: no creator history"
+2027-01-02T10:14:55+00:00,paper,FAUCET,buy,782027.948766,6.913165213e-06,5.41,0.0000,"7/7 gates, half size: no creator history"
+2027-01-02T10:15:53+00:00,paper,FAUCET,sell,782027.948766,2.349716532e-06,1.84,0.0000,stop (-66%)
+2027-01-02T10:25:00+00:00,paper,IPO,buy,414245.888758,1.282987163e-05,5.31,0.0000,"7/7 gates, half size: no creator history"
