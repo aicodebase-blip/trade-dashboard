@@ -1013,3 +1013,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-02T11:07:13+00:00,Bool,4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump,1798887723,1.837e-05,0,1.702,skip,"pool $10,510, needs $20,000"
 2027-01-02T11:22:34+00:00,Geeked,785PXmxY8vtz2VVVKVuiAQ6TsTcxA9Kke9pWXZo5pump,1798888651,1.51e-05,0,1.148,skip,"pool $7,429, needs $20,000"
 2027-01-02T11:38:11+00:00,Burpee,AYGPqngZusg5N6tc1ZjkqWG7BtkByddVzXWrBSC9pump,1798889586,1.062e-05,0,0.973,skip,"price 0.97x, needs 1.0-2.0x"
+2027-01-02T13:04:08+00:00,ARCADO,DxP6tHTS4FnZiPMFZH635cBWmbCcn7vQBH2HJGtCpump,1798894746,2.049e-06,0,,veto,FAIL: Creator history of rugged tokens
+2027-01-02T13:06:38+00:00,HASH,Eu68A4vpuoLjVpUVSDB1aTxfu92mfdD3hegUo5LGpump,1798894891,1.074e-05,0,0.250,skip,"price 0.25x, needs 1.0-2.0x"
+2027-01-02T13:11:39+00:00,SHARPS,5zLFuAJu2Ji5sbQ4Ud5o7jgsnBoqTMCJ3g8Ffi3tpump,1798895193,4.617e-06,0,0.356,skip,"price 0.36x, needs 1.0-2.0x"

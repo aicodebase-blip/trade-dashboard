@@ -488,3 +488,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T23:20:26+00:00,paper,$NOBODY,sell,3151374.693636,1.978136085e-06,6.23,0.0000,stop: 5-min close -30% after first hour (-29%)
 2027-01-02T08:11:23+00:00,paper,ACN,buy,138271.563346,6.411429076e-05,8.87,0.0000,"7/7 gates, 30m old, liq $15,437, top-10 26%"
 2027-01-02T08:45:55+00:00,paper,ACN,sell,138271.563346,2.274120523e-05,3.14,0.0000,floor -60% (-62%)
+2027-01-02T13:06:58+00:00,paper,SHARPS,buy,2270314.097028,3.841889388e-06,8.72,0.0000,"7/7 gates, 3m old, liq $0, top-10 13%"
