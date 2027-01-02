@@ -1191,3 +1191,7 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-02T08:50:50+00:00,paper,Greg,buy,55454.369916,9.995656955e-05,5.54,0.4773,"7/7 gates, half size: no creator history"
 2027-01-02T08:55:48+00:00,paper,Greg,sell,55454.369916,6.661740104e-05,3.69,0.0000,stop (-33%)
 2027-01-02T08:59:47+00:00,paper,HYDRA,sell,1248552.711687,3.15369945e-06,3.94,0.0000,stop (-30%)
+2027-01-02T09:11:48+00:00,paper,Rabbit,sell,2355352.487023,1.978487732e-06,4.66,0.0000,time limit 60 min (-17%)
+2027-01-02T09:11:48+00:00,paper,Family,sell,2249181.751111,2.250607359e-06,5.06,0.0000,time limit 60 min (-10%)
+2027-01-02T09:15:49+00:00,paper,Waggle,buy,420809.071934,1.3036762e-05,5.49,0.4615,"7/7 gates, half size: no creator history"
+2027-01-02T09:18:48+00:00,paper,Waggle,sell,420809.071934,6.986878839e-06,2.94,0.0000,stop (-46%)
