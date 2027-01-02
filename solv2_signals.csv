@@ -1888,3 +1888,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-02T08:41:46+00:00,OUTCOME,4nBB12D5sy9p4ATwHtCu5hb4bkWcArv7RcAbafP8pump,1798877498,1.751e-06,1654,0.977,skip,"price 0.98x, needs 1.5x"
 2027-01-02T08:41:46+00:00,OpenGrok,51BF5e6jNd2ymboqcQNMvsTp4M7StZsv5P6yagW1pump,1798877506,1.115e-05,5829,0.217,skip,"price 0.22x, needs 1.5x"
 2027-01-02T08:47:50+00:00,AF,7orVKPoKvmxwCGPkV1NBb9VSDMxvj28cZWaR4icspump,1798877862,1.226e-05,6424,1.650,skip,"too costly to trade: impact 3.0%, round trip -7.3%"
+2027-01-02T08:55:53+00:00,SKYPAD,Abs42cpJ4VQrqjsKc3Hzmhpr59MVu6Xv46F9HYLspump,1798878343,6.725e-06,0,0.931,skip,"price 0.93x, needs 1.5x"
