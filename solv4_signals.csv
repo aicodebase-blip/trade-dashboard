@@ -1010,3 +1010,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-02T10:30:01+00:00,matrix,DjyFgzjzJrAzj85BGVH8hvqGBgG9Eni8t1UypmAKpump,1798885494,1.442e-05,0,1.345,skip,"pool $7,891, needs $20,000"
 2027-01-02T10:30:01+00:00,IPO,13RWuUNevhgAeyzvHJUhmiimQEvXHU76vJSZ8u23pump,1798885494,1.332e-05,0,0.771,skip,"price 0.77x, needs 1.0-2.0x"
 2027-01-02T10:59:10+00:00,SliTaz,2JgM3ZW2S5RBWHviek5HmUjWJXepE7BgPdaEVPxdpump,1798887237,2.811e-05,9707,0.996,skip,"price 1.00x, needs 1.0-2.0x"
+2027-01-02T11:07:13+00:00,Bool,4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump,1798887723,1.837e-05,0,1.702,skip,"pool $10,510, needs $20,000"
