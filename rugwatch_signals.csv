@@ -1775,3 +1775,8 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-02T13:16:42+00:00,SHARPS,5zLFuAJu2Ji5sbQ4Ud5o7jgsnBoqTMCJ3g8Ffi3tpump,1798895193,4.617e-06,0,,veto,not a rug creator
 2027-01-02T13:21:43+00:00,mumunch,CxKpvJs7MvUjYWR4FFPgwm91hTNpp96gd7RuMQcnpump,1798895492,8.675e-05,17994,0.054,skip,"price 0.05x, needs 1.0x"
 2027-01-02T13:27:45+00:00,PELICAN,CShUB9rutvbtwZL1PiDa1xDzu1PWKM7MjJJJT88ipump,1798895853,6.431e-06,0,,veto,not a rug creator
+2027-01-02T13:34:46+00:00,XGames,2MorrwUZmQAm6Kdf9xoNuxQSWHtAQtHnAR3rEjCrpump,1798896279,1.475e-05,0,,veto,not a rug creator
+2027-01-02T13:35:46+00:00,grok,6t5KQThnYXBowTawq2TMMcbhMny3GJhSTy7yofM1pump,1798896332,7.801e-06,0,0.493,skip,"price 0.49x, needs 1.0x"
+2027-01-02T13:38:46+00:00,BASK,BpeeDo1k9eCTnp7kftrY1y1pLu3DTqv7dWGWkQ9BBwUc,1798896512,4.567e-05,12826,,veto,not a rug creator
+2027-01-02T13:38:46+00:00,Darwin,DZpciMvLe8dtNMj5h2ymQGN1XyGXsXrfMyxta2n1pump,1798896512,3.853e-05,11590,,veto,not a rug creator
+2027-01-02T13:44:33+00:00,SHEAF,Ghv5oENktRkD2fwvFXBCFKLM66RKxRL2f7GJoRfJpump,1798896872,3.328e-06,0,,veto,not a rug creator

@@ -1214,3 +1214,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-02T13:28:34+00:00,paper,BASK,buy,109065.089653,4.681505264e-05,5.11,0.0000,"7/7 gates, half size: no creator history"
 2027-01-02T13:28:37+00:00,paper,Darwin,buy,316453.498671,3.226943569e-05,10.21,0.0000,7/7 gates
 2027-01-02T13:29:33+00:00,paper,Darwin,sell,316453.498671,1.992945259e-05,6.31,0.0000,stop (-38%)
+2027-01-02T13:34:33+00:00,paper,BASK,sell,109065.089653,3.253721251e-05,3.55,0.0000,stop (-30%)
