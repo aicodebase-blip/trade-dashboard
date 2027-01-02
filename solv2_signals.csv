@@ -1902,3 +1902,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-02T10:55:07+00:00,matrix,DjyFgzjzJrAzj85BGVH8hvqGBgG9Eni8t1UypmAKpump,1798885494,1.442e-05,0,0.110,skip,"price 0.11x, needs 1.5x"
 2027-01-02T10:55:07+00:00,IPO,13RWuUNevhgAeyzvHJUhmiimQEvXHU76vJSZ8u23pump,1798885494,1.332e-05,0,0.883,skip,"price 0.88x, needs 1.5x"
 2027-01-02T11:24:05+00:00,SliTaz,2JgM3ZW2S5RBWHviek5HmUjWJXepE7BgPdaEVPxdpump,1798887237,2.811e-05,9707,0.382,skip,"price 0.38x, needs 1.5x"
+2027-01-02T11:32:12+00:00,Bool,4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump,1798887723,1.837e-05,0,4.323,bought,"$59.16, round trip -2.1%"
+2027-01-02T11:47:32+00:00,Geeked,785PXmxY8vtz2VVVKVuiAQ6TsTcxA9Kke9pWXZo5pump,1798888651,1.51e-05,0,0.182,skip,"price 0.18x, needs 1.5x"
