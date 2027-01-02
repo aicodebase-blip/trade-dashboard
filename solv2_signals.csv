@@ -1873,3 +1873,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-02T08:03:40+00:00,BTC,4gg3aFoCCnnWUaMUVaH1ZdXSffz4EP5s2rLC3RtTpump,1798872551,1.638e-05,0,,missed,44 min late
 2027-01-02T08:03:40+00:00,IPG,5mqwhzbKU6h35fATQSxzpK2eosRkGruP9vFziHwcpump,1798872555,1.79e-05,7768,,missed,44 min late
 2027-01-02T08:03:40+00:00,GROKBOY,3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump,1798872555,0.0001409,24507,,missed,44 min late
+2027-01-02T08:33:57+00:00,Darwin,EwTzz53f4E7knfKpR35LrzAiLU8HY3See2qgzUnYpump,1798877028,1.357e-05,0,0.133,skip,"price 0.13x, needs 1.5x"
+2027-01-02T08:33:57+00:00,RAT,6uDCLNHc43x2Cq9LBZmrC91w6f9yUqE8oHcqBnQtpump,1798877028,1.804e-06,0,,veto,FAIL: Creator history of rugged tokens
+2027-01-02T08:33:57+00:00,WNN,U8wsT6Gzyj2uNmWmxzHkCXD11rq2dmWqpXdoXGWpump,1798877028,2.178e-06,1975,0.760,skip,"price 0.76x, needs 1.5x"

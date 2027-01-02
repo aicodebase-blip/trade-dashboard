@@ -1187,3 +1187,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-02T08:11:30+00:00,paper,HYDRA,buy,1248552.711687,4.523682627e-06,5.65,0.0096,"7/7 gates, half size: no creator history"
 2027-01-02T08:11:49+00:00,paper,OpenGrok,buy,480316.997544,1.168916999e-05,5.61,0.2254,"7/7 gates, half size: no creator history"
 2027-01-02T08:15:45+00:00,paper,OpenGrok,sell,480316.997544,1.635628562e-05,7.86,0.0000,target (+40%)
+2027-01-02T08:28:46+00:00,paper,ACN,sell,174037.932578,4.427211865e-05,7.71,0.0000,stop (-32%)

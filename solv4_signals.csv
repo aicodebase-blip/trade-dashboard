@@ -995,3 +995,5 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-02T08:16:44+00:00,HYDRA,9DyXQfkVBTb3eM6P9d5PkZdWwXNruZKqaXqbVUChpump,1798877498,4.516e-06,0,0.946,skip,"price 0.95x, needs 1.0-2.0x"
 2027-01-02T08:16:44+00:00,OUTCOME,4nBB12D5sy9p4ATwHtCu5hb4bkWcArv7RcAbafP8pump,1798877498,1.751e-06,1654,0.965,skip,"price 0.96x, needs 1.0-2.0x"
 2027-01-02T08:16:59+00:00,OpenGrok,51BF5e6jNd2ymboqcQNMvsTp4M7StZsv5P6yagW1pump,1798877506,1.115e-05,5829,1.437,skip,"pool $7,109, needs $20,000"
+2027-01-02T08:22:45+00:00,AF,7orVKPoKvmxwCGPkV1NBb9VSDMxvj28cZWaR4icspump,1798877862,1.226e-05,6424,0.483,skip,"price 0.48x, needs 1.0-2.0x"
+2027-01-02T08:30:47+00:00,SKYPAD,Abs42cpJ4VQrqjsKc3Hzmhpr59MVu6Xv46F9HYLspump,1798878343,6.725e-06,0,1.037,skip,"pool $0, needs $20,000"

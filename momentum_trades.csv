@@ -8,3 +8,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2026-12-17T09:47:05+00:00,paper,SENT,buy,1814.78222613,0.02727600,49.50,0.1980,rebalance
 2026-12-30T03:15:20+00:00,paper,LIGHTER,sell,19.96772892,2.15600000,43.05,0.1722,trailing_stop_20%
 2027-01-02T03:50:17+00:00,paper,LIGHTER,buy,20.12558118,2.27700000,45.83,0.1833,rebalance
+2027-01-02T08:31:28+00:00,paper,SENT,sell,1814.78222613,0.02301500,41.77,0.1671,trailing_stop_20%
