@@ -1905,3 +1905,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-02T11:32:12+00:00,Bool,4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump,1798887723,1.837e-05,0,4.323,bought,"$59.16, round trip -2.1%"
 2027-01-02T11:47:32+00:00,Geeked,785PXmxY8vtz2VVVKVuiAQ6TsTcxA9Kke9pWXZo5pump,1798888651,1.51e-05,0,0.182,skip,"price 0.18x, needs 1.5x"
 2027-01-02T12:03:20+00:00,Burpee,AYGPqngZusg5N6tc1ZjkqWG7BtkByddVzXWrBSC9pump,1798889586,1.062e-05,0,0.756,skip,"price 0.76x, needs 1.5x"
+2027-01-02T13:29:15+00:00,ARCADO,DxP6tHTS4FnZiPMFZH635cBWmbCcn7vQBH2HJGtCpump,1798894746,2.049e-06,0,,veto,FAIL: Creator history of rugged tokens

@@ -1016,3 +1016,6 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-02T13:04:08+00:00,ARCADO,DxP6tHTS4FnZiPMFZH635cBWmbCcn7vQBH2HJGtCpump,1798894746,2.049e-06,0,,veto,FAIL: Creator history of rugged tokens
 2027-01-02T13:06:38+00:00,HASH,Eu68A4vpuoLjVpUVSDB1aTxfu92mfdD3hegUo5LGpump,1798894891,1.074e-05,0,0.250,skip,"price 0.25x, needs 1.0-2.0x"
 2027-01-02T13:11:39+00:00,SHARPS,5zLFuAJu2Ji5sbQ4Ud5o7jgsnBoqTMCJ3g8Ffi3tpump,1798895193,4.617e-06,0,0.356,skip,"price 0.36x, needs 1.0-2.0x"
+2027-01-02T13:16:41+00:00,mumunch,CxKpvJs7MvUjYWR4FFPgwm91hTNpp96gd7RuMQcnpump,1798895492,8.675e-05,17994,,veto,FAIL: Creator history of rugged tokens
+2027-01-02T13:22:42+00:00,PELICAN,CShUB9rutvbtwZL1PiDa1xDzu1PWKM7MjJJJT88ipump,1798895853,6.431e-06,0,1.155,skip,"pool $0, needs $20,000"
+2027-01-02T13:29:43+00:00,XGames,2MorrwUZmQAm6Kdf9xoNuxQSWHtAQtHnAR3rEjCrpump,1798896279,1.475e-05,0,1.404,skip,"pool $0, needs $20,000"

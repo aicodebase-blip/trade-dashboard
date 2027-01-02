@@ -1,6 +1,7 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,10972,5.23,3.69,,2.00,waiting for 2x,,,,,8.0,
-open,SHARPS,5zLFuAJu2Ji5sbQ4Ud5o7jgsnBoqTMCJ3g8Ffi3tpump,entry,2027-01-02T13:06:58Z,7,8.72,3.67,0.43,1.23,first hour,,0.4,307,304,13.0,
+open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,10987,5.23,3.69,,2.00,waiting for 2x,,,,,8.0,
+open,SHARPS,5zLFuAJu2Ji5sbQ4Ud5o7jgsnBoqTMCJ3g8Ffi3tpump,entry,2027-01-02T13:06:58Z,22,8.72,3.91,0.43,1.23,first hour,,0.2,308,306,2.0,
+open,Darwin,DZpciMvLe8dtNMj5h2ymQGN1XyGXsXrfMyxta2n1pump,entry,2027-01-02T13:29:02Z,0,8.60,9.09,0.97,1.00,first hour,,,1421,1504,22.0,
 closed,ACN,,entry,,35,8.87,3.14,0.35,1.02,,,,,,,floor -60% (-62%)
 closed,$NOBODY,,entry,,1319,8.94,6.23,0.70,1.82,,,,,,,stop: 5-min close -30% after first hour (-29%)
 closed,10M,,entry,,32,9.15,0.67,0.07,1.00,,,,,,,floor -60% (-93%)
