@@ -324,3 +324,4 @@ time,mode,coin,side,amount,price,usd,fee,reason
 2027-01-01T18:17:21+00:00,paper,SSP,sell,108188.388861,1.65222906e-05,1.79,0.0000,time limit 360 min (-76.7%)
 2027-01-01T21:02:22+00:00,paper,GOD,buy,117327.618489,6.296641447e-05,7.39,0.1756,"1.43x after 10 min, sell at +50%"
 2027-01-01T21:33:54+00:00,paper,CHARMER,sell,80840.901491,1.190770986e-06,0.10,0.0000,time limit 360 min (-98.8%)
+2027-01-02T03:02:46+00:00,paper,GOD,sell,117327.618489,6.027344705e-06,0.71,0.0000,time limit 360 min (-90.4%)
