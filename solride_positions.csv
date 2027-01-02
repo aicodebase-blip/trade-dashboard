@@ -1,6 +1,6 @@
 status,coin,mint,kind,opened,minutes,cost,value_or_got,mult_now,peak_mult,stage,trail_pct,vol_ratio,buys_h1,sells_h1,top10,why
-open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,10695,5.23,3.68,,2.00,waiting for 2x,,,,,8.0,
-open,ACN,AS24AUzStMTyKCf5vVpVYAMefQL7bxvLpSB4gTQBpump,entry,2027-01-02T08:11:23Z,26,8.87,7.06,0.81,1.02,first hour,,0.7,3367,3736,27.0,
+open,Fred,DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump,entry,2026-12-25T22:22:14Z,10711,5.23,3.68,,2.00,waiting for 2x,,,,,8.0,
+closed,ACN,,entry,,35,8.87,3.14,0.35,1.02,,,,,,,floor -60% (-62%)
 closed,$NOBODY,,entry,,1319,8.94,6.23,0.70,1.82,,,,,,,stop: 5-min close -30% after first hour (-29%)
 closed,10M,,entry,,32,9.15,0.67,0.07,1.00,,,,,,,floor -60% (-93%)
 closed,FLAPITO,,entry,,235,9.45,7.44,0.79,1.93,,,,,,,stop: 5-min close -30% after first hour (-29%)
@@ -40,4 +40,3 @@ closed,GENESIS,,entry,,16,5.23,2.11,0.40,1.00,,,,,,,floor -60% (-61%)
 closed,ZHELTER,,entry,,5,5.20,5.73,1.10,1.09,,,,,,,end of test
 closed,MACHINE,,entry,,18,5.23,4.92,0.94,1.01,,,,,,,end of test
 closed,LASTMINUTE,,entry,,59,10.65,8.70,0.82,1.09,,,,,,,end of test
-closed,ZCAT,,entry,,121,5.38,4.91,0.91,1.01,,,,,,,end of test
